@@ -154,7 +154,7 @@ Each line is one record; its source is in `research/evidence.tsv` (rows CK01 to 
 | &nbsp; | Holden Karnofsky, its former chief executive, joined Anthropic's staff in Jan 2025. |
 | Americans for Responsible Innovation (ARI) | An advocacy group with its own PAC. $3.4M in awards, 2024–25. |
 | Horizon Institute for Public Service | Places fellows in congressional offices and committees. Good Ventures Foundation, which Open Philanthropy's tax return lists as a related organisation, reported paying it $11.8M in its fiscal year ending Jun 2023. |
-| Institute for Progress | $12.0M in awards, 2021–26. |
+| Institute for Progress | $21.5M in awards, 2021–26, by the funder's grants index as read Nov 24, 2026: $1,615,000 in 2021, $9,341,660 in 2023 and $10,500,000 in 2026. A copy of the index saved Sep 11, 2026 gave the award of 2026, the same record, as $1,000,000, and this line read $12.0M until Nov 24: the index changed that award between the two readings. |
 | Center for AI Safety | $12.5M in awards, 2022–23, the last of them a $1.9M exit grant in Oct 2023. |
 | Center for a New American Security (CNAS) | $14.6M in awards, 2017–25. Its chief executive, Richard Fontaine, was named in Jun 2025 to Anthropic's Long-Term Benefit Trust, which Anthropic describes as "an independent body of five financially disinterested members" (its page lists four trustees as of Oct 2026). The trust is to elect most of Anthropic's board; Anthropic says that power will "phase in according to time- and funding-based milestones", and that large enough majorities of stockholders can change the trust's powers without the trustees' consent. |
 | Carnegie Endowment for International Peace | $2.4M in awards, 2015–26, for several subjects: three of the seven are for research on AI (2022 and 2025). |
@@ -165,6 +165,10 @@ Each line is one record; its source is in `research/evidence.tsv` (rows CK01 to 
 
 No record here shows Anthropic directing Open Philanthropy or any of these groups, or any of them directing a member of
 Congress. A grant total is what was awarded over the years given; it does not show money still flowing.
+
+The Institute for Progress's total follows the funder's grants index as read on Nov 24, 2026 (its three awards are in
+`research/grants_cited.csv`; see [`CHANGES.md`](CHANGES.md)); the other totals are as the builder's earlier evidence sets
+recorded them, and `research/evidence.tsv` gives when each record was captured.
 
 ## What the records do not show
 
@@ -220,7 +224,7 @@ python3 scripts/verify_nv13.py
 
 recomputes the counts, sums, dates, shares and ranks the figure states from the tables in `research/` and the copies in
 `sources/`, checks the two ads against Google's report and the Census Bureau's table, and looks up each of the 294
-passages whose source is copied here. It needs only Python. The other 169 passages are a link and the words to find
+passages whose source is copied here. It needs only Python. The other 171 passages are a link and the words to find
 there (`research/evidence.tsv`).
 
 **One employee's gift.** `research/employee_gifts.csv` has one row per FEC line counted: the committee, the date, the amount,

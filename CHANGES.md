@@ -2,6 +2,38 @@
 
 This file lists what changed between drafts and every error found on the way, with what was done about it.
 
+## Correction of Nov 24, 2026: the Institute for Progress's awards, read again from the funder's grants index
+
+- **What was wrong.** The key said of the Institute for Progress: "$12.0M in awards, 2021–26." That was the sum of the
+  three awards to it in a copy of Open Philanthropy's public grants index (the funder is now called Coefficient Giving)
+  saved on Sep 11, 2026, as the builder's evidence set records them: $1,615,000 in 2021, $9,341,660 in 2023 and
+  $1,000,000 in 2026. The index as read on Nov 24, 2026 gives the award of 2026, the same record ("General Support",
+  published in the index on Jul 31, 2026), as $10,500,000, awarded on Jul 13, 2026; the earlier copy dated it Jun 9,
+  2026. The other two awards are the same in both copies, and the index of Nov 24 lists no other award to the
+  Institute. The index changed that award between the two readings; it does not say why.
+- **What was done.** The line now reads: "$21.5M in awards, 2021–26, by the funder's grants index as read Nov 24, 2026:
+  $1,615,000 in 2021, $9,341,660 in 2023 and $10,500,000 in 2026. A copy of the index saved Sep 11, 2026 gave the award
+  of 2026, the same record, as $1,000,000, and this line read $12.0M until Nov 24: the index changed that award between
+  the two readings." It cites each award's record in the replies that the search service of the funder's grants page
+  gave on Nov 24, 2026 (`research/evidence.tsv` links the index, https://coefficientgiving.org/grants/, and gives the
+  sha256 of each saved reply) and, for what it read before, the evidence set's row of Sep 11.
+  `research/grants_cited.csv` now lists the three awards as the index gives them on Nov 24, with the address the index
+  gives for each award. The figure's source note says that this one total follows the copy of Nov 24; the other grant
+  totals in the key are as the evidence sets recorded them. `scripts/verify_nv13.py` checks each of the three awards
+  against its cited record, and the status sentence against the line.
+- **A second record that differs.** The funder's downloadable grants archive
+  (https://coefficientgiving.org/wp-content/uploads/Coefficient-Giving-Grants-Archive.csv, saved Nov 24, 2026, sha256
+  `915b7988a89dc47d85fc5d66a336c479351eef9b465357466940004538d36cf2`) gives the award of 2021 as $2,215,000, with the
+  note "The grant amount was updated on September 19, 2022", where the index gives $1,615,000; and it lists no award of
+  2026 to the Institute. The line follows the index, as before.
+- **How it was found.** The companion map figure ("Fifteen days, mapped") drew the same total. It was found out of date
+  there and corrected on Nov 24, 2026 from the same saved replies, and this line was corrected from them the same day.
+- **The status sentence** now also says that a reading of the companion map figure read the counts of the correction of
+  Nov 17 (below), as that entry said it would once the figure next changed.
+- **Not read independently.** The builder of this figure, which made this correction, is a model made by Anthropic. No
+  independent reader has read the correction; it was checked by script only. No other line of the key or the panels,
+  no count and no tie changes; in the figure, only this line, the source note and the status sentence do.
+
 ## Correction of Nov 17, 2026: lobbying reports that name the GAIN AI Act without a bill number
 
 - **What was wrong.** The count of lobbying reports that name a chairman's chip bill read bill numbers only. A report
@@ -50,8 +82,8 @@ This file lists what changed between drafts and every error found on the way, wi
 - **Read independently, in part.** The thirtieth reading of the companion map figure (another company's model,
   Nov 17) read this correction's counts and found its seven checks of this figure ok. It read them before the second
   amendment's text was found; the thirty-first reading read that text for the map figure. The status sentence on the
-  figure itself still says that no independent reader has read the correction: it is older than those readings and
-  is updated when the figure next changes.
+  figure itself said, until Nov 24, that no independent reader had read the correction: it was older than those
+  readings, and it was updated when the figure next changed (Nov 24, 2026).
 
 ## Third correction of Nov 16, 2026: the counts of saved pages naming each chairman, again
 

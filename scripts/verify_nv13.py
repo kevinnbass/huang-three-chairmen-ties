@@ -5,6 +5,7 @@ It does not fetch anything. Passages whose source is only linked (not copied her
 research/evidence.tsv for a reader to open."""
 import csv, re, sys
 from collections import Counter, defaultdict
+from datetime import datetime, timezone
 from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]; R = ROOT / 'research'; S = ROOT / 'sources'
 csv.field_size_limit(10**9)
@@ -238,6 +239,25 @@ def main():
         words = key[i]['words']
         ok = (f'${tot / 1e6:,.1f}M in award' in words and span in words) if i != 'horizon' else f'${tot / 1e6:,.1f}M in its fiscal year ending Jun {ys[0]}' in words
         check(ok, f'key, {i}: {len(rs)} grant rows sum to ${tot / 1e6:,.1f}M ({span}), as the key says', words)
+    # a total read again from the funder's grants index (Nov 24, 2026): its rows come from saved replies of the index, not from an evidence set. Each row must be
+    # the award its cited passage records (amount, award date, recipient), the line must give each award, and the status sentence must give the line's two totals
+    kid = {k['id']: k['row_id'] for k in key.values()}; evq = defaultdict(list)
+    for e in table('evidence.tsv', '\t'):
+        evq[(e['row_id'], e['source_ref'])].append(e['passage'])
+    def rec(p):
+        g = lambda f: (re.search(rf'"{f}": (\d+)', p) or [None, None])[1]; o = re.search(r'"organization_name": \[ "([^"]+)" \]', p)
+        return (g('grant_amount'), g('award_date'), o.group(1) if o else None)
+    at = lambda d: str(int(datetime(*map(int, d.split('-')), tzinfo=timezone.utc).timestamp()))
+    for i, rs in gr.items():
+        rr = [r for r in rs if not r['source_ref'].startswith('evidence-set:')]
+        if not rr:
+            continue
+        ok = all(len(r['date']) == 10 and (r['amount_usd'], at(r['date']), r['recipient']) in {rec(p) for p in evq[(kid[i], r['source_ref'])]} for r in rr)
+        check(ok and all(f'${int(r["amount_usd"]):,} in {r["year"]}' in key[i]['words'] for r in rr),
+              f'key, {i}: each of its {len(rr)} awards read again from the funder\'s grants index is the award its cited passage records (amount, award date, recipient), and the line gives each', key[i]['words'][:120])
+        st = re.search(r"Corrected on Nov 24, 2026: the key's line on the (.+?) read (\$[\d.]+M) in awards, (\d{4}–\d\d), .*? and the line now reads (\$[\d.]+M)\.", flat)
+        check(bool(st) and st.group(1) == key[i]['label'] and key[i]['words'].startswith(f'{st.group(4)} in awards, {st.group(3)}, ') and f'this line read {st.group(2)} until' in key[i]['words'],
+              f'key, {i}: the status sentence gives the line\'s total now and before as the line does', st.group(0)[:160] if st else 'no status sentence for the correction')
     # ---------------------------------------------------------------- the ads as run
     ads = list(csv.DictReader(open(S / 'google-political-ads-pfa-20260916.csv', newline='')))
     check(N['pfa_google_entries'] == str(sum(1 for x in ads if x['Advertiser_Name'] == 'Public First Action Inc')), f'Google\'s report lists {N["pfa_google_entries"]} entries by Public First Action')

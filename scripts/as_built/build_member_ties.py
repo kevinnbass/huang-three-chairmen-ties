@@ -776,7 +776,23 @@ def main():
     klink('horizon', 'op_group', 'Horizon Institute for Public Service',
          f'Places fellows in congressional offices and committees. ${float(hz["amount_usd"]) / 1e6:,.1f}M in 2023 from Good Ventures Foundation, which Open Philanthropy\'s tax return lists as a related organisation.',
          [LINP + 'flows_annual.csv#FA849', CONP + 'interlocks.csv#214'], ['Good Ventures Foundation', 'GOOD VENTURES FOUNDATION'])
-    klink('ifp', 'op_group', 'Institute for Progress', f'{ifp_w}.', *faq(['FA132', 'FA133', 'FA134']))
+    # Nov 24, 2026: this line follows the funder's grants index as the builder saved it that day (the replies of the search service its grants page uses,
+    # research/primary/ea-ag-outlets-cg-year-*; rows_map.REREAD holds each award's passage, the same the map figure's line cites). There the award of
+    # 2026, the same record, is $10,500,000, where the copy of Sep 11, 2026 behind the pack's rows gave $1,000,000 (FA134). The pack's rows stay the
+    # record of the earlier reading: ifp_w is still their sum, and FA134 is cited for what the line read before. The words are built from the passages.
+    from datetime import datetime as dt_, timezone as tz_
+    _, ifp_tot, ifp_aw, ifp_was = rows_map.REREAD[rows_map.IFP]
+    assert rows_map.reread_ok(), 'the reading of Nov 24, 2026 does not hold (rows_map.reread_ok)'
+    aw = sorted((dt_.fromtimestamp(int(re.search(r'"award_date": (\d+)', q).group(1)), tz_.utc).year, int(re.search(r'"grant_amount": (\d+)', q).group(1)), q) for _, q in ifp_aw)
+    f134 = FA['FA134']
+    assert sum(a for _, a, _ in aw) == ifp_tot and [y for y, _, _ in aw] == [2021, 2023, 2026] and '"distinct_key": "grants#39794"' in aw[-1][2] and f134['sums'] == 'idx:grants-39794-0' \
+        and f134['year'] == '2026' and [s for s, _ in ifp_was] == [LINP + 'flows_annual.csv#FA134'] * 2 and [q for _, q in ifp_was] == [f134['amount_usd'], f134['sums']] \
+        and [a for _, a, _ in aw[:2]] == [int(FA['FA132']['amount_usd']), int(FA['FA133']['amount_usd'])] and ifp_w == '$12.0M in awards, 2021–26', (aw, ifp_w)
+    amts = [f'${a:,} in {y}' for y, a, _ in aw]
+    ifp_words = (f'${ifp_tot / 1e6:,.1f}M in awards, {aw[0][0]}–{aw[-1][0] % 100:02d}, by the funder\'s grants index as read Nov 24, 2026: {", ".join(amts[:-1])} and {amts[-1]}. '
+                 f'A copy of the index saved Sep 11, 2026 gave the award of 2026, the same record, as ${int(f134["amount_usd"]):,}, and this line read {ifp_w.split(" in ")[0]} until Nov 24: '
+                 'the index changed that award between the two readings.')
+    klink('ifp', 'op_group', 'Institute for Progress', ifp_words, [s for s, _ in ifp_aw + ifp_was], [q for _, q in ifp_aw + ifp_was])
     klink('cais', 'op_group', 'Center for AI Safety', f'{cais_w}.', *faq(['FA033', 'FA034']))
     cs, cq = faq(['FA045', 'FA046', 'FA047', 'FA048', 'FA049', 'FA050'])
     klink('cnas', 'op_group', 'Center for a New American Security (CNAS)', f'{cnas_w}. Its chief executive, Richard Fontaine, was named in Jun 2025 to the trust that will elect most of Anthropic\'s board.',
@@ -787,7 +803,7 @@ def main():
          [CONP + 'interlocks.csv#30', CONP + 'interlocks.csv#38', CONP + 'lobbying.csv#LB312'], ['CARI TUNA', 'CARI TUNA', 'OPEN PHILANTHROPY ACTION FUND'])
     with open(R / 'nv13_links.csv', 'w', newline='') as f:
         w = csv.DictWriter(f, fieldnames=list(K[0].keys()), lineterminator='\n'); w.writeheader(); w.writerows(K)
-    print('key lines:', len(K), '|', ari_w, '|', ifp_w, '|', cais_w, '|', cnas_w, '|', car_w, '|', fai_w)
+    print('key lines:', len(K), '|', ari_w, '|', ifp_words.split(':')[0], '|', cais_w, '|', cnas_w, '|', car_w, '|', fai_w)
     # every committee that holds a counted line, with the member it is tied to and on what basis
     seenc = {}
     for g in gifts:

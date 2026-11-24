@@ -12,7 +12,9 @@ It then rebuilds the figure inside the copy (the HTML must equal the project's) 
 Nothing here pushes anywhere."""
 import csv, hashlib, json, re, shutil, subprocess, sys
 from collections import Counter
+from datetime import datetime, timezone
 from pathlib import Path
+from urllib.parse import parse_qsl, urlsplit
 ROOT = Path(__file__).resolve().parents[1]; R = ROOT / 'research'; PRIMARY = R / 'primary'
 PACK = Path('EVIDENCE_SETS'); LANES = {'round1': Path('audit/round1'), 'round2': Path('audit/round2'),
                                                 'round3': Path('audit/round3')}
@@ -45,6 +47,31 @@ def scrub(t):
     # (replacements of local paths; left out of this copy)
     # (replacements of local paths; left out of this copy)
     return t
+
+
+INDEX = 'https://coefficientgiving.org/grants/'     # the funder's public grants index: the link given for a saved reply of the search service behind it
+
+
+def index_award(sid, q):
+    """The award a passage of a saved reply of the funder's grants index records (replies saved Nov 24, 2026): the one record of that reply with the
+    amount, award date and recipient the passage gives. The reply's sha256 must be the one recorded when it was saved."""
+    m_ = json.loads((PRIMARY / sid / 'meta.json').read_text()); b_ = (PRIMARY / sid / 'body.json').read_bytes()
+    assert sid.startswith('ea-ag-') and hashlib.sha256(b_).hexdigest() == m_['sha256'] and m_['fetched_utc'].startswith('2026-11-24'), sid
+    amt, when = (int(re.search(rf'"{f}": (\d+)', q).group(1)) for f in ('grant_amount', 'award_date')); org = re.search(r'"organization_name": \[ "([^"]+)" \]', q).group(1)
+    hs = [h for h in json.loads(b_)['hits'] if h.get('grant_amount') == amt and h.get('award_date') == when and h.get('organization_name') == [org]]
+    assert len(hs) == 1 and hs[0]['url'].startswith(INDEX), (sid, len(hs))
+    return hs[0]
+
+
+def service_strings(ev):
+    """The host, the application id and the key of the search service behind each saved reply an evidence line cites (lower case): none may be published."""
+    out = set()
+    for raw in sorted({e['source_ref'] for e in ev if e['source_ref'].startswith('ea-ag-')}):
+        m_ = json.loads((PRIMARY / raw / 'meta.json').read_text())
+        for u in {m_.get(k) for k in ('url', 'route', 'final_url') if m_.get(k)}:
+            p_ = urlsplit(u); out.add(p_.netloc.lower()); out.update(v.lower() for k_, v in parse_qsl(p_.query) if re.search(r'(key|application-id)$', k_.lower()))
+    assert len(out) >= 3, 'the saved replies give no address to keep out of the copy'
+    return out
 
 
 def put(Tg, rel, text):
@@ -168,10 +195,19 @@ def main(target):
         shutil.copyfile(f, Tg / 'research' / 'nv13_frames' / f.name)
     for name in ('employee_gift_rates.csv', 'committee_keys.csv', 'nv13_members.csv', 'pacs_by_member.csv', 'pac_base_rates.csv', 'pac_lines.csv', 'chip_bills.csv', 'chip_bill_backers.csv', 'lobbying_bill_reports.csv', 'lobbying_filings.csv', 'lobbying_family_reports.csv'):
         t = (R / name).read_text(); assert not PRIVATE.search(t), (name, PRIVATE.search(t).group(0)); put(Tg, f'research/{name}', t)
-    # the grant rows behind the key's totals
+    # the grant rows behind the key's totals. A total read again from the funder's grants index on Nov 24, 2026 (the key line cites saved replies of the
+    # search service its grants page uses, research/primary/ea-ag-*) takes its rows from the awards in those replies; the evidence-set rows it also cites
+    # are the earlier reading (what the line read before), not awards of its total.
     gr = []
     for k in C.key():
-        for s_ in k['src']:
+        reread = any(s_.startswith('ea-ag-') for s_ in k['src'])
+        for s_, q_ in zip(k['src'], k['q']):
+            if reread:
+                if s_.startswith('ea-ag-'):
+                    h_ = index_award(s_, q_); d_ = datetime.fromtimestamp(h_['award_date'], timezone.utc)
+                    gr.append({'link': k['id'], 'source_ref': s_, 'funder': 'Open Philanthropy / Coefficient Giving', 'recipient': h_['organization_name'][0], 'year': str(d_.year),
+                               'date': d_.strftime('%Y-%m-%d'), 'amount_usd': str(h_['grant_amount']), 'purpose': h_['title'], 'url': h_['url']})
+                continue
             if s_.startswith('pack:') and ('flows_annual' in s_ or 'grants.csv' in s_) and k['id'] != 'op':
                 path, key = s_[5:].split('#', 1); r = P.pack_row(path, key)
                 gr.append({'link': k['id'], 'source_ref': ref(s_), 'funder': r.get('from_name') or r.get('payer'), 'recipient': r.get('to_name') or r.get('payee'), 'year': (r.get('year') or r['date'])[:4],
@@ -235,6 +271,16 @@ def main(target):
             e['copy_in_repo'] = 'research/lobbyist_gifts.csv'; e['url'] = e['passage']
             e['what'] = 'Contribution report (form LD-203) filed with the U.S. Senate; the passage is the report\'s address (the gift is in research/lobbyist_gifts.csv; the lobbyist is not named here)'
         e['url'] = re.sub(r'([?&])api_key=[^&]+&?', r'\1', e['url'])
+        if raw.startswith('ea-ag-'):     # Nov 24, 2026: a saved reply of the search service the funder's grants page uses. The query's address is not published:
+            d_ = PRIMARY / raw; m_ = json.loads((d_ / 'meta.json').read_text())      # the link is the funder's index, with the saved reply's sha256 (as the companion map figure does)
+            h_ = hashlib.sha256((d_ / 'body.json').read_bytes()).hexdigest()
+            assert h_ == m_['sha256'] and m_['fetched_utc'].startswith('2026-11-24') and e['retrieved_utc'] == m_['fetched_utc'] and not m_['url'].startswith(INDEX), raw
+            y_ = re.search(r'award_year%3[AD](\d{4})', m_['url']); assert y_, raw
+            e['url'] = INDEX
+            e['what'] = (f"The funder's public grants index: every award of {y_.group(1)}, as the search service of its grants page returned it on Nov 24, 2026 (sha256 of the saved reply {h_}); "
+                         "the link is the index, and the passage is the award's record in that reply")
+    hidden = service_strings(ev)
+    assert not any(x in str(v).lower() for e in ev for v in e.values() for x in hidden), 'the address or key of the search service is in the evidence lines'
     table(Tg, 'research/evidence.tsv', ev, list(ev[0].keys()), '\t')
     # ---------------------------------------------------------------- the figure
     for e in ('html', 'png', 'jpg'):
@@ -260,6 +306,8 @@ def main(target):
     import nv13_status
     put(Tg, 'README.md', nv13_readme.readme(Tg, gifts, ev, audit_notes, scope=nv13_status.SCOPE))
     put(Tg, 'CHANGES.md', nv13_readme.CHANGES)
+    ifp_ = next(k['words'] for k in C.key() if k['id'] == 'ifp')       # the entry of Nov 24, 2026 quotes the line as it now reads
+    assert ('The line now reads: "' + ifp_ + '"') in re.sub(r'\s+', ' ', nv13_readme.CHANGES), 'CHANGES.md does not quote the key line on the Institute for Progress as it reads'
     # ---------------------------------------------------------------- checks on the copy
     bad = []
     for f in sorted(Tg.rglob('*')):
@@ -268,6 +316,9 @@ def main(target):
             if m:
                 bad.append((str(f.relative_to(Tg)), m.group(0)))
     assert not bad, ('local paths, ids or addresses in the copy', bad[:8])
+    seen = [str(f.relative_to(Tg)) for f in sorted(Tg.rglob('*')) if f.is_file() and '.git' not in f.parts and '__pycache__' not in f.parts and f.suffix not in ('.png', '.jpg')
+            and any(x in f.read_text(encoding='utf-8', errors='replace').lower() for x in hidden)]
+    assert not seen, ('the address or key of the search service behind the funder\'s grants page is in the copy (files)', seen[:8])     # the strings themselves are not printed
     pairs = private_names(); hits = name_hits(Tg, pairs)
     assert not hits, ('a donor\'s or lobbyist\'s name is in the copy (file, initials)', Counter(hits).most_common(12))
     env = {**__import__('os').environ, 'PYTHONDONTWRITEBYTECODE': '1'}

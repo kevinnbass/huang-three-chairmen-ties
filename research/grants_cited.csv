@@ -2,9 +2,9 @@ link,source_ref,funder,recipient,year,date,amount_usd,purpose,url
 ari,evidence-set:lineage/flows_annual#FA014,Open Philanthropy / Coefficient Giving,Americans for Responsible Innovation,2024,2024,3000000,,https://coefficientgiving.org/grants/
 ari,evidence-set:lineage/flows_annual#FA015,Open Philanthropy / Coefficient Giving,Americans for Responsible Innovation,2025,2025,446500,,https://coefficientgiving.org/grants/
 horizon,evidence-set:lineage/flows_annual#FA849,Good Ventures Foundation,Horizon Institute for Public Service,2023,2023,11837990,,https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/202441369349105564_public.xml
-ifp,evidence-set:lineage/flows_annual#FA132,Open Philanthropy / Coefficient Giving,Institute for Progress,2021,2021,1615000,,https://coefficientgiving.org/grants/
-ifp,evidence-set:lineage/flows_annual#FA133,Open Philanthropy / Coefficient Giving,Institute for Progress,2023,2023,9341660,,https://coefficientgiving.org/grants/
-ifp,evidence-set:lineage/flows_annual#FA134,Open Philanthropy / Coefficient Giving,Institute for Progress,2026,2026,1000000,,https://coefficientgiving.org/grants/
+ifp,ea-ag-outlets-cg-year-2021,Open Philanthropy / Coefficient Giving,Institute for Progress,2021,2021-10-19,1615000,Policy Research (Predates Fund),https://coefficientgiving.org/grants/institute-for-progress-policy-research/
+ifp,ea-ag-outlets-cg-year-2023,Open Philanthropy / Coefficient Giving,Institute for Progress,2023,2023-03-15,9341660,General Support (Predates Fund),https://coefficientgiving.org/grants/institute-for-progress-general-support-2023/
+ifp,ea-ag-outlets-cg-year-2026,Open Philanthropy / Coefficient Giving,Institute for Progress,2026,2026-07-13,10500000,General Support,https://coefficientgiving.org/grants/general-support-84/
 cais,evidence-set:lineage/flows_annual#FA033,Open Philanthropy / Coefficient Giving,Center for AI Safety,2022,2022,5160000,,https://coefficientgiving.org/grants/
 cais,evidence-set:lineage/flows_annual#FA034,Open Philanthropy / Coefficient Giving,Center for AI Safety,2023,2023,7325288,,https://coefficientgiving.org/grants/
 cnas,evidence-set:lineage/flows_annual#FA045,Open Philanthropy / Coefficient Giving,Center for a New American Security,2017,2017,260000,,https://coefficientgiving.org/grants/

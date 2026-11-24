@@ -344,7 +344,10 @@ def fig_ties(KICKER, DRAFT, partial=False, scope='both', stem=None):
             'gifts on which the employer field does not begin "Anthropic"' + (' or "Nvidia"' if NV else '') + ', and committees not keyed to a member; bills other than the two chip bills; posts on X were searched only for Anthropic-side terms, up to Sep 16, 2026. '
             'These ties are common: the tiles count them across Congress. ' + left_out +
             '<b>Source:</b> FEC receipts, filings and summary files; Senate lobbying and contribution reports; bill records; hearing records; tax returns; grant records; Google\'s ad report; the saved pages named above. '
-            'New sources were fetched Nov 12 to 14, 2026; records reused from earlier evidence sets were captured there in Sep and Oct 2026. ' + DRAFT)
+            'New sources were fetched Nov 12 to 14, 2026; records reused from earlier evidence sets were captured there in Sep and Oct 2026; '
+            'one grant total, the Institute for Progress\'s, follows the funder\'s grants index as saved Nov 24, 2026. ' + DRAFT)
+    # Nov 24, 2026: the Source note above says that one key line follows a later reading of the funder's index; the key must say so too
+    assert next(k['words'] for k in links if k['id'] == 'ifp').count('by the funder\'s grants index as read Nov 24, 2026') == 1, 'the key line on the Institute for Progress no longer gives its reading'
     STEM = stem or ('nv13-three-chairmen-full' if NV else 'nv13-three-chairmen')
     if LAYOUT == 'wide':
         col = PAGE - 120                                           # a column is exactly as wide as the tall page's content, so every part is drawn as before
