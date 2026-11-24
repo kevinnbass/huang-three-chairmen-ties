@@ -205,13 +205,16 @@ def main(target):
             if reread:
                 if s_.startswith('ea-ag-'):
                     h_ = index_award(s_, q_); d_ = datetime.fromtimestamp(h_['award_date'], timezone.utc)
+                    fa_ = re.search(r'"focus-area": \[ ((?:"[^"]*"(?:, )?)+) \]', q_)    # the focus area, given only where the cited passage holds it (Carnegie's, Nov 24)
+                    fa_ = '; '.join(x.replace('&amp;', '&') for x in re.findall(r'"([^"]*)"', fa_.group(1))) if fa_ else ''
+                    assert not fa_ or fa_ == '; '.join(x.replace('&amp;', '&') for x in h_['focus-area']), (s_, fa_)
                     gr.append({'link': k['id'], 'source_ref': s_, 'funder': 'Open Philanthropy / Coefficient Giving', 'recipient': h_['organization_name'][0], 'year': str(d_.year),
-                               'date': d_.strftime('%Y-%m-%d'), 'amount_usd': str(h_['grant_amount']), 'purpose': h_['title'], 'url': h_['url']})
+                               'date': d_.strftime('%Y-%m-%d'), 'amount_usd': str(h_['grant_amount']), 'purpose': h_['title'], 'focus_area': fa_, 'url': h_['url']})
                 continue
             if s_.startswith('pack:') and ('flows_annual' in s_ or 'grants.csv' in s_) and k['id'] != 'op':
                 path, key = s_[5:].split('#', 1); r = P.pack_row(path, key)
                 gr.append({'link': k['id'], 'source_ref': ref(s_), 'funder': r.get('from_name') or r.get('payer'), 'recipient': r.get('to_name') or r.get('payee'), 'year': (r.get('year') or r['date'])[:4],
-                           'date': r['date'], 'amount_usd': r['amount_usd'], 'purpose': r.get('purpose', ''), 'url': r['url']})
+                           'date': r['date'], 'amount_usd': r['amount_usd'], 'purpose': r.get('purpose', ''), 'focus_area': '', 'url': r['url']})
     table(Tg, 'research/grants_cited.csv', gr, list(gr[0].keys()))
     # the saved story pages behind "named on N of the 1,086 saved story pages": addresses only
     # (since Nov 15, 2026 member_mentions.count() counts articles, for the companion map figure; this figure prints pages of the first search, count_pages())
@@ -306,8 +309,9 @@ def main(target):
     import nv13_status
     put(Tg, 'README.md', nv13_readme.readme(Tg, gifts, ev, audit_notes, scope=nv13_status.SCOPE))
     put(Tg, 'CHANGES.md', nv13_readme.CHANGES)
-    ifp_ = next(k['words'] for k in C.key() if k['id'] == 'ifp')       # the entry of Nov 24, 2026 quotes the line as it now reads
-    assert ('The line now reads: "' + ifp_ + '"') in re.sub(r'\s+', ' ', nv13_readme.CHANGES), 'CHANGES.md does not quote the key line on the Institute for Progress as it reads'
+    for id_ in ('ifp', 'carnegie'):                                     # the entries of Nov 24, 2026 quote each line as it now reads
+        w_ = next(k['words'] for k in C.key() if k['id'] == id_)
+        assert ('The line now reads: "' + w_ + '"') in re.sub(r'\s+', ' ', nv13_readme.CHANGES), ('CHANGES.md does not quote the key line as it reads', id_)
     # ---------------------------------------------------------------- checks on the copy
     bad = []
     for f in sorted(Tg.rglob('*')):

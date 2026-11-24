@@ -27,6 +27,21 @@ CYCLE = '2026'
 XREF = 'lake-bioguide-fec-xref-20261113'
 SIDES = [('anthropic', 'Anthropic'), ('nvidia', 'Nvidia')]
 EMP_OK = {'anthropic': re.compile(r'^\s*ANTHROPIC\b', re.I), 'nvidia': re.compile(r'^\s*NVIDIA\b', re.I)}   # the employer as filed must begin with the company's name
+# Nov 24, 2026: the awards to the Carnegie Endowment for International Peace in the funder's grants index as the builder saved it that day (the replies
+# of the search service its grants page uses, research/primary/ea-ag-outlets-cg-year-*). One passage per award: the shortest run of the record's own
+# fields that holds its amount, award date, recipient and focus area (for grants#40978 also its title and date of publication). Where the record's
+# highlight block lies between those fields the passage runs through it; the block writes its fields as "x": { "value": ... }, which carnegie_1124()
+# does not read as the record's own. Ordered by award date.
+CARNEGIE_1124 = [
+ ('ea-ag-outlets-cg-year-2015', '"award_date": 1425168000, "award_year": 2015, "post_type": "Grants", "url": "https://coefficientgiving.org/grants/carnegie-endowment-for-international-peace-work-on-india-and-china/", "organization_website": "http://carnegieendowment.org/", "organization_name": [ "Carnegie Endowment for International Peace" ], "funding_type": [ "Grants" ], "focus-area": [ "Global Health &amp; Development", "Global Health &amp; Wellbeing Opportunities", "Other Areas", "Other Global Health &amp; Development" ], "objectID": "grants-3021-0", "distinct_key": "grants#3021", "post_id": 3021, "title": "Work on India and China", "grant_amount": 100000'),
+ ('ea-ag-outlets-cg-year-2017', '"grant_amount": 613380, "objectID": "grants-2335-0", "post_id": 2335, "content": "", "featured_image": "https://coefficientgiving.org/wp-content/uploads/GTS-Kate-1-150x150.png", "organization_website": "https://carnegieendowment.org/?lang=en", "organization_name": [ "Carnegie Endowment for International Peace" ], "focus-area": [ "Biosecurity &amp; Pandemic Preparedness" ], "url": "https://coefficientgiving.org/grants/carnegie-endowment-for-international-peace-chinese-and-indian-perspectives-on-biotech-security-risks/", "award_date": 1513209600'),
+ ('ea-ag-outlets-cg-year-2022', '"award_date": 1648512000, "award_year": 2022, "organization_name": [ "Carnegie Endowment for International Peace" ], "distinct_key": "grants#9521", "post_id": 9521, "title": "AI Governance Research", "post_type": "Grants", "boost": 10, "content": "", "organization_website": "https://carnegieendowment.org/", "_highlightResult": { "post_id": { "value": "9521", "matchLevel": "none", "matchedWords": [] }, "title": { "value": "AI Governance Research", "matchLevel": "none", "matchedWords": [] }, "post_type": { "value": "Grants", "matchLevel": "none", "matchedWords": [] }, "content": { "value": "", "matchLevel": "none", "matchedWords": [] }, "organization_name": [ { "value": "Carnegie Endowment for International Peace", "matchLevel": "none", "matchedWords": [] } ], "funding_type": [ { "value": "Grants", "matchLevel": "none", "matchedWords": [] } ], "focus-area": [ { "value": "Navigating Transformative AI", "matchLevel": "none", "matchedWords": [] } ] }, "publication_date": 1655148310, "grant_amount": 597717, "focus-area": [ "Navigating Transformative AI" ]'),
+ ('ea-ag-outlets-cg-year-2023', '"award_date": 1681344000, "title": "Alternative Proteins for Security", "content": "", "grant_amount": 322000, "organization_website": "https://carnegieendowment.org/", "objectID": "grants-14388-0", "_highlightResult": { "post_id": { "value": "14388", "matchLevel": "none", "matchedWords": [] }, "title": { "value": "Alternative Proteins for Security", "matchLevel": "none", "matchedWords": [] }, "post_type": { "value": "Grants", "matchLevel": "none", "matchedWords": [] }, "content": { "value": "", "matchLevel": "none", "matchedWords": [] }, "organization_name": [ { "value": "Carnegie Endowment for International Peace", "matchLevel": "none", "matchedWords": [] } ], "funding_type": [ { "value": "Grants", "matchLevel": "none", "matchedWords": [] } ], "focus-area": [ { "value": "Alternatives to Animal Products", "matchLevel": "none", "matchedWords": [] }, { "value": "Farm Animal Welfare", "matchLevel": "none", "matchedWords": [] } ] }, "publication_date": 1686320847, "distinct_key": "grants#14388", "url": "https://coefficientgiving.org/grants/carnegie-endowment-for-international-peace-alternative-proteins-for-security/", "award_year": 2023, "organization_name": [ "Carnegie Endowment for International Peace" ], "funding_type": [ "Grants" ], "focus-area": [ "Alternatives to Animal Products", "Farm Animal Welfare" ]'),
+ ('ea-ag-outlets-cg-year-2025', '"grant_amount": 443732, "award_date": 1744502400, "award_year": 2025, "url": "https://coefficientgiving.org/grants/ai-governance-research/", "content": "", "publication_date": 1761911335, "organization_name": [ "Carnegie Endowment for International Peace" ], "_highlightResult": { "post_id": { "value": "28780", "matchLevel": "none", "matchedWords": [] }, "title": { "value": "AI Governance Research", "matchLevel": "none", "matchedWords": [] }, "post_type": { "value": "Grants", "matchLevel": "none", "matchedWords": [] }, "content": { "value": "", "matchLevel": "none", "matchedWords": [] }, "organization_name": [ { "value": "Carnegie Endowment for International Peace", "matchLevel": "none", "matchedWords": [] } ], "funding_type": [ { "value": "Grants", "matchLevel": "none", "matchedWords": [] } ], "focus-area": [ { "value": "Navigating Transformative AI", "matchLevel": "none", "matchedWords": [] } ] }, "organization_website": "https://carnegieendowment.org/", "post_id": 28780, "focus-area": [ "Navigating Transformative AI" ]'),
+ ('ea-ag-outlets-cg-year-2025', '"grant_amount": 160000, "award_year": 2025, "organization_website": "https://carnegieendowment.org/", "organization_name": [ "Carnegie Endowment for International Peace" ], "funding_type": [ "Grants" ], "objectID": "grants-38524-0", "distinct_key": "grants#38524", "post_id": 38524, "title": "Frontier AI and Geopolitics Research", "post_type": "Grants", "boost": 10, "publication_date": 1778705812, "award_date": 1753228800, "focus-area": [ "Navigating Transformative AI" ]'),
+ ('ea-ag-outlets-cg-year-2026', '"organization_name": [ "Carnegie Endowment for International Peace" ], "focus-area": [ "Navigating Transformative AI" ], "objectID": "grants-40978-0", "funding_type": [ "Grants" ], "distinct_key": "grants#40978", "post_id": 40978, "post_type": "Grants", "award_date": 1768348800, "title": "Research and Programming Support", "boost": 10, "content": "", "publication_date": 1789672660, "_highlightResult": { "post_id": { "value": "40978", "matchLevel": "none", "matchedWords": [] }, "title": { "value": "Research and Programming Support", "matchLevel": "none", "matchedWords": [] }, "post_type": { "value": "Grants", "matchLevel": "none", "matchedWords": [] }, "content": { "value": "", "matchLevel": "none", "matchedWords": [] }, "organization_name": [ { "value": "Carnegie Endowment for International Peace", "matchLevel": "none", "matchedWords": [] } ], "funding_type": [ { "value": "Grants", "matchLevel": "none", "matchedWords": [] } ], "focus-area": [ { "value": "Navigating Transformative AI", "matchLevel": "none", "matchedWords": [] } ] }, "url": "https://coefficientgiving.org/grants/research-and-programming-support/", "grant_amount": 5975000'),
+ ('ea-ag-outlets-cg-year-2026', '"award_date": 1772668800, "publication_date": 1777333745, "title": "Mirror Biology Policy Working Group", "post_type": "Grants", "boost": 10, "content": "", "award_year": 2026, "funding_type": [ "Grants" ], "focus-area": [ "Biosecurity &amp; Pandemic Preparedness" ], "_highlightResult": { "post_id": { "value": "38201", "matchLevel": "none", "matchedWords": [] }, "title": { "value": "Mirror Biology Policy Working Group", "matchLevel": "none", "matchedWords": [] }, "post_type": { "value": "Grants", "matchLevel": "none", "matchedWords": [] }, "content": { "value": "", "matchLevel": "none", "matchedWords": [] }, "organization_name": [ { "value": "Carnegie Endowment for International Peace", "matchLevel": "none", "matchedWords": [] } ], "funding_type": [ { "value": "Grants", "matchLevel": "none", "matchedWords": [] } ], "focus-area": [ { "value": "Biosecurity &amp; Pandemic Preparedness", "matchLevel": "none", "matchedWords": [] } ] }, "distinct_key": "grants#38201", "grant_amount": 154675, "organization_website": "https://carnegieendowment.org/", "organization_name": [ "Carnegie Endowment for International Peace" ]'),
+]
 
 
 def pack(path):
@@ -38,6 +53,36 @@ def pack(path):
 
 def money(v):
     return f'${v:,.0f}'
+
+
+def index_record(p):
+    """The record's own fields that a passage of a saved index reply holds (a highlight block's "x": { "value": ... } forms are not read)."""
+    one = lambda f: [int(x) for x in re.findall(rf'"{f}": (\d+)', p)]
+    return {'amount': one('grant_amount'), 'award_date': one('award_date'), 'publication_date': one('publication_date'),
+            'org': re.findall(r'"organization_name": \[ "([^"]+)" \]', p), 'title': re.findall(r'"title": "([^"]*)"', p),
+            'focus': [re.findall(r'"([^"]*)"', x) for x in re.findall(r'"focus-area": \[ ((?:"[^"]*"(?:, )?)+) \]', p)]}
+
+
+def carnegie_1124():
+    """The eight awards of CARNEGIE_1124, each checked against the saved reply it cites: the passage occurs once in the reply's text, holds one amount,
+    award date, recipient and focus-area list, and these are the fields of exactly one record of the reply; and the replies of every award year,
+    2012 to 2026 (each complete), hold no other award to the Endowment. Returns [(reply, passage, record)] in award-date order."""
+    from datetime import datetime as dt_, timezone as tz_
+    ORG = 'Carnegie Endowment for International Peace'; out = []; seen = set()
+    for sid, p in CARNEGIE_1124:
+        txt = re.sub(r'\s+', ' ', (PRIMARY / sid / 'text.txt').read_text()); f = index_record(p)
+        assert txt.count(p) == 1 and len(f['amount']) == len(f['award_date']) == len(f['org']) == len(f['focus']) == 1 and f['org'] == [ORG], (sid, f)
+        hs = [h for h in json.loads((PRIMARY / sid / 'body.json').read_text())['hits']
+              if h.get('organization_name') == [ORG] and h['grant_amount'] == f['amount'][0] and h['award_date'] == f['award_date'][0]]
+        assert len(hs) == 1 and [x.replace('&amp;', '&') for x in hs[0]['focus-area']] == [x.replace('&amp;', '&') for x in f['focus'][0]], (sid, len(hs))
+        assert sid == f'ea-ag-outlets-cg-year-{dt_.fromtimestamp(hs[0]["award_date"], tz_.utc).year}' and all(hs[0][k] == f[k2][0] for k, k2 in (('title', 'title'), ('publication_date', 'publication_date')) if f[k2])
+        out.append((sid, p, hs[0])); seen.add(hs[0]['distinct_key'])
+    every = set()
+    for y in range(2012, 2027):
+        rep = json.loads((PRIMARY / f'ea-ag-outlets-cg-year-{y}' / 'body.json').read_text()); assert rep['nbHits'] == len(rep['hits'])
+        every |= {h['distinct_key'] for h in rep['hits'] if h.get('organization_name') == [ORG]}
+    assert every == seen and len(seen) == len(out) == 8 and [h['award_date'] for _, _, h in out] == sorted(h['award_date'] for _, _, h in out), (sorted(every - seen), len(out))
+    return out
 
 
 def mon(d):
@@ -797,13 +842,24 @@ def main():
     cs, cq = faq(['FA045', 'FA046', 'FA047', 'FA048', 'FA049', 'FA050'])
     klink('cnas', 'op_group', 'Center for a New American Security (CNAS)', f'{cnas_w}. Its chief executive, Richard Fontaine, was named in Jun 2025 to the trust that will elect most of Anthropic\'s board.',
          cs + ['art-anthropic-fontaine', 'anthropic-ltbt'], cq + ['today announced the appointment of Richard Fontaine', 'the Trust will elect a majority of the board within 4 years'])
-    klink('carnegie', 'op_group', 'Carnegie Endowment for International Peace', f'{car_w}.', *grq(car_ids, 'Carnegie Endowment for International Peace'))
+    # Nov 24, 2026: Carnegie's line follows the funder's grants index as saved that day (CARNEGIE_1124): the seven awards of the congress pack's rows
+    # (checked Sep 16, 2026), unchanged, and an eighth, grants#40978, which the index published on Sep 17, 2026. car_w is still the rows' sum (the earlier
+    # reading); build_chairmen.py words the line in full and cites the rows for what it read before.
+    from datetime import datetime as dt_, timezone as tz_
+    car = carnegie_1124(); ymd = lambda t: dt_.fromtimestamp(t, tz_.utc).strftime('%Y-%m-%d')
+    old7 = {(r['date'], float(r['amount_usd']), r['purpose'], r['url']) for r in (GRT_[i] for i in car_ids)}
+    new8 = [(ymd(h['award_date']), float(h['grant_amount']), h['title'], h['url']) for _, _, h in car]
+    extra = [x for x in new8 if x not in old7]
+    assert len(car_ids) == 7 and old7 <= set(new8) and len(extra) == 1 and extra[0][2] == 'Research and Programming Support' and car_w == '$2.4M in awards, 2015–26', (car_ids, extra, car_w)
+    car_tot = sum(h['grant_amount'] for _, _, h in car); y0, y1 = ymd(car[0][2]['award_date'])[:4], ymd(car[-1][2]['award_date'])[:4]
+    car_words = f'${car_tot / 1e6:,.1f}M in awards, {y0}–{y1[2:]}, by the funder\'s grants index as read Nov 24, 2026.'
+    klink('carnegie', 'op_group', 'Carnegie Endowment for International Peace', car_words, [s for s, _, _ in car], [p for _, p, _ in car])
     klink('fai', 'op_group', 'Foundation for American Innovation', f'{fai_w}.', *grq(fai_ids, 'Foundation for American Innovation'))
     klink('opaf', 'op_group', 'Open Philanthropy Action Fund', 'A related body with the same president as Open Philanthropy. It hires lobbying firms.',
          [CONP + 'interlocks.csv#30', CONP + 'interlocks.csv#38', CONP + 'lobbying.csv#LB312'], ['CARI TUNA', 'CARI TUNA', 'OPEN PHILANTHROPY ACTION FUND'])
     with open(R / 'nv13_links.csv', 'w', newline='') as f:
         w = csv.DictWriter(f, fieldnames=list(K[0].keys()), lineterminator='\n'); w.writeheader(); w.writerows(K)
-    print('key lines:', len(K), '|', ari_w, '|', ifp_words.split(':')[0], '|', cais_w, '|', cnas_w, '|', car_w, '|', fai_w)
+    print('key lines:', len(K), '|', ari_w, '|', ifp_words.split(':')[0], '|', cais_w, '|', cnas_w, '|', car_words.split(', by')[0], '|', fai_w)
     # every committee that holds a counted line, with the member it is tied to and on what basis
     seenc = {}
     for g in gifts:

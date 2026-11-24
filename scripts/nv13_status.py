@@ -1,9 +1,12 @@
 """The kicker and the status sentence of the three-chairmen figure (nv13), in one place so that the project's generator and
 the public build (build_nv13.py) print the same words."""
 KICKER = 'Huang resignation · dated public records, Nov 2026 · draft'
-# the correction of Nov 24, 2026 (both versions say it the same way; scripts/verify_nv13.py checks its two totals against the key)
-NOV24 = ('Corrected on Nov 24, 2026: the key\'s line on the Institute for Progress read $12.0M in awards, 2021–26, summed from a copy of Open Philanthropy\'s grants index saved Sep 11, 2026. '
-         'The index as read on Nov 24 gives the award of 2026, the same record, as $10.5M where that copy gave $1.0M, and the line now reads $21.5M. No independent reader has read this correction.')
+# the corrections of Nov 24, 2026 (both versions say them the same way; scripts/verify_nv13.py checks each line's totals, before and now, against the key)
+NOV24 = ('Corrected on Nov 24, 2026: two lines of the key now follow Open Philanthropy\'s grants index as read that day. '
+         'The line on the Institute for Progress read $12.0M in awards, 2021–26, summed from a copy of the index saved Sep 11, 2026; the index now gives the award of 2026, '
+         'the same record, as $10.5M where that copy gave $1.0M, and the line reads $21.5M. '
+         'The line on the Carnegie Endowment for International Peace read $2.4M in awards, 2015–26, from seven awards in records checked Sep 16, 2026; the index now also lists '
+         'an eighth, of $6.0M, published Sep 17, 2026, and the line reads $8.4M. No independent reader has read these corrections.')
 STATUS = ('<b>Status:</b> draft of Nov 14, 2026, third version, corrected after three audits (and on Nov 16: one $1,000 line is a campaign committee\'s, not a lobbyist\'s own, and the counts of pages naming the chairmen are corrected to 93, 81 and 74; the last of these has not been read independently). Each passage behind a drawn item was matched by script to a saved copy of its source. '
           'Three independent audits, by a model from another maker, read the figure and its rows against the saved copies. The first, of the second version: 42 rows passed, 20 were qualified, 1 was wrong, and 30 points were raised on the figure. '
           'The second, of this version before correction: 152 passed, 12 were qualified, 5 were wrong (all five from one missed $500 gift on Nvidia\'s side, now counted), and 25 points were raised. '

@@ -240,23 +240,42 @@ def main():
         ok = (f'${tot / 1e6:,.1f}M in award' in words and span in words) if i != 'horizon' else f'${tot / 1e6:,.1f}M in its fiscal year ending Jun {ys[0]}' in words
         check(ok, f'key, {i}: {len(rs)} grant rows sum to ${tot / 1e6:,.1f}M ({span}), as the key says', words)
     # a total read again from the funder's grants index (Nov 24, 2026): its rows come from saved replies of the index, not from an evidence set. Each row must be
-    # the award its cited passage records (amount, award date, recipient), the line must give each award, and the status sentence must give the line's two totals
+    # the award its cited passage records (amount, award date, recipient, and the focus area where the row gives one); every award, count, title and date the
+    # line states must agree with the rows and passages; and the status sentence must give the line's total now and before as the line does
     kid = {k['id']: k['row_id'] for k in key.values()}; evq = defaultdict(list)
     for e in table('evidence.tsv', '\t'):
         evq[(e['row_id'], e['source_ref'])].append(e['passage'])
-    def rec(p):
+    def rec(p):     # the record's own fields in a passage of a saved reply (a highlight block writes "x": { "value": ... }, which is not read here)
         g = lambda f: (re.search(rf'"{f}": (\d+)', p) or [None, None])[1]; o = re.search(r'"organization_name": \[ "([^"]+)" \]', p)
-        return (g('grant_amount'), g('award_date'), o.group(1) if o else None)
-    at = lambda d: str(int(datetime(*map(int, d.split('-')), tzinfo=timezone.utc).timestamp()))
+        fa = re.search(r'"focus-area": \[ ((?:"[^"]*"(?:, )?)+) \]', p)
+        return {'key': (g('grant_amount'), g('award_date'), o.group(1) if o else None), 'pub': g('publication_date'), 'title': (re.search(r'"title": "([^"]*)"', p) or [None, None])[1],
+                'focus': '; '.join(x.replace('&amp;', '&') for x in re.findall(r'"([^"]*)"', fa.group(1))) if fa else ''}
+    at = lambda d: str(int(datetime(*map(int, d.split('-')), tzinfo=timezone.utc).timestamp())) if len(d) == 10 else None
+    MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec']; dd = lambda d: f'{MON[int(d[5:7]) - 1]} {int(d[8:10])}, {d[:4]}'
+    NW = {w: n for n, w in enumerate(['no', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve'])}
+    status = {m.group(1): m for m in re.finditer(r"The line on the (.+?) read (\$[\d.]+M) in awards, (\d{4}–\d\d), .*? and the line reads (\$[\d.]+M)\.", flat)}
     for i, rs in gr.items():
         rr = [r for r in rs if not r['source_ref'].startswith('evidence-set:')]
         if not rr:
             continue
-        ok = all(len(r['date']) == 10 and (r['amount_usd'], at(r['date']), r['recipient']) in {rec(p) for p in evq[(kid[i], r['source_ref'])]} for r in rr)
-        check(ok and all(f'${int(r["amount_usd"]):,} in {r["year"]}' in key[i]['words'] for r in rr),
-              f'key, {i}: each of its {len(rr)} awards read again from the funder\'s grants index is the award its cited passage records (amount, award date, recipient), and the line gives each', key[i]['words'][:120])
-        st = re.search(r"Corrected on Nov 24, 2026: the key's line on the (.+?) read (\$[\d.]+M) in awards, (\d{4}–\d\d), .*? and the line now reads (\$[\d.]+M)\.", flat)
-        check(bool(st) and st.group(1) == key[i]['label'] and key[i]['words'].startswith(f'{st.group(4)} in awards, {st.group(3)}, ') and f'this line read {st.group(2)} until' in key[i]['words'],
+        w = key[i]['words']; got = {}
+        for r in rr:
+            hit = [x for x in map(rec, evq[(kid[i], r['source_ref'])]) if x['key'] == (r['amount_usd'], at(r['date']), r['recipient'])]
+            got[id(r)] = hit[0] if len(hit) == 1 and (not r['focus_area'] or hit[0]['focus'] == r['focus_area']) else None
+        ok = all(got.values())
+        ok &= all(any(int(r['amount_usd']) == int(a.replace(',', '')) and r['year'] == y for r in rr) for a, y in re.findall(r'\$([\d,]+) in (\d{4})', w))
+        m = re.search(r'files (\w+) of the (\w+) under its focus area "([^"]+)" \(([^)]*)\)', w)
+        if m:
+            fa = sorted((r['date'], r['year']) for r in rr if m.group(3) in r['focus_area'].split('; '))
+            ok &= NW.get(m.group(1)) == len(fa) and NW.get(m.group(2)) == len(rr) and re.split(r', | and ', m.group(4)) == [y for _, y in fa]
+        m = re.search(r'The largest, \$([\d,]+) in (\d{4}), filed there, is titled "([^"]+)".*?The index dates it (\w+ \d+, \d{4}) and shows it published on (\w+ \d+, \d{4})', w)
+        if m:
+            big = max(rr, key=lambda r: float(r['amount_usd'])); gb = got[id(big)]
+            ok &= bool(gb) and int(m.group(1).replace(',', '')) == int(big['amount_usd']) and m.group(2) == big['year'] and m.group(3) == big['purpose'] == (gb or {}).get('title') \
+                and m.group(4) == dd(big['date']) and bool(gb['pub']) and m.group(5) == dd(datetime.fromtimestamp(int(gb['pub']), timezone.utc).strftime('%Y-%m-%d'))
+        check(ok, f'key, {i}: each of its {len(rr)} awards read again from the funder\'s grants index is the award its cited passage records, and every award, count, title and date the line gives agrees with them', w[:120])
+        st = status.get(key[i]['label'])
+        check(bool(st) and w.startswith(f'{st.group(4)} in awards, {st.group(3)}, ') and re.search(rf'this line read {re.escape(st.group(2))}\b', w) is not None,
               f'key, {i}: the status sentence gives the line\'s total now and before as the line does', st.group(0)[:160] if st else 'no status sentence for the correction')
     # ---------------------------------------------------------------- the ads as run
     ads = list(csv.DictReader(open(S / 'google-political-ads-pfa-20260916.csv', newline='')))

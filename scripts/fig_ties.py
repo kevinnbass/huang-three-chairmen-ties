@@ -345,9 +345,9 @@ def fig_ties(KICKER, DRAFT, partial=False, scope='both', stem=None):
             'These ties are common: the tiles count them across Congress. ' + left_out +
             '<b>Source:</b> FEC receipts, filings and summary files; Senate lobbying and contribution reports; bill records; hearing records; tax returns; grant records; Google\'s ad report; the saved pages named above. '
             'New sources were fetched Nov 12 to 14, 2026; records reused from earlier evidence sets were captured there in Sep and Oct 2026; '
-            'one grant total, the Institute for Progress\'s, follows the funder\'s grants index as saved Nov 24, 2026. ' + DRAFT)
-    # Nov 24, 2026: the Source note above says that one key line follows a later reading of the funder's index; the key must say so too
-    assert next(k['words'] for k in links if k['id'] == 'ifp').count('by the funder\'s grants index as read Nov 24, 2026') == 1, 'the key line on the Institute for Progress no longer gives its reading'
+            'two grant totals, the Institute for Progress\'s and the Carnegie Endowment\'s, follow the funder\'s grants index as saved Nov 24, 2026. ' + DRAFT)
+    # Nov 24, 2026: the Source note above says that two key lines follow a later reading of the funder's index; the key must say so too, and no other line
+    assert [k['id'] for k in links if 'by the funder\'s grants index as read Nov 24, 2026' in k['words']] == ['ifp', 'carnegie'], 'the key lines that give the reading of Nov 24 are not the two the note names'
     STEM = stem or ('nv13-three-chairmen-full' if NV else 'nv13-three-chairmen')
     if LAYOUT == 'wide':
         col = PAGE - 120                                           # a column is exactly as wide as the tall page's content, so every part is drawn as before

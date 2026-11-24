@@ -2,6 +2,42 @@
 
 This file lists what changed between drafts and every error found on the way, with what was done about it.
 
+## Second correction of Nov 24, 2026: the Carnegie Endowment's awards, read again from the funder's grants index
+
+- **What was wrong.** The key said of the Carnegie Endowment for International Peace: "$2.4M in awards, 2015–26, for
+  several subjects: three of the seven are for research on AI (2022 and 2025)." That was the sum of seven awards
+  ($2,391,504) in the funder's grant records as the builder's evidence set read them on Sep 16, 2026. The funder's
+  grants index as read on Nov 24, 2026 lists the same seven, unchanged, and an eighth: $5,975,000, titled "Research and
+  Programming Support", dated Jan 14, 2026, which the index shows as published on Sep 17, 2026, the day after those
+  records were read. The index files it under its focus area "Navigating Transformative AI"; its title names no
+  subject. The eight come to $8,366,504, and the index lists no other award to the Endowment.
+- **What was done.** The line now reads: "$8.4M in awards, 2015–26, by the funder's grants index as read Nov 24, 2026,
+  for several subjects: the index files four of the eight under its focus area "Navigating Transformative AI" (2022,
+  2025, 2025 and 2026). The largest, $5,975,000 in 2026, filed there, is titled "Research and Programming Support", a
+  title that names no subject. The index dates it Jan 14, 2026 and shows it published on Sep 17, 2026, after the
+  records this line had cited were checked on Sep 16, 2026; this line read $2.4M, from the other seven, until Nov 24."
+  It cites each award's record in the replies that the search service of the funder's grants page gave on Nov 24,
+  2026 (`research/evidence.tsv` links the index and gives the sha256 of each saved reply; where a record's highlight
+  block lies between its fields, the passage runs through it) and, for what it read before, the evidence set's seven
+  rows with the time each was checked. `research/grants_cited.csv` lists the eight awards as the index gives them, and
+  a new column, `focus_area`, gives an award's focus areas wherever its cited passage gives them. `scripts/verify_nv13.py`
+  checks each award against its cited record, and the count, years, title and dates the line gives; the status
+  sentence and the figure's source note now name both lines that follow the index of Nov 24. The line's `audit` cell
+  still reads "report part E": part E of the second audit's report noted that Carnegie's awards span subjects beyond
+  AI, and the line still says so.
+- **What the line no longer says.** "Three of the seven are for research on AI" counted the awards' titles. The line
+  now gives what the index files under its AI focus area: four of the eight, the three of 2022 and 2025 and the eighth.
+- **The archive file.** The funder's downloadable grants archive (saved Nov 24, 2026; see the entry below) lists five of
+  the eight: not the award of Jul 2025 ("Frontier AI and Geopolitics Research"), the award of Mar 2026 ("Mirror Biology
+  Policy Working Group") or the eighth. The line follows the index.
+- **How it was found.** By the builder, on Nov 24, 2026, while making the correction below: it compared every total the
+  key draws from the funder's index with the index as read that day. The others are unchanged: Americans for
+  Responsible Innovation, the Center for AI Safety, CNAS, the Foundation for American Innovation and the Future of Life
+  Institute. Horizon's line rests on a foundation's tax filing, not on the index.
+- **Not read independently.** The builder of this figure is a model made by Anthropic. No independent reader has read
+  the correction; it was checked by script only. This correction changed no other line of the key or the panels, no
+  count and no tie; in the figure, only this line, the source note and the status sentence.
+
 ## Correction of Nov 24, 2026: the Institute for Progress's awards, read again from the funder's grants index
 
 - **What was wrong.** The key said of the Institute for Progress: "$12.0M in awards, 2021–26." That was the sum of the
@@ -18,8 +54,9 @@ This file lists what changed between drafts and every error found on the way, wi
   gave on Nov 24, 2026 (`research/evidence.tsv` links the index, https://coefficientgiving.org/grants/, and gives the
   sha256 of each saved reply) and, for what it read before, the evidence set's row of Sep 11.
   `research/grants_cited.csv` now lists the three awards as the index gives them on Nov 24, with the address the index
-  gives for each award. The figure's source note says that this one total follows the copy of Nov 24; the other grant
-  totals in the key are as the evidence sets recorded them. `scripts/verify_nv13.py` checks each of the three awards
+  gives for each award. The figure's source note says that this total follows the copy of Nov 24 (with Carnegie's,
+  since the second correction of that day, above); the other grant totals in the key are as the evidence sets recorded
+  them. `scripts/verify_nv13.py` checks each of the three awards
   against its cited record, and the status sentence against the line.
 - **A second record that differs.** The funder's downloadable grants archive
   (https://coefficientgiving.org/wp-content/uploads/Coefficient-Giving-Grants-Archive.csv, saved Nov 24, 2026, sha256
@@ -31,8 +68,8 @@ This file lists what changed between drafts and every error found on the way, wi
 - **The status sentence** now also says that a reading of the companion map figure read the counts of the correction of
   Nov 17 (below), as that entry said it would once the figure next changed.
 - **Not read independently.** The builder of this figure, which made this correction, is a model made by Anthropic. No
-  independent reader has read the correction; it was checked by script only. No other line of the key or the panels,
-  no count and no tie changes; in the figure, only this line, the source note and the status sentence do.
+  independent reader has read the correction; it was checked by script only. This correction changed no other line of
+  the key or the panels, no count and no tie; in the figure, only this line, the source note and the status sentence.
 
 ## Correction of Nov 17, 2026: lobbying reports that name the GAIN AI Act without a bill number
 

@@ -52,6 +52,33 @@ def table(name):
     return list(csv.DictReader(open(R / name, newline='')))
 
 
+def carnegie_words(link, old):
+    """The key's line on the Carnegie Endowment for International Peace (Nov 24, 2026) as a FIX entry (words before, words now, sources added, passages
+    added, audit). `link` is the line build_member_ties.py wrote: one passage per award from the saved replies of the funder's grants index. `old` are the
+    congress pack's rows the line cited until then (GR026-GR032, checked Sep 16, 2026). Every number and date in the words is read from those passages
+    and rows; the earlier rows must be seven of the eight awards, and the eighth must have been published in the index after they were checked."""
+    from datetime import datetime, timezone
+    AI = 'Navigating Transformative AI'; iso = lambda t: datetime.fromtimestamp(t, timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ'); recs = []
+    for s, q in zip(link['src'].split(' || '), link['q'].split(' || ')):
+        one = lambda f: [int(x) for x in re.findall(rf'"{f}": (\d+)', q)]
+        foc = [re.findall(r'"([^"]*)"', x) for x in re.findall(r'"focus-area": \[ ((?:"[^"]*"(?:, )?)+) \]', q)]
+        a, d, pub, t = one('grant_amount'), one('award_date'), one('publication_date'), re.findall(r'"title": "([^"]*)"', q)
+        assert s.startswith('ea-ag-outlets-cg-year-') and len(a) == len(d) == len(foc) == 1 and '"organization_name": [ "Carnegie Endowment for International Peace" ]' in q, (s, q[:80])
+        recs.append({'amount': a[0], 'date': iso(d[0])[:10], 'pub': iso(pub[0]) if pub else '', 'title': t[0] if t else '', 'ai': AI in foc[0]})
+    assert [r['date'] for r in recs] == sorted(r['date'] for r in recs) and len(recs) == 8
+    tot = sum(r['amount'] for r in recs); span = f"{recs[0]['date'][:4]}–{recs[-1]['date'][2:4]}"; ai = [r for r in recs if r['ai']]; big = max(recs, key=lambda r: r['amount'])
+    was = {(r['date'], float(r['amount_usd'])) for r in old}; new_ = [r for r in recs if (r['date'], float(r['amount'])) not in was]
+    checked = {r['checked_utc'] for r in old}; old_tot = sum(float(r['amount_usd']) for r in old)
+    assert len(old) == 7 and len(was) == 7 and new_ == [big] and big['ai'] and big['title'] == 'Research and Programming Support' and big['pub'] > max(checked) \
+        and {c[:10] for c in checked} == {'2026-09-16'} and link['words'] == f'{money(tot)} in awards, {span}, by the funder\'s grants index as read Nov 24, 2026.', (new_, checked, link['words'])
+    yrs = [r['date'][:4] for r in ai]
+    new = (f'{money(tot)} in awards, {span}, by the funder\'s grants index as read Nov 24, 2026, for several subjects: the index files {NUM[len(ai)]} of the {NUM[len(recs)]} '
+           f'under its focus area "{AI}" ({", ".join(yrs[:-1])} and {yrs[-1]}). The largest, ${big["amount"]:,} in {big["date"][:4]}, filed there, is titled "{big["title"]}", '
+           f'a title that names no subject. The index dates it {day(big["date"])} and shows it published on {day(big["pub"][:10])}, after the records this line had cited '
+           f'were checked on {day(min(checked)[:10])}; this line read {money(old_tot)}, from the other {NUM[len(old)]}, until Nov 24.')
+    return (link['words'], new, ['pack:congress/research/grants.csv#' + r['row_id'] for r in old], [r['checked_utc'] for r in old], 'report part E')
+
+
 def pack(path):
     return {r['row_id']: r for r in csv.DictReader([l for l in (PACK / path).open(newline='') if not l.startswith('#')])}
 
@@ -548,7 +575,6 @@ def main():
         'op': ('A grant-maker, now called Coefficient Giving. It is a separate organisation from Anthropic. Three records link the two:',
                'A grant-maker, renamed Coefficient Giving in Nov 2025. It is a separate organisation from Anthropic, with its own tax return. Three records link the two:',
                ['pack:congress/research/timeline.csv#TL068', 'pack:congress/research/timeline.csv#TL332'], ['Open Philanthropy renamed Coefficient Giving', 'Open Philanthropy EIN 81-0737472'], 'V3-CK10 B3-14'),
-        'carnegie': ('$2.4M in awards, 2015–26.', '$2.4M in awards, 2015–26, for several subjects: three of the seven are for research on AI (2022 and 2025).', [], [], 'report part E'),
         'fai': ('$3.7M in awards, 2023–26.', '$3.7M in awards, 2023–26: $976,000 for AI policy (the 2024 award is an exit grant) and $2.7M in 2026 for energy permitting.', [], [], 'B-10 A-TL19'),
         'opaf': ('A related body with the same president as Open Philanthropy. It hires lobbying firms.',
                  'Listed as a related organisation on Open Philanthropy\'s 2024 tax return; both 2024 returns list the same president. It hires lobbying firms.', [], [], 'B-11 A-TL20'),
@@ -557,6 +583,10 @@ def main():
     tlp = pack('congress/research/timeline.csv'); assert tlp['TL068']['date'] == '2025-11' and 'EIN 81-0737472' in tlp['TL332']['note']
     cg = [g[i] for i in ('GR026', 'GR027', 'GR028', 'GR029', 'GR030', 'GR031', 'GR032')]
     assert [r['purpose'] for r in cg if 'AI' in r['purpose']] == ['AI Governance Research', 'AI Governance Research', 'Frontier AI and Geopolitics Research'] and sorted({r['date'][:4] for r in cg if 'AI' in r['purpose']}) == ['2022', '2025']
+    # Until Nov 24, 2026 the line read "$2.4M in awards, 2015–26, for several subjects: three of the seven are for research on AI (2022 and 2025)." (answering
+    # part E of the second audit's report), from the rows cg. It now follows the funder's grants index as read Nov 24 (build_member_ties.py cites the eight
+    # awards' records), worded here from those passages; the rows cg are cited for what it read before.
+    FIX['carnegie'] = carnegie_words(L['carnegie'], cg)
     lt = text('anthropic-ltbt'); seg = lt[lt.index('As of October 2026, the current Trustees are'):][:700]; seg = seg[:seg.index('and Dr. Christopher Stubbs')]
     assert 'Richard Fontaine' in seg and seg.count(';') == 3, seg[:400]            # four names: three before the closing "and", separated by semicolons
     assert [g[i]['purpose'] for i in ('GR044', 'GR045', 'GR046')] == ['AI Safety Policy Advocacy', 'AI Safety Policy Research and Advocacy (Exit Grant)', 'Energy Permitting Reforms']
