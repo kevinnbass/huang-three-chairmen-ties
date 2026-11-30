@@ -181,7 +181,8 @@ def in_order(u, ctx):
     route_deck = ''
     if 0.005 < jw < s - 0.005:
         # story reader 18 #10 (round 19): the amount was told twice (deck and "The money"); the deck names the route, the note the amount
-        route_deck = ' Part of the %s went through his joint fundraising committee (note below).' % usd(s)
+        # story reader 19 #14 (round 20): $52,000 meant the window here and the joint committees' total on cards 1 and 19: name it
+        route_deck = ' Part of the window’s %s went through his joint fundraising committee (note below).' % usd(s)
     assert jw < 0.005 or 'joint fundraising committee' in hl or route_deck
     npeople = len({x[2] for x in g})
     if people_w == 1:
@@ -286,6 +287,12 @@ def in_order(u, ctx):
     if ari:
         _to = lambda r: 'his joint fundraising committee' if re.search(r'to [A-Z ]*(VICTORY|FUND)[A-Z ]* on ', r['words']) else 'his campaign'
         left.append('ARI’s PAC’s %s' % ' and '.join('%s (%s, to %s)' % (usd(r['usd']), dfmt(r['date']), _to(r)) for r in ari))
+    # story reader 19 #18 (round 20): card 19 counts the groups' lobbyists' gifts to him; the reader met them first there
+    import cards_money2 as _M2
+    gl = [r[3] for r in _M2._side_rows(u)[0] if r[0] == 'network' and r[1] == 'Lobbyists at their firms']
+    assert len(gl) == 1
+    if gl[0] > 0.005:
+        left.append('%s from lobbyists at firms the groups hired (card %d)' % (usd(gl[0]), ctx.get('where', {}).get(('every_side_three', 'all'), 19)))
     if lob:
         # round 8: Crawford's lobbyists' gifts are two cards on now (lobby_committee); the number is computed
         left.append('%s from %s at firms Anthropic hired (card %d)' % (usd(sum(D.num(r['usd']) for r in lob)),
@@ -312,7 +319,7 @@ def in_order(u, ctx):
     # reader 16 #8 (round 17): both sides in one short sentence; the note in two labelled parts, timing and money
     both = ('Both sides for him, counted as on card %d: Anthropic’s side %s; Nvidia’s side %s.' % (
         ctx.get('where', {}).get(('every_side_three', 'all'), 19), usd(sf['ant']), nv_txt))
-    money_note = ((('' if route_in_deck else went(u, jfc_card=ctx.get('where', {}).get(GLOSS_FIRST['jfc']))) + (
+    money_note = ((('' if route_in_deck else went(u, jfc_card=ctx.get('where', {}).get(GLOSS_FIRST['jfc']), window=(jw, s) if a != b else None)) + (
         ' Not in the running total: %s.' % '; '.join(left) if left else '')).strip() + ' ' + both).strip()
     body = ('<div class="box chart">' + svg + leg + '</div>' +
             '<div class="note"><b>Timing.</b> %s</div><div class="note" style="margin-top:4px"><b>The money.</b> %s</div>' % (
@@ -361,8 +368,8 @@ def _clause(e, u=None, where=None):
             assert 'listed as "Dmitri Alperovitch Assistant Professor, Johns Hopkins School of Advanced International Studies"' in rb[0]['words']
             # reader 15 #20 (round 16): his spelling, said once where his words first appear (the post's own word is "adviser")
             # story reader 17 #13 (round 18): the aside on his spelling is dropped; the quotation shows it
-            who = ('Ben Buchanan, listed as an assistant professor at Johns Hopkins, who calls himself “an outside advisor to AI and '
-                   'cybersecurity companies, such as Anthropic”,')
+            # story readers 18 #8 and 19 #9 (round 20): the description sat inside the day count; it follows as its own sentence (BUCHANAN_WHO)
+            who = 'Ben Buchanan'
         return '%s testified at his committee (%s)' % (who, when)
     if e['tag'] == 'ownletter':
         return 'he and his committee’s senior minority member wrote to Huang (%s)' % when
@@ -482,6 +489,8 @@ def _near(evs, a, b, u=None, where=None):
     # chart, where "It" would be unclear: name the day or the window
     txt = (('None of the events drawn on this timeline falls on that day. That day %s.' if one else
             'None of the events drawn on this timeline falls in the window. The window %s.') % ' and '.join(parts))
+    if any(x and x['label'].startswith('Ben Buchanan testifies') for x in (bef, aft)):
+        txt += ' ' + BUCHANAN_WHO
     # reader 14 #16 (round 15): a lobbying report drawn in Anthropic's lane can sit nearer the window than any of his own events
     # (Mast: the first posting of Anthropic's reports for Jan.-Mar. 2026, Apr 19, ten days before his window); name the nearest mark
     lob = max((e for e in evs if e['lane'] == 'anth' and e['tag'] == 'lobbying' and e['date'] < a), key=lambda e: e['date'], default=None)
@@ -538,7 +547,12 @@ def word_n(n):
     return {1: 'one', 2: 'two', 3: 'three', 4: 'four', 5: 'five', 6: 'six'}.get(n, str(n))
 
 
-def went(u, named=None, jfc_card=None):
+# story readers 18 #8 and 19 #9 (round 20): Buchanan introduced in a sentence of its own, after the day count (row TS-crawford-buchanan)
+BUCHANAN_WHO = ('Buchanan was listed as an assistant professor at Johns Hopkins; he calls himself “an outside advisor to AI and cybersecurity '
+                'companies, such as Anthropic”.')
+
+
+def went(u, named=None, jfc_card=None, window=None):
     """Where the gifts went, from where_it_went.tsv and employee_totals.tsv (reader 1: say what a joint fundraising committee is).
     named: the amount the sentence before named (reader 2: do not repeat it; 'It went to ...')."""
     t = D.total(u)
@@ -560,7 +574,9 @@ def went(u, named=None, jfc_card=None):
     found = [r for r in rows if r['status'] == 'found']
     if found:
         reached = D.num(t['jfc_reached_own_committees_usd'])
-        return ('%s went through %s; %s of that reached his campaign and his PAC by Oct. 14. %s' % (usd(jfc_in), jfc, usd(reached), gloss)).strip()
+        # story reader 19 #14 (round 20): when all of it came in the headline's window, say it is part of the window's sum
+        part = ('%s of the window’s %s' % (usd(jfc_in), usd(window[1]))) if window and abs(window[0] - jfc_in) < 0.005 else usd(jfc_in)
+        return ('%s went through %s; %s of that reached his campaign and his PAC by Oct. 14. %s' % (part, jfc, usd(reached), gloss)).strip()
     return 'All %s went straight to his campaign.' % usd(t['usd'])
 
 

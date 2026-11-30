@@ -562,7 +562,22 @@ release of Dec 19, 2025 already listed ARI as a supporter of Mast's bill.
     no witness listing at Crawford's committee came from Anthropic.
   - Smaller fixes on seven other cards (a person's later post no longer dated where the record gives no start; card references
     pointing where the subject is printed; the timelines' labels no longer crossed by event lines).
-- **Nineteenth readings** of the cards as changed are owed and follow this version.
+- **Nineteenth readings** (a story reader and a number reader, both on all 20 cards). The number reader found both faults
+  planted in its copy and no other wrong number. The story reader found one of its two plants and missed the other (Nvidia's
+  side left out of the lead card's comparison, a fault the build refuses in the published cards). A twentieth round:
+  - Correction: the posts card, the figure and the README said Moolenaar named Anthropic at two 2026 hearings "on Chinese labs
+    copying American AI models". The hearings were titled "China's Campaign to Steal America's AI Edge" (Apr 16, 2026) and
+    "China's Economic Espionage and Subnational Influence in the United States" (Jun 25, 2026); he raised distillation attacks
+    at both. The rows now carry each title, checked against the saved release and transcript. Found from the story reader's
+    doubt about the dates, which hold.
+  - The people card no longer places Dorshow's 2024 internship at "Moolenaar's committee": the Speaker named Moolenaar chairman
+    on Mar 25, 2024 (release saved), after the internship began.
+  - The lead card gives each side's total and then its parts in one form, so no part reads as a total; the named-lobbyist
+    shares stay on the side-by-side money card.
+  - The side-by-side card's people row names the kinds of post it counts, matching the committee cards; the Moolenaar gift card
+    dates a gift drawn below the window; the Mast gift card calls the window's $52,000 by that name; smaller fixes on seven
+    other cards.
+- **Twentieth readings** of the cards as changed are owed and follow this version.
 
 ## Second correction of Nov 24, 2026: the Carnegie Endowment's awards, read again from the funder's grants index
 

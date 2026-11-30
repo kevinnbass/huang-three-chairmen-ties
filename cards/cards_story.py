@@ -627,12 +627,16 @@ def lead_three(u, ctx):
     # story reader 18 #5 (round 19): "lobbyists at firms it hired" includes colleagues the firm did not name for that company: both
     # sides' named parts, in the sentence card 19 prints (M2.named_sentence; build check: one side's part never without the other's)
     nl = M2.named_lobby()
-    ppl = ('%s people; %s gave to all three (card %d). With AnthroPAC, its own PAC, and lobbyists at firms it hired (%s of %s named '
-           'for it): %s; Nvidia’s side, counted the same way: its employees and PAC nothing, lobbyists at firms it hired (%s of %s '
-           'named for it) and two trade groups’ PACs %s (card %d).' % (
-               t3['people'], C.word_n(len(all3)), ctx.get('where', {}).get(('givers', 'all'), 4),
-               usd(nl['anthropic'][1]), usd(nl['anthropic'][0]), usd(ant), usd(nl['nvidia'][1]), usd(nl['nvidia'][0]), usd(nvt),
-               ctx.get('where', {}).get(('every_side_three', 'all'), 19)))
+    # story reader 19 #3 (round 20): "(... of ... named for it): $143,750" read as if only the named part were counted, and "two trade groups'
+    # PACs $22,000" as the trade groups' sum: each side's total first, then its parts in one form, then both named parts in one sentence
+    nv_lob = sum(M2.side_for(k)['nv_lob'] for k in M2.UNITS); nv_tr = sum(M2.side_for(k)['nv_trade'] for k in M2.UNITS)
+    assert abs(nv_lob + nv_tr - nvt) < 0.005 and abs(nv_lob - nl['nvidia'][0]) < 0.005
+    # the lead holds 1614 px (4:5): the named parts are printed on card 19 only (they took it to 1692 px; a parenthesis naming them, 1653)
+    ppl = ('%s people; %s gave to all three (card %d). Counted as on card %d, '
+           'Anthropic’s side, adding AnthroPAC, its own PAC, and lobbyists at firms it hired (%s), comes to %s; Nvidia’s side comes to %s: its '
+           'employees and PAC nothing, lobbyists at firms it hired %s, two trade groups’ PACs %s.' % (
+               t3['people'], C.word_n(len(all3)), ctx.get('where', {}).get(('givers', 'all'), 4), ctx.get('where', {}).get(('every_side_three', 'all'), 19),
+               usd(nl['anthropic'][0]), usd(ant), usd(nvt), usd(nv_lob), usd(nv_tr)))
     # DESIGN_NOTE round 10 (readers 2-6, 9): the lead carries the reinstatement; other lead text is cut to hold 538 px
     ev = {r['row_id']: r for r in D.rows('ads', 'shared_events')}
     assert 'resignation' in ev['AK-EV-2026-11-11']['words'] and 'reinstates' in ev['AK-EV-2026-11-22']['words']
@@ -745,8 +749,12 @@ def the_ads(u, ctx):
             '<div class="box chart">%s%s<div class="cap" style="margin-top:4px">%s.</div></div>' % (strip, leg, '. '.join(tiles)) +
             '<div class="note">No ad of the group names Crawford; its %s TV spots in Arkansas, Crawford’s state (%s, July 2026), named Sen. Tom Cotton.</div>' % (n_sp.group(1), n_sp.group(2)) +
             '<div class="box"><div class="sec" style="margin:0 0 5px">Who paid for the group</div>%s<div class="note" style="margin-top:6px">%s</div></div>' % (paid_svg, paid_note))
+    # story reader 19 #4 (round 20): the group's president also leads ARI (card 5), whose letter and PAC come back on cards 9 and 18
+    fu10 = D.one('ads', 'pfa_funding', row_id='AK-FU-10')['words']
+    assert 'Carson is also the president of Americans for Responsible Innovation' in fu10 and "Public First Action's own FEC filing lists him as its president" in fu10
     deck = ('Public First Action, a group Anthropic funds, paid for both, online and on local TV, %s to %s; the stations’ filings name each '
-            'chairman. Anthropic is the only donor to the group that any record names.' % (dfmt(lo, False), dfmt(hi)))
+            'chairman. Anthropic is the only donor to the group that any record names. The group’s president, Brad Carson, also leads ARI (card %d).'
+            % (dfmt(lo, False), dfmt(hi), ctx.get('where', {}).get(('circle', 'all'), 5)))
     return C.card(ctx, 'The ads, and who paid', 'A group Anthropic funds ran ads praising Mast and Moolenaar for backing export controls on AI chips', body, deck,
                   nxt=ctx.get('nxt'), src='Sources: Google’s political-ads report (Nov. 30, 2026); the stations’ FCC files; the videos as saved; Anthropic’s '
                   'announcements; the group’s release; Reuters; Mission Local; FEC.')
@@ -1009,7 +1017,7 @@ def bill_lobbying(u, ctx):
         anth_gain = [r for st_ in ('statements',) for r in D.rows('committees', st_) if r['side'] == 'anthropic' and 'gain ai' in r['words'].lower()]
         anth_gain += [r for r in D.rows('ads', 'stakes') if r['side'] == 'anthropic' and 'gain ai' in r['words'].lower()]
         assert not anth_gain, 'a row now gives Anthropic’s position on GAIN: say it'
-        deck = ('His own, the GAIN AI Act, would make chip exporters certify that American buyers come first. Nvidia said it opposed the idea; '
+        deck = ('His own bill, the GAIN AI Act, would make chip exporters certify that American buyers come first. Nvidia said it opposed the idea; '
                 'ARI, which Open Philanthropy funds, called it a “major win”. No record here gives Anthropic’s '
                 'position on it: a report names a bill, not a side.')
         ari = [r for r in D.rows('committees', 'posts', row_id='PO-moolenaar-reposts-ari') if r['status'] == 'found']
@@ -1084,7 +1092,8 @@ def bill_lobbying(u, ctx):
             # round 18 look: nine deck lines; Mast's bill among the four is named in the table row below ("AI OVERWATCH Act (Mast’s)")
             # story reader 18 #4 (round 19): S. 4615 told once (the dagger); the five bills card 14 points to are the table's two rows
             # (the four shared, by title, and his own); the listings finding in one clause, from the committee rows (asserted below)
-            deck = ('Each of the %d names one or more of the %s in the table, as on card %d; Nvidia’s never named the %s. His own bill, the '
+            # story reader 19 #15 (round 20): "Each of the 12 names one or more of the four in the table" was hard to parse
+            deck = ('Each of those %d reports names at least one of the %s chip bills he shares with Moolenaar (the table, as on card %d); Nvidia’s never named the %s. His own bill, the '
                     'yearly intelligence authorization (H.R.\u00a09624), passed his committee by %s vote on %s; no report names it (†). '
                     'A report names a bill, not a side.'
                     % (n_co['anthropic'], C.word_n(len(shared)), c12, bills[miss_nv[0]]['title'],

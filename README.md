@@ -8,8 +8,8 @@ House records, tax returns, Google's ad report, TV stations' political files, th
 in [`data/`](data/), and one command rebuilds every table, the figure, the cards and this file from them and checks the
 result: see [Rebuild everything](#rebuild-everything). The fourth version corrects several statements of the third; each
 correction, and its cause, is in [`CHANGES.md`](CHANGES.md). Three independent audits read the third version. In the
-fourth, the rows are checked by script, and the cards have been read eighteen times for their story and eighteen times for
-their numbers (see [The audits](#the-audits)); the fixes the readings asked for are in this version, and a nineteenth
+fourth, the rows are checked by script, and the cards have been read nineteen times for their story and nineteen times for
+their numbers (see [The audits](#the-audits)); the fixes the readings asked for are in this version, and a twentieth
 reading of the cards as changed follows it. A tie is a record with a date. Nothing here says why anyone acted.
 
 ![The figure](figures/nv13-three-chairmen.png)
@@ -33,7 +33,7 @@ each kind of record searched for, and whether it was found, found absent, not ye
 | [1](cards/png/01-lead_three-all.png) | All three | Anthropic’s employees gave $134,250 to the three chairmen who summoned Jensen Huang and to their fundraising committees |
 | [2](cards/png/02-summons-all.png) | All three | Three chairmen gave Jensen Huang a choice: an interview, or a subpoena |
 | [3](cards/png/03-rivals-all.png) | All three | Anthropic and Nvidia clashed over chip exports in 2025, and do business together |
-| [4](cards/png/04-givers-all.png) | All three | Two people gave to all three chairmen, $49,000 and $21,000, and a third person gave to Mast and Moolenaar |
+| [4](cards/png/04-givers-all.png) | All three | Two people gave to all three chairmen, $49,000 and $21,000, and a third person gave $14,000 to Mast and Moolenaar |
 | [5](cards/png/05-circle-all.png) | All three | Five people have had a role or a stake in both circles: Open Philanthropy’s and Anthropic’s |
 | [6](cards/png/06-the_ads-all.png) | All three | A group Anthropic funds ran ads praising Mast and Moolenaar for backing export controls on AI chips |
 | [7](cards/png/07-in_order-mast.png) | Mast | $52,000 of the $57,000 from Anthropic’s employees came in 13 days, April 29–May 11, 2026 |
@@ -46,7 +46,7 @@ each kind of record searched for, and whether it was found, found absent, not ye
 | [14](cards/png/14-in_order-crawford.png) | Crawford | $35,000 of the $45,500 from Anthropic’s employees went to his joint fundraising committee on a single day, Oct. 5, 2026 |
 | [15](cards/png/15-bill_lobbying-crawford.png) | Crawford | Lobbyists for Anthropic and for Nvidia named chip bills Crawford cosponsors in 12 reports each, the same 12 as for Moolenaar |
 | [16](cards/png/16-lobby_committee-crawford.png) | Crawford | Only Crawford got gifts from lobbyists at firms Anthropic hired: $6,000, in April 2026 |
-| [17](cards/png/17-said-all.png) | All three | The three chairmen’s five X accounts named Anthropic in none of their 4,279 posts and reposts since Jan. 2025 |
+| [17](cards/png/17-said-all.png) | All three | On their own five X accounts, the three chairmen never named Anthropic in 4,279 posts and reposts since Jan. 2025 |
 | [18](cards/png/18-meets-all.png) | All three | Anthropic’s chief executive met Mast’s committee, a co-founder testified at Moolenaar’s, and a self-described outside adviser testified at Crawford’s |
 | [19](cards/png/19-every_side_three-all.png) | All three | $143,750 from Anthropic’s employees, PAC and lobbyists at firms it hired, to the three and their fundraising committees; $22,000 from Nvidia’s side |
 | [20](cards/png/20-closing-all.png) | All three | The Dec. 1–2 interviews and three sets of filings due by Feb. 2, 2027 could change what these cards show |
@@ -209,7 +209,7 @@ Safety Action Fund naming his bills (CT70) and his committee's repost of ARI's c
 - Mast's committee: On the day his committee approved the bill, its release quoted him: "Companies like Nvidia are requesting to sell millions of advanced AI chips, which are the cutting edge of warfare, to Chinese military companies like Alibaba and Tencent."
 - On Mast's bill: On Jan 15, 2026 an account on X wrote that the bill "is being orchestrated by a several notable Never Trumpers and Obama/Biden former staffers" and, in another sentence, that Anthropic's chief executive "has donated massive amounts of money to Democrats and has been hiring many Biden staffers to push this issue". The White House's AI adviser, David Sacks, quoted it with the one word "Correct" on Jan 16, 2026 (UTC). The Register reported on Jan 21 that he had "endorsed a post that speculated that the bill had been orchestrated by "never Trumpers" with financial support from Anthropic CEO Dario Amodei"; the post does not say Amodei paid for the bill. No record here tests either claim.
 - Anthropic on Mast's bill: Axios reported on Sep 8, 2026, of his AI OVERWATCH Act, the Chip Security Act and the MATCH Act: "Anthropic supports all three bills and is ending its membership in ITI over the group's efforts to block them from passing." Anthropic's head of policy posted on Nov 22, 2026: "We’ve long championed the AI OVERWATCH Act, the MATCH Act, and the Chip Security Act, and we urge Congress to swiftly pass them."
-- Moolenaar: Opening his committee's hearing of Apr 16, 2026 on Chinese labs' "distillation attacks" on American models, he said: "Anthropic, OpenAI, and Google have all verified that this is happening." At its hearing of Jun 25, 2026: "This week, news broke that Alibaba targeted Anthropic with a distillation attack to steal Anthropic's intellectual property." His committee's account on X posted five times on reports by Anthropic, Nov 17, 2025 to Apr 15, 2026.
+- Moolenaar: At his committee's hearing of Apr 16, 2026 ("China’s Campaign to Steal America’s AI Edge"), raising Chinese labs' "distillation attacks" on American models in his opening statement, he said: "Anthropic, OpenAI, and Google have all verified that this is happening." At its hearing of Jun 25, 2026 ("China’s Economic Espionage and Subnational Influence in the United States"): "This week, news broke that Alibaba targeted Anthropic with a distillation attack to steal Anthropic's intellectual property." His committee's account on X posted five times on reports by Anthropic, Nov 17, 2025 to Apr 15, 2026.
 
 **Looked for and not found.** For each of the three chairmen, the panels record: A post from his own accounts on X since Jan 2025 with any of the evidence set's eleven words (among them Anthropic, Open Philanthropy, Public First, Horizon Institute and Amodei), or Claude, Jack Clark, ARI or Brad Carson: X's own full-archive search, run Nov 30, 2026 with its responses saved, finds none among the 4,279 posts of the three chairmen's five accounts; the same words find 11 posts by three other members. Nor does any floor passage of his in the 132 Congressional Record sections read name Anthropic, Claude or Amodei.
 
@@ -370,12 +370,13 @@ disposition of every finding are in [`audit/`](audit/). They read records of the
 re-read every record from its source, and where it found the third version wrong it says so in `CHANGES.md`. This fourth
 version has been checked by script only (`scripts/verify_nv13.py`); its rows have not been read by an independent reader.
 
-The 20 cards were read in eighteen rounds, each time by readers new to them: Claude, the model that drafted them, in fresh
+The 20 cards were read in nineteen rounds, each time by readers new to them: Claude, the model that drafted them, in fresh
 sessions given only the cards and the rows. In each round a story reader judged whether each card, and the post as a
 whole, reads clearly and fairly, and a number reader looked up the row behind every number printed (the committee vote
-tallies from page images of the vote records). Each reader's copy held two faults planted on purpose; all thirty-six readers
-found both of theirs. The findings of all eighteen rounds are worked into the cards, as [`CHANGES.md`](CHANGES.md) lists;
-a nineteenth round reads the cards as changed. No reader from another maker has read the cards.
+tallies from page images of the vote records). Each reader's copy held two faults planted on purpose; thirty-seven of the thirty-eight
+readers found both of theirs, and the nineteenth story reader found one of its two (it did not notice Nvidia's side left out of
+the lead card's comparison; the build itself refuses that fault in the cards as published). The findings of all nineteen rounds are worked into the cards, as [`CHANGES.md`](CHANGES.md) lists;
+a twentieth round reads the cards as changed. No reader from another maker has read the cards.
 
 ## What is in this repository
 

@@ -853,8 +853,10 @@ def givers(u, ctx):
         sh = 'each chairman'
         pair = [SHORT[k] for k in UNITS if k in ppl[m2[0]]['to']] if m2 else []
         # DESIGN_NOTE round 15: one finding (the givers overlap), no second clause after a semicolon
-        hl = '%s people gave to all three chairmen, %s, and %s gave to %s' % (
-            NUM[len(m3)], ' and '.join(usd(v) for v in m3), 'a third person' if len(m2) == 1 else '%d more' % len(m2), ' and '.join(pair))   # reader 8 #21
+        # story readers 18 #12 and 19 #24 (round 20): the third giver's amount too
+        hl = '%s people gave to all three chairmen, %s, and %s gave %s to %s' % (
+            NUM[len(m3)], ' and '.join(usd(v) for v in m3), 'a third person' if len(m2) == 1 else '%d more' % len(m2),
+            ' and '.join(usd(ppl[p]['total']) for p in m2), ' and '.join(pair))   # reader 8 #21
     else:
         sh = SHORT[u]
         mine = [p for p, d in ppl.items() if u in d['to']]
@@ -1311,7 +1313,7 @@ def closing(u, ctx):
     lis = ''.join('<li>%s: <span style="display:inline;font-size:10.2px">%s</span></li>' % (e(t), e(s_)) for t, s_ in uns)
     SHORTSRC = {'FEC': 'committee reports', 'LDA': 'LD-2, LD-203 filings', 'BILL': 'Congress.gov bills', 'HOUSE': 'committee records, pay',
                 'FCC': 'station files', 'ADS': 'Google’s ads report', 'IRS': 'Form 990s', 'GRANT': 'Open Philanthropy’s grants',
-                'SEC': 'filings, prospectus', 'X': 'X’s API', 'PRESS': 'news reports', 'ORGS': 'the groups’ own pages'}
+                'SEC': 'filings, prospectus', 'X': 'posts and searches', 'PRESS': 'news reports', 'ORGS': 'the groups’ own pages'}
     allr = _all_rows()
     _press = [x for x in SOURCES if x[0] == 'PRESS'][0][3]
     _rel = [r for r in allr if r['row_id'] in RELAY_ROWS]

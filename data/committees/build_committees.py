@@ -353,10 +353,17 @@ def build_people(rows):
               f'The House\'s statements of disbursements list KHAN SAIF M. as SENIOR ADVISOR of the Select Committee, paid for {a} to {b} (${usd:,.2f} over those weeks), and no later.',
         src=f'{L["url"]} ; raw/sod/sod_lines.tsv', locator='LK-CSET-KHAN LK-CSET-DATE ; ' + ' '.join(f'{x[0]}:{x[1]}' for x in v), quote=L['passage'])
     L = link('LK-ARI-DORSHOW'); a, b, v = span('DORSHOW AARON', 'POLICY ASSISTANT'); ai, bi, vi = span('DORSHOW AARON', 'INTERN')
+    # round 20 (story reader 19 #21): his internship began before Moolenaar was named chairman; the date from the Speaker's release
+    # the Speaker's page opens with other posts in <article> blocks: read the whole page's text (scripts and styles out)
+    spk = ' '.join(html.unescape(re.sub(r'<[^>]+>', ' ', re.sub(r'<(script|style|noscript)[^>]*>.*?</\1>', ' ', read('official/speaker-2024-03-25-moolenaar-select-committee-chair.html'), flags=re.S | re.I))).split())
+    need('March 25, 2024', spk, 'Speaker release'); need('Speaker Johnson appointed Representative John Moolenaar (MI-2) to serve as Chairman of the House Select Committee', spk, 'Speaker release')
+    need('I am also grateful to Chairman Gallagher', body_text(read('official/moolenaar-2024-named-chairman-select-committee-ccp.html')), 'Moolenaar release')
+    named = '2024-03-25'; assert ai < named < a, (ai, a)
     row(rows, row_id='PP-moolenaar-dorshow', unit='moolenaar', kind='left_for_network', side='network', date=a, end_date=b, status='found',
         words=f'Americans for Responsible Innovation lists a policy analyst, Aaron Dorshow, as "Former Policy Assistant with the House Select Committee on the CCP". The House\'s pay records list DORSHOW AARON J. as a paid intern of the committee '
-              f'({ai} to {bi}, marked minority) and as POLICY ASSISTANT from {a} to {b}.',
-        src=f'{L["url"]} ; raw/sod/sod_lines.tsv', locator='LK-ARI-DORSHOW ; ' + ' '.join(f'{x[0]}:{x[1]}' for x in v + vi), quote=L['passage'])
+              f'({ai} to {bi}, marked minority) and as POLICY ASSISTANT from {a} to {b}. The Speaker named Moolenaar the committee\'s chairman on Mar 25, 2024, '
+              f'to succeed Mike Gallagher (Speaker\'s release; Moolenaar\'s own release of that day thanks "Chairman Gallagher"): the internship began under Gallagher.',
+        src=f'{L["url"]} ; raw/sod/sod_lines.tsv ; raw/official/speaker-2024-03-25-moolenaar-select-committee-chair.html ; raw/official/moolenaar-2024-named-chairman-select-committee-ccp.html', locator='LK-ARI-DORSHOW ; ' + ' '.join(f'{x[0]}:{x[1]}' for x in v + vi), quote=L['passage'])
     L1, L2 = link('LK-CAIS-HARRIS'), link('LK-CAIS-HARRIS2'); a, b, v = span('HARRIS ISAAC', 'PROFESSIONAL STAFF')
     row(rows, row_id='PP-moolenaar-harris', unit='moolenaar', kind='left_for_network', side='network', date=a, end_date=b, status='found',
         words=f'The Center for AI Safety\'s release of Jun 2, 2026 names Isaac "Ike" Harris to lead its Frontier Security Institute and says he served "as a Senior Professional Staff Member of the House Select Committee on the Chinese Communist Party". '
@@ -579,7 +586,7 @@ def build_statements(rows):
           'The same release says the bill "has received broad support from industry groups including the Foundation for Defense of Democracies Action, American Compass, Americans for Responsible Innovation, the American Security Fund and Exiger."'),
          ('ST-moolenaar-anthropic-opening-20260416', 'moolenaar', 'anthropic', '2026-04-16', 'releases/zs/2026-04-16_chairman-moolenaar-s-opening-statement-china-s-chip-smuggling-is-a-threat-to-america.html',
           ['Anthropic, OpenAI, and Google have all verified that this is happening.'],
-          'His opening statement at the Select Committee\'s hearing of Apr 16, 2026, on Chinese labs\' "distillation attacks" on American models: "Anthropic, OpenAI, and Google have all verified that this is happening."'),
+          'His opening statement at the Select Committee\'s hearing of Apr 16, 2026, titled "China’s Campaign to Steal America’s AI Edge", raised Chinese labs\' "distillation attacks" on American models: "Anthropic, OpenAI, and Google have all verified that this is happening."'),
          ('ST-moolenaar-resignation', 'moolenaar', 'nvidia', '2026-11-12', 'releases/zs/2026-11-12_moolenaar-statement-on-jensen-huang-s-resignation-from-nvidia.html',
           ['It is in our national interest for NVIDIA and our other AI champions to succeed, but American companies should never jeopardize our nation’s security by giving Chinese companies access to their most advanced chips.'],
           'His statement on Huang\'s resignation, Nov 12, 2026: "It is in our national interest for NVIDIA and our other AI champions to succeed, but American companies should never jeopardize our nation’s security by giving Chinese companies access to their most advanced chips."'),
@@ -589,11 +596,17 @@ def build_statements(rows):
     for rid, u, side, date, rel, qs, w in P:
         t = body_text(read(rel))
         for q in qs: need(q, t, rel)
+        # round 20 (story reader 19 lead): a hearing's subject is its own title, read from the source the row cites
+        for ttl in re.findall(r'titled "([^"]+)"', w): need(ttl, t, rel + ' (hearing title)')
+        if 'distillation attacks' in w: need('distillation attacks', t, rel)
         row(rows, row_id=rid, unit=u, kind='release_passage', side=side, date=date, status='found', words=w, src='raw/' + rel, locator='', quote=' || '.join(qs))
     tr = read('house_docs/docs/HHRG-119-ZS00-Transcript-20260625.txt')
     q = need("This week, news broke that Alibaba targeted Anthropic with a distillation attack to steal Anthropic's intellectual property.", tr, 'transcript 2026-06-25')
+    ttl = 'China’s Economic Espionage and Subnational Influence in the United States'
+    need(ttl.upper(), tr[:3000], 'transcript 2026-06-25 (title, first page)')
+    need('Thursday, June 25, 2026', tr[:3000], 'transcript 2026-06-25 (date, first page)')
     row(rows, row_id='ST-moolenaar-anthropic-hearing-20260625', unit='moolenaar', kind='hearing_words', side='anthropic', date='2026-06-25', status='found',
-        words='Opening his questions at the Select Committee\'s hearing of Jun 25, 2026, Moolenaar said: "This week, news broke that Alibaba targeted Anthropic with a distillation attack to steal Anthropic\'s intellectual property." (transcript)',
+        words=f'Opening his questions at the Select Committee\'s hearing of Jun 25, 2026, titled "{ttl}", Moolenaar said: "This week, news broke that Alibaba targeted Anthropic with a distillation attack to steal Anthropic\'s intellectual property." (transcript)',
         src='raw/house_docs/docs/HHRG-119-ZS00-Transcript-20260625.txt', locator='EventID=119385', quote=q)
     # letters to Nvidia and on its chips (pdftotext copies of the committees' PDFs)
     for rid, u, date, f, q, w in [

@@ -359,6 +359,7 @@ def dot_timeline(lanes, a, b, width=372, label_months=True, window=None, events_
         parts.append(_plate(ax.x0, dots_y - 2, money_lane.get('dot_label', 'Each gift, sized by amount'), maxx=ax.x1))
         cy0 = dots_y + 16
         placed = []                 # beeswarm: each dot drops to the first height where it touches no earlier dot
+        dated = []                  # (x, y, r, iso) of every placed dot, to label a dot that dropped under gifts of other days
         for iso, v, k in sorted(g, key=lambda t: (-t[1], t[0])):
             r = max(2.6 + 7.5 * math.sqrt(v / mx), 4.2 if k in ('pac', 'lob', 'netpac') else 0)
             xx = ax.x(iso)
@@ -366,6 +367,14 @@ def dot_timeline(lanes, a, b, width=372, label_months=True, window=None, events_
             while any((xx - px) ** 2 + (cy - py) ** 2 < (r + pr + 1.6) ** 2 for px, py, pr in placed):
                 cy += 1.0
             placed.append((xx, cy, r))
+            # story reader 19 #12 (round 20): a gift of Apr. 29 dropped under the three of May 16-20 and read as a fourth gift of that
+            # window. An employee's gift outside the drawn window that dropped under dots inside it carries its own date beside it.
+            above = [(px, py, pr, pi) for px, py, pr, pi in dated if abs(px - xx) < r + pr + 1.6 and py < cy]
+            if k in ('emp', 'jfc') and window and above and not (window[0] <= iso[:10] <= window[1]) and any(window[0] <= pi[:10] <= window[1] for _px, _py, _pr, pi in above):
+                lab = dfmt(iso, False)
+                left = xx - r - 2.5 > ax.x0 + 6 * len(lab)
+                parts.append(T(xx - r - 2.5 if left else xx + r + 2.5, cy + 3, lab, 8.2, 600, INK2, 'end' if left else 'start', halo=True))
+            dated.append((xx, cy, r, iso))
             if k in ('emp', 'jfc', 'net'):
                 col = NET if k == 'net' else ANTH
                 parts.append('<circle cx="%.1f" cy="%.1f" r="%.1f" fill="%s" stroke="#FFFFFF" stroke-width="1"/>' % (xx, cy, r, col))

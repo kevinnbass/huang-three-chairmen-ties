@@ -526,9 +526,13 @@ tie('CT68', m, 'anthropic', 'lobbying:cosponsored', 'A', 'Lobbying on bills he c
     '(' + '; '.join(bv) + ').', [BILL[(m, x)] for x in COS[m]] + rn_rows(m, 'anthropic', set(COS[m])))
 number('lobby:anthropic:moolenaar:any', len(all_a), 'reports filed for Anthropic naming any bill of Moolenaar', rn_rows(m, 'anthropic')); number('lobby:nvidia:moolenaar:any', len(all_n), 'reports filed for Nvidia naming any bill of Moolenaar', rn_rows(m, 'nvidia'))
 h1 = G('committees', 'statements', 'ST-moolenaar-anthropic-opening-20260416'); h2 = G('committees', 'statements', 'ST-moolenaar-anthropic-hearing-20260625')
+# round 20 (story reader 19's lead): the hearings are named by their own titles, as the rows give them from the saved release and
+# transcript; neither hearing was on distillation, which he raised at both
+TITLE = lambda r: re.search(r'titled "([^"]+)"', r['words']).group(1)
+assert TITLE(h1) == 'China’s Campaign to Steal America’s AI Edge' and TITLE(h2) == 'China’s Economic Espionage and Subnational Influence in the United States'
 posts_a = [r for r in T('committees', 'posts') if r['unit'] == m and r['kind'] == 'post' and r['side'] == 'anthropic']
 tie('CT69', m, 'said', 'hearing_words', 'G', 'He names Anthropic, as a target of China',
-    f'Opening his committee\'s hearing of Apr 16, 2026 on Chinese labs\' "distillation attacks" on American models, he said: "{h1["quote"]}" At its hearing of Jun 25, 2026: "{h2["quote"]}" '
+    f'At his committee\'s hearing of Apr 16, 2026 ("{TITLE(h1)}"), raising Chinese labs\' "distillation attacks" on American models in his opening statement, he said: "{h1["quote"]}" At its hearing of Jun 25, 2026 ("{TITLE(h2)}"): "{h2["quote"]}" '
     f'His committee\'s account on X posted {NUMW[len(posts_a)]} times on reports by Anthropic, {span(min(r["date"] for r in posts_a), max(r["date"] for r in posts_a))}.', [h1, h2] + posts_a, first=h1['date'], last=h2['date'])
 
 f = pp['PP-moolenaar-horizon-gardner']
