@@ -45,6 +45,7 @@ pg('art-dcd-anthropic-chip-team','confirmed that the company was building an in-
 pg('art-dcd-anthropic-chip-team','the latest step in our multi-chip approach','stakes')
 pg('art-nbc-nvidia-tall-tale','America cannot manipulate regulators to capture victory in AI','stakes')
 pg('art-nbc-nvidia-tall-tale','rise to the challenge, rather than tell tall tales','stakes')
+pg('art-nbc-nvidia-tall-tale','saying in a blog post Wednesday that Chinese smuggling tactics involved chips hidden in','stakes')
 pg('cnbc-1110-anthropic-ipo','in a private placement at a price per share equal to the IPO price','stakes')
 pg('man-nyt-1029-01','Nvidia Chief, Jensen Huang, Is Seen as Target of Chinese Spy Plot','events')
 pg('x-dream1984-article',"Anthropic's people overlap with the think tanks, ex-officials and forums behind this coverage",'key')

@@ -407,7 +407,28 @@ release of Dec 19, 2025 already listed ARI as a supporter of Mast's bill.
   - The summons card says Nvidia's 8-K of Nov 12 gives no reason for the resignation of Nov 11 (a new row, AK-EV-2026-11-11-reason,
     in `data/ads_key/`) and that no record here says whether Alice and Jensen Huang are related; Moolenaar's people card
     names Good Ventures where a group was paid by it, not Open Philanthropy.
-- **Tenth readings** of the cards as changed are owed and follow this version.
+- **Tenth readings** (a story reader and a number reader, both on all 20 cards; each found both faults planted in its
+  copy). The number reader found every number right. An eleventh round worked in what the two asked for:
+  - Crawford's gifts card names every gift that falls within three days of an event it draws: AnthroPAC's $1,000 on
+    July 7, 2026, two days before he introduced the Intelligence Authorization Act (H.R. 9624), and an employee's $3,500
+    on July 22, 2026, a day after Ben Buchanan testified at his committee and two days after the committee approved that
+    bill by voice vote; that vote of July 20 is now drawn on his timeline. Mast's and Moolenaar's cards have no gift that
+    close to an event they draw.
+  - The meetings card marks Nvidia's chief before Moolenaar's and Crawford's committees "?", not "none found": a closed
+    meeting would leave no witness listing, so the record cannot tell. A note says what each mark rests on.
+  - The $52,000 given through joint fundraising committees is named by its parts (Mast's $17,000, Crawford's $35,000)
+    where it is printed; the lead gives Nvidia's side by the same count ($22,000, card 19).
+  - The number reader noted that "Nvidia's filing gives no reason" for the resignation of Nov 11 rested on the 8-K alone,
+    while the 8-K attaches a press release (Exhibit 99.1, dated Nov 12). That release, and the one filed with the 8-K of
+    Nov 23, are now saved in `data/ads_key/raw/sec/`. The Nov 12 release gives no reason either, and the row
+    (AK-EV-2026-11-11-reason) now searches both files. The Nov 23 release gives the board's own grounds for reinstating
+    Huang: it was "satisfied with respect to Mr. Huang’s candor", and input from senior U.S. officials left it confident
+    that his reinstatement "poses no national security risk"; its committee's investigation goes on. The summons card now
+    says so (new row AK-EV-2026-11-22-grounds); it no longer lists Mast's chip-license data of Nov 19.
+  - Also: the rivals card says what Anthropic's blog post described, as NBC News reported it (new row AK-ST-CS07-BLOG);
+    the card on what the three said gives the subjects of the China committee account's five posts naming Anthropic; Ben
+    Buchanan is introduced once, on Crawford's gifts card.
+- **Eleventh readings** of the cards as changed are owed and follow this version.
 
 ## Second correction of Nov 24, 2026: the Carnegie Endowment's awards, read again from the funder's grants index
 

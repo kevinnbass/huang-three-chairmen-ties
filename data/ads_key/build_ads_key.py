@@ -757,6 +757,12 @@ def stakes():
                        "May 1, 2025: an Nvidia spokesperson said American firms should \"rise to the challenge, rather than tell "
                        "tall tales\" about chip smuggling, and: \"America cannot manipulate regulators to capture victory in AI.\"",
                        'nbcnews.com', 'America cannot manipulate regulators to capture victory in AI'))
+    # cards round 11 (reader 10 #6): what Nvidia's "tall tales" answered, as NBC News reported Anthropic's blog post (new row)
+    out.append(linkrow('AK-ST-CS07-BLOG', 'all', 'stake', 'anthropic', '2025-05-01',
+                       "NBC News, May 1, 2025: Anthropic argued for tighter controls and enforcement, \"saying in a blog post Wednesday that "
+                       "Chinese smuggling tactics involved chips hidden in\" \"prosthetic baby bumps\" and \"packed alongside live lobsters\". "
+                       "Nvidia's \"tall tales\" answered this.",
+                       'nbcnews.com', 'saying in a blog post Wednesday that Chinese smuggling tactics involved chips hidden in'))
     out.append(linkrow('AK-ST-CS08', 'all', 'stake', 'both', '2025-05-01',
                        "Anthropic's spokesperson replied: \"National security is bigger than the interest of any single company.\"",
                        'fortune.com/article/nvidia-anthropic', 'National security is bigger than the interest of any single company'))
@@ -818,12 +824,30 @@ def events():
     # number reader 9 (Nov 30): the cards say the 8-K gives no reason for the resignation; that negative is a row, with its control
     why = re.compile(r'\b(reason|because|due to|in light of|following (?:an|the) )', re.I)
     ctl = why.search(html_text('sec/nvda-20260726-10q.htm'))
-    need(not why.search(k1) and ctl, '8-K reason search and its control')
+    # number reader 10 (Nov 30): the 8-K attaches its press release (Exhibit 99.1); the search covers both files
+    e1 = html_text('sec/nvda-20261111-ex991.htm')
+    need('99.1' in k1 and 'Press Release' in k1, '8-K of Nov 12 names its press release exhibit')
+    need(not why.search(k1), '8-K body reason search')
+    need(not why.search(e1), '8-K Exhibit 99.1 reason search')
+    need(ctl, 'reason search control')
     out.append(row('AK-EV-2026-11-11-reason', 'all', 'event_reason', 'nvidia', '2026-11-11', '', '', 'none',
-                   "Nvidia's 8-K of Nov 12, 2026 gives no reason for Huang's resignation: read whole, it has none of the words reason, "
-                   "because, due to, in light of, following an or following the. Control: the same search finds \"%s\" in Nvidia's "
-                   "10-Q for the quarter to Jul 26, 2026." % ctl.group(0).strip(), 'raw/sec/nvda-20261111-8k.htm',
-                   'search: reason|because|due to|in light of|following an|following the (whole filing)'))
+                   "Nvidia's 8-K of Nov 12, 2026 and the press release filed with it (Exhibit 99.1) give no reason for Huang's "
+                   "resignation: read whole, neither has any of the words reason, because, due to, in light of, following an or "
+                   "following the. Control: the same search finds \"%s\" in Nvidia's 10-Q for the quarter to Jul 26, 2026."
+                   % ctl.group(0).strip(), 'raw/sec/nvda-20261111-8k.htm; raw/sec/nvda-20261111-ex991.htm',
+                   'search: reason|because|due to|in light of|following an|following the (both files whole)'))
+    # number reader 10 (Nov 30): the board's own stated grounds for reinstating Huang, from its release (Exhibit 99.1 of the 8-K of Nov 23)
+    e2 = html_text('sec/nvda-20261122-ex991.htm')
+    g1 = 'the Board was satisfied with respect to Mr. Huang’s candor and ability to lead NVIDIA'
+    g2 = ('the Board received input from senior levels of the United States government, and based on that input, the Board is '
+          'confident that Mr. Huang’s reinstatement poses no national security risk')
+    g3 = 'The Board reiterated that the committee’s investigation will proceed to conclusion.'
+    for g in (g1, g2, g3):
+        need(g in e2, 'reinstatement release passage: ' + g[:40])
+    out.append(row('AK-EV-2026-11-22-grounds', 'all', 'event_reason', 'nvidia', '2026-11-22', '', '', 'found',
+                   "Nvidia's release on reinstating Huang (Exhibit 99.1 of its 8-K of Nov 23, 2026) gives the board's grounds: \"%s\"; "
+                   "\"%s\". It adds: \"%s\"" % (g1, g2, g3), 'raw/sec/nvda-20261122-ex991.htm',
+                   'passage: ' + g1))
     return out
 
 

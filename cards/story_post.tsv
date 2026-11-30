@@ -5,7 +5,7 @@ n	card	unit	kicker	headline
 4	givers	all	The same people	Two people gave to all three chairmen, $49,000 and $21,000; a third person gave to Mast and Moolenaar
 5	circle	all	Who is who	Five people tie Anthropic to Open Philanthropy and the groups it funds
 6	the_ads	all	The ads, and who paid	A group Anthropic funds ran ads praising Mast and Moolenaar for backing export controls on AI chips
-7	in_order	mast	Mast: the gifts in order	$52,000 of his $57,000 came in 13 days, April 29–May 11, 2026, $17,000 of it through his joint fundraising committee
+7	in_order	mast	Mast: the gifts in order	$52,000 of his $57,000 came in 13 days, April 29–May 11, 2026
 8	bill_lobbying	mast	Mast: his bills and the lobbying	Anthropic’s lobbyists named Mast’s AI chip-export bill in 8 reports; Nvidia’s named it in 6
 9	committee	mast	Mast: before his committee	Anthropic’s and Nvidia’s chiefs met Mast’s committee only in private; none of its 209 witness listings came from either company
 10	in_order	moolenaar	Moolenaar: the gifts in order	$21,000 of his $31,750 came in 5 days, May 16–20, 2026
@@ -13,9 +13,9 @@ n	card	unit	kicker	headline
 12	committee	moolenaar	Moolenaar: before his committee	Anthropic’s co-founder urged Moolenaar’s committee to maintain and strengthen chip export controls
 13	people	moolenaar	Moolenaar: his committee’s people	Four people link Moolenaar’s committee to groups funded by Open Philanthropy or its related foundation, Good Ventures
 14	in_order	crawford	Crawford: the gifts in order	$35,000 of his $45,500 went to his joint fundraising committee on a single day, Oct. 5, 2026
-15	bill_lobbying	crawford	Crawford: his bills and the lobbying	Four of Crawford’s five bills are Moolenaar’s too, so the same 12 Anthropic and 12 Nvidia reports name them
+15	bill_lobbying	crawford	Crawford: his bills and the lobbying	Four of Crawford’s five bills are Moolenaar’s too, and the reports that name them are the same 12 from Anthropic and 12 from Nvidia
 16	lobby_committee	crawford	Crawford: lobbyists’ gifts and his committee	Only Crawford got gifts from lobbyists at firms Anthropic hired: $6,000, in April 2026
 17	said	all	What they said	None of the three chairmen named Anthropic in a post of his own
-18	meets	all	Side by side	Beyond the gifts and lobbying, two ties involve all three chairmen: ARI’s PAC, and someone tied to Anthropic before his committee
-19	every_side_three	all	Every side, same rules	Counted the same way, Anthropic’s side gave $143,750 to the three and their fundraising committees, $134,250 of it employees’ own money; Nvidia’s side, $22,000
+18	meets	all	Side by side	Beyond the gifts and lobbying, ARI’s PAC gave to all three chairmen, and someone tied to Anthropic came before each one’s committee
+19	every_side_three	all	Every side, same rules	Counted the same way, Anthropic’s side gave $143,750 to the three and their fundraising committees; Nvidia’s side, $22,000
 20	closing	all	Not shown, still to come, sources	The records give dates and amounts, not motives; three more sets of filings are due by Feb. 2, 2027

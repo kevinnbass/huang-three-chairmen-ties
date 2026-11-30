@@ -289,7 +289,7 @@ c7073dabdd1b8077f113600634e2faa4e667c06ba7ef23bd2f5b50908b067914  151  fec/nvidi
 97d158e5eb69e8348f049120058c9c44ed1835b3bf6c2687116c400c37b8c576  166  fec/pfa_filings.stderr  log of the FEC queue client  2026-11-30
 c7f160310b1182f0c28376cae1b172d85c834cd342e8887a0c067ecc557d284a  127  fec/pfa_schedule_e.json  https://api.open.fec.gov/v1/schedules/schedule_e/?committee_id=C30003586&per_page=100&sort=-expenditure_date  2026-11-30T01:49:42Z
 6c64bc7875d9b62764cfb5fd570374783a88abb334442defb48f8bfdf042f97c  183  fec/pfa_schedule_e.stderr  log of the FEC queue client  2026-11-30
-d4d931bc318c1e92a41d518bb7a762d5d8461e72e02f1a009a0a5eb1b46512c2  67212  fetch_log.tsv  made by this stream (see the file and REPORT.md)  2026-11-30
+d21aa1dc1fc146222e737191a0efa99ef4fcc78c64265bc44ef3dd9cd2bee25b  68466  fetch_log.tsv  made by this stream (see the file and REPORT.md)  2026-11-30
 9745e9d32d935d7b19a38e257180df26dc75541b1ff259594f1ecfcfb1ad7b04  300  google/BUNDLE.tsv  made by this stream (see the file and REPORT.md)  2026-11-30
 3d8339b68766e56b839316fbd31fee1af26c84ae2f8447944fc20fc60ce1e349  19580  google/README.txt  https://storage.googleapis.com/political-csv/google-political-ads-transparency-bundle.zip (file README.txt of the bundle, sha256 928c40cbef38142e1d9c42557fbc0c6ebd1e0ce771b3a2d35a82cbd6578ec780; rows of the advertisers read, or whole where -ALL)  2026-11-30T01:47:44Z
 d0dd2f9687b006792f32db02f2e1531e3cd96ea409f30dc759731e84fd888e0b  28760  google/earlier/google-political-ads-pfa-20260916.csv  https://storage.googleapis.com/political-csv/google-political-ads-transparency-bundle.zip (rows of PFA and Public First as saved Sep 16, 2026; copied from the published repo sources/)  2026-09-16T17:15:46Z
@@ -343,7 +343,7 @@ a6d3e15eb35d22064fbf2c91fde307781ad2f4397bae0488c8fb5d3114874243  105636  irs/20
 532d78e8e0749b254f1f67098f374ea3de74d0f2040f067e747c7e44fb5101ea  102709  irs/202513209349301211_public.xml  https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/202513209349301211_public.xml  2026-11-30T01:52:23Z
 181f4f8ca4959356cddfab7ed17aed4a0186e540a41d590b586e98e3675de1e2  2609130  irs/eo_dc.csv  https://www.irs.gov/pub/irs-soi/eo_dc.csv  2026-11-30T02:04:21Z
 7a20326d5280a5c7894ca18c24252056ee676c16e71d0e123574f43e39362ea4  2264726  irs/eo_ut.csv  https://www.irs.gov/pub/irs-soi/eo_ut.csv  2026-11-30T02:04:25Z
-5bc11e30d985637c3233a96b2d34796aa06aa8b79c5aa9dca03dc6023a0a1074  15445  links.tsv  made by this stream (see the file and REPORT.md)  2026-11-30
+1f789b58492ee19aad3347f3ded77ad754ced23a5b223222436ddc49eb270065  15732  links.tsv  made by this stream (see the file and REPORT.md)  2026-11-30
 52f7aa1a5d108e27c6dbb95b31af563ccf1b938e63ffec1b37154518a40a47de  11344  readings/ad_voiceover.tsv  made by this stream (see the file and REPORT.md)  2026-11-30
 4491df95b3d1979ba4c2899ee583eb50f403fabba527e2db47552f3a3c3ab9c0  13358  readings/fcc_documents.tsv  made by this stream (see the file and REPORT.md)  2026-11-30
 d24b25577426a047b19eb747767cd95987b83d98e6399b7dfe65fd07719d48d6  5434  readings/google_entries_named.tsv  made by this stream (see the file and REPORT.md)  2026-11-30
@@ -353,16 +353,22 @@ e0c6bcb1957b7b05c7cfc6bbc10f738de7abe815f45c90e883a2532a28763923  2209  readings
 109f81b87d95c2e54a4ceaf609c8c9dd96c2510d978faea3c52bb6e01522022f  1172  readings/search_log.tsv  made by this stream (see the file and REPORT.md)  2026-11-30
 da32e61b10c073fc4a7526b596a6e107a470ec2ce1c8effe0f8005cd2bbe5bf1  7085  sec/anthropic_submissions_CIK0002130357.json  https://data.sec.gov/submissions/CIK0002130357.json  2026-11-30T02:05:23Z
 32e05e641e3786f2271849f0f169ec457113b80f01436055649670453038d391  14400537  sec/anthropicpbc-424b4.htm  https://www.sec.gov/Archives/edgar/data/0002130357/000162828026074944/anthropicpbc-424b4.htm  2026-11-30T02:05:23Z
+696b5fb14845f3bd834b490df7c9de8e6fe5e5d3ea8f9ca42021d5bb02678af5  1684  sec/idx-000104581026000082.json  https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/index.json  2026-11-30T10:16:36Z
+12e96fd7bb9534bb50a68aa30505ec9c834629f48eb5dda3fea42587271d4e75  1991  sec/idx-000104581026000088.json  https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/index.json  2026-11-30T10:16:39Z
+de379eb2d994096f8e7a6f7e554d8bac447618faacde18a6466e3e91558d821d  1674  sec/idx-000104581026000090.json  https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/index.json  2026-11-30T10:16:42Z
 d5bc914d20a7e4c1b3c3b2417747647d0643cb06926cb84ae4d49d4ec030b750  1517159  sec/nvda-20260726-10q.htm  https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm  2026-11-30T02:06:45Z
 a68a5d928b825c3cd709fb2340335bebf2df1b08953d4c967e4b672ec1de9344  23180  sec/nvda-20261111-8k.htm  https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvda-20261111.htm  2026-11-30T02:06:48Z
+b96499f4de311bd8a9074231d3265be518d934d9b9f7ec7c5874446b8ce033ce  11409  sec/nvda-20261111-ex991.htm  https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvidiaannouncesceotransiti.htm  2026-11-30T10:16:46Z
 24a1391d4c975acbf4d5aba02517a38ebc6f4938b218e8d1fcb7faed11a5b8f0  26923  sec/nvda-20261117-8k.htm  https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/nvda-20261117.htm  2026-11-30T02:06:52Z
+ba36df85f1649faa899a807cfeb08749c102b1afadda345e7b902332ec899b70  348175  sec/nvda-20261117-ex991.htm  https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27pr.htm  2026-11-30T10:17:12Z
 484948e0d3c94d0d32289476cd14417c8c2a2e9881765892020c7bbe4d3cf84a  22153  sec/nvda-20261122-8k.htm  https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm  2026-11-30T02:06:55Z
+1debf84a014473f033fd20dc3f588ece14f3c8d1cc1feb737344eaefb587f91b  7641  sec/nvda-20261122-ex991.htm  https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nov23pressrelease.htm  2026-11-30T10:16:49Z
 7c07b0a81346ce337884f26d353cd752ad7db6b380e980f73f7c60297a51ad63  160578  sec/nvidia_submissions_CIK0001045810.json  https://data.sec.gov/submissions/CIK0001045810.json  2026-11-30T02:06:34Z
 d54a6ba66d00aacaad6193f1b97dbb0a606409eba09ddb9ac0f7b3ea028ced7c  982  tools/asr_check.py  made by this stream (see the file and REPORT.md)  2026-11-30
 bcb65da32b0bf089b027d2c40d38230af5ab297fc2fb36615c44805262832464  2398  tools/extract_google.py  made by this stream (see the file and REPORT.md)  2026-11-30
 44ca51bbee19abaf4daf5e129021666b3828027c96a9b93593383f1579a5b6be  5188  tools/fcc_crawl.py  made by this stream (see the file and REPORT.md)  2026-11-30
 a2caf0c05cc61234d9b1edfa197465f61a1b05191e41ca8ba08f584fbcae4237  2259  tools/fetch_raw.py  made by this stream (see the file and REPORT.md)  2026-11-30
-d25145872c0058424a41183f04deecbb020b821d354607edb99133346de0ca52  8328  tools/links_list.py  made by this stream (see the file and REPORT.md)  2026-11-30
+0e03b2bb901d7bf29f274b8af4b19021c1ad6543364f89c51ab65be8450abef5  8458  tools/links_list.py  made by this stream (see the file and REPORT.md)  2026-11-30
 87e6686e20de1ef56e400e74ae4b48ead1920b483dbcd3eca800fe548b4d852c  1442  tools/make_links.py  made by this stream (see the file and REPORT.md)  2026-11-30
 cdd487b0a40e6517ec29b03d8537822661e7d568a048daa3e4c56393cad74122  3001  tools/make_manifest.py  made by this stream (see the file and REPORT.md)  2026-11-30
 85f49df4ca916486e22175bc94623772024bbf10c417ce0cc056716145969fc5  1980  tools/pull_fec.sh  made by this stream (see the file and REPORT.md)  2026-11-30

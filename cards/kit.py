@@ -473,8 +473,9 @@ def rank_strip(values, highlight, width=372, height=120, label_fmt=None, colour=
     parts.append('<line x1="%.1f" y1="%.1f" x2="%.1f" y2="%.1f" stroke="%s" stroke-width="1"/>' % (x0, base, x1, base, RULE))
     zx = x0 + nz * bw
     parts.append('<line x1="%.1f" y1="%.1f" x2="%.1f" y2="%.1f" stroke="%s" stroke-width="2.4"/>' % (zx, base, x1, base, '#CFC8B8'))
-    parts.append(T((zx + x1) / 2, base + 12, '%d received nothing' % (n - nz), 8.6, 600, GREY, 'middle'))
-    parts.append(T((x0 + zx) / 2, base + 12, '%d received something' % nz, 8.6, 600, GREY, 'middle'))
+    # reader 10 #15 (Nov 30): "received something" was vague; the section title above says gifts from whom
+    parts.append(T((zx + x1) / 2, base + 12, '%d got none' % (n - nz), 8.6, 600, GREY, 'middle'))
+    parts.append(T((x0 + zx) / 2, base + 12, '%d got gifts' % nz, 8.6, 600, GREY, 'middle'))
     j = 0
     for i, (k, v) in enumerate(vs):
         if k in highlight:

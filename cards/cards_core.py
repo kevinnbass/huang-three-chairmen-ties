@@ -46,6 +46,9 @@ def in_order(u, ctx):
             cand.append((0, e['date'], '%s: %s' % (dfmt(e['date']), (e['label'][0].lower() + e['label'][1:]) if e['label'].startswith('An ') else e['label']), INK))
         elif e['tag'] == 'bill' and e['label'].startswith('Introduces'):
             cand.append((1, e['date'], '%s: he introduces %s' % (dfmt(e['date']), e['label'].split(' ', 1)[1]), INK))
+        elif e['tag'] == 'vote' and not e['label'].startswith('Foreign Affairs'):
+            # DESIGN_NOTE round 11: his own committee's vote on his own bill (label after the bill's introduction)
+            cand.append((2, e['date'], '%s: his committee approves it, %s' % (dfmt(e['date']), e['label'].rsplit(', ', 1)[1]), INK))
         elif e['tag'] == 'vote' and u == 'mast' and '6875' in e['label']:
             # the bill is named in the label before it (he introduces the AI OVERWATCH Act); the vote is his committee's
             cand.append((2, e['date'], '%s: Foreign Affairs approves it, %s' % (dfmt(e['date']), e['label'].rsplit(', ', 1)[1]), INK))
@@ -94,8 +97,10 @@ def in_order(u, ctx):
     if 'up' in kinds:
         items.append((legend_icon('up'), 'his bill' if u == 'mast' else 'a bill he backs'))
     if 'down' in kinds:
+        own = any(e['tag'] == 'vote' and not e['label'].startswith('Foreign Affairs') for e in evs)
         items.append((legend_icon('down'), 'his committee’s vote on it (Foreign Affairs)' if u == 'mast' else
-                      'vote on it in Foreign Affairs (Mast’s committee)'))   # reader 6 #28: the full sentence once, on card 12
+                      ('vote on it in Foreign Affairs (Mast’s committee), or in his own committee for his own bill' if own else
+                       'vote on it in Foreign Affairs (Mast’s committee)')))   # reader 6 #28: the full sentence once, on card 12
     if 'cross' in kinds:
         # reader 8 #17 (Nov 30): one mark, one wording on the three cards (the numbered label says who)
         items.append((legend_icon('cross'), 'someone from or tied to Anthropic before his committee'))
@@ -119,9 +124,11 @@ def in_order(u, ctx):
               '%s of his %s came on a single day, %s') % (usd(s), usd(tot), dfmt(a))
     else:
         hl = "%s of his %s came in %d days, %s" % (usd(s), usd(tot), M.days_between(a, b), M.span_text(a, b))
+    # reader 10 #9/#11 (Nov 30): card 7's headline carried a second sum; the route goes into the deck (DESIGN_NOTE round 10 still met)
+    route_deck = ''
     if 0.005 < jw < s - 0.005:
-        hl += ', %s of it through his joint fundraising committee' % usd(jw)
-    assert jw < 0.005 or 'joint fundraising committee' in hl
+        route_deck = ' %s of the %s went through his joint fundraising committee (note below).' % (usd(jw), usd(s))
+    assert jw < 0.005 or 'joint fundraising committee' in hl or route_deck
     npeople = len({x[2] for x in g})
     if people_w == 1:
         who = 'The %s came from one person.' % usd(s)
@@ -183,10 +190,13 @@ def in_order(u, ctx):
                                                     ' and '.join('%s on %s' % (usd(v), dfmt(d)) for d, v in outg)))
     else:
         who = '%d of the %d people who listed Anthropic as employer gave in that window.' % (people_w, npeople)
-    deck = who + (across if across else ('.' if not who.endswith('.') else ''))
+    deck = who + (across if across else ('.' if not who.endswith('.') else '')) + route_deck
     # reader 7 #10 (Nov 30): say what the window falls near, only from this timeline's own events (his acts and the ad naming him);
     # never an outside date (DESIGN_NOTE round 8)
     deck += ' ' + near_txt
+    # DESIGN_NOTE round 11 (reader 10 #3): every gift outside the window that falls within three days of an event drawn here is named,
+    # with its distance, computed (Crawford: AnthroPAC's $1,000 two days before his bill; an employee's $3,500 the day after Buchanan)
+    deck += _near_gifts(u, money, evs, a, b, ctx.get('where', {}))
     # reader 7 #21 (Nov 30): the AI OVERWATCH Act is named here before its own card explains it: say what it does, from its bill row
     if 'the AI OVERWATCH Act (' in deck:
         ow = D.one('lobbying', 'bills', row_id='LB-BL031')
@@ -214,6 +224,10 @@ def _clause(e, u=None, where=None):
     """A past-tense clause for an event of a chairman's timeline (his acts, and the ad naming him), from its label, with its date."""
     lab = e['label']
     when = dfmt(e['date'], False)
+    if e['tag'] == 'vote' and not lab.startswith('Foreign Affairs'):
+        m = re.match(r'(\w+) approves (the .+?) \((H\.R\. \d+)\), (.+)$', lab)
+        assert m, lab
+        return 'his committee approved his %s (%s, %s)' % (m.group(2)[4:], when, m.group(4))
     if e['tag'] == 'vote':
         m = re.match(r'Foreign Affairs approves (the .+?) \((H\.R\. \d+)\), \d+–\d+$', lab)
         assert m, lab
@@ -225,10 +239,11 @@ def _clause(e, u=None, where=None):
             card_n = (where or {}).get(('bill_lobbying', u))
             pw = br[0]['plain_words']
             what = ('to restrict exports of ' + pw[len('export restrictions on '):]) if pw.startswith('export restrictions on ') else 'on ' + pw
-            # reader 9 #10 (Nov 30), DESIGN_NOTE round 10: why a Foreign Affairs vote counts for him, from the bills' referrals, once
-            fa = fa_chip_gloss() + ',' if ('in_order', u) == GLOSS_FIRST['fa_chip'] else 'Foreign Affairs (Mast’s committee; card %d)' % (
+            # reader 9 #10, DESIGN_NOTE round 10: why a Foreign Affairs vote counts for him, once; reader 10 #9 (Nov 30): the gloss is its
+            # own sentence (_near adds it on its first card), so this clause stays short
+            fa = 'Foreign Affairs' if ('in_order', u) == GLOSS_FIRST['fa_chip'] else 'Foreign Affairs (Mast’s committee; card %d)' % (
                 (where or {}).get(GLOSS_FIRST['fa_chip'], 0))
-            return ('%s approved %s, a bill he %s %s (%s%s)' % (
+            return ('%s approved %s, which he %s, %s (%s%s)' % (
                 fa, m.group(1), role, what, when, '; card %d' % card_n if card_n else ''))
         return 'Foreign Affairs approved %s (%s)' % (m.group(1), when)
     if e['tag'] == 'adrun':
@@ -242,7 +257,10 @@ def _clause(e, u=None, where=None):
             # reader 8 #6 (Nov 30): introduce him where he is first named, as he describes himself (row TS-crawford-buchanan)
             rb = [r for r in D.rows('committees', 'testimony') if r['row_id'] == 'TS-crawford-buchanan']
             assert len(rb) == 1 and 'an outside advisor to AI and cybersecurity companies, such as Anthropic' in rb[0]['words']
-            who = 'Ben Buchanan, who calls himself “an outside advisor to AI and cybersecurity companies, such as Anthropic”,'
+            # reader 10 #8 (Nov 30): introduced once, here, with the title the witness list gives him (card 16 points back)
+            assert 'listed as "Dmitri Alperovitch Assistant Professor, Johns Hopkins School of Advanced International Studies"' in rb[0]['words']
+            who = ('Ben Buchanan, listed as an assistant professor at Johns Hopkins, who calls himself “an outside advisor to AI and '
+                   'cybersecurity companies, such as Anthropic”,')
         return '%s testified at his committee (%s)' % (who, when)
     if e['tag'] == 'summons':
         assert lab.startswith('First letter to Huang'), lab
@@ -256,6 +274,54 @@ def _clause(e, u=None, where=None):
         return ({'Introduces': 'he introduced %s', 'Original cosponsor': 'he became an original cosponsor of %s',
                  'Cosponsors': 'he cosponsored %s'}[m.group(1)] % m.group(2)) + ' (%s)' % when
     raise AssertionError('no clause for %s %s' % (e['tag'], lab))
+
+
+NEAR_DAYS = 3      # "within a few days" (DESIGN_NOTE round 11)
+
+
+def _short(e):
+    """A short past-tense phrase for a drawn event, for the near-gift sentence."""
+    lab = e['label']
+    if e['tag'] == 'bill':
+        m = re.match(r'(Introduces|Original cosponsor|Cosponsors) (the .+?) \((H\.R\. \d+)\)$', lab)
+        return ('he introduced %s' if m.group(1) == 'Introduces' else 'he cosponsored %s') % m.group(2)
+    if e['tag'] == 'vote':
+        m = re.match(r'(\w+(?: \w+)?) approves (the .+?) \((H\.R\. \d+)\), (.+)$', lab)
+        return ('Foreign Affairs approved %s' if m.group(1) == 'Foreign Affairs' else 'his committee approved %s') % m.group(2)
+    if e['tag'] == 'hearing':
+        m = re.match(r'(.+?) testifies at his committee$', lab)
+        return ('%s testified at his committee' % m.group(1).split()[-1]) if m else lab[0].lower() + lab[1:]
+    if e['tag'] == 'adrun':
+        return 'the ad naming him began to run'
+    if e['tag'] == 'summons':
+        return 'the chairmen released a letter to Huang'
+    raise AssertionError(lab)
+
+
+def _near_gifts(u, money, evs, a, b, where):
+    mine = [e for e in evs if (e['lane'] == 'him' or e['tag'] == 'adrun')]
+    who = {'emp': 'an employee’s', 'jfc': 'an employee’s', 'pac': 'AnthroPAC’s', 'netpac': 'ARI’s PAC’s', 'lob': 'a lobbyist’s'}
+    parts = []
+    for d, v, k in sorted(money):
+        if k in ('emp', 'jfc') and a <= d <= b:
+            continue
+        near = []
+        for e in sorted(mine, key=lambda e: e['date']):
+            gap = M.days_between(min(d, e['date']), max(d, e['date'])) - 1
+            if gap <= NEAR_DAYS:
+                rel = 'the same day as' if gap == 0 else '%s %s' % ('a day' if gap == 1 else '%s days' % word_n(gap), 'after' if e['date'] < d else 'before')
+                near.append('%s %s' % (rel, _short(e)) if gap == 0 else '%s %s' % (rel, _short(e)))
+        if near:
+            parts.append('%s %s (%s), %s' % (who[k], usd(v), dfmt(d), ' and '.join(near)))
+    word_head = 'One gift falls' if len(parts) == 1 else '%s gifts fall' % word_n(len(parts)).capitalize()
+    if not parts:
+        return ''
+    # a bill named twice in the sentence: the second time, "that bill"
+    for nm in sorted(set(re.findall(r'the [A-Z][\w ]+? Act', ' '.join(parts)))):
+        txt = '; '.join(parts)
+        i = txt.find(nm)
+        parts = [(txt[:i + len(nm)] + txt[i + len(nm):].replace(nm, 'that bill'))]
+    return ' %s within %s days of an event drawn here: %s.' % (word_head, word_n(NEAR_DAYS), '; '.join(parts))
 
 
 def _near(evs, a, b, u=None, where=None):
@@ -275,8 +341,11 @@ def _near(evs, a, b, u=None, where=None):
     # number reader 8 (Nov 30): other things happened in the window (an unrelated bill of Mast's, say); the claim is about what is drawn
     # reader 8 #18 (Nov 30): "it began" could be read as the timeline; the clause says the window (or the day)
     # reader 9 #15 (Nov 30): one long chain with two dates; split it in two sentences
-    return (('None of the events drawn on this timeline falls on that day. It %s.' if one else
-             'None of the events drawn on this timeline falls in the window. It %s.') % ' and '.join(parts), [x for x in (bef, aft) if x])
+    txt = (('None of the events drawn on this timeline falls on that day. It %s.' if one else
+            'None of the events drawn on this timeline falls in the window. It %s.') % ' and '.join(parts))
+    if u and ('in_order', u) == GLOSS_FIRST['fa_chip'] and 'Foreign Affairs approved' in txt:
+        txt += ' ' + fa_chip_gloss()
+    return (txt, [x for x in (bef, aft) if x])
 
 
 # DESIGN_NOTE round 10: one gloss table. Each term is spelled out and explained once, on the card named in GLOSS_FIRST; every other
@@ -303,10 +372,10 @@ def fa_chip_gloss():
     other = {'H.R. 9340', 'H.R. 9624'}     # the Ratepayer Protection Act and the Intelligence Authorization Act: not chip-export bills
     assert all('Foreign Affairs Committee' in rows[b['bill']]['committees'] for b in chip if b['bill'] not in other)
     assert all('Foreign Affairs' not in rows[b]['committees'] for b in other if b in rows)
-    return 'Foreign Affairs, Mast’s committee, to which the House referred every chip-export bill here'
+    return GLOSS_LONG['fa_chip'] + ', Mast’s committee.'
 
 
-GLOSS_LONG = {'fa_chip': 'to which the House referred every chip-export bill here',
+GLOSS_LONG = {'fa_chip': 'The House referred every chip-export bill here to Foreign Affairs',
               'funds': 'the Open Philanthropy Action Fund, a related organization with the same president',
               'ari': 'Americans for Responsible Innovation (ARI)',
               'cri': 'the Center for Responsible Innovation (CRI)'}

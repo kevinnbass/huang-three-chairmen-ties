@@ -571,8 +571,9 @@ def every_side_three(u, ctx):
     assert len(emp_i) == 1
     emp = sum(per[k][emp_i[0]][3] for k in UNITS)
     assert abs(emp - D.num(D.one('money', 'employee_totals', kind='employee_total_three')['usd'])) < 0.005
-    hl = ('Counted the same way, Anthropic’s side gave %s to the three and their fundraising committees, %s of it employees’ own '
-          'money; Nvidia’s side, %s' % (usd(ant), usd(emp), usd(nvt)))
+    # reader 10 #10 (Nov 30): the headline shorter; the employees' share opens the deck (the route stays in the headline: DESIGN_NOTE 10)
+    hl = ('Counted the same way, Anthropic’s side gave %s to the three and their fundraising committees; Nvidia’s side, %s'
+          % (usd(ant), usd(nvt)))
     jn = M.jfc_not_on_own()
     jn_t = sum(v[1] for v in jn.values())
     jn_who = [k for k in UNITS if jn[k][1] > 0.005]
@@ -647,10 +648,12 @@ def every_side_three(u, ctx):
     assert jg_who == jn_who, (jg_who, jn_who)
     # round 10 look: the headline now carries the employees' share; the deck does not repeat it
     assert abs(D.num(three['usd']) - emp) < 0.005
-    deck = ('Of the employees’ money, %s went through joint fundraising committees, and %s of it was on none of '
+    # DESIGN_NOTE round 11 (reader 10 #11): the joint-committee $52,000 is labelled with its parts, so it is not read as card 7's sum
+    jparts = ', '.join('%s’s %s' % (D.WHO[k]['short'], usd(jn[k][0])) for k in jg_who)
+    deck = ('%s of it is the employees’ own money. Of that, %s went through joint fundraising committees (%s), and %s of it was on none of '
             'the chairmen’s own reports by Oct. 14 (card%s %s). Nvidia’s side is lobbyists at its firms and two trade groups’ PACs, none of it from its employees or PAC. The groups’ %s '
             '(ARI’s PAC %s, lobbyists at their firms %s) is counted apart.'
-            % (usd(jg_t), usd(jn_t), 's' if len(jn_who) > 1 else '', jn_ref.replace(', ', ' and '), usd(ari_t + net_l),
+            % (usd(emp), usd(jg_t), jparts, usd(jn_t), 's' if len(jn_who) > 1 else '', jn_ref.replace(', ', ' and '), usd(ari_t + net_l),
                usd(ari_t), usd(net_l)))
     key18 = ('<div class="cap" style="margin:0 0 6px">Bars compare the three in each row. Darker part of a bar, and (amount): only lobbyists '
              'the firm named for that client.</div>')
@@ -671,9 +674,10 @@ def every_side_three(u, ctx):
             'alone. FEC reports through Oct. 14, 2026 (no employee gift to the three before 2025), Nvidia’s PAC’s through ' + dfmt(nvp_end.pop()) +
             '. Lobbyists’ reports Jan. 2024 to June 2026; '
             'the rest public %s. SIA: the Semiconductor Industry Association; ITI: the Information Technology Industry Council. %s, which lists '
-            'both companies, gave nothing.') % (
+            'both companies, gave nothing. Not counted: Public First Action’s ads (card %d), which are not gifts to the chairmen.') % (
         '; '.join(cand_notes), ctx.get('where', {}).get(('lead_three', 'all'), 1), int(_hb['serving']),
-        dfmt(pub.pop().split(':', 1)[1]), ' and '.join('TechNet' if g == 'technet' else g.upper() for g in both))
+        dfmt(pub.pop().split(':', 1)[1]), ' and '.join('TechNet' if g == 'technet' else g.upper() for g in both),
+        ctx.get('where', {}).get(('the_ads', 'all'), 6))
     body = '<div class="box" style="padding:8px 10px 6px">' + key18 + ''.join(h) + '<div class="note" style="margin:6px 2px 0">%s</div></div>' % note
     return C.card(ctx, 'Every side, same rules', hl, body, deck, nxt=ctx.get('nxt'),
                   src='Sources: FEC reports through Oct. 14, 2026; Senate LD-203 reports, Jan. 2024 to June 2026; the trade groups’ member lists, read Nov. 30, 2026.')
@@ -1007,7 +1011,7 @@ def _next_dates(u):
         what = 'from every committee; they will show where %s %s went' % (who, usd(sum(D.num(w['usd']) for w in held)))
     # reader 9 #16 (Nov 30): "the weeks after the general election" read wrongly, and the period also covers weeks before it: the period
     # as the row gives it, in the label
-    out.append((fec['status'].split(':', 1)[1], 'FEC reports for %s to %s' % (dfmt(fec['date'], False).replace(' ', '\u00a0'), dfmt(fec['end_date'], False).replace(' ', '\u00a0')), what,
+    out.append((fec['status'].split(':', 1)[1], 'FEC reports, %s–%s' % (dfmt(fec['date'], False).replace(' ', '\u00a0'), dfmt(fec['end_date'], False).replace(' ', '\u00a0')), what,
                 [fec['row_id']] + [w['row_id'] for w in held], None))
     lb = D.rows('lobbying', 'none', kind='not_yet_public')
     st = {r['status'] for r in lb}

@@ -53,6 +53,22 @@ def vote_events(unit):
                       ('His committee, Foreign Affairs, approves %s, %s–%s.' % (name, v['yeas'], v['nays']) if unit == 'mast' else
                        'Foreign Affairs approves %s, which he backs, %s–%s.' % (name, v['yeas'], v['nays'])),
                       'vote', 'lobbying/rows/committee_actions.tsv ' + v['row_id']))
+    # DESIGN_NOTE round 11 (reader 10 #3): the chairman's own committee's vote on his own bill, where that bill is not a Foreign Affairs
+    # bill (Crawford's Intelligence Authorization Act: Intelligence ordered it reported by voice vote, row LB-CA0224)
+    for b in M.chip_bills(unit):
+        if b['role'] != 'sponsor' or 'Foreign Affairs' in b['committees']:
+            continue
+        com = re.match(r'(.+?)(?: \(Permanent Select\))? Committee$', b['committees'].split(';')[0].strip()).group(1)
+        for v in D.rows('lobbying', 'committee_actions', unit=unit, kind='bill_action'):
+            if v['bill'] != b['bill'] or 'Ordered to be Reported' not in v['words']:
+                continue
+            m = re.search(r'by (Voice Vote|Unanimous Consent|the Yeas and Nays: (\d+) - (\d+))\.$', v['words'])
+            assert m, v['row_id']
+            how = 'by voice vote' if m.group(1) == 'Voice Vote' else ('by unanimous consent' if m.group(1) == 'Unanimous Consent'
+                                                                     else '%s–%s' % (m.group(2), m.group(3)))
+            name = 'the %s (%s)' % (short_title(b['title']), b['bill'])
+            out.append(ev(v['date'], 'him', 'down', INK, '%s approves %s, %s' % (com, name, how),
+                          'His committee, %s, approves %s, %s.' % (com, name, how), 'vote', 'lobbying/rows/committee_actions.tsv ' + v['row_id']))
     return out
 
 
