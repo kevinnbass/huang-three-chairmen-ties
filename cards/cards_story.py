@@ -236,9 +236,10 @@ def summons(u, ctx):
     assert {x[3] for x in E} <= {'letter', 'tick', 'tick_open'}
     key = legend(kk)
     body = ('<div class="box chart">%s%s</div>' % (svg, key) +
-            '<div class="box"><div class="qs" style="margin:0 0 9px"><b>The Times report</b>, Oct. 29, 2026: “%s” Then: “%s”.</div>'
+            '<div class="box"><div class="qs" style="margin:0 0 9px"><b>The Times report</b>, Oct. 29, 2026: “%s” Then: “%s”%s</div>'
             '<div class="q nv">“%s”</div><div class="qs"><b>Nvidia’s spokesman</b>, to the Times, Oct. 29, 2026</div></div>'
-            % (e(knew.replace('the Nvidia executive', 'the Nvidia executive [Jensen Huang]')), e(su['SU-nyt-unclear']['quote']), e(rizzo)))
+            % (e(knew.replace('the Nvidia executive', 'the Nvidia executive [Jensen Huang]')), e(su['SU-nyt-unclear']['quote']),
+               '' if su['SU-nyt-unclear']['quote'].endswith('.') else '.', e(rizzo)))
     return C.card(ctx, 'The summons', ('Three chairmen' if u == 'all' else 'He and two other chairmen') + ' gave Jensen Huang a choice: an interview, or a subpoena', body, deck, kcls='ink',
                   nxt=ctx.get('nxt'), src=_src_summons())
 
@@ -573,9 +574,9 @@ def lead_three(u, ctx):
         cols.append('<div class="tile" style="padding:6px 9px"><div class="sec" style="margin:0 0 2px">%s</div>'
                     '<div class="tl" style="margin:0 0 4px;font-size:9.4px">%s</div><div class="tn anth" style="font-size:22px">%s</div>'
                     '<div class="tl" style="font-size:9.8px">from %s people<br><b style="color:#141413">#%d</b> of 433 members</div></div>' % (
-                        w['short'], {'mast': 'Foreign Affairs', 'moolenaar': 'China committee', 'crawford': 'Intelligence'}[k],   # reader 10 #15: card 2 ties it to the full name
+                        w['short'], {'mast': 'Foreign Affairs', 'moolenaar': 'House China committee', 'crawford': 'Intelligence'}[k],   # reader 10 #15: card 2 ties it to the full name; reader 15 #12: House
                         usd(t['usd']), t['people'], rank))
-    svg = rank_strip(list(tot.items()), hl, width=388, height=66)   # round 12 look: 8 px given to the like-for-like line; round 13: 1 more for the timing fact (lead holds 538 px)
+    svg = rank_strip(list(tot.items()), hl, width=388, height=66, left_label='Ranked by amount, %d House members got gifts')   # round 12 look: 8 px given to the like-for-like line; round 13: 1 more for the timing fact (lead holds 538 px)
     split = D.one('money', 'base_rates', kind='employee_base_rate_house')      # number reader 2: the strip's 150 / 283 rests on this row
     nz = sum(1 for v in tot.values() if v > 0.005)
     assert (nz, len(tot) - nz, len(tot)) == (int(split['members']), int(split['received_nothing']), int(split['serving'])), (nz, split['words'])
@@ -606,6 +607,8 @@ def lead_three(u, ctx):
     nv0 = [D.one('money', 'employee_gifts', unit=k, kind='employee_gift', side='nvidia') for k in D.UNITS] + \
           [D.one('money', 'anthropac', unit=k, kind='company_pac:nvidia') for k in D.UNITS]
     assert all(r['status'] == 'none' for r in nv0), [r['row_id'] for r in nv0 if r['status'] != 'none']
+    # reader 15 #12 (round 16): what the ranks rank is said on the strip ("Ranked by amount"); the tiles' 433 is the base-rate row's
+    assert int(split['serving']) == 433
     ppl = ('%s people; %s gave to all three (card %d). With AnthroPAC, its own PAC, and lobbyists at firms it hired: %s; Nvidia’s side, '
            'counted the same way: its employees and PAC nothing, lobbyists at firms it hired and two trade groups’ PACs %s (card %d).' % (
                t3['people'], C.word_n(len(all3)), ctx.get('where', {}).get(('givers', 'all'), 4), usd(ant), usd(nvt),
@@ -672,7 +675,11 @@ def the_ads(u, ctx):
     # one strip: each chairman's Google run and TV order window, aired spots as diamonds
     lo = min(per[k][x]['date'] for k in per for x in ('google_ad', 'tv_buy'))
     hi = max(per[k][x]['end_date'] for k in per for x in ('google_ad', 'tv_buy'))
-    a = (d2(lo) - _dt.timedelta(days=2)).isoformat(); b = (d2(hi) + _dt.timedelta(days=2)).isoformat()
+    # reader 15 #15 (round 16): the axis ended on its Aug. 31 tick while Mast's run went on to Sept. 2: it runs to the next Monday tick
+    bb = d2(hi) + _dt.timedelta(days=2)
+    while bb.weekday() != 0:
+        bb += _dt.timedelta(days=1)
+    a = (d2(lo) - _dt.timedelta(days=2)).isoformat(); b = bb.isoformat()
     ax = TimeAxis(a, b, 84, 358)
     P, y = [], 4
     day = d2(a)
@@ -924,7 +931,8 @@ def bill_lobbying(u, ctx):
         assert 'Americans for Responsible Innovation' in ari_b['quote'] and "His committee's release introducing the AI OVERWATCH Act" in ari_b['words']
         # reader 11 #13 (Nov 30): "passed" read as the House; the release listed ARI among the bill's backers (not the committee's)
         # number reader 14 (round 15): the words are the spelled-out short title's, not the official ("full") title's
-        deck = ('His AI OVERWATCH Act would require a license to export advanced AI chips to what its spelled-out short title calls “Covered High-Risk Actors”; '
+        # reader 15 #14 (round 16): "spelled-out short title" was jargon: the term, and where it comes from, in plain words
+        deck = ('His AI OVERWATCH Act would require a license to export advanced AI chips to “Covered High-Risk Actors” (the term in the bill’s short title); '
                 'his committee approved it %s–%s on '
                 'Jan. 21, 2026. The committee’s release introducing it listed ARI, a policy group Open Philanthropy funds (card %d), among the bill’s backers. Axios '
                 'reported that Anthropic supports it; no record here gives Nvidia’s position. A report names a bill, not the side the lobbyist took.'
@@ -965,7 +973,9 @@ def bill_lobbying(u, ctx):
                   'report of 2025–26 names. %s cosponsor his AI OVERWATCH Act, so its reports count for them too; their other bills that '
                   'reports name are not his, so they are not counted here. In 2024 he cosponsored %s, the ENFORCE Act; %s Nvidia reports of 2024 name it.</div>'
                   % (' and '.join(str(x) for x in oth), ' and '.join(D.WHO[k]['short'] for k in co_ow), old_b[0].replace(' ', '\u00a0'), C.word_n(n_old)))
-        src = 'Sources: lobbying reports (LD-2), 2025 to the third quarter of 2026; Congress.gov; Foreign Affairs markup records and releases; Axios, Sept. 8, 2026; posts on X.'
+        # reader 15 #14 (round 16): the card cites 2024 reports (ARI's, Nvidia's on H.R. 8315) and shows no post on X
+        assert n_old and ari_no
+        src = 'Sources: lobbying reports (LD-2), 2024 to the third quarter of 2026; Congress.gov; Foreign Affairs markup records and releases; Axios, Sept. 8, 2026.'
     elif u == 'moolenaar':
         # reader 6 #10 (Nov 30): one finding (the two sides named his bills equally often); Anthropic's position on GAIN is in no row: say so
         if n['anthropic'] == n['nvidia']:
@@ -1024,7 +1034,9 @@ def bill_lobbying(u, ctx):
             # reader 14 #6 (round 15): one finding (the reports are the same); the bills and Mast's among them go to the deck
             n_co = {sd: len({r['uuid'] for r in rs if r['side'] == sd and r['bill'] in shared}) for sd in ('anthropic', 'nvidia')}
             assert n_co == {sd: n[sd] for sd in ('anthropic', 'nvidia')} == {sd: ov[sd] for sd in ('anthropic', 'nvidia')}, (n_co, n, ov)
-            hl = ('Every report naming a chip bill Crawford cosponsors is also counted for Moolenaar: %d from Anthropic, %d from Nvidia'
+            # reader 15 #3 (round 16): the headline was a counting rule; a finding about Crawford, with the overlap
+            assert n_co['anthropic'] == n_co['nvidia']
+            hl = ('Anthropic’s and Nvidia’s lobbyists each named the chip bills Crawford cosponsors in %d reports, the same %d counted for Moolenaar'
                   % (n_co['anthropic'], n_co['nvidia']))
             # reader 12 #24: no dagger in the deck; reader 12 #6: his committee joins this card (its clause below)
             deck = ('The %s chip bills he cosponsors, Mast’s %s among them, are counted for Moolenaar too (card %d), with the same reports. '

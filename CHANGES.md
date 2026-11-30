@@ -503,7 +503,22 @@ release of Dec 19, 2025 already listed ARI as a supporter of Mast's bill.
   - Smaller wording from the rows: "employer or job" for the gift lines (the FEC lines give employer or occupation); Nvidia's
     spokesperson "as NBC News reported"; the seven buyers in Anthropic's private placement "are to buy"; Clark "then its
     head of policy".
-- **Fifteenth readings** of the cards as changed are owed and follow this version.
+- **Fifteenth readings** (a story reader and a number reader, both on all 20 cards; each found both faults planted in its
+  copy; the story reader found no real major fault, the second in a row). A sixteenth round made one rule hold for every
+  chairman:
+  - Each chairman's gift card now ends with both sides for him, counted as card 19 counts them: Mast $59,500 from
+    Anthropic's side against $18,125 from Nvidia's ($13,625 from lobbyists at firms Nvidia hired, $4,500 from two trade
+    groups' PACs); Moolenaar $31,750 against $2,875; Crawford $52,500 against $1,000. The sums are checked against card 19's
+    totals, and the build's like-for-like check now covers each chairman's figures too.
+  - The check for gifts within three days of a drawn event is stated with its result on all three gift cards: none for
+    Mast or Moolenaar, two for Crawford (named as before).
+  - The summons card quotes the Times's second sentence to its end ("... of what they had concluded was her
+    intelligence-gathering role for China"), so the officials' conclusion is attributed to them; the saved text had lost the
+    hyphen the printed page breaks at a line end, and the row now keeps it.
+  - The who-is-who card keeps the prospectus's "generally" (the trust generally can elect a majority of the board); the
+    posts card scopes its ARI search to the chairmen's five accounts and points to the committee account's repost of ARI
+    (card 11); Moolenaar's card dates the Ratepayer bill's committee vote (July 21, 2026) and his sign-on (Sept. 2, 2026).
+- **Sixteenth readings** of the cards as changed are owed and follow this version.
 
 ## Second correction of Nov 24, 2026: the Carnegie Endowment's awards, read again from the funder's grants index
 

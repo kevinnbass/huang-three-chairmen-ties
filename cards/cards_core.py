@@ -141,9 +141,14 @@ def in_order(u, ctx):
                         if r['words'].startswith(num_[k] + ':') and 'Ordered to be Reported' in r['words']]
                 if ord_:
                     assert ord_[0]['date'] < up_d[k], (k, ord_[0]['date'], up_d[k])
-                    tri[k].append('approved in committee before he signed on, card %d' % ctx.get('where', {}).get(('bill_lobbying', u), 0))
-        leg += ('<div class="cap" style="margin:4px 2px 0;font-size:10.6px;color:#4A4843">Bills in his row, ▲ he signs on, ▼ a committee approves it: %s.</div>'
-                % '; '.join('%s (%s)' % (k, ', '.join(v)) for k, v in tri.items()))
+                    # number reader 15 (round 16): card 11 prints the vote but neither date: both dates here, from the rows
+                    cm = ord_[0]['committee'].replace(' Committee', '')
+                    tri[k].append('approved by %s on %s, before he signed on, %s' % (cm, dfmt(ord_[0]['date']), dfmt(up_d[k])))
+        # reader 15 #17 (round 16): the key's ▼ says which committee, as the legend does
+        own_v = any(e['tag'] == 'vote' and not e['label'].startswith('Foreign Affairs') for e in evs)
+        leg += ('<div class="cap" style="margin:4px 2px 0;font-size:10.6px;color:#4A4843">Bills in his row, ▲ he signs on, ▼ %s approves it: %s.</div>'
+                % ('a committee (Foreign Affairs, or his own for his own bill)' if own_v else 'Foreign Affairs',
+                   '; '.join('%s (%s)' % (k, ', '.join(v)) for k, v in tri.items())))
     share = 100 * s / tot
     # DESIGN_NOTE round 10 (readers 6, 8, 9): a headline total that includes joint-committee money names the route
     jw = sum(v for d, v, p, c, k in g if a <= d <= b and 'joint' in k)
@@ -263,8 +268,26 @@ def in_order(u, ctx):
                                                                         ctx.get('where', {}).get(('lobby_committee', u)) or ctx.get('where', {}).get(('bill_lobbying', u), 0)))
     # reader 12 #18 (Nov 30): a gift the near-event sentence already named is not given again in full in the list below it
     left = [('that AnthroPAC gift' if x.startswith('AnthroPAC’s ') and x[len('AnthroPAC’s '):] in near_note else x) for x in left]
+    # DESIGN_NOTE round 16 (reader 15 #7): the reader meets both sides where the reader meets the chairman: Nvidia's side for him, counted
+    # as card 19 counts it, beside Anthropic's side counted the same way (build check: one sentence holds both figures)
+    import cards_money2 as M2
+    sf = M2.side_for(u)
+    nv_parts = []
+    if sf['nv_lob'] > 0.005:
+        nv_parts.append('%s from %s at firms it hired' % (usd(sf['nv_lob']), 'a lobbyist' if sf['nv_lob_items'] == 1 else 'lobbyists'))
+    if sf['nv_trade'] > 0.005:
+        nv_parts.append('%s from %s trade groups’ PACs' % (usd(sf['nv_trade']), word_n(sf['nv_trade_groups'])))
+    assert nv_parts and abs(sf['nv_lob'] + sf['nv_trade'] - sf['nv']) < 0.005
+    # round 16 look: one part is named without repeating the amount ("$2,875 ($2,875 from ...)" on card 10)
+    if len(nv_parts) == 1:
+        nv_txt = '%s, all from %s (its employees and PAC nothing)' % (usd(sf['nv']), nv_parts[0].split(' from ', 1)[1].replace(
+            'a lobbyist at firms it hired', 'a lobbyist at a firm it hired'))
+    else:
+        nv_txt = '%s (%s; its employees and PAC nothing)' % (usd(sf['nv']), ' and '.join(nv_parts))
+    both = ('Counted as on card %d, Anthropic’s side (its employees, AnthroPAC, lobbyists at firms it hired) comes to %s for him; '
+            'Nvidia’s side, to %s.' % (ctx.get('where', {}).get(('every_side_three', 'all'), 19), usd(sf['ant']), nv_txt))
     note = (near_note + ' ' + ('' if route_in_deck else went(u, jfc_card=ctx.get('where', {}).get(GLOSS_FIRST['jfc']))) + (
-        ' Not in the running total: %s.' % '; '.join(left) if left else '')).strip()
+        ' Not in the running total: %s.' % '; '.join(left) if left else '') + ' ' + both).strip()
     body = '<div class="box chart">' + svg + leg + '</div>' + '<div class="note">%s</div>' % e_(note)
     return card(ctx, '%s: the gifts in order' % W['short'], hl, body, deck, nxt=ctx.get('nxt'))
 
@@ -308,8 +331,9 @@ def _clause(e, u=None, where=None):
             assert len(rb) == 1 and 'an outside advisor to AI and cybersecurity companies, such as Anthropic' in rb[0]['words']
             # reader 10 #8 (Nov 30): introduced once, here, with the title the witness list gives him (card 16 points back)
             assert 'listed as "Dmitri Alperovitch Assistant Professor, Johns Hopkins School of Advanced International Studies"' in rb[0]['words']
+            # reader 15 #20 (round 16): his spelling, said once where his words first appear (the post's own word is "adviser")
             who = ('Ben Buchanan, listed as an assistant professor at Johns Hopkins, who calls himself “an outside advisor to AI and '
-                   'cybersecurity companies, such as Anthropic”,')
+                   'cybersecurity companies, such as Anthropic” (his spelling),')
         return '%s testified at his committee (%s)' % (who, when)
     if e['tag'] == 'ownletter':
         return 'he and his committee’s senior minority member wrote to Huang (%s)' % when
@@ -355,9 +379,8 @@ def _near_gifts(u, money, evs, a, b, where):
     mine = [e for e in evs if (e['lane'] == 'him' or e['tag'] == 'adrun')]
     who = {'emp': 'an employee’s', 'jfc': 'an employee’s', 'pac': 'AnthroPAC’s', 'netpac': 'ARI’s PAC’s', 'lob': 'a lobbyist’s'}
     parts = []
+    # DESIGN_NOTE round 16 (reader 15 #8): every gift drawn is checked (the window's too), and the result is said on all three cards
     for d, v, k in sorted(money):
-        if k in ('emp', 'jfc') and a <= d <= b:
-            continue
         near = []
         for e in sorted(mine, key=lambda e: e['date']):
             gap = M.days_between(min(d, e['date']), max(d, e['date'])) - 1
@@ -368,7 +391,7 @@ def _near_gifts(u, money, evs, a, b, where):
             parts.append('%s %s (%s), %s' % (who[k], usd(v), dfmt(d), ' and '.join(near)))
     word_head = 'One gift falls' if len(parts) == 1 else '%s gifts fall' % word_n(len(parts)).capitalize()
     if not parts:
-        return ''
+        return ' No gift drawn here falls within %s days of an event drawn here.' % word_n(NEAR_DAYS)
     # a bill named twice in the sentence: the second time, "that bill"
     for nm in sorted(set(re.findall(r'the [A-Z][\w ]+? Act', ' '.join(parts)))):
         txt = '; '.join(parts)

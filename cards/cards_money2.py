@@ -444,6 +444,19 @@ def side_totals():
     return tot('anthropic'), tot('nvidia')
 
 
+def side_for(u):
+    """DESIGN_NOTE round 16 (reader 15 #7): one chairman's sides, counted as card 19 counts them (the rows of _side_rows): Anthropic's
+    side (employees, AnthroPAC, lobbyists at its firms) and Nvidia's side (lobbyists at its firms, trade groups' PACs), with Nvidia's parts."""
+    rows, lob, both, trade_lists = _side_rows(u)
+    ant = sum(r[3] for r in rows if r[0] == 'anthropic')
+    nv = {r[1]: r[3] for r in rows if r[0] == 'nvidia'}
+    assert nv['Its employees'] == 0 and nv['Its PAC'] == 0
+    return dict(ant=ant, nv=sum(nv.values()), nv_lob=nv['Lobbyists at its firms'], nv_trade=nv['Trade groups’ PACs'],
+                nv_lob_items=int(D.num(lob['nvidia']['items'] or 0)) if lob['nvidia'].get('items') else 0,
+                nv_trade_groups=len({r['kind'].split(':')[1] for r in D.rows('money', 'trade_pacs', unit=u, status='found')
+                                     if r['kind'].startswith('trade_pac_gift:') and r['side'] == 'nvidia'}))
+
+
 SIDE = {'anthropic': ('Anthropic’s side', ANTH, ANTH_D, 'circle'),
         'network': ('The groups’ side: Open Philanthropy, the policy groups it funds, their action funds', NET, NET_D, 'square'),   # reader 6 #4: name the funder
         'nvidia': ('Nvidia’s side', NV, INK2, 'diamond')}   # reader 4 #29: the triangle means "a bill he backs" on the gift timelines
@@ -674,12 +687,20 @@ def every_side_three(u, ctx):
     an_only_g = [g for g, r in tl_all.items() if r['lists_anthropic'] == 'yes' and r['lists_nvidia'] == 'no']
     assert not an_only_g and len(nv_only_g) == 2 and len(tl_all) == 3, (nv_only_g, an_only_g, list(tl_all))
     # reader 14 #11 (round 15): "was on none of the chairmen's own reports" and "none lists Anthropic and not Nvidia" were jargon
+    # reader 15 #9 (round 16): no double negative; the trade groups named from their member-list rows, and the one that lists both
+    # (TechNet) said to have given the three nothing, from its gift rows
+    GN = {'sia': 'SIA', 'iti': 'ITI', 'technet': 'TechNet'}
+    both_g = [g for g, r in tl_all.items() if r['lists_nvidia'] == 'yes' and r['lists_anthropic'] == 'yes']
+    assert len(both_g) == 1
+    bg = [r for r in D.rows('money', 'trade_pacs', kind='trade_pac_gift:' + both_g[0])]
+    assert len(bg) == 3 and all(r['status'] == 'none' for r in bg), [r['row_id'] for r in bg]
     deck = ('%s of it is the employees’ own money. Of that, %s went through joint fundraising committees (%s), and %s of it was not on '
-            'the chairmen’s campaign or PAC reports by Oct. 14 (card%s %s). Nvidia’s side is lobbyists at firms it hired and %s trade groups’ PACs, none of it from its '
-            'employees or PAC; none of the %s trade groups read has Anthropic as a member without Nvidia. The groups’ %s '
-            '(ARI’s PAC %s, lobbyists at firms they hired %s) is counted apart.'
-            % (usd(emp), usd(jg_t), jparts, usd(jn_t), 's' if len(jn_who) > 1 else '', jn_ref.replace(', ', ' and '), C.word_n(len(nv_only_g)),
-               C.word_n(len(tl_all)), usd(ari_t + net_l), usd(ari_t), usd(net_l)))
+            'the chairmen’s campaign or PAC reports by Oct. 14 (card%s %s). Nvidia’s side is lobbyists at firms it hired and the PACs of '
+            '%s, %s trade groups that list Nvidia but not Anthropic; its employees and PAC gave nothing. '
+            'The groups’ %s (ARI’s PAC %s, lobbyists at firms they hired %s) is counted apart.'
+            % (usd(emp), usd(jg_t), jparts, usd(jn_t), 's' if len(jn_who) > 1 else '', jn_ref.replace(', ', ' and '),
+               ' and '.join(GN[g] for g in nv_only_g), C.word_n(len(nv_only_g)), usd(ari_t + net_l), usd(ari_t), usd(net_l)))
+    # round 16 look: the footnote already says that TechNet, which lists both, gave nothing (asserted above); told once
     key18 = ('<div class="cap" style="margin:0 0 6px">Bars compare the three in each row. Darker part of a bar, and (amount): only lobbyists '
              'the firm named for that client.</div>')
     ld = D.rows('money', 'lobbyist_gifts', kind='lobbyist_total', side='other')

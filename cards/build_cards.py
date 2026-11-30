@@ -23,7 +23,7 @@ POST = [
     # the givers who gave to more than one chairman, right after the rivals: it answers the lead at once and needs nothing from
     # card 4 (readers 4, 5, 6 each asked for it earlier; DESIGN_NOTE round 7)
     ('givers', 'all', 'Two people gave to all three'),
-    ('circle', 'all', 'Who is who: five people tied to Open Philanthropy and to Anthropic'),   # reader 14 #4 (round 15): matches card 5's headline   # reader 10 #14; reader 12 #8: introduce Open Philanthropy
+    ('circle', 'all', 'Who is who: Open Philanthropy’s groups, and five people on both sides'),   # reader 15 #19 (round 16): follows card 5's headline   # reader 14 #4 (round 15): matches card 5's headline   # reader 10 #14; reader 12 #8: introduce Open Philanthropy
     # DESIGN_NOTE round 8: who paid folds into the ads card as a panel, so Crawford can have two cards and the post stays at 20
     ('the_ads', 'all', 'The ads, and who paid for them'),
     # each chairman in the same order (reader 1, Nov 30): his gifts in order, his bills and the lobbying, his committee, its people
@@ -138,8 +138,10 @@ def _sentences(text):
     return re.split(r'(?<=[.!?])\s+(?=[A-Z“])', text)
 
 
-def rules_hold(texts, ant, nvt):
-    """texts: {card tag: visible text}. Raises AssertionError on the first broken rule."""
+def rules_hold(texts, ant, nvt, per=None):
+    """texts: {card tag: visible text}; per: {chairman: (Anthropic's side, Nvidia's side)} (DESIGN_NOTE round 16), checked on that
+    chairman's own cards (tag ending -<chairman>; card 19's table prints both sides in every row). Raises AssertionError on the
+    first broken rule."""
     import re
     from kit import usd
     for tag, txt in texts.items():
@@ -149,24 +151,33 @@ def rules_hold(texts, ant, nvt):
         for s in _sentences(txt):
             # like for like: Nvidia's side counted the same way is never printed without Anthropic's side counted the same way
             assert usd(nvt) not in s or usd(ant) in s, '%s: %s printed without %s in the same sentence: "%s"' % (tag, usd(nvt), usd(ant), s[:160])
+            # the same for one chairman's figures, on his own cards, in a sentence that names Nvidia's side (small sums recur elsewhere)
+            u = tag.rsplit('-', 1)[-1]
+            if per and u in per and 'Nvidia’s side' in s:
+                a_u, n_u = per[u]
+                assert usd(n_u) not in s or usd(a_u) in s, '%s: %s printed without %s in the same sentence: "%s"' % (tag, usd(n_u), usd(a_u), s[:160])
 
 
 def check_rules(made):
     import cards_money2 as M2
     from kit import usd
     ant, nvt = M2.side_totals()
+    per = {k: (M2.side_for(k)['ant'], M2.side_for(k)['nv']) for k in M2.UNITS}
+    assert abs(sum(x for x, _ in per.values()) - ant) < 0.005 and abs(sum(y for _, y in per.values()) - nvt) < 0.005
     # controls first: each planted fault must be refused, or the check proves nothing
     planted = {'comparison': 'Gifts: $134,250. Nvidia’s side, same count: %s (card 19).' % usd(nvt),
+               'one chairman-mast': 'Employees gave him $57,000. Nvidia’s side, to %s (lobbyists at firms it hired).' % usd(per['mast'][1]),
                'side gave': 'Counted the same way, Anthropic’s side gave %s; Nvidia’s side, %s' % (usd(ant), usd(nvt)),
                'pressed': 'Anthropic supports it and Nvidia opposes it, and their lobbyists pressed those positions.'}
     for name, txt in planted.items():
         try:
-            rules_hold({'control ' + name: txt}, ant, nvt)
+            rules_hold({'control ' + name: txt}, ant, nvt, per)
         except AssertionError:
             continue
         sys.exit('check_rules: the control "%s" was not refused' % name)
-    rules_hold({'control clean': 'With AnthroPAC: %s; Nvidia’s side, counted the same way: %s (card 19).' % (usd(ant), usd(nvt))}, ant, nvt)
-    rules_hold({os.path.basename(f)[:-5]: visible_text(f) for f in made}, ant, nvt)
+    rules_hold({'control clean': 'With AnthroPAC: %s; Nvidia’s side, counted the same way: %s (card 19).' % (usd(ant), usd(nvt))}, ant, nvt, per)
+    rules_hold({'control clean one-mast': 'Anthropic’s side comes to %s for him; Nvidia’s side, to %s.' % (usd(per['mast'][0]), usd(per['mast'][1]))}, ant, nvt, per)
+    rules_hold({os.path.basename(f)[:-5]: visible_text(f) for f in made}, ant, nvt, per)
 
 
 # DESIGN_NOTE round 14: a statement is printed in its speaker's words. Every span a card prints inside curly quotation marks must be

@@ -478,7 +478,7 @@ def img_data(path):
     return 'data:%s;base64,%s' % (mime, base64.b64encode(b).decode())
 
 
-def rank_strip(values, highlight, width=372, height=120, label_fmt=None, colour=ANTH, chamber='House'):
+def rank_strip(values, highlight, width=372, height=120, label_fmt=None, colour=ANTH, chamber='House', left_label=None):
     """values: list of (key, amount) for EVERY member of the chamber (zeros included), any order.
     highlight: {key: label}. Bars sorted high to low; zero members drawn as a flat grey baseline run."""
     vs = sorted(values, key=lambda kv: -kv[1])
@@ -499,7 +499,11 @@ def rank_strip(values, highlight, width=372, height=120, label_fmt=None, colour=
     parts.append('<line x1="%.1f" y1="%.1f" x2="%.1f" y2="%.1f" stroke="%s" stroke-width="2.4"/>' % (zx, base, x1, base, '#CFC8B8'))
     # reader 10 #15 (Nov 30): "received something" was vague; the section title above says gifts from whom
     parts.append(T((zx + x1) / 2, base + 12, '%d got none' % (n - nz), 8.6, 600, GREY, 'middle'))
-    parts.append(T((x0 + zx) / 2, base + 12, '%d House members got gifts' % nz, 8.6, 600, GREY, 'middle'))   # round 14: the caption's 'House members' moved here
+    if left_label:
+        # reader 15 #12 (round 16): what the ranks on the lead rank, on the strip itself (left-aligned: it is longer than its bar run)
+        parts.append(T(x0, base + 12, left_label % nz, 8.6, 600, GREY, 'start'))
+    else:
+        parts.append(T((x0 + zx) / 2, base + 12, '%d House members got gifts' % nz, 8.6, 600, GREY, 'middle'))   # round 14: the caption's 'House members' moved here
     j = 0
     for i, (k, v) in enumerate(vs):
         if k in highlight:
