@@ -339,8 +339,8 @@ def _circle_matrix(extra=False, title='WHERE EACH MEETS IT'):
             na, nn = (len({r['uuid'] for r in rs_ if r['side'] == sd}) for sd in ('anthropic', 'nvidia'))
             lob[k] = ('split', '%d / %d' % (na, nn), '')   # reader 13 #16 (round 14): Nvidia's count in Nvidia's colour
         new['Lobbying reports naming his bills, Anthropic / Nvidia, 2025–26'] = lob
-        new['Someone tied to Anthropic appearing before his committee'] = bf
-        new['Nvidia’s chief appearing before his committee'] = nvm
+        new['Someone tied to Anthropic at his committee: a closed meeting or a hearing'] = bf
+        new['Nvidia’s chief at his committee: a closed meeting'] = nvm
         for kk, vv in cells.items():
             new[kk] = vv
             if kk.startswith('Named in a Public First Action ad'):
@@ -602,10 +602,10 @@ def circle(u, ctx):
         # (the later cards point back here)
         # reader 12 #8 (Nov 30): Open Philanthropy entered cold; its first clause says what it is (the key row: a grant-maker)
         assert 'grant' in op['words'].lower(), op['words'][:120]
-        deck = ('Open Philanthropy, a grant-maker, funds policy groups that come back later in this post: in the lobbying on the chairmen’s bills, around '
-                'their committees, and through the PAC of %s, which gave to all three. Each line below '
-                'is a role or a payment on record, not a sign that anyone acted for another.'
-                % (C.GLOSS_LONG['ari'],))   # round 16 look: the headline now says "have held roles on both sides"; the deck does not repeat it
+        # story readers 19 #5 and 20 #7 (round 21): the card follows the ads; its first sentence bridges from them (Carson leads both)
+        deck = ('The group behind the ads shares its president with ARI, one of the policy groups Open Philanthropy, a grant-maker, funds. '
+                'They come back later in this post: in the lobbying on the chairmen’s bills, around their committees, and through ARI’s PAC, '
+                'which gave to all three. Each line below is a role or a payment on record, not a sign that anyone acted for another.')   # round 16 look: the headline now says "have held roles on both sides"; the deck does not repeat it
         assert any(c.startswith('Muehlhauser') or 'left Anthropic' in c for r_ in rungs.values() for _, _, c in r_)   # a role since left
     else:
         deck = FOLLOWED_SHORT
@@ -1533,7 +1533,7 @@ def meets(u, ctx):
     assert lob3 == list(U) and all(D.num(D.total(k)['usd']) > 0 for k in U)
     # reader 4 #19: four lines; "more" carries what "beyond the gifts and the lobbying" said (reader 3: not against the lead)
     # reader 6 #12 (Nov 30): "someone tied to Anthropic" put three different people in one class: name them, in the cells' order
-    bc = cells['Someone tied to Anthropic appearing before his committee']
+    bc = cells['Someone tied to Anthropic at his committee: a closed meeting or a hearing']
     assert [bc[k][1] for k in U] == ['CEO', 'co-founder', 'an adviser'] and bc['crawford'][2].startswith('self-described'), bc
     # reader 7 #27 (Nov 30): one finding, shorter; the deck names the three people (reader 6 #12)
     # reader 8 #11 (Nov 30): name the people, and no "reach" (it suggests influence)
@@ -1590,4 +1590,5 @@ def meets(u, ctx):
     body = ('<div class="box" style="padding:9px 12px 7px">%s%s</div>' % (svg, key18) + '<div class="note">%s</div>' % e(notes))
     src = ('Sources: FEC reports to Oct. 14, 2026; House witness lists, transcripts and the Majority Leader’s recap; Fortune; ARI’s letter of Aug. 7, '
            '2025; Google’s ads report and the stations’ files; House pay records; lobbying reports.')
-    return C.card(ctx, 'Side by side', hl, body, deck, kcls='net', nxt=ctx.get('nxt'), src=src)
+    # story readers 19 #29 and 20 #28 (round 21): purple is Open Philanthropy's colour; the side-by-side card is a records card (slate)
+    return C.card(ctx, 'Side by side', hl, body, deck, kcls='ink', nxt=ctx.get('nxt'), src=src)

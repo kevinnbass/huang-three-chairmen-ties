@@ -577,7 +577,21 @@ release of Dec 19, 2025 already listed ARI as a supporter of Mast's bill.
   - The side-by-side card's people row names the kinds of post it counts, matching the committee cards; the Moolenaar gift card
     dates a gift drawn below the window; the Mast gift card calls the window's $52,000 by that name; smaller fixes on seven
     other cards.
-- **Twentieth readings** of the cards as changed are owed and follow this version.
+- **Twentieth readings** (a story reader and a number reader, both on all 20 cards; each found both faults planted in its copy;
+  the number reader read every committee vote tally from the vote pages again, all matching). A twenty-first round:
+  - The ads card now comes before the who-is-who card, which opens by saying why Open Philanthropy belongs (the group behind the
+    ads shares its president with ARI, a group Open Philanthropy funds); Crawford's lobbyists'-gifts card now follows his gift
+    card. Card references and teasers are computed, so they follow the new order. Both changes were asked for by two readers in
+    a row.
+  - "Appearing before his committee" is kept for hearings: the cards name Mast's March 2025 meeting with Anthropic's chief
+    executive as a closed roundtable, and Huang's as a closed meeting.
+  - The gift cards name whose hired lobbyists gave $4,500 to Mast and $1,500 to Moolenaar (firms hired by the policy groups
+    Open Philanthropy funds, on neither company's side); the lead card prints AnthroPAC's $3,500 so its parts add to $143,750.
+  - The joint-committee money is given by its parts (Mast's $17,000, Crawford's $35,000), so "$52,000" means only Mast's window;
+    a build check holds it.
+  - The ads card keeps only the spokesperson's words inside quotation marks; the Crawford bills card says the report covers a
+    quarter that ended before he introduced H.R. 9624 (it was posted July 20); one term for each thing across the cards.
+- **Twenty-first readings** of the cards as changed are owed and follow this version.
 
 ## Second correction of Nov 24, 2026: the Carnegie Endowment's awards, read again from the funder's grants index
 

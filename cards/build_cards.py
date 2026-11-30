@@ -23,9 +23,11 @@ POST = [
     # the givers who gave to more than one chairman, right after the rivals: it answers the lead at once and needs nothing from
     # card 4 (readers 4, 5, 6 each asked for it earlier; DESIGN_NOTE round 7)
     ('givers', 'all', 'Two people gave to all three'),
-    ('circle', 'all', 'Who is who: Open Philanthropy’s groups, and five people in both circles'),   # reader 15 #19 (round 16): follows card 5's headline   # reader 14 #4 (round 15): matches card 5's headline   # reader 10 #14; reader 12 #8: introduce Open Philanthropy
     # DESIGN_NOTE round 8: who paid folds into the ads card as a panel, so Crawford can have two cards and the post stays at 20
+    # story readers 19 #5 and 20 #7 (round 21): the ads before the who-is-who: the ads' payer and ARI share a president, which gives the
+    # reader the reason Open Philanthropy's circle belongs in the story; the circle card opens with that bridge
     ('the_ads', 'all', 'The ads, and who paid for them'),
+    ('circle', 'all', 'Who is who: Open Philanthropy’s groups, and five people in both circles'),   # reader 15 #19 (round 16): follows card 5's headline   # reader 14 #4 (round 15): matches card 5's headline   # reader 10 #14; reader 12 #8: introduce Open Philanthropy
     # each chairman in the same order (reader 1, Nov 30): his gifts in order, his bills and the lobbying, his committee, its people
     ('in_order', 'mast', 'Mast: the gifts in order'),
     ('bill_lobbying', 'mast', 'Mast: his bills and the lobbying'),
@@ -35,9 +37,10 @@ POST = [
     ('committee', 'moolenaar', 'Moolenaar: before his committee'),
     ('people', 'moolenaar', 'Moolenaar: his committee’s people'),
     ('in_order', 'crawford', 'Crawford: the gifts in order'),
-    # reader 12 #6, DESIGN_NOTE round 13: his committee joins his bills card (as Mast's and Moolenaar's have one); card 16 keeps the gifts
-    ('bill_lobbying', 'crawford', 'Crawford: his bills and his committee'),
+    # story readers 19 #8 and 20 #9 (round 21): his lobbyists' gifts directly after his employees' gifts, so his money is together
     ('lobby_committee', 'crawford', 'Crawford: lobbyists’ gifts'),
+    # reader 12 #6, DESIGN_NOTE round 13: his committee joins his bills card (as Mast's and Moolenaar's have one)
+    ('bill_lobbying', 'crawford', 'Crawford: his bills and his committee'),
     ('said', 'all', 'What the three said'),
     ('meets', 'all', 'The three side by side'),
     ('every_side_three', 'all', 'Every side’s money, by the same rules'),
@@ -143,7 +146,8 @@ def named_hold(s, nl):
     the other side's (each as "<named> of <total>", the total within 40 characters)."""
     import re
     from kit import usd
-    pat = lambda side: re.escape(usd(nl[side][1])) + r'\b[^.;]{0,40}?' + re.escape(usd(nl[side][0])) + r'\b'
+    # round 21: "<part> of <total>" (AnthroPAC's $3,500 equals Anthropic's named part, and "($3,500), and lobbyists ... ($6,000)" is no share)
+    pat = lambda side: re.escape(usd(nl[side][1])) + r'\s+of\b[^.;]{0,40}?' + re.escape(usd(nl[side][0])) + r'\b'
     a, n = re.search(pat('anthropic'), s), re.search(pat('nvidia'), s)
     assert bool(a) == bool(n), 'named part of one side without the other in one sentence: "%s"' % s[:160]
 
@@ -200,6 +204,14 @@ def own_bill_hold(texts, ok):
                     tag, m.group(0)[:120], u, s[:160])
 
 
+def one_meaning_hold(texts, amt):
+    """Story readers 19 #14 and 20 #6 (round 21): the joint-committee money summed to the same amount as card 7's window, and readers merged
+    the two. The joint-committee money is printed by its parts only; its sum may appear only on Mast's gift card, as that window's sum."""
+    for tag, txt in texts.items():
+        if amt in txt and not tag.endswith('in_order-mast'):
+            raise AssertionError('%s prints %s, the joint-committee sum, which is also Mast\'s window sum: give its parts' % (tag, amt))
+
+
 def check_rules(made):
     import cards_money2 as M2
     from kit import usd
@@ -246,6 +258,16 @@ def check_rules(made):
                    'control-crawford3': 'vote in his own committee for his own bill; Anthropic lobbying reports naming his bills',
                    'control-crawford2': 'Senate counterpart of his own bill: S. 4615 (one report).'}, ok)
     own_bill_hold({os.path.basename(f)[:-5]: visible_text(f) for f in made}, ok)
+    import money_cards as M
+    jg = usd(sum(v[0] for v in M.jfc_not_on_own().values()))
+    try:
+        one_meaning_hold({'control-01-lead_three-all': '%s came through joint fundraising committees.' % jg}, jg)
+    except AssertionError:
+        pass
+    else:
+        sys.exit('check_rules: the control "one meaning" was not refused')
+    one_meaning_hold({'control-07-in_order-mast': '%s of the $57,000 came in 13 days.' % jg}, jg)
+    one_meaning_hold({os.path.basename(f)[:-5]: visible_text(f) for f in made}, jg)
 
 
 # DESIGN_NOTE round 14: a statement is printed in its speaker's words. Every span a card prints inside curly quotation marks must be

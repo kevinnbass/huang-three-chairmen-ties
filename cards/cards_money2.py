@@ -722,11 +722,13 @@ def every_side_three(u, ctx):
     FULLG = {'sia': 'the Semiconductor Industry Association (SIA)', 'iti': 'the Information Technology Industry Council (ITI)'}
     _tw_ = ' '.join(r['words'] for r in D.rows('money', 'trade_pacs'))
     assert all(FULLG[g].split(' (')[0].replace('the ', '', 1) in _tw_ for g in nv_only_g)
-    deck = ('%s of it is the employees’ own money. Of that, %s went through joint fundraising committees (%s), and %s of it was not on '
+    # story readers 19 #14 and 20 #6 (round 21): by its parts only (its sum equals card 7's window sum; build check one_meaning_hold)
+    jparts = C.and_list(['%s’s %s' % (D.WHO[k]['short'], usd(jn[k][0])) for k in jg_who])
+    deck = ('%s of it is the employees’ own money. Of that, %s went through joint fundraising committees, and %s of those sums was not on '
             'the chairmen’s campaign or PAC reports by Oct. 14 (card%s %s). Nvidia’s side is lobbyists at firms it hired and the PACs of '
             '%s, %s trade groups that list Nvidia but not Anthropic; its employees and PAC gave nothing. '
             'The groups’ %s (ARI’s PAC %s, lobbyists at firms they hired %s) is counted apart.'
-            % (usd(emp), usd(jg_t), jparts, usd(jn_t), 's' if len(jn_who) > 1 else '', jn_ref.replace(', ', ' and '),
+            % (usd(emp), jparts, usd(jn_t), 's' if len(jn_who) > 1 else '', jn_ref.replace(', ', ' and '),
                ' and '.join(FULLG[g] for g in nv_only_g), C.word_n(len(nv_only_g)), usd(ari_t + net_l), usd(ari_t), usd(net_l)))
     # round 16 look: the footnote already says that TechNet, which lists both, gave nothing (asserted above); told once
     # story reader 18 #5 (round 19): the named parts summed for both sides, in the one sentence card 1 also carries (named_sentence)
@@ -923,7 +925,7 @@ def givers(u, ctx):
     zip_n = sum(1 for x in ev if x.startswith('same name and ZIP code'))
     agg = [x for x in ev if 'aggregate' in x]
     note = ('Gifts are joined to one person only on the same name and ZIP code (%d of the %d people)%s.' % (
-        zip_n, len(ppl), '; one giver’s gifts at two addresses are joined by the receiving committee’s own running total for that donor' if agg else ''))
+        zip_n, len(ppl), '; one giver’s gifts at two addresses are counted as one person because the receiving committee reported one running total for both' if agg else ''))
     body = ('<div class="box" style="padding:10px 10px 8px">' + givers_svg(u, ppl) + leg +
             '<div class="note" style="margin:6px 4px 0">%s</div></div>' % note)
     return C.card(ctx, 'The same people', hl, body, deck, nxt=ctx.get('nxt'), src=MONEY_SRC)
@@ -1336,7 +1338,7 @@ def closing(u, ctx):
             '<div class="box" style="padding:8px 12px 2px"><div class="sec" style="margin-bottom:0">Not shown by any record</div><ul class="m2ns" style="font-size:10.2px">%s</ul></div>' % lis +
             '<div class="box" style="padding:8px 10px 6px"><div class="sec" style="margin-left:2px">Not yet public when the records were read, %s</div>' % dfmt(read) +
             timeline_svg(items, read) + '</div>' +
-            ('<div class="box" style="padding:8px 10px 9px"><div class="sec" style="margin-bottom:5px">Sources, and how many of the %s records behind these cards (gifts, filings, posts, listings) rest on each</div><div class="cap" style="margin:-2px 0 5px">A record can rest on several; %s rest on other records or on sources outside these %s groups (deadlines, saved readings, other pages).</div><div class="m2ch">%s</div>'
+            ('<div class="box" style="padding:8px 10px 9px"><div class="sec" style="margin-bottom:5px">The %s records behind these cards (gifts, filings, posts, listings), by source</div><div class="cap" style="margin:-2px 0 5px">A record can cite several sources; %s rest on other records or on sources outside these %s groups (deadlines, saved readings, other pages).</div><div class="m2ch">%s</div>'
              '<div class="cap" style="margin:7px 2px 0;font-size:10.6px">%s</div>'
              '<div class="m2repo" style="margin-top:8px;padding:7px 11px 8px"><div class="k" style="font-size:8px">Data, code and the one command that rebuilds it all</div>'
              '<div class="u" style="margin-top:3px;font-size:11.2px">github.com/kevinnbass/huang-three-chairmen-ties</div>'

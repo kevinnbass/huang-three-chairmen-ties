@@ -374,6 +374,7 @@ def dot_timeline(lanes, a, b, width=372, label_months=True, window=None, events_
                 lab = dfmt(iso, False)
                 left = xx - r - 2.5 > ax.x0 + 6 * len(lab)
                 parts.append(T(xx - r - 2.5 if left else xx + r + 2.5, cy + 3, lab, 8.2, 600, INK2, 'end' if left else 'start', halo=True))
+                money_lane.setdefault('dated', []).append(iso[:10])   # round 21: the card's legend says what a dated dot is
             dated.append((xx, cy, r, iso))
             if k in ('emp', 'jfc', 'net'):
                 col = NET if k == 'net' else ANTH

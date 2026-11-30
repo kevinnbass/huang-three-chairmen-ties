@@ -86,13 +86,14 @@ def in_order(u, ctx):
     if u == 'mast' and 'down' in sh and 'his committee' not in held:
         held.insert(1, 'his committee')
     lane_title = '%s: %s' % (W['short'], ', '.join(held[:-1]) + ' and ' + held[-1] if len(held) > 1 else held[0]) if held else W['short']
+    ml = {'title': '', 'gifts': money, 'running': True, 'run_label': 'Running total of Anthropic employees’ gifts', 'run_end': '2026-11-20'}
     svg = dot_timeline([(lane_title, lanes_him), ('Anthropic, and the group it funds', lanes_anth)],
-                       t0, '2026-12-01', money_lane={'title': '', 'gifts': money, 'running': True,
-                                                     'run_label': 'Running total of Anthropic employees’ gifts', 'run_end': '2026-11-20'},
-                       events_top=top, window=(a, b, ''))
+                       t0, '2026-12-01', money_lane=ml, events_top=top, window=(a, b, ''))
     kinds = {k for _, _, k in money} | {e['shape'] for e in evs if e['lane'] in ('him', 'anth')} | {e['tag'] for e in evs}
     # reader 8 #18 (Nov 30): gifts on nearby days drop below one another (the chart's beeswarm): say so
-    items = [('<svg width="10" height="10"><circle cx="5" cy="5" r="4" fill="%s"/></svg>' % ANTH, 'employee’s gift, sized by amount; gifts on nearby days stack downward')]
+    # story reader 20 #15 (round 21): a dot labelled with its date (kit: a gift outside the window that dropped under gifts inside it) is explained
+    items = [('<svg width="10" height="10"><circle cx="5" cy="5" r="4" fill="%s"/></svg>' % ANTH, 'employee’s gift, sized by amount; gifts on nearby days stack downward'
+              + ('; a dot with its date beside it fell outside the headline’s window' if ml.get('dated') else ''))]
     if 'jfc' in kinds:
         items.append(('<svg width="12" height="12"><circle cx="6" cy="6" r="5.2" fill="%s"/><circle cx="6" cy="6" r="2.4" fill="none" stroke="#FFFFFF"/></svg>' % ANTH, 'to a joint fundraising committee'))
     if 'pac' in kinds:
@@ -110,7 +111,12 @@ def in_order(u, ctx):
                        'vote on it in Foreign Affairs (Mast’s committee)')))   # reader 6 #28: the full sentence once, on card 12
     if 'cross' in kinds:
         # reader 8 #17 (Nov 30): one mark, one wording on the three cards (the numbered label says who)
-        items.append((legend_icon('cross'), 'someone from or tied to Anthropic appearing before his committee'))   # reader 13 #18: not a time
+        # story reader 20 #2 (round 21): "appearing before" is for testimony; Mast's mark is a closed roundtable (row kinds asserted)
+        _tk = {r['kind'] for r in D.rows('committees', 'testimony', unit=u, side='anthropic', status='found') if r['kind'] in ('roundtable', 'testimony')}
+        assert _tk == ({'roundtable'} if u == 'mast' else {'testimony'}), (u, _tk)
+        items.append((legend_icon('cross'), {'mast': 'Anthropic’s chief executive at a closed roundtable of his committee',
+                                             'moolenaar': 'Anthropic’s co-founder testifying at his committee',
+                                             'crawford': 'a self-described adviser to Anthropic testifying at his committee'}[u]))
     if 'letter' in kinds:
         items.append((legend_icon('letter'), 'letter to Huang'))
     if 'doc' in kinds:
@@ -292,7 +298,9 @@ def in_order(u, ctx):
     gl = [r[3] for r in _M2._side_rows(u)[0] if r[0] == 'network' and r[1] == 'Lobbyists at their firms']
     assert len(gl) == 1
     if gl[0] > 0.005:
-        left.append('%s from lobbyists at firms the groups hired (card %d)' % (usd(gl[0]), ctx.get('where', {}).get(('every_side_three', 'all'), 19)))
+        # story reader 20 #3 (round 21): which groups: the policy groups Open Philanthropy funds, counted apart on card 19 (rows LOB030, LOB034)
+        left.append('%s from lobbyists at firms hired by the policy groups Open Philanthropy funds (on neither company’s side; card %d)'
+                    % (usd(gl[0]), ctx.get('where', {}).get(('every_side_three', 'all'), 19)))
     if lob:
         # round 8: Crawford's lobbyists' gifts are two cards on now (lobby_committee); the number is computed
         left.append('%s from %s at firms Anthropic hired (card %d)' % (usd(sum(D.num(r['usd']) for r in lob)),
@@ -539,8 +547,15 @@ GLOSS_LONG = {'fa_chip': 'The House referred every chip-export bill here to Fore
               'jfc': 'which split money among several committees'}     # reader 11 #5: glossed on its first card, the lead
 GLOSS_TERM = {'fa_chip': r'chip bills sit|chip-export bill here', 'funds': r'[Aa]ction [Ff]und', 'ari': r'\bARI\b', 'cri': r'\bCRI\b',
               'jfc': r'joint fundraising committee'}
-GLOSS_FIRST = {'fa_chip': ('in_order', 'moolenaar'), 'funds': ('circle', 'all'), 'ari': ('circle', 'all'), 'cri': ('circle', 'all'),
+GLOSS_FIRST = {'fa_chip': ('in_order', 'moolenaar'), 'funds': ('circle', 'all'), 'ari': ('the_ads', 'all'), 'cri': ('circle', 'all'),   # ari: round 21 (the ads card comes first)
                'jfc': ('lead_three', 'all')}
+
+
+def and_list(xs):
+    """'a', 'a and b', 'a, b and c' (round 21)."""
+    xs = list(xs)
+    assert xs
+    return xs[0] if len(xs) == 1 else ', '.join(xs[:-1]) + ' and ' + xs[-1]
 
 
 def word_n(n):
