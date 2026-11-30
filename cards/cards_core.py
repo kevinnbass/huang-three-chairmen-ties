@@ -122,7 +122,7 @@ def in_order(u, ctx):
     if 'pac' in kinds:
         items.append((legend_icon('square', ANTH_D), 'AnthroPAC, Anthropic’s own PAC'))
     if 'netpac' in kinds:
-        items.append((legend_icon('square', NET), 'ARI’s PAC (ARI: a policy group Open Philanthropy funds)'))
+        items.append((legend_icon('square', NET), 'ARI’s PAC (ARI: a policy group Open Philanthropy has funded)'))
     if 'lob' in kinds:
         items.append((legend_icon('diamond', ANTH_D), 'lobbyist at a firm Anthropic hired'))
     # story reader 25 #3 (round 26): the bills drawn follow one rule on the three cards (events.timeline_bills); the mark's words follow
@@ -338,7 +338,7 @@ def in_order(u, ctx):
     gl = [r[3] for r in _M2._side_rows(u)[0] if r[0] == 'network' and r[1] == 'Lobbyists at their firms']
     assert len(gl) == 1
     if gl[0] > 0.005:
-        # story reader 20 #3 (round 21): which groups: the policy groups Open Philanthropy funds, counted apart on card 19 (rows LOB030, LOB034)
+        # story reader 20 #3 (round 21): which groups: the policy groups Open Philanthropy has funded, counted apart on card 19 (rows LOB030, LOB034)
         # number reader 21 (round 22): $1,000 of Mast's came via Open Philanthropy Action Fund's firm, not a policy group's: each client
         # named from the rows, with its amount; the firms' own PACs are in the sum (rule RUL005: filer type "organization")
         _CL = {'FUTURE OF LIFE INSTITUTE': 'the Future of Life Institute', 'OPEN PHILANTHROPY ACTION FUND': 'Open Philanthropy Action Fund',
@@ -351,7 +351,7 @@ def in_order(u, ctx):
         _pac = any(r['filer_type'] == 'organization' for r in _g)
         # story reader 22 #13 (round 23): no parentheses inside parentheses
         # story readers 25 #8 and 26 #6 (round 27, rule 4): the paragraph was dense with brackets; the groups' lobbyists' money is one sum,
-        # "firms they hired" (the side as card 19 defines it: Open Philanthropy, the groups it funds and their action funds, so Open
+        # "firms they hired" (the side as card 19 defines it: Open Philanthropy, the groups it has funded and their action funds, so Open
         # Philanthropy Action Fund's firm is among them; number reader 21's point holds), the client split stays in the rows
         assert set(_by) <= {'the Future of Life Institute', 'Open Philanthropy Action Fund', 'ARI', 'the Center for AI Safety Action Fund'}
         grp.append('%s from lobbyists%s of firms they hired' % (usd(gl[0]), ' and PACs' if _pac else ''))
@@ -364,7 +364,7 @@ def in_order(u, ctx):
         _wh = ctx.get('where', {})
         _c19 = _wh.get(('every_side_three', 'all'), 19)
         _first = min((_wh[('in_order', k)], k) for k in D.UNITS if ('in_order', k) in _wh)[1] if any(('in_order', k) in _wh for k in D.UNITS) else u
-        _def = ('Open Philanthropy, the policy groups it funds and their action funds; card %d' % _c19) if _first == u else 'card %d' % _c19
+        _def = ('Open Philanthropy, the policy groups it has funded and their action funds; card %d' % _c19) if _first == u else 'card %d' % _c19
         left.append('on the groups’ side (%s), not either company’s: %s' % (_def, ' and '.join(grp)))
     # reader 12 #18 (Nov 30): a gift the near-event sentence already named is not given again in full in the list below it
     left = [('that AnthroPAC gift' if x.startswith('AnthroPAC’s ') and x[len('AnthroPAC’s '):] in near_note else x) for x in left]
@@ -795,7 +795,7 @@ def how_common(u, ctx):
     assert m1 and m2, 'base-rate rows changed shape'
     tiles = ('<div class="two" style="margin-top:9px"><div class="tile"><div class="tn anth">%s of %s</div><div class="tl">members of Congress paid by '
              'AnthroPAC, Anthropic’s own PAC ($%s)</div></div><div class="tile"><div class="tn net">%s</div><div class="tl">candidates paid by the PACs of '
-             'ARI, a group Open Philanthropy funds ($%s, %s–%s)</div></div></div>') % (
+             'ARI, a group Open Philanthropy has funded ($%s, %s–%s)</div></div></div>') % (
         m1.group(1), m1.group(2), m1.group(3), m2.group(1), m2.group(2), dfmt(m2.group(3)), dfmt(m2.group(4)))
     body = '<div class="box chart">' + svg + '</div>' + tiles
     return card(ctx, 'How common', hl_txt, body, deck, nxt=ctx.get('nxt'))

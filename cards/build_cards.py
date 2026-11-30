@@ -445,7 +445,11 @@ TERM_VARIANTS = [(r'\bemployer or job\b', 'employer or occupation'), (r'\bspokes
                  (r'\bjoint fund\b', 'joint fundraising committee (a table cell: joint committee)'),
                  (r'\b(?:came|went) through (?:his |the )?joint\b', 'went to joint fundraising committees'),
                  (r'\bappearing before\b', 'testified (a hearing), or a closed meeting or roundtable'),
-                 (r'\bCEO\b', 'chief executive')]
+                 (r'\bCEO\b', 'chief executive'),
+                 # round 28 (number reader 27): some of the funder's awards ended long ago (FLI's last in 2020; CAIS's an exit grant in
+                 # 2023), so its funding of the policy groups is told in the perfect tense; Anthropic's of its one group stays present
+                 (r'\b(?:Open Philanthropy|Good Ventures)(?:, a grant-maker,)? funds\b', 'has funded'),
+                 (r'\b[Gg]roups it funds\b', 'the policy groups it has funded')]
 TERM_OK = {r'\bCEO\b': {'18-meets-all'}}
 # Rule 2: a hearing is described by its own title (in quotation marks, which quotes_hold ties to a row), never by a typed subject
 # ("two 2026 hearings of his committee on Chinese labs ..." called both hearings by a subject neither had: round 20)
@@ -527,14 +531,17 @@ def check_round22(made):
     texts = {os.path.basename(f)[:-5]: visible_text(f) for f in made}
     for name, txt in (('employer or job', 'Givers listing Anthropic as employer or job.'), ('CEO', 'Anthropic’s CEO met his committee.'),
                       ('describe', 'He named Anthropic at two 2026 hearings of his committee on Chinese labs copying models.'),
-                      ('came through', 'Mast’s $17,000 came through joint fundraising committees.')):
+                      ('came through', 'Mast’s $17,000 came through joint fundraising committees.'),
+                      ('present tense', 'ARI, a policy group Open Philanthropy funds, wrote to him.'),
+                      ('groups it funds', 'purple: Open Philanthropy and the groups it funds.')):
         try:
             terms_hold({'control-' + name: txt})
         except AssertionError:
             continue
         sys.exit('check_round22: the control "%s" was not refused' % name)
     terms_hold({'control-clean': 'Anthropic’s chief executive met it; Buchanan, who called it “the CEO of risk”, testified at a hearing titled “X”; '
-                                 'a letter urging a hearing on chip smuggling.',
+                                 'a letter urging a hearing on chip smuggling; Anthropic, and the group it funds; ARI, a policy group Open '
+                                 'Philanthropy has funded; the action funds.',
                 '18-meets-all': 'CEO, Mar. 2025'})
     terms_hold(texts)
     if not typed_refs({'control.py': 'x = 1\ny = "see card 5 for the rest"\n'}):

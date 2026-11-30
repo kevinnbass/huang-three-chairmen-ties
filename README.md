@@ -8,9 +8,8 @@ House records, tax returns, Google's ad report, TV stations' political files, th
 in [`data/`](data/), and one command rebuilds every table, the figure, the cards and this file from them and checks the
 result: see [Rebuild everything](#rebuild-everything). The fourth version corrects several statements of the third; each
 correction, and its cause, is in [`CHANGES.md`](CHANGES.md). Three independent audits read the third version. In the
-fourth, the rows are checked by script, and the cards have been read twenty-six times for their story and twenty-six times for
-their numbers (see [The audits](#the-audits)); the fixes the readings asked for are in this version, and a twenty-seventh
-reading of the cards as changed follows it. A tie is a record with a date. Nothing here says why anyone acted.
+fourth, the rows are checked by script, and the cards have been read twenty-seven times for their story and twenty-seven times for
+their numbers (see [The audits](#the-audits)), until two story readers in a row found no fault of fact, fairness or quotation; the fixes the readings asked for are in this version. A tie is a record with a date. Nothing here says why anyone acted.
 
 ## The post: 20 cards
 
@@ -43,7 +42,7 @@ counted the same way, and what the records do not show. Each card opens full siz
 
 [![Card 12 of 20: Anthropic co-founder Jack Clark testified before Moolenaar’s committee, with Moolenaar presiding](cards/png/12-committee-moolenaar.png)](cards/png/12-committee-moolenaar.png)
 
-[![Card 13 of 20: Four people have held posts both at Moolenaar’s committee and at groups Open Philanthropy or Good Ventures funds](cards/png/13-people-moolenaar.png)](cards/png/13-people-moolenaar.png)
+[![Card 13 of 20: Four people have held posts both at Moolenaar’s committee and at groups Open Philanthropy or Good Ventures has funded](cards/png/13-people-moolenaar.png)](cards/png/13-people-moolenaar.png)
 
 [![Card 14 of 20: $35,000 of the $45,500 from Anthropic’s employees went to his joint fundraising committee on a single day, Oct. 5, 2026](cards/png/14-in_order-crawford.png)](cards/png/14-in_order-crawford.png)
 
@@ -79,7 +78,7 @@ whether it was found, found absent, not yet public or not decidable. The cards i
 | [10](cards/png/10-in_order-moolenaar.png) | Moolenaar | $21,000 of the $31,750 from Anthropic’s employees came in 5 days, May 16–20, 2026 |
 | [11](cards/png/11-bill_lobbying-moolenaar.png) | Moolenaar | Anthropic’s and Nvidia’s lobbyists each named bills Moolenaar sponsors or cosponsors in 12 reports |
 | [12](cards/png/12-committee-moolenaar.png) | Moolenaar | Anthropic co-founder Jack Clark testified before Moolenaar’s committee, with Moolenaar presiding |
-| [13](cards/png/13-people-moolenaar.png) | Moolenaar | Four people have held posts both at Moolenaar’s committee and at groups Open Philanthropy or Good Ventures funds |
+| [13](cards/png/13-people-moolenaar.png) | Moolenaar | Four people have held posts both at Moolenaar’s committee and at groups Open Philanthropy or Good Ventures has funded |
 | [14](cards/png/14-in_order-crawford.png) | Crawford | $35,000 of the $45,500 from Anthropic’s employees went to his joint fundraising committee on a single day, Oct. 5, 2026 |
 | [15](cards/png/15-lobby_committee-crawford.png) | Crawford | Only Crawford got gifts from lobbyists at firms Anthropic hired: $6,000, in April 2026 |
 | [16](cards/png/16-bill_lobbying-crawford.png) | Crawford | No witness listed at Crawford’s committee since Jan. 2025 came from Anthropic or Nvidia, though one says he advises Anthropic |
@@ -421,15 +420,20 @@ disposition of every finding are in [`audit/`](audit/). They read records of the
 re-read every record from its source, and where it found the third version wrong it says so in `CHANGES.md`. This fourth
 version has been checked by script only (`scripts/verify_nv13.py`); its rows have not been read by an independent reader.
 
-The 20 cards were read in twenty-six rounds, each time by readers new to them: Claude, the model that drafted them, in fresh
+The 20 cards were read in twenty-seven rounds, each time by readers new to them: Claude, the model that drafted them, in fresh
 sessions given only the cards and the rows. In each round a story reader judged whether each card, and the post as a
 whole, reads clearly and fairly, and a number reader looked up the row behind every number printed (the committee vote
-tallies from page images of the vote records). Each reader's copy held two faults planted on purpose; fifty of the fifty-two
+tallies from page images of the vote records). Each reader's copy held two faults planted on purpose; fifty-two of the fifty-four
 readers found both of theirs. The nineteenth and twenty-first story readers each found one of their two and missed a fault of
 the same kind, a narrowed scope or a missing side in a headline or lead (Nvidia's side left out of the lead card's comparison;
 the posts card's search period stretched to "never"); the build refuses the first in the cards as published, and builds the
-second's period from the search's own start date. The findings of all twenty-six rounds are worked into the cards, as [`CHANGES.md`](CHANGES.md) lists;
-a twenty-seventh round reads the cards as changed. No reader from another maker has read the cards.
+second's period from the search's own start date. The findings of all twenty-seven rounds are worked into the cards, as [`CHANGES.md`](CHANGES.md) lists.
+The readings stopped by a rule set before them: they end when two story readers in a row find no fault of fact, fairness or
+quotation beyond the planted ones, and the twenty-sixth and twenty-seventh did; the twenty-seventh number reader found no wrong
+number beyond its plants. One change came after the last reading: the cards now say the policy groups are ones Open
+Philanthropy "has funded", not "funds", because some of its awards to them ended years ago (the build refuses the present
+tense); nothing else on the cards changed. Points of clarity the last two story readers both raised are listed in
+`CHANGES.md` and were left as they were, since no reader would read a change made after them. No reader from another maker has read the cards.
 
 ## What is in this repository
 

@@ -671,7 +671,18 @@ release of Dec 19, 2025 already listed ARI as a supporter of Mast's bill.
     side-by-side card's headline says in words what its table shows; Crawford's bills-and-committee card leads with its
     committee finding and points to card 11 for the 12 reports; glosses for DeepSeek and the H20; the summons card names the
     three committees plainly; the nine policy groups in body type; lighter money paragraphs on the three gift cards.
-- **Twenty-seventh readings** of the cards as changed are owed and follow this version.
+- **Twenty-seventh readings** (a story reader and a number reader, both on all 20 cards; each found both faults planted in its
+  copy; the story reader found no other fault of fact, fairness or quotation, and the number reader no other wrong number).
+  With the twenty-sixth, that is two story readers in a row without such a fault, so the readings stop under the rule set
+  before them.
+- **After the last reading:** the cards said the policy groups were ones Open Philanthropy "funds"; some of its awards to them
+  ended years ago (the Future of Life Institute's last in 2020; the Center for AI Safety's an exit grant in 2023), so the cards
+  now say "has funded", on 14 cards, and the build refuses the present tense. No number, row or other word changed.
+- **Left as they are:** points of clarity the twenty-sixth and twenty-seventh story readers both raised, because a change made
+  after the readings would not be read: Crawford's bills-and-committee card leads with its committee finding while its first
+  figure is the lobbying table; the side-by-side card's headline and deck are long; the lead card's small print is dense; the
+  headline of the card on Moolenaar's committee's people runs to four lines; Crawford's lobbyists' card repeats figures given on
+  his gift card and the side-by-side count.
 
 ## Second correction of Nov 24, 2026: the Carnegie Endowment's awards, read again from the funder's grants index
 

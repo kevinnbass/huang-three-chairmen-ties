@@ -516,7 +516,7 @@ def side_for(u):
 
 
 SIDE = {'anthropic': ('Anthropic’s side', ANTH, ANTH_D, 'circle'),
-        'network': ('The groups’ side: Open Philanthropy, the policy groups it funds, their action funds', NET, NET_D, 'square'),   # reader 6 #4: name the funder
+        'network': ('The groups’ side: Open Philanthropy, the policy groups it has funded, their action funds', NET, NET_D, 'square'),   # reader 6 #4: name the funder
         'nvidia': ('Nvidia’s side', NV, INK2, 'diamond')}   # reader 4 #29: the triangle means "a bill he backs" on the gift timelines
 
 
@@ -1074,7 +1074,7 @@ def _three_cells():
 
 
 GROUPS = {'anthropic': ('Anthropic', ANTH, ANTH_D, 'circle'), 'pfa': ('The group Anthropic gave $40 million', ANTH_D, ANTH_D, 'diamond'),
-          'network': ('Groups Open Philanthropy funds', NET, NET_D, 'square'), 'both': ('Both companies', INK, INK, 'doc'),
+          'network': ('Groups Open Philanthropy has funded', NET, NET_D, 'square'), 'both': ('Both companies', INK, INK, 'doc'),
           'nvidia': ('Nvidia', NV, INK2, 'up')}
 
 
