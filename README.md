@@ -8,8 +8,8 @@ House records, tax returns, Google's ad report, TV stations' political files, th
 in [`data/`](data/), and one command rebuilds every table, the figure, the cards and this file from them and checks the
 result: see [Rebuild everything](#rebuild-everything). The fourth version corrects several statements of the third; each
 correction, and its cause, is in [`CHANGES.md`](CHANGES.md). Three independent audits read the third version. In the
-fourth, the rows are checked by script, and the cards have been read three times for their story and three times for
-their numbers (see [The audits](#the-audits)); the fixes the readings asked for are in this version, and a fourth
+fourth, the rows are checked by script, and the cards have been read four times for their story and four times for
+their numbers (see [The audits](#the-audits)); the fixes the readings asked for are in this version, and a fifth
 reading of the cards as changed follows it. A tie is a record with a date. Nothing here says why anyone acted.
 
 ![The figure](figures/nv13-three-chairmen.png)
@@ -20,8 +20,8 @@ The image is wide (12,000 pixels): open it and zoom in.
 ## The post: 20 cards
 
 The same records are also told as one post of 20 cards, made for social media: who summoned Huang and what is at stake
-between the two companies, then each chairman in turn (the gifts in order, his bills and the lobbying, his committee),
-then the three side by side, every side counted the same way, and what the records do not show. The cards are in
+between the two companies, who is who, the ads and who paid for them, and the people who gave to more than one chairman;
+then each chairman in turn (the gifts in order, his bills and the lobbying, his committee); then the three side by side, every side counted the same way, and what the records do not show. The cards are in
 [`cards/png/`](cards/png/), 1,290 pixels wide. [`cards/build_cards.py`](cards/build_cards.py) builds every card from the
 rows in `data/`, and each card checks the numbers it prints against those rows as it is built. With `--final --check` it
 stops unless every card's page is the one recorded in `cards/html_sha256.tsv` and the post's order and headlines are those
@@ -36,19 +36,19 @@ each kind of record searched for, and whether it was found, found absent, not ye
 | [4](cards/png/04-circle-all.png) | All three | Five people tie Anthropic to Open Philanthropy and the groups it funds |
 | [5](cards/png/05-the_ads-all.png) | All three | A group Anthropic funds ran ads praising Mast and Moolenaar for backing export controls on AI chips |
 | [6](cards/png/06-who_paid-all.png) | All three | Anthropic is the only donor to Public First Action that any record names |
-| [7](cards/png/07-in_order-mast.png) | Mast | $52,000 of his $57,000 came in 13 days, April 29–May 11, 2026 |
-| [8](cards/png/08-bill_lobbying-mast.png) | Mast | Anthropic’s lobbyists named Mast’s AI chip-export bill in 8 reports; Nvidia’s named it in 6 |
-| [9](cards/png/09-committee-mast.png) | Mast | Anthropic’s and Nvidia’s chiefs both met Mast’s committee in private |
-| [10](cards/png/10-in_order-moolenaar.png) | Moolenaar | $21,000 of his $31,750 came in 5 days, May 16–20, 2026 |
-| [11](cards/png/11-bill_lobbying-moolenaar.png) | Moolenaar | Anthropic’s lobbyists named bills Moolenaar sponsors or cosponsors in 12 reports; Nvidia’s, in 12 |
-| [12](cards/png/12-committee-moolenaar.png) | Moolenaar | Anthropic’s co-founder asked Moolenaar’s committee to strengthen chip export controls |
-| [13](cards/png/13-people-moolenaar.png) | Moolenaar | Four people have worked both on Moolenaar’s committee and at groups funded by Open Philanthropy or Good Ventures |
-| [14](cards/png/14-in_order-crawford.png) | Crawford | $35,000 of his $45,500 came on a single day, Oct. 5, 2026 |
-| [15](cards/png/15-bill_lobbying-crawford.png) | Crawford | Only Crawford got money from lobbyists at firms Anthropic hired: $6,000 in April 2026 |
-| [16](cards/png/16-said-all.png) | All three | None of the three chairmen named Anthropic in a post of his own |
-| [17](cards/png/17-meets-all.png) | All three | Beyond the gifts and the lobbying, two more ties reach all three chairmen: someone tied to Anthropic before his committee, and ARI’s PAC |
-| [18](cards/png/18-every_side_three-all.png) | All three | Counted the same way, money tied to Anthropic reached the three at $143,750; money tied to Nvidia, $22,000 |
-| [19](cards/png/19-givers-all.png) | All three | Two people gave to all three chairmen, $49,000 and $21,000; a third gave to Mast and Moolenaar |
+| [7](cards/png/07-givers-all.png) | All three | Two people gave to all three chairmen, $49,000 and $21,000; a third gave to Mast and Moolenaar |
+| [8](cards/png/08-in_order-mast.png) | Mast | $52,000 of his $57,000 came in 13 days, April 29–May 11, 2026 |
+| [9](cards/png/09-bill_lobbying-mast.png) | Mast | Anthropic’s lobbyists named Mast’s AI chip-export bill in 8 reports; Nvidia’s named it in 6 |
+| [10](cards/png/10-committee-mast.png) | Mast | Anthropic’s and Nvidia’s chiefs both met Mast’s committee in private |
+| [11](cards/png/11-in_order-moolenaar.png) | Moolenaar | $21,000 of his $31,750 came in 5 days, May 16–20, 2026 |
+| [12](cards/png/12-bill_lobbying-moolenaar.png) | Moolenaar | Anthropic’s lobbyists named bills Moolenaar sponsors or cosponsors in 12 reports; Nvidia’s, in 12 |
+| [13](cards/png/13-committee-moolenaar.png) | Moolenaar | Anthropic’s co-founder asked Moolenaar’s committee to strengthen chip export controls |
+| [14](cards/png/14-people-moolenaar.png) | Moolenaar | Four people have worked both on Moolenaar’s committee and at groups funded by Open Philanthropy or Good Ventures |
+| [15](cards/png/15-in_order-crawford.png) | Crawford | $35,000 of his $45,500 came on a single day, Oct. 5, 2026 |
+| [16](cards/png/16-bill_lobbying-crawford.png) | Crawford | Only Crawford got money from lobbyists at firms Anthropic hired: $6,000 in April 2026 |
+| [17](cards/png/17-said-all.png) | All three | None of the three chairmen named Anthropic in a post of his own |
+| [18](cards/png/18-meets-all.png) | All three | Two more ties reach all three chairmen: someone tied to Anthropic before his committee, and ARI’s PAC |
+| [19](cards/png/19-every_side_three-all.png) | All three | Counted the same way, money tied to Anthropic reached the three at $143,750; money tied to Nvidia, $22,000 |
 | [20](cards/png/20-closing-all.png) | All three | The records give dates and amounts, not motives; three more sets of filings are due by Feb. 2, 2027 |
 
 ## What this is
@@ -370,12 +370,12 @@ disposition of every finding are in [`audit/`](audit/). They read records of the
 re-read every record from its source, and where it found the third version wrong it says so in `CHANGES.md`. This fourth
 version has been checked by script only (`scripts/verify_nv13.py`); its rows have not been read by an independent reader.
 
-The 20 cards were read in three rounds, each time by readers new to them: Claude, the model that drafted them, in fresh
+The 20 cards were read in four rounds, each time by readers new to them: Claude, the model that drafted them, in fresh
 sessions given only the cards and the rows. In each round a story reader judged whether each card, and the post as a
 whole, reads clearly and fairly, and a number reader looked up the row behind every number printed (the committee vote
-tallies from page images of the vote records). Each reader's copy held two faults planted on purpose; all six readers
-found both of theirs. The findings of all three rounds are worked into the cards, as [`CHANGES.md`](CHANGES.md) lists;
-a fourth round reads the cards as changed. No reader from another maker has read the cards.
+tallies from page images of the vote records). Each reader's copy held two faults planted on purpose; all eight readers
+found both of theirs. The findings of all four rounds are worked into the cards, as [`CHANGES.md`](CHANGES.md) lists;
+a fifth round reads the cards as changed. No reader from another maker has read the cards.
 
 ## What is in this repository
 

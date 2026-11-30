@@ -313,7 +313,23 @@ release of Dec 19, 2025 already listed ARI as a supporter of Mast's bill.
     report plainly and quotes the group's own description of its donors; each action fund's tie to Open Philanthropy is
     said where it first appears; card 18's reading key is out of its deck; ARI's letter of Aug 7, 2025 is told in full
     once (card 9).
-- **Fourth readings** of the cards as changed are owed and follow this version.
+- **Fourth readings** (a story reader on all 20 cards, a number reader on the 19 that changed; each found both faults
+  planted in its copy). The number reader found every number new in the fourth round right; three labels still dated the
+  first letter by its release, and one count of a lobbyist's reports counted an amended filing as a report of its own.
+  The story reader found no major fault besides the planted ones. Its findings, and faults that three story readers in a
+  row had found, went into a fifth round, which changed the post's order and structure:
+  - The card on the people who gave to more than one chairman (two gave $70,000 of the $134,250) moves from 19th to 7th,
+    before the chairmen's sections it explains; every reference to another card's number is now computed by the build.
+  - On each chairman's timeline the row that carries the Foreign Affairs votes is named for what it holds, and its legend
+    says the votes are Foreign Affairs votes, Mast's committee, where the chip bills sit.
+  - The bill table's columns and groups are explained once, on Mast's bills card; the later cards point back to it.
+    Crawford's card keeps to one subject (the lobbyists' gifts, with what lobbyists at Nvidia's firms gave the other
+    two), with short notes on his bills and his committee.
+  - The timing charts carry the line that a record shows a date, not a motive; the online ad and the TV spots are keyed
+    apart; the first letter is dated Nov 4 on every card; a lobbyist's "8 reports" are 8 filings over 7 quarters, one an
+    amendment; the card on who paid for the ads says Public First Action filed no FEC report on the ads naming Mast or
+    Moolenaar.
+- **Fifth readings** of the cards as changed are owed and follow this version.
 
 ## Second correction of Nov 24, 2026: the Carnegie Endowment's awards, read again from the funder's grants index
 

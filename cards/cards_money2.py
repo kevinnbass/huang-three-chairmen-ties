@@ -436,7 +436,7 @@ def _side_rows(u):
 
 SIDE = {'anthropic': ('Anthropic’s side', ANTH, ANTH_D, 'circle'),
         'network': ('The groups’ side: groups Open Philanthropy funds', NET, NET_D, 'square'),
-        'nvidia': ('Nvidia’s side', NV, INK2, 'up')}
+        'nvidia': ('Nvidia’s side', NV, INK2, 'diamond')}   # reader 4 #29: the triangle means "a bill he backs" on the gift timelines
 
 
 def sides_svg(rows, width=372, mark=None):
@@ -530,7 +530,8 @@ def _base_rates():
     m = re.search(r'committees of (\d+) of the (\d+) serving members', ap['words'])
     assert m and int(m.group(1)) == int(ap['members']) and int(m.group(2)) == serving
     nvp = D.rows('money', 'anthropac', kind='company_pac:nvidia', status='none')
-    assert nvp and all('0 to sitting members' in r['words'] for r in nvp)
+    assert nvp and all('0 to sitting members' in r['words'] and 'its reports hold 0 contribution lines in all' in r['words'] for r in nvp)
+    assert not D.rows('money', 'base_rates', kind='employee_base_rate_nvidia')
     tr = {r['kind'].split(':')[1]: r for r in D.rows('money', 'trade_pacs', kind=lambda k: k.startswith('trade_pac_base_rate:'))}
     lists = {r['kind'].split(':')[1]: r for r in D.rows('money', 'trade_pacs', kind=lambda k: k.startswith('member_list:'))}
     nv_only = [g for g, r in lists.items() if r['lists_nvidia'] == 'yes' and r['lists_anthropic'] == 'no']
@@ -538,7 +539,9 @@ def _base_rates():
         0: ('%s of %d members' % (emp['members'], serving), int(emp['members']) / serving, [emp['row_id']]),
         1: ('%s of %d members' % (ap['members'], serving), int(ap['members']) / serving, [ap['row_id']]),
         3: ('%s candidates, members or not' % ari['candidates'], None, [ari['row_id']]),
-        6: ('0 of %d members' % serving, 0.0, [r['row_id'] for r in nvp]),
+        # reader 4 #12: Nvidia's employees were not counted across Congress (say so); its PAC gave to no one at all (rows ANT007-009)
+        5: ('not counted across Congress', None, []),
+        6: ('0 of %d: its reports list no contribution at all' % serving, 0.0, [r['row_id'] for r in nvp]),
         8: (', '.join('%s %s' % (g.upper(), tr[g]['candidates']) for g in nv_only) + ' candidates, members or not', None, [tr[g]['row_id'] for g in nv_only]),
     }
 
@@ -575,8 +578,9 @@ def every_side_three(u, ctx):
         h.append('<div class="h">%s</div>' % SHORT[k])
     # reader 3 (Nov 30): card 1 counts the House alone; say so beside this column of both chambers
     _hb = D.one('money', 'base_rates', kind='employee_base_rate_house')
-    h.append('<div class="h b">How common, of all %d members of Congress, both chambers (card 1 counts the %d House members)</div>' % (
-        int(D.one('money', 'base_rates', kind='employee_base_rate_counted')['serving']), int(_hb['serving'])))
+    # reader 4 #12: one base in the column (members of both chambers); counts by candidate go to the note
+    h.append('<div class="h b">Members of Congress who got such money, of all %d</div>' % int(D.one('money', 'base_rates', kind='employee_base_rate_counted')['serving']))
+    cand_notes = []
     last = None
     for i, r0 in enumerate(rows0):
         side, lab, sub = r0[0], r0[1], r0[2]
@@ -601,6 +605,9 @@ def every_side_three(u, ctx):
             else:
                 h.append('<div class="c no">none<div class="bar"></div></div>')
         b = base.get(i)
+        if b and 'candidates, members or not' in b[0]:
+            cand_notes.append('%s, %s' % (lab_s, b[0].replace(' candidates, members or not', ' candidates')))
+            b = ('counted by candidate*', None, b[2])
         if b:
             txt, frac, ids = b
             bar = ('<div class="bar"><i style="width:%.1f%%;background:%s"></i></div>' % (100 * frac, col)) if frac is not None else ''
@@ -623,9 +630,11 @@ def every_side_three(u, ctx):
     # reader 2 (Nov 30): spell out SIA and ITI, from the trade groups' rows
     tw = ' '.join(r['words'] for r in D.rows('money', 'trade_pacs'))
     assert 'Semiconductor Industry Association' in tw and 'Information Technology Industry Council' in tw
-    note = ('FEC reports through Oct. 14, 2026 (no employee gift to the three before 2025). Lobbyists’ reports Jan. 2024 to June 2026; '
+    note = ('*Counted by candidate, members of Congress or not: %s. The last column counts both chambers; card %d counts the %d House members '
+            'alone. FEC reports through Oct. 14, 2026 (no employee gift to the three before 2025). Lobbyists’ reports Jan. 2024 to June 2026; '
             'the rest public %s. SIA: the Semiconductor Industry Association; ITI: the Information Technology Industry Council. %s, which lists '
             'both companies, gave nothing.') % (
+        '; '.join(cand_notes), ctx.get('where', {}).get(('lead_three', 'all'), 1), int(_hb['serving']),
         dfmt(pub.pop().split(':', 1)[1]), ' and '.join('TechNet' if g == 'technet' else g.upper() for g in both))
     body = '<div class="box" style="padding:8px 10px 6px">' + key18 + ''.join(h) + '<div class="note" style="margin:6px 2px 0">%s</div></div>' % note
     return C.card(ctx, 'Every side, same rules', hl, body, deck, nxt=ctx.get('nxt'),
@@ -748,10 +757,15 @@ def givers(u, ctx):
         split = [(k, nm, v) for k, nm, v in split if v]
         assert abs(sum(v for _, _, v in split) - D.num(three['window_usd'])) < 0.01
         # reader 3 (Nov 30): Moolenaar's $24,000 here sat beside card 10's $21,000 of May 16-20 unexplained: give the part of his own window
+        # reader 4 (Nov 30): give each chairman's own window as his gift card gives it, and the rest of his part by date
         def part(k, nm, v):
             a, b, s, _n = M.densest_window(D.gifts(k))
-            if s < v - 0.005 and w0 <= a and b <= w1:
-                return '%s %s, %s of it %s' % (nm, usd(v), usd(s), M.span_text(a, b))
+            if w0 <= a and b <= w1:
+                if abs(s - v) < 0.005:
+                    return '%s %s on %s' % (nm, usd(v), M.span_text(a, b))
+                rest = sorted({d for d, val, *_ in D.gifts(k) if w0 <= d <= w1 and not (a <= d <= b)})
+                assert rest and abs(sum(val for d, val, *_ in D.gifts(k) if d in rest) - (v - s)) < 0.005
+                return '%s %s on %s and %s on %s' % (nm, usd(s), M.span_text(a, b), usd(v - s), ', '.join(dfmt(d, False) for d in rest))
             return '%s %s' % (nm, usd(v))
         deck = ('The three chairmen together got <b>%s from %s people</b> who listed Anthropic as their employer, %s of it dated %s to %s (%s). '
                 'Each dot is one person, without a name.') % (usd(three['usd']), three['people'], usd(three['window_usd']), wa, wb,

@@ -8,8 +8,8 @@ House records, tax returns, Google's ad report, TV stations' political files, th
 in [`data/`](data/), and one command rebuilds every table, the figure, the cards and this file from them and checks the
 result: see [Rebuild everything](#rebuild-everything). The fourth version corrects several statements of the third; each
 correction, and its cause, is in [`CHANGES.md`](CHANGES.md). Three independent audits read the third version. In the
-fourth, the rows are checked by script, and the cards have been read three times for their story and three times for
-their numbers (see [The audits](#the-audits)); the fixes the readings asked for are in this version, and a fourth
+fourth, the rows are checked by script, and the cards have been read four times for their story and four times for
+their numbers (see [The audits](#the-audits)); the fixes the readings asked for are in this version, and a fifth
 reading of the cards as changed follows it. A tie is a record with a date. Nothing here says why anyone acted.
 
 ![The figure](figures/nv13-three-chairmen.png)
@@ -20,8 +20,8 @@ The image is wide (12,000 pixels): open it and zoom in.
 ## The post: 20 cards
 
 The same records are also told as one post of 20 cards, made for social media: who summoned Huang and what is at stake
-between the two companies, then each chairman in turn (the gifts in order, his bills and the lobbying, his committee),
-then the three side by side, every side counted the same way, and what the records do not show. The cards are in
+between the two companies, who is who, the ads and who paid for them, and the people who gave to more than one chairman;
+then each chairman in turn (the gifts in order, his bills and the lobbying, his committee); then the three side by side, every side counted the same way, and what the records do not show. The cards are in
 [`cards/png/`](cards/png/), 1,290 pixels wide. [`cards/build_cards.py`](cards/build_cards.py) builds every card from the
 rows in `data/`, and each card checks the numbers it prints against those rows as it is built. With `--final --check` it
 stops unless every card's page is the one recorded in `cards/html_sha256.tsv` and the post's order and headlines are those
@@ -282,12 +282,12 @@ disposition of every finding are in [`audit/`](audit/). They read records of the
 re-read every record from its source, and where it found the third version wrong it says so in `CHANGES.md`. This fourth
 version has been checked by script only (`scripts/verify_nv13.py`); its rows have not been read by an independent reader.
 
-The 20 cards were read in three rounds, each time by readers new to them: Claude, the model that drafted them, in fresh
+The 20 cards were read in four rounds, each time by readers new to them: Claude, the model that drafted them, in fresh
 sessions given only the cards and the rows. In each round a story reader judged whether each card, and the post as a
 whole, reads clearly and fairly, and a number reader looked up the row behind every number printed (the committee vote
-tallies from page images of the vote records). Each reader's copy held two faults planted on purpose; all six readers
-found both of theirs. The findings of all three rounds are worked into the cards, as [`CHANGES.md`](CHANGES.md) lists;
-a fourth round reads the cards as changed. No reader from another maker has read the cards.
+tallies from page images of the vote records). Each reader's copy held two faults planted on purpose; all eight readers
+found both of theirs. The findings of all four rounds are worked into the cards, as [`CHANGES.md`](CHANGES.md) lists;
+a fifth round reads the cards as changed. No reader from another maker has read the cards.
 
 ## What is in this repository
 

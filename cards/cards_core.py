@@ -55,11 +55,22 @@ def in_order(u, ctx):
     letters = [e for e in evs if e['shape'] == 'letter']
     if letters:
         assert letters[-1]['date'][:4] == '2026'
-        cand.append((4, letters[-1]['date'], 'Nov. 5 and 12, 2026: the letters to Huang', INK))
+        # number reader 4 (Nov 30): the first letter is dated Nov 4 (released Nov 5); dates from the letters' own rows
+        su = {r['row_id']: r for r in D.rows('committees', 'summons')}
+        l1, l2 = su['SU-20261104-letter-pdf']['date'], su['SU-20261112-letter-huang']['date']
+        assert l1[:7] == l2[:7] and '(letter dated Nov 4)' in su['SU-20261105-letter']['words']
+        cand.append((4, letters[-1]['date'], '%s and %d, %s: the letters to Huang' % (dfmt(l1, False), int(l2[8:10]), l1[:4]), INK))
     top = [(d, txt, c) for _, d, txt, c in sorted(cand)[:5]]
     top.append((a, '%s: %s from %d %s' % (M.span_text(a, b) if a != b else dfmt(a), usd(s), people_w, 'person' if people_w == 1 else 'people'), ANTH_D))
     top.sort()
-    svg = dot_timeline([('%s and his committee' % W['short'], lanes_him), ('Anthropic, and the group it funds', lanes_anth)],
+    # reader 4 (Nov 30; DESIGN_NOTE 2): the row was named "his committee" yet holds Foreign Affairs votes on his bills; name it for what
+    # it holds, from the shapes drawn in it
+    sh = {x[1] for x in lanes_him}
+    held = [w for k, w in (('up', 'his bills'), ('cross', 'his committee'), ('letter', 'the letters to Huang')) if k in sh]
+    if u == 'mast' and 'down' in sh and 'his committee' not in held:
+        held.insert(1, 'his committee')
+    lane_title = '%s: %s' % (W['short'], ', '.join(held[:-1]) + ' and ' + held[-1] if len(held) > 1 else held[0]) if held else W['short']
+    svg = dot_timeline([(lane_title, lanes_him), ('Anthropic, and the group it funds', lanes_anth)],
                        t0, '2026-12-01', money_lane={'title': '', 'gifts': money, 'running': True,
                                                      'run_label': 'Running total of Anthropic employees’ gifts', 'run_end': '2026-11-20'},
                        events_top=top, window=(a, b, ''))
@@ -76,7 +87,8 @@ def in_order(u, ctx):
     if 'up' in kinds:
         items.append((legend_icon('up'), 'his bill' if u == 'mast' else 'a bill he backs'))
     if 'down' in kinds:
-        items.append((legend_icon('down'), 'Foreign Affairs vote on it'))
+        items.append((legend_icon('down'), 'his committee’s vote on it (Foreign Affairs)' if u == 'mast' else
+                      'vote on it in Foreign Affairs, Mast’s committee, where the chip bills sit'))
     if 'cross' in kinds:
         items.append((legend_icon('cross'), {'mast': 'roundtable with Anthropic’s chief', 'moolenaar': 'Anthropic testimony', 'crawford': 'testimony by an adviser to Anthropic, in his words'}[u]))
     if 'letter' in kinds:
@@ -85,8 +97,11 @@ def in_order(u, ctx):
         items.append((legend_icon('doc', ANTH), 'Anthropic lobbying reports naming it'))
     if 'star' in kinds:
         items.append((legend_icon('star', ANTH), 'Anthropic’s gift to the group'))
-    if 'adrun' in kinds or 'tvrun' in kinds:
-        items.append(('<svg width="14" height="8"><rect width="14" height="8" rx="2" fill="%s"/></svg>' % ANTH, 'the group’s ad runs'))
+    # reader 4 (Nov 30): the online ad and the TV spots are two shades with one legend line; key them apart
+    if 'adrun' in kinds:
+        items.append(('<svg width="14" height="8"><rect width="14" height="8" rx="2" fill="%s"/></svg>' % ANTH, 'the group’s online ad runs'))
+    if 'tvrun' in kinds:
+        items.append(('<svg width="14" height="8"><rect width="14" height="8" rx="2" fill="%s"/></svg>' % ANTH_D, 'its TV spots are scheduled'))
     leg = legend(items)
     share = 100 * s / tot
     if a == b:
@@ -121,16 +136,18 @@ def in_order(u, ctx):
         if multi:
             parts = [('%s also gave to %s' if i == 0 else '%s more to %s') % (word_n(len(ps)), name(o)) for i, (o, ps) in enumerate(groups.items())]
             tail = ''
-            if people_w == 1:
-                o0, ps0 = list(groups.items())[0]
-                assert win[0] in ps0
-                tail = ', the giver of the %s among them' % usd(s)
             body_ = ', and '.join(parts) if len(parts) == 2 else ', '.join(parts)
-            if people_w == npeople:      # all gave in the window: "of them" reads on from the sentence before
+            if people_w == 1:
+                # reader 4 (Nov 30): "..., the giver of the $35,000 among them" read as garbled; say it in its own clause
+                o0, ps0 = list(groups.items())[0]
+                assert win[0] in ps0 and len(groups) == 1 and len(ps0) >= 2
+                across = ' %s of his %d givers also gave to %s; one of those %s gave the %s (card %d).' % (
+                    word_n(len(ps0)).capitalize(), npeople, name(o0), word_n(len(ps0)), usd(s), gv)
+            elif people_w == npeople:      # all gave in the window: "of them" reads on from the sentence before
                 across = '; %s%s (card %d).' % (body_[0].lower() + body_[1:], tail, gv)
                 across = across.replace('; ' + word_n(len(list(groups.values())[0])) + ' also', '; %s of them also' % word_n(len(list(groups.values())[0])), 1)
             else:
-                across = ' Of all %d, %s%s (card %d).' % (npeople, body_, tail, gv) if people_w > 1 else ' Of his %d givers, %s%s (card %d).' % (npeople, body_, tail, gv)
+                across = ' Of all %d, %s%s (card %d).' % (npeople, body_, tail, gv)
     if people_w == 1:
         who = 'The %s came from one person.' % usd(s)
     elif people_w == npeople:

@@ -23,26 +23,28 @@ POST = [
     ('circle', 'all', 'Who is who'),
     ('the_ads', 'all', 'The ads that praised two of the chairmen'),
     ('who_paid', 'all', 'Who paid for the group behind the ads'),
+    # the givers who gave to more than one chairman, before the chairmen's sections that point to them (readers 2, 3, 4; DESIGN_NOTE 1)
+    ('givers', 'all', 'Two people gave to all three'),
     # each chairman in the same order (reader 1, Nov 30): his gifts in order, his bills and the lobbying, his committee, its people
     ('in_order', 'mast', 'Mast: the gifts in order'),
     ('bill_lobbying', 'mast', 'Mast: his bills and the lobbying'),
-    ('committee', 'mast', 'Mast: his committee and its people'),
+    ('committee', 'mast', 'Mast: before his committee'),   # reader 4 #21: teaser = the card's own label
     ('in_order', 'moolenaar', 'Moolenaar: the gifts in order'),
     ('bill_lobbying', 'moolenaar', 'Moolenaar: his bills and the lobbying'),
-    ('committee', 'moolenaar', 'Moolenaar: Anthropic before his committee'),
+    ('committee', 'moolenaar', 'Moolenaar: before his committee'),
     ('people', 'moolenaar', 'Moolenaar: his committee’s people'),
     ('in_order', 'crawford', 'Crawford: the gifts in order'),
     ('bill_lobbying', 'crawford', 'Crawford: the lobbyists and his bills'),
     ('said', 'all', 'What the three said'),
     ('meets', 'all', 'The three side by side'),
     ('every_side_three', 'all', 'Every side’s money, by the same rules'),
-    ('givers', 'all', 'Two people gave to all three'),
     ('closing', 'all', 'What the records do not show, and the sources'),
 ]
 assert len(POST) <= 20
-# the fairness line ("A person's gift is that person's own money. A record shows a date, not a motive.") on the lead and the two cards
-# that set the money side by side (reader 2, Nov 30: seven times was a refrain); closing: its headline says it
-MONEY_CARDS = {'lead_three', 'every_side_three', 'givers'}
+# the fairness line ("A person's gift is that person's own money. A record shows a date, not a motive.") on the lead, the two cards
+# that set the money side by side, and the three timing charts, where a reader is most likely to read cause (reader 2, Nov 30: seven
+# times was a refrain; reader 4, Nov 30: the timing charts need it; DESIGN_NOTE 5); closing: its headline says it
+MONEY_CARDS = {'lead_three', 'every_side_three', 'givers', 'in_order'}
 
 
 def functions():
