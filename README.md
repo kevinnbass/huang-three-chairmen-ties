@@ -8,8 +8,8 @@ House records, tax returns, Google's ad report, TV stations' political files, th
 in [`data/`](data/), and one command rebuilds every table, the figure, the cards and this file from them and checks the
 result: see [Rebuild everything](#rebuild-everything). The fourth version corrects several statements of the third; each
 correction, and its cause, is in [`CHANGES.md`](CHANGES.md). Three independent audits read the third version. In the
-fourth, the rows are checked by script, and the cards have been read twenty-three times for their story and twenty-three times for
-their numbers (see [The audits](#the-audits)); the fixes the readings asked for are in this version, and a twenty-fourth
+fourth, the rows are checked by script, and the cards have been read twenty-four times for their story and twenty-four times for
+their numbers (see [The audits](#the-audits)); the fixes the readings asked for are in this version, and a twenty-fifth
 reading of the cards as changed follows it. A tie is a record with a date. Nothing here says why anyone acted.
 
 ## The post: 20 cards
@@ -49,7 +49,7 @@ counted the same way, and what the records do not show. Each card opens full siz
 
 [![Card 15 of 20: Only Crawford got gifts from lobbyists at firms Anthropic hired: $6,000, in April 2026](cards/png/15-lobby_committee-crawford.png)](cards/png/15-lobby_committee-crawford.png)
 
-[![Card 16 of 20: No lobbying report named Crawford’s own bill, the yearly intelligence authorization](cards/png/16-bill_lobbying-crawford.png)](cards/png/16-bill_lobbying-crawford.png)
+[![Card 16 of 20: No report for Anthropic or Nvidia named Crawford’s own bill by its number, but one Anthropic report named its Senate counterpart](cards/png/16-bill_lobbying-crawford.png)](cards/png/16-bill_lobbying-crawford.png)
 
 [![Card 17 of 20: On their own five X accounts, the three chairmen never named Anthropic in 4,279 posts and reposts since Jan. 2025](cards/png/17-said-all.png)](cards/png/17-said-all.png)
 
@@ -82,7 +82,7 @@ whether it was found, found absent, not yet public or not decidable. The cards i
 | [13](cards/png/13-people-moolenaar.png) | Moolenaar | Four people have held posts both at Moolenaar’s committee and at groups funded by Open Philanthropy or its related foundation, Good Ventures |
 | [14](cards/png/14-in_order-crawford.png) | Crawford | $35,000 of the $45,500 from Anthropic’s employees went to his joint fundraising committee on a single day, Oct. 5, 2026 |
 | [15](cards/png/15-lobby_committee-crawford.png) | Crawford | Only Crawford got gifts from lobbyists at firms Anthropic hired: $6,000, in April 2026 |
-| [16](cards/png/16-bill_lobbying-crawford.png) | Crawford | No lobbying report named Crawford’s own bill, the yearly intelligence authorization |
+| [16](cards/png/16-bill_lobbying-crawford.png) | Crawford | No report for Anthropic or Nvidia named Crawford’s own bill by its number, but one Anthropic report named its Senate counterpart |
 | [17](cards/png/17-said-all.png) | All three | On their own five X accounts, the three chairmen never named Anthropic in 4,279 posts and reposts since Jan. 2025 |
 | [18](cards/png/18-meets-all.png) | All three | Anthropic’s chief executive met Mast’s committee, a co-founder testified at Moolenaar’s, and a self-described outside adviser testified at Crawford’s |
 | [19](cards/png/19-every_side_three-all.png) | All three | $143,750 from Anthropic’s employees, PAC and lobbyists at firms it hired, to the three and their fundraising committees; $22,000 from Nvidia’s side |
@@ -413,15 +413,15 @@ disposition of every finding are in [`audit/`](audit/). They read records of the
 re-read every record from its source, and where it found the third version wrong it says so in `CHANGES.md`. This fourth
 version has been checked by script only (`scripts/verify_nv13.py`); its rows have not been read by an independent reader.
 
-The 20 cards were read in twenty-three rounds, each time by readers new to them: Claude, the model that drafted them, in fresh
+The 20 cards were read in twenty-four rounds, each time by readers new to them: Claude, the model that drafted them, in fresh
 sessions given only the cards and the rows. In each round a story reader judged whether each card, and the post as a
 whole, reads clearly and fairly, and a number reader looked up the row behind every number printed (the committee vote
-tallies from page images of the vote records). Each reader's copy held two faults planted on purpose; forty-four of the forty-six
+tallies from page images of the vote records). Each reader's copy held two faults planted on purpose; forty-six of the forty-eight
 readers found both of theirs. The nineteenth and twenty-first story readers each found one of their two and missed a fault of
 the same kind, a narrowed scope or a missing side in a headline or lead (Nvidia's side left out of the lead card's comparison;
 the posts card's search period stretched to "never"); the build refuses the first in the cards as published, and builds the
-second's period from the search's own start date. The findings of all twenty-three rounds are worked into the cards, as [`CHANGES.md`](CHANGES.md) lists;
-a twenty-fourth round reads the cards as changed. No reader from another maker has read the cards.
+second's period from the search's own start date. The findings of all twenty-four rounds are worked into the cards, as [`CHANGES.md`](CHANGES.md) lists;
+a twenty-fifth round reads the cards as changed. No reader from another maker has read the cards.
 
 ## What is in this repository
 

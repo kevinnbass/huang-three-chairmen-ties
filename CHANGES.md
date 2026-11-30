@@ -633,7 +633,18 @@ release of Dec 19, 2025 already listed ARI as a supporter of Mast's bill.
     New York Times has its own mark on the summons card; the closing card asks whose money paid for the ads; plainer wording on
     the Crawford bills card and the side-by-side card.
   - The README now opens with the 20 cards, in order, instead of the wide figure, which it links.
-- **Twenty-fourth readings** of the cards as changed are owed and follow this version.
+- **Twenty-fourth readings** (a story reader and a number reader, both on all 20 cards; each found both faults planted in its
+  copy). A twenty-fifth round:
+  - Correction: the Crawford bills card's headline of the version before said no lobbying report named his own bill, and its
+    table printed none, while the rows count one: an Anthropic report for April to June 2026 named the Senate's bill of the
+    same title, S. 4615, before he introduced his House bill on July 9, 2026, and the cards count a same-title Senate bill for
+    every other bill. The headline now says no report for Anthropic or Nvidia named his bill by its number and one Anthropic
+    report named its Senate counterpart; the table prints the row's count; a build check refuses the old forms.
+  - The Mast committee card dates its count of his former aide's filings (all 8 from the first quarter of 2025 to the third
+    of 2026); his firm filed more for the action fund over 2024 to 2026.
+  - The lead card says why Anthropic is the subject: now Nvidia's partner, it clashed with Nvidia over chip exports. Shorter
+    captions on the card of people tied to more than one group.
+- **Twenty-fifth readings** of the cards as changed are owed and follow this version.
 
 ## Second correction of Nov 24, 2026: the Carnegie Endowment's awards, read again from the funder's grants index
 

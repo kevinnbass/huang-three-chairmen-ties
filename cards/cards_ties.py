@@ -472,10 +472,12 @@ def circle(u, ctx):
         top=[('Dustin Moskovitz', 'Open Philanthropy director', 'invested in Anthropic’s first round, %s' % k_m2['date'][:4]),
              # reader 9 #6 (Nov 30): whose president: Anthropic's (the Fortune row)
              # reader 13 #19 (round 14): "on its 2024 return" read as a return to the post
-             ('Holden Karnofsky', 'listed as an Open Philanthropy director on its 2024 tax return', 'joined Anthropic %s; married to Daniela Amodei' % _my(karn_join)),   # reader 11 #7: shorter (she is named in Anthropic's box)
-             ('Luke Muehlhauser', 'leads Open Philanthropy’s grants on AI governance', 'left Anthropic’s board %s' % _my(k_l1['date']))],
+             # story readers 23 and 24 #11 (round 25, rule 4): the middle captions wrapped into 4 to 8 lines of two words; shorter, every fact kept
+             ('Holden Karnofsky', 'an Open Philanthropy director, per its 2024 tax return', 'joined Anthropic %s; married to Daniela Amodei' % _my(karn_join)),   # reader 11 #7: shorter (she is named in Anthropic's box)
+             ('Luke Muehlhauser', 'leads Open Philanthropy’s AI governance grants', 'left Anthropic’s board %s' % _my(k_l1['date']))],
         mid=[('Richard Fontaine', 'CNAS’s chief executive', 'a trustee of the trust since %s' % trustee_since)],
-        low=[('Brad Carson', 'president of ARI and of CRI', 'co-founded Public First Action with former Rep. Chris Stewart and is the group’s president')])
+        # round 25: his co-founder, former Rep. Chris Stewart, is named on the ads card (its founders tile), which comes before this one
+        low=[('Brad Carson', 'president of ARI and of CRI', 'co-founder and president of Public First Action (card %d)' % ctx.get('where', {}).get(('the_ads', 'all'), 5))])
 
     Wd = CHARTW
     RUNG_FS, RUNG_LH = 9.8, 11.6     # reader 13 #11 (round 14): the role captions were 9.0 px
@@ -768,8 +770,15 @@ def _aide_filings(aide):
 def _aide_text(aide, qa, ya, qb, yb):
     nf, nq, what = _aide_filings(aide)
     how = 'one of them filed again as an amendment' if 'amendment' in what else 'one quarter’s report filed twice'
-    return ('in all %d of his firm’s filings for it: %d quarterly reports, Q%d %s to Q%d %s, %s'
-            % (nf, nq, QN[qa], ya, QN[qb], yb, how))
+    # number reader 24 (round 25): "all 8 of his firm's filings for it" read as every filing the firm made for the fund (12 in 2024-26);
+    # the 8 are those of Q1 2025 to Q3 2026, as the people row says: the period goes before the colon, and every filing counted lies in it
+    uu = re.findall(r'[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}', aide['locator'])
+    span = [(int(r['year']), int(r['quarter'][-1]) if not str(r['quarter']).isdigit() else int(r['quarter'])) for r in D.rows('lobbying', 'reports') if r['uuid'] in uu]
+    lo, hi = (int(ya), QN[qa]), (int(yb), QN[qb])
+    assert span and all(lo <= x <= hi for x in span) and min(span) == lo and max(span) == hi, (span, lo, hi)
+    assert 'from the %s quarter of %s to the %s quarter of %s' % (qa, ya, qb, yb) in aide['words']
+    return ('in all %d of his firm’s filings for it from Q%d %s to Q%d %s: %d quarterly reports, %s'
+            % (nf, QN[qa], ya, QN[qb], yb, nq, how))
 
 def committee(u, ctx):
     # ARI's letter of Aug. 7, 2025 is set up here, on the cards of the two chairmen it went to, before card 17 sets the ties side by side

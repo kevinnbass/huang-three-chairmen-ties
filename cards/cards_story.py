@@ -595,7 +595,7 @@ def lead_three(u, ctx):
                     '<div class="tl" style="font-size:9.8px">from %s people<br><b style="color:#141413">#%d</b> of 433 members</div></div>' % (
                         w['short'], {'mast': 'Foreign Affairs', 'moolenaar': 'House China committee', 'crawford': 'Intelligence'}[k],   # reader 10 #15: card 2 ties it to the full name; reader 15 #12: House
                         usd(t['usd']), t['people'], rank))
-    svg = rank_strip(list(tot.items()), hl, width=388, height=58, left_label='Ranked by amount, %d House members got gifts', label_top=10, label_step=11)   # round 19: 8 px for the named parts (#5)   # round 12 look: 8 px given to the like-for-like line; round 13: 1 more for the timing fact (lead holds 538 px)
+    svg = rank_strip(list(tot.items()), hl, width=388, height=48, left_label='Ranked by amount, %d House members got gifts', label_top=9, label_step=9.5)   # round 25: 10 px of the strip to the why-Anthropic sentence (story readers 23, 24)   # round 19: 8 px for the named parts (#5)   # round 12 look: 8 px given to the like-for-like line; round 13: 1 more for the timing fact (lead holds 538 px)
     split = D.one('money', 'base_rates', kind='employee_base_rate_house')      # number reader 2: the strip's 150 / 283 rests on this row
     nz = sum(1 for v in tot.values() if v > 0.005)
     assert (nz, len(tot) - nz, len(tot)) == (int(split['members']), int(split['received_nothing']), int(split['serving'])), (nz, split['words'])
@@ -656,6 +656,14 @@ def lead_three(u, ctx):
     # DESIGN_NOTE round 10 (readers 2-6, 9): the lead carries the reinstatement; other lead text is cut to hold 538 px
     ev = {r['row_id']: r for r in D.rows('ads', 'shared_events')}
     assert 'resignation' in ev['AK-EV-2026-11-11']['words'] and 'reinstates' in ev['AK-EV-2026-11-22']['words']
+    # round 25: the why-Anthropic sentence rests on card 3's rows: the partnership (Anthropic's and Nvidia's announcement) and the clash
+    _pt = D.one('ads', 'stakes', row_id='AK-ST-PARTNER-2025')
+    assert 'a deep technology partnership' in _pt['words'] and 'Anthropic and Nvidia announced' in _pt['words'], _pt['words'][:160]
+    _cs7 = D.one('ads', 'stakes', row_id='AK-ST-CS07')
+    assert 'nbcnews.com' in _cs7['src'] and D.one('ads', 'stakes', row_id='AK-ST-CS08')['words']
+    assert _cs7['date'] < _pt['date'], (_cs7['date'], _pt['date'])   # the clash (May 2025) came before the partnership (Nov. 2025)
+    # "now": the prospectus of Nov. 19, 2026 still names the partnership (row AK-ST-COMPUTE)
+    assert 'Our strategic partnership with NVIDIA' in D.one('ads', 'stakes', row_id='AK-ST-COMPUTE')['words']
     # reader 12 #4, DESIGN_NOTE round 13: the one timing fact a fair reader needs on the lead: every gift counted here is dated before
     # the Times report the letters followed (latest gift from the rows; the Times row's date)
     last = max(r['date'] for r in D.rows('money', 'employee_gifts') if r['unit'] in D.UNITS and r['kind'] == 'employee_gift' and r['status'] == 'found')
@@ -668,15 +676,20 @@ def lead_three(u, ctx):
             # reader 14 #7 (round 15): "the letters" was used before any letter was introduced: they wrote
             '<div class="role" style="font-size:11.1px">On Nov. 12, 2026 three House chairmen wrote to Huang, who resigned as '
             # round 14: the negative scoped ("no record here", the canon rule for negatives); reader 13 #4: the two companies named
-            'Nvidia’s chief %s (reinstated %s): sit for an interview or face a subpoena. Each gift here (FEC, to %s) predates '
+            # story readers 23 #9 and 24 #3 (round 25, rule 4): why Anthropic: card 3's finding in one sentence, both halves of it (the
+            # partnership: row AK-ST-PARTNER-2025 "a deep technology partnership"; the clash: AK-ST-CS07/CS08, before it), short enough for
+            # the frame (no card pointer: card 3 is two cards on, and the pointer pushed the lead past 1614 px)
+            'Nvidia’s chief %s (reinstated %s): sit for an interview or face a subpoena. Anthropic, now Nvidia’s partner, clashed with it over '
+            'chip exports. Each gift here (FEC, to %s) predates '
             # story reader 17 #8 (round 18): kept: a pointer to card 2 pushes "(card 3)" onto a line of its own and the lead past its 4:5
             # frame (1614 px); card 2, next, tells the report
             # story readers 19 #23 and 21 #5 (round 22): the clash sentence is card 3's; cut so the lead holds its frame with the held money said
             'the %s Times report behind their letters; no record here links the gifts to the summons.</div></div>' % (
-                dfmt(ev['AK-EV-2026-11-11']['date'], False), dfmt(ev['AK-EV-2026-11-22']['date'], False), dfmt(split['end_date'], False),
+                dfmt(ev['AK-EV-2026-11-11']['date'], False), dfmt(ev['AK-EV-2026-11-22']['date'], False),
+                dfmt(split['end_date'], False),
                 dfmt(times['date'], False).replace(' ', '&nbsp;')) +
             # number reader 14 (round 15): the rows count employer or occupation (one giver listed Anthropic only as occupation)
-            '<div class="sec" style="margin:7px 0 3px;color:#9A3E20">Givers listing Anthropic as employer or occupation</div>'   # one line: the lead holds 1614 px
+            '<div class="sec" style="margin:4px 0 3px;color:#9A3E20">Givers listing Anthropic as employer or occupation</div>'   # one line: the lead holds 1614 px (round 25: 3 px to the why-Anthropic sentence)
             '<div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px">%s</div>' % ''.join(cols) +
             '<div class="cap" style="margin-top:2px">%s</div>' % ppl +
             '<div style="margin-top:2px">%s</div>' % svg +
@@ -1131,7 +1144,10 @@ def bill_lobbying(u, ctx):
             # second row: no report names his own bill by its number), and the shared 12 open the deck
             # story reader 23 #8 (round 24; readers 22 and 23 on this headline): "by its own number" was a technicality the headline leaned
             # on; the plain finding, true of every report (no report names H.R. 9624, asserted below); the Senate counterpart stays in the footnote
-            hl = 'No lobbying report named Crawford’s own bill, the yearly intelligence authorization'
+            # number reader 24 and story reader 24 #6 (round 25): round 24's headline said no report named it, while row LB-BL529 counts
+            # one Anthropic report by the companion rule the cards use for every bill (S. 4615); the headline states both, within the
+            # reports read (Anthropic's and Nvidia's), true without its footnote (build check: own_bill_count_hold)
+            hl = 'No report for Anthropic or Nvidia named Crawford’s own bill by its number, but one Anthropic report named its Senate counterpart'
             # DESIGN_NOTE round 18 (story reader 17 #3, #15; number reader 17): "each named the four" read as every report naming all four,
             # and Nvidia's reports name three of them; "named it, under its Senate number" called a Senate bill named before his House bill
             # existed his own. The route from the rows: one or more of the bills, per side; the Senate bill by its number and title, and
@@ -1151,7 +1167,7 @@ def bill_lobbying(u, ctx):
             # story reader 19 #15 (round 20): "Each of the 12 names one or more of the four in the table" was hard to parse
             deck = ('Lobbyists for Anthropic and for Nvidia named chip bills he cosponsors in %d reports each, the same %d as for Moolenaar (card %d); '
                     'each names at least one of the %s he shares with Moolenaar (the table), and Nvidia’s never named the %s. His own bill (H.R.\u00a09624) '
-                    'passed his committee by %s vote on %s; one Anthropic report named its Senate counterpart (†). '
+                    'passed his committee by %s vote on %s. '
                     'A report names a bill, not a side.'
                     % (n_co['anthropic'], n_co['nvidia'], c12, C.word_n(len(shared)), bills[miss_nv[0]]['title'],
                        'voice' if ivt[0] == 'voice' else 'a %s' % ivt[0], when_v))
@@ -1172,7 +1188,7 @@ def bill_lobbying(u, ctx):
         # number reader 20 (round 21): the report was posted Jul 20, after he introduced the bill; it is FOR a quarter that ended before
         assert pb < iaa[0]['role_date'], (pb, iaa[0]['role_date'])
         dagger = ('†One of the %s Anthropic reports for %s to %s that name a bill of his (of %s filed that quarter) named the Senate’s bill of '
-                  'the same title, %s, for a quarter that ended before he introduced %s on %s; that report also names shared bills, so it is one of the %d.') % (
+                  'the same title, %s, for a quarter that ended before he introduced %s on %s; the table counts it, as it does a same-title Senate bill for every bill; that report also names shared bills, so it is one of the %d.') % (
             C.word_n(q_n), FULL_MONTHS[int(pa[5:7]) - 1], FULL_MONTHS[int(pb[5:7]) - 1] + ' ' + pb[:4], lq['reports_filed'],
             sen.replace(' ', '\u00a0'), iaa[0]['bill'].replace(' ', '\u00a0'), dfmt(iaa[0]['role_date']), n['anthropic'])
         # the strip: two rows, the shared bills and his own
@@ -1194,9 +1210,15 @@ def bill_lobbying(u, ctx):
                       # story reader 18 #4 (round 19): his own bill is the row (reports naming it by its own number: none); the one report
                       # that named its Senate counterpart is the dagger's
                       ('His own bill: H.R.\u00a09624', 'the %s, introduced %s' % (e(bills['H.R. 9624']['title']), dfmt(iaa[0]['role_date'])),
-                       [len({r['uuid'] for r in rs if r['side'] == sd and r['bill'] == 'H.R. 9624' and r['how_named'] == 'own number'})
+                       [len({r['uuid'] for r in rs if r['side'] == sd and r['bill'] == 'H.R. 9624'})
                         for sd in ('anthropic', 'nvidia', 'network')])]
-        assert strip_rows[0][2] == [n['anthropic'], n['nvidia'], n['network']] and strip_rows[1][2] == [0, 0, 0], strip_rows
+        # round 25 (number reader 24): the own-bill row prints the bill row's counts (LB-BL529 reports_*), companion numbers included
+        own_row = D.one('lobbying', 'bills', row_id='LB-BL529')
+        assert own_row['bill'] == 'H.R. 9624' and own_row['named_how'] == 'anthropic: companion number', own_row['named_how']
+        assert strip_rows[0][2] == [n['anthropic'], n['nvidia'], n['network']] and strip_rows[1][2] == [int(own_row['reports_' + sd]) for sd in ('anthropic', 'nvidia', 'network')] == [1, 0, 0], strip_rows
+        # control: round 24's cell (own-number namings only, printed "–") fails the same comparison with the row
+        _r24 = [len({r['uuid'] for r in rs if r['side'] == sd and r['bill'] == 'H.R. 9624' and r['how_named'] == 'own number'}) for sd in ('anthropic', 'nvidia', 'network')]
+        assert _r24 == [0, 0, 0] and _r24 != [int(own_row['reports_' + sd]) for sd in ('anthropic', 'nvidia', 'network')], _r24
         assert len({r['uuid'] for r in rs if r['side'] == 'anthropic' and r['bill'] == 'H.R. 9624'}) == 1   # the dagger's one report
         trs = ''.join('<tr><td><b>%s</b><div style="font-size:9.4px;color:#77736A">%s</div></td><td class="a">%s</td><td class="n">%s</td>'
                       '<td class="w">%s</td></tr>' % (lab, sub, *[(str(v) if v else '–') + ('†' if (i == 1 and j == 0) else '') for j, v in enumerate(vals)])
@@ -1222,7 +1244,7 @@ def bill_lobbying(u, ctx):
         deck += ' ' + clause
         # DESIGN_NOTE round 18 rule 3, story reader 18 #4 (round 19): the headline is the lobbying finding the card's table draws; the
         # committee's witness finding is the deck's last clause (the committee section below draws it)
-        assert strip_rows[1][2] == [0, 0, 0]
+        assert strip_rows[1][2] == [1, 0, 0]
         assert 'none comes from Anthropic, Nvidia or a policy group Open Philanthropy funds' in cm_html and str(n_wit) in clause
         body += cm_html
         src = src.rstrip('.') + '; ' + cm_src + '.'

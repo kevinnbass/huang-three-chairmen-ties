@@ -210,6 +210,37 @@ def own_bill_hold(texts, ok):
                     tag, m.group(0)[:120], u, s[:160])
 
 
+# Round 25 (number reader 24; story reader 24 #6): round 24's card 16 headline "No lobbying report named Crawford's own bill" said none
+# while row LB-BL529 counts one Anthropic report (named_how "companion number": S. 4615, the Senate bill of the same title), the rule
+# the cards use for every bill. A sentence denying that any report named a chairman's own bill is refused where his sponsor row counts
+# a report, unless it says "by its (own) number" (true: none named H.R. 9624 by its number).
+def own_bill_counted():
+    import data as D
+    n = {}
+    for r in D.rows('lobbying', 'bills', kind='bill_role'):
+        if r['role'] == 'sponsor':
+            n[r['unit']] = n.get(r['unit'], 0) + sum(int(r[k] or 0) for k in ('reports_anthropic', 'reports_nvidia', 'reports_network'))
+    return {u for u, v in n.items() if v > 0}
+
+
+def own_bill_count_hold(texts, counted):
+    import re
+    names = {'Mast’s': 'mast', 'Moolenaar’s': 'moolenaar', 'Crawford’s': 'crawford'}
+    neg = (r'\b(?:no|not one|none of the)\s+(?:[\w’]+\s+){0,4}reports?\b[^.;:]{0,60}?\b(?:names?|named|naming)\b[^.;:]{0,40}?'
+           + OWN_BILL + r'(?P<rest>[^.;:]{0,80})')
+    neg2 = OWN_BILL.replace('(his|', '(?P<w2>his|') + r'(?P<rest2>[^.;:]{0,40}\bin no\b[^.;:]{0,80})'
+    for tag, txt in texts.items():
+        for s in _sentences(txt):
+            for m in list(re.finditer(neg, s, re.I)) + list(re.finditer(neg2, s, re.I)):
+                d = m.groupdict()
+                who = d.get('w2') or m.group(1)
+                u = names.get(who) or tag.rsplit('-', 1)[-1]
+                rest = d.get('rest') or d.get('rest2') or ''
+                assert u not in counted or re.search(r'\bby its (?:own )?number\b', rest), (
+                    '%s: "%s" says no report named %s own bill; the rows count %s (companion numbers included): say "by its number"'
+                    % (tag, m.group(0)[:120], u, 'a report'))
+
+
 def one_meaning_hold(texts, amt):
     """Story readers 19 #14 and 20 #6 (round 21): the joint-committee money summed to the same amount as card 7's window, and readers merged
     the two. The joint-committee money is printed by its parts only; its sum may appear only on Mast's gift card, as that window's sum."""
@@ -265,6 +296,17 @@ def check_rules(made):
                    'control-crawford3': 'vote in his own committee for his own bill; Anthropic lobbying reports naming his bills',
                    'control-crawford2': 'Senate counterpart of his own bill: S. 4615 (one report).'}, ok)
     own_bill_hold({os.path.basename(f)[:-5]: visible_text(f) for f in made}, ok)
+    cnt = own_bill_counted()
+    assert 'crawford' in cnt, cnt
+    for name, txt in (('r24-headline', 'No lobbying report named Crawford’s own bill, the yearly intelligence authorization'),
+                      ('in-no', 'Crawford’s own bill was named in no lobbying report.')):
+        try:
+            own_bill_count_hold({'control-' + name: txt}, cnt)
+        except AssertionError:
+            continue
+        sys.exit('check_rules: the control "own bill count" (%s) was not refused' % name)
+    own_bill_count_hold({'control-by-number': 'No report for Anthropic or Nvidia named Crawford’s own bill by its number; one Anthropic report named its Senate counterpart.'}, cnt)
+    own_bill_count_hold({os.path.basename(f)[:-5]: visible_text(f) for f in made}, cnt)
     import money_cards as M
     jg = usd(sum(v[0] for v in M.jfc_not_on_own().values()))
     try:

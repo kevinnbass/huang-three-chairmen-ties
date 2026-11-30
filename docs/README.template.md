@@ -8,8 +8,8 @@ House records, tax returns, Google's ad report, TV stations' political files, th
 in [`data/`](data/), and one command rebuilds every table, the figure, the cards and this file from them and checks the
 result: see [Rebuild everything](#rebuild-everything). The fourth version corrects several statements of the third; each
 correction, and its cause, is in [`CHANGES.md`](CHANGES.md). Three independent audits read the third version. In the
-fourth, the rows are checked by script, and the cards have been read twenty-three times for their story and twenty-three times for
-their numbers (see [The audits](#the-audits)); the fixes the readings asked for are in this version, and a twenty-fourth
+fourth, the rows are checked by script, and the cards have been read twenty-four times for their story and twenty-four times for
+their numbers (see [The audits](#the-audits)); the fixes the readings asked for are in this version, and a twenty-fifth
 reading of the cards as changed follows it. A tie is a record with a date. Nothing here says why anyone acted.
 
 ## The post: 20 cards
@@ -287,15 +287,15 @@ disposition of every finding are in [`audit/`](audit/). They read records of the
 re-read every record from its source, and where it found the third version wrong it says so in `CHANGES.md`. This fourth
 version has been checked by script only (`scripts/verify_nv13.py`); its rows have not been read by an independent reader.
 
-The 20 cards were read in twenty-three rounds, each time by readers new to them: Claude, the model that drafted them, in fresh
+The 20 cards were read in twenty-four rounds, each time by readers new to them: Claude, the model that drafted them, in fresh
 sessions given only the cards and the rows. In each round a story reader judged whether each card, and the post as a
 whole, reads clearly and fairly, and a number reader looked up the row behind every number printed (the committee vote
-tallies from page images of the vote records). Each reader's copy held two faults planted on purpose; forty-four of the forty-six
+tallies from page images of the vote records). Each reader's copy held two faults planted on purpose; forty-six of the forty-eight
 readers found both of theirs. The nineteenth and twenty-first story readers each found one of their two and missed a fault of
 the same kind, a narrowed scope or a missing side in a headline or lead (Nvidia's side left out of the lead card's comparison;
 the posts card's search period stretched to "never"); the build refuses the first in the cards as published, and builds the
-second's period from the search's own start date. The findings of all twenty-three rounds are worked into the cards, as [`CHANGES.md`](CHANGES.md) lists;
-a twenty-fourth round reads the cards as changed. No reader from another maker has read the cards.
+second's period from the search's own start date. The findings of all twenty-four rounds are worked into the cards, as [`CHANGES.md`](CHANGES.md) lists;
+a twenty-fifth round reads the cards as changed. No reader from another maker has read the cards.
 
 ## What is in this repository
 
