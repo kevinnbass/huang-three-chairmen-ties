@@ -455,7 +455,21 @@ release of Dec 19, 2025 already listed ARI as a supporter of Mast's bill.
   (rows SU-20261104-letter-pdf and SU-20261105-letter), as the cards and this README say: the subtitle now reads "the
   letters dated Nov 4 and Nov 12, 2026 (the first released Nov 5)", the timeline "Released: their letter of Nov 4 asking
   Huang to brief them", and `scripts/derive_research.py` asserts both dates from the rows.
-- **Twelfth readings** of the cards as changed are owed and follow this version.
+- **Twelfth readings** (a story reader and a number reader, both on all 20 cards; each found both faults planted in its
+  copy). The story reader found no real major fault for the first time; a thirteenth round worked in the moderate points
+  of both readers:
+  - The lead says that every gift reported so far (FEC reports to Oct 14) came before the Times report of Oct 29 that the
+    letters followed; the dates come from the rows. It names Anthropic's own PAC (AnthroPAC) where it first appears.
+  - Mast's bills card had said he "cosponsors none of the bills counted for Moolenaar and Crawford", true to the letter
+    but misleading: both of them cosponsor his AI OVERWATCH Act, so its reports count for them too; the card now says so.
+  - Crawford's two cards follow the others: his bills and his committee on one card, the lobbyists' gifts on the next.
+  - The givers who gave to more than one chairman are described once, on the givers card; each chairman's timeline
+    points to it. Open Philanthropy is introduced as a grant-maker before the map of who is who.
+  - The summons card's note now gives the board's words with their subject: it said it was confident his reinstatement
+    "poses no national security risk". Crawford's card says the Anthropic report naming his own bill is one of the three
+    Anthropic reports for April to June 2026 that name a bill of his (of 10 Anthropic filed that quarter).
+  - Timeline markers stay on their dates, and each bill's marks are named in a key on Moolenaar's and Crawford's cards.
+- **Thirteenth readings** of the cards as changed are owed and follow this version.
 
 ## Second correction of Nov 24, 2026: the Carnegie Endowment's awards, read again from the funder's grants index
 

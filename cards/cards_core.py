@@ -80,7 +80,9 @@ def in_order(u, ctx):
     # reader 4 (Nov 30; DESIGN_NOTE 2): the row was named "his committee" yet holds Foreign Affairs votes on his bills; name it for what
     # it holds, from the shapes drawn in it
     sh = {x[1] for x in lanes_him}
-    held = [w for k, w in (('up', 'his bills'), ('cross', 'his committee'), ('letter', 'the letters to Huang')) if k in sh]
+    n_up = len({e['label'] for e in evs if e['lane'] == 'him' and e['shape'] == 'up'})
+    # reader 12 #17 (Nov 30): Mast's row draws one bill: name it so (his other bill, H.R. 5300, is not a chip bill; card 8)
+    held = [w for k, w in (('up', 'his bills' if n_up > 1 else 'his chip bill'), ('cross', 'his committee'), ('letter', 'the letters to Huang')) if k in sh]
     if u == 'mast' and 'down' in sh and 'his committee' not in held:
         held.insert(1, 'his committee')
     lane_title = '%s: %s' % (W['short'], ', '.join(held[:-1]) + ' and ' + held[-1] if len(held) > 1 else held[0]) if held else W['short']
@@ -121,14 +123,36 @@ def in_order(u, ctx):
     if 'tvrun' in kinds:
         items.append(('<svg width="14" height="8"><rect width="14" height="8" rx="2" fill="%s"/></svg>' % TV_BAND, 'its TV spots ordered'))   # reader 11 #11: card 6's colour   # reader 9 #20: the ads card's term
     leg = legend(items)
+    # reader 12 #10 (Nov 30): the bill row drew triangles a reader could not name; a key names each bill's marks, in date order, from the
+    # same events the chart draws (Mast's one bill is labelled on the chart already)
+    tri, num_, up_d = collections.OrderedDict(), {}, {}
+    for e in sorted((e for e in evs if e['lane'] == 'him' and e['shape'] in ('up', 'down') and e['date'] >= t0), key=lambda e: e['date']):
+        m_ = re.search(r'the (.+?) \((H\.R\. \d+)\)', e['label'])
+        assert m_, e['label']
+        num_[m_.group(1)] = m_.group(2)
+        if e['shape'] == 'up':
+            up_d.setdefault(m_.group(1), e['date'])
+        tri.setdefault(m_.group(1), []).append(('▲' if e['shape'] == 'up' else '▼') + '\u00a0' + MONTHS[int(e['date'][5:7]) - 1] + '\u00a0' + e['date'][:4])
+    if len(tri) > 1:
+        # a bill with no ▼ whose committee did vote (in another committee, before he signed on) says why its vote is not drawn
+        for k in tri:
+            if not any(x.startswith('▼') for x in tri[k]):
+                ord_ = [r for r in D.rows('lobbying', 'committee_actions', kind='bill_action')
+                        if r['words'].startswith(num_[k] + ':') and 'Ordered to be Reported' in r['words']]
+                if ord_:
+                    assert ord_[0]['date'] < up_d[k], (k, ord_[0]['date'], up_d[k])
+                    tri[k].append('approved in committee before he signed on, card %d' % ctx.get('where', {}).get(('bill_lobbying', u), 0))
+        leg += ('<div class="cap" style="margin:4px 2px 0">Bills in his row, ▲ he signs on, ▼ a committee approves it: %s.</div>'
+                % '; '.join('%s (%s)' % (k, ', '.join(v)) for k, v in tri.items()))
     share = 100 * s / tot
     # DESIGN_NOTE round 10 (readers 6, 8, 9): a headline total that includes joint-committee money names the route
     jw = sum(v for d, v, p, c, k in g if a <= d <= b and 'joint' in k)
+    # reader 12 #17 (Nov 30): "his $57,000" did not say whose gifts: the headline names the givers
     if a == b:
-        hl = ('%s of his %s went to his joint fundraising committee on a single day, %s' if abs(jw - s) < 0.005 else
-              '%s of his %s came on a single day, %s') % (usd(s), usd(tot), dfmt(a))
+        hl = ('%s of the %s from Anthropic’s employees went to his joint fundraising committee on a single day, %s' if abs(jw - s) < 0.005 else
+              '%s of the %s from Anthropic’s employees came on a single day, %s') % (usd(s), usd(tot), dfmt(a))
     else:
-        hl = "%s of his %s came in %d days, %s" % (usd(s), usd(tot), M.days_between(a, b), M.span_text(a, b))
+        hl = "%s of the %s from Anthropic’s employees came in %d days, %s" % (usd(s), usd(tot), M.days_between(a, b), M.span_text(a, b))
     # reader 10 #9/#11 (Nov 30): card 7's headline carried a second sum; the route goes into the deck (DESIGN_NOTE round 10 still met)
     route_deck = ''
     if 0.005 < jw < s - 0.005:
@@ -174,6 +198,10 @@ def in_order(u, ctx):
                 across = across.replace('; ' + word_n(len(list(groups.values())[0])) + ' also', '; %s of them also' % word_n(len(list(groups.values())[0])), 1)
             else:
                 across = ' Of all %d, %s%s (card %d).' % (npeople, body_, tail, gv)
+    if across:
+        # reader 12 #7, DESIGN_NOTE round 13: the givers' overlap is told on card 4 (and the lead); here only a pointer
+        across = ('. Who else they gave to: card %d.' % gv if people_w == npeople else
+                  ' Who else %s gave to: card %d.' % ('that person' if people_w == 1 else 'they', gv))
     held_r = [r for r in D.rows('money', 'where_it_went', unit=u, kind='jfc_reach') if r['status'].startswith('not_public')]
     route_in_deck = people_w == 1 and held_r and abs(sum(D.num(r['usd']) for r in held_r) - s) < 0.005
     if route_in_deck:
@@ -183,7 +211,7 @@ def in_order(u, ctx):
         assert len(jn) == 1
         # round 10: the headline now names the committee as the route; the deck says who gave and that it was still held
         who = ('The %s came from one person, in %s %s; %s still held it on Oct. 14 (its next report is public from %s).'
-               % (usd(s), word_n(nl), 'gift' if nl == 1 else 'gifts', jn[0], dfmt(held_r[0]['status'].split(':', 1)[1])))
+               % (usd(s), word_n(nl), 'gift' if nl == 1 else 'gifts', jn[0], dfmt(held_r[0]['status'].split(':', 1)[1]).replace(' ', '\u00a0')))
     elif people_w == 1:
         who = 'The %s came from one person.' % usd(s)
     elif people_w == npeople:
@@ -233,6 +261,8 @@ def in_order(u, ctx):
         left.append('%s from %s at firms Anthropic hired (card %d)' % (usd(sum(D.num(r['usd']) for r in lob)),
                                                                         'a lobbyist' if len(lob) == 1 else '%s lobbyists' % word_n(len(lob)),
                                                                         ctx.get('where', {}).get(('lobby_committee', u)) or ctx.get('where', {}).get(('bill_lobbying', u), 0)))
+    # reader 12 #18 (Nov 30): a gift the near-event sentence already named is not given again in full in the list below it
+    left = [('that AnthroPAC gift' if x.startswith('AnthroPAC’s ') and x[len('AnthroPAC’s '):] in near_note else x) for x in left]
     note = (near_note + ' ' + ('' if route_in_deck else went(u, jfc_card=ctx.get('where', {}).get(GLOSS_FIRST['jfc']))) + (
         ' Not in the running total: %s.' % '; '.join(left) if left else '')).strip()
     body = '<div class="box chart">' + svg + leg + '</div>' + '<div class="note">%s</div>' % e_(note)
@@ -404,7 +434,7 @@ GLOSS_LONG = {'fa_chip': 'The House referred every chip-export bill here to Fore
               'funds': 'the Open Philanthropy Action Fund, a related organization with the same president',
               'ari': 'Americans for Responsible Innovation (ARI)',
               'cri': 'the Center for Responsible Innovation (CRI)',
-              'jfc': 'which raise for several committees and split it'}     # reader 11 #5: glossed on its first card, the lead
+              'jfc': 'which split money among several committees'}     # reader 11 #5: glossed on its first card, the lead
 GLOSS_TERM = {'fa_chip': r'chip bills sit|chip-export bill here', 'funds': r'[Aa]ction [Ff]und', 'ari': r'\bARI\b', 'cri': r'\bCRI\b',
               'jfc': r'joint fundraising committee'}
 GLOSS_FIRST = {'fa_chip': ('in_order', 'moolenaar'), 'funds': ('circle', 'all'), 'ari': ('circle', 'all'), 'cri': ('circle', 'all'),

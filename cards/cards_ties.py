@@ -31,6 +31,12 @@ from kit import *
 _CC = {}
 
 
+def C_join(ns):
+    """'8, 11 and 15'."""
+    ns = [str(x) for x in ns]
+    return ns[0] if len(ns) == 1 else ', '.join(ns[:-1]) + ' and ' + ns[-1]
+
+
 def _ctab(name):
     if name not in _CC:
         p = os.path.join(D.ROWS_ROOT, D.STREAMS['committees'], name + '.tsv')
@@ -473,6 +479,7 @@ def circle(u, ctx):
         boxes[lk] = (LX0, LX1, y, y + box_h(L[lk]), L[lk])
         boxes[rk] = (RX0, RX1, y, y + box_h(R[rk]), R[rk])
         ry = y + (H - hr) / 2
+        n_l = n_r = 0   # reader 12 #12 (Nov 30): each rung below a box's foot gets its own riser (two had shared one line)
         for r in rungs[gk]:
             nm, lt, rt = r
             la, ra = _wrap(lt, HW, 9.0), _wrap(rt, HW, 9.0)
@@ -480,11 +487,13 @@ def circle(u, ctx):
             # reader 8 #8 (Nov 30): a rung below a box's foot turns up to meet the box, so no line ends in empty space
             lb, rb = boxes[lk][3], boxes[rk][3]
             if ly > lb - 4:
-                parts.append('<path d="M%.1f,%.1f V%.1f H%.1f" fill="none" stroke="%s" stroke-width="1.6"/>' % (LX1 - 12, lb, ly, MID, NET))
+                parts.append('<path d="M%.1f,%.1f V%.1f H%.1f" fill="none" stroke="%s" stroke-width="1.6"/>' % (LX1 - 12 - 9 * n_l, lb, ly, MID, NET))
+                n_l += 1
             else:
                 parts.append('<line x1="%.1f" y1="%.1f" x2="%.1f" y2="%.1f" stroke="%s" stroke-width="1.6"/>' % (LX1, ly, MID, ly, NET))
             if ly > rb - 4:
-                parts.append('<path d="M%.1f,%.1f V%.1f H%.1f" fill="none" stroke="%s" stroke-width="1.6"/>' % (RX0 + 12, rb, ly, MID, ANTH))
+                parts.append('<path d="M%.1f,%.1f V%.1f H%.1f" fill="none" stroke="%s" stroke-width="1.6"/>' % (RX0 + 12 + 9 * n_r, rb, ly, MID, ANTH))
+                n_r += 1
             else:
                 parts.append('<line x1="%.1f" y1="%.1f" x2="%.1f" y2="%.1f" stroke="%s" stroke-width="1.6"/>' % (MID, ly, RX0, ly, ANTH))
             pw = _tw(nm, 9.2, 700) + 14
@@ -537,7 +546,10 @@ def circle(u, ctx):
 
     npeople = sum(len(v) for v in rungs.values())
     # reader 3 (Nov 30): the term later cards rest on is defined here at body size, not in small type at the foot
-    hl = '%s people tie Anthropic to Open Philanthropy and the groups it funds' % _nw(npeople, True)
+    # reader 12 #12 (Nov 30): two of the five tie a group to Anthropic's trust (Fontaine) or to the group Anthropic funds (Carson), not
+    # to Anthropic itself: the headline names all three ends (rungs mid and low, asserted above from the key rows)
+    assert [r[0] for r in rungs['mid']] == ['Richard Fontaine'] and [r[0] for r in rungs['low']] == ['Brad Carson']
+    hl = '%s people link Anthropic, its trust or the group it funds to Open Philanthropy and its grantees' % _nw(npeople, True)
     rel = K('AK-KEY-op-related')['words']
     assert 'Open Philanthropy Action Fund' in rel and 'Cari Tuna is president of it and of the Action Fund' in rel
     # reader 9 #6 (Nov 30): the deck opens with why Open Philanthropy belongs here (where its groups come back, computed); ARI is
@@ -551,7 +563,9 @@ def circle(u, ctx):
         # reader 10 #5 (Nov 30): the deck says why, in two sentences; the card numbers go into one small line under the figure
         # reader 11 #7 (Nov 30): no "Why this card:"; the past tense for roles some have left ("have held"); the card numbers line is cut
         # (the later cards point back here)
-        deck = ('Open Philanthropy funds policy groups that come back later in this post: in the lobbying on the chairmen’s bills, around '
+        # reader 12 #8 (Nov 30): Open Philanthropy entered cold; its first clause says what it is (the key row: a grant-maker)
+        assert 'grant' in op['words'].lower(), op['words'][:120]
+        deck = ('Open Philanthropy, a grant-maker, funds policy groups that come back later in this post: in the lobbying on the chairmen’s bills, around '
                 'their committees, and through the PAC of %s, which gave to all three. %s people have held roles on both sides; each line '
                 'is a role or a payment on record, not a sign that anyone acted for another.'
                 % (C.GLOSS_LONG['ari'], _nw(npeople, True)))
@@ -747,7 +761,7 @@ def committee(u, ctx):
              # reader 11 #16 (Nov 30): 8 filings here against the action funds' 3 reports on card 8: say what each counts
              'A former legislative assistant of Mast’s is listed as a lobbyist for Open Philanthropy’s action fund %s (cards %s count only the '
              'reports that name a chairman’s bill). When he worked for Mast is not dated.'
-             % (_aide_text(aide, qa, ya, qb, yb), ' and '.join(str(ctx.get('where', {}).get(('bill_lobbying', k), 0)) for k in ('mast', 'moolenaar')))),
+             % (_aide_text(aide, qa, ya, qb, yb), C_join([ctx.get('where', {}).get(('bill_lobbying', k), 0) for k in D.UNITS]))),   # reader 12 #14: card 15 too
             (_yy(gom['date'], gom['end_date']), 'hatch',
              'A Horizon Institute fellow is placed with the committee (another, %s, before Mast chaired it). Open Philanthropy’s related foundation, Good Ventures, paid Horizon %s in the year to %s.' % (
                  _yy(nis['date'], nis['end_date']), _m(hzp['usd']), _my(hzp['date']))),
@@ -764,12 +778,15 @@ def committee(u, ctx):
         # reader 3 (Nov 30): the first sentence was too tangled; the last lacked its verb
         assert not anth and _cone('testimony', row_id='TS-mast-nvidia-witness')['status'] == 'none'
         hl = 'Anthropic’s and Nvidia’s chiefs met Mast’s committee only in private; none of its %d witness listings came from either company' % n
-        deck = ('The listings since Jan. 2025: %d at its %d events and %d at a separate closed roundtable of %s, not the one with Amodei; %d came '
-                'from policy groups Open Philanthropy funds. Neither chief’s closed meeting left a witness list. Around the committee are a former '
-                'aide and a fellow tied to those groups, and an Nvidia lobbyist who lists an internship at the committee, undated.') % (nlist, nev, n - nlist, dfmt(rt_list), len(key))
+        # reader 12 #13 (Nov 30): the roundtable aside interrupted the deck; it goes to a note under the witness grid
+        deck = ('%s of the %d listings came from policy groups Open Philanthropy funds. Neither chief’s closed meeting left a witness list. '
+                'Around the committee are a former aide and a fellow tied to those groups, and an Nvidia lobbyist who lists an internship at the '
+                'committee, undated.') % (_nw(len(key), True), n)
+        rt_note = ('<div class="note">The %d listings since Jan. 2025: %d at its %d events and %d at a separate closed roundtable of %s, not the one '
+                   'with Amodei.</div>') % (n, nlist, nev, n - nlist, dfmt(rt_list))
         # reader 8 #22 (Nov 30): the feed's dot colours get a key
         body = ('<div class="box"><ul class="feed">%s</ul><div class="cap" style="margin-top:5px">Dot: orange, Anthropic; grey, Nvidia; purple, '
-                'a policy group Open Philanthropy funds.</div></div>' % li + block + ppl)
+                'a policy group Open Philanthropy funds.</div></div>' % li + block + rt_note + ppl)
     elif u == 'moolenaar':
         h = _cone('testimony', row_id='TS-moolenaar-clark-hearing')
         qn = _cone('testimony', row_id='TS-moolenaar-clark-question')
@@ -791,7 +808,9 @@ def committee(u, ctx):
         body += block
         # reader 8 #25 (Nov 30): the headline takes the quotation's own verbs
         assert 'maintaining and strengthening export controls' in q1
-        hl = 'Anthropic’s co-founder urged Moolenaar’s committee to maintain and strengthen chip export controls'
+        # reader 12 #15 (Nov 30): "urged" rested on a quoted fragment without its verb: the headline says what the statement does, in its words
+        assert 'the government should control powerful AI "by maintaining and strengthening export controls' in h['words']
+        hl = 'Anthropic’s co-founder told Moolenaar’s committee the government should control powerful AI “by maintaining and strengthening export controls”'
         # reader 3 (Nov 30): ARI's letter is told in full once, on card 9; here a pointer
         deck = ('Jack Clark testified on %s, with Moolenaar presiding. His was %s of the %d witness listings at the committee’s events; '
                 'none came from Nvidia or from the policy groups Open Philanthropy funds. ARI’s letter of %s (card %d) went to %s too.') % (
@@ -930,7 +949,7 @@ def people(u, ctx):
             dict(title=_re(r'a policy analyst, (Aaron \w+),', dor['words']), segs=[(i0, i1, 'light', INK), (dor['date'], dor['end_date'], 'solid', INK), (dor['end_date'], '2026-11-30', 'ghost', NET)],
                  # reader 11 #20 (Nov 30): "minority" read as Moolenaar's own staff: say what the minority side is
                  cap='Paid intern of the committee’s %s, %s to %s; Policy Assistant, %s to %s. Now a policy analyst at ARI; when he joined is not in the records.' % (
-                     ('minority staff (the side of the party that does not chair it)' if iside == 'minority' else iside),
+                     ('minority staff (staff of the party that does not hold the chair)' if iside == 'minority' else iside),   # reader 12 #19
                      dfmt(i0, False), dfmt(i1), dfmt(dor['date']), dfmt(dor['end_date']))),
             dict(title='Isaac Harris', segs=[(har['date'], har['end_date'], 'solid', INK)], points=[(rel, 'tick', NET)],
                  cap='Committee staff, %s to %s. On %s the Center for AI Safety named him to lead its new %s.' % (
@@ -1437,11 +1456,14 @@ def meets(u, ctx):
     notes = ('Nvidia’s chief: Mast’s committee met him behind closed doors (card %d), which no witness listing shows. No listing of the '
              'other two committees names Nvidia, but a closed meeting would leave none, and an industry briefing of Crawford’s names no '
              'company (card %d): so for Moolenaar and Crawford the record cannot tell (?). %s'
-             % (ctx.get('where', {}).get(('committee', 'mast'), 9), ctx.get('where', {}).get(('lobby_committee', 'crawford'), 16), lob_note))
+             % (ctx.get('where', {}).get(('committee', 'mast'), 9), ctx.get('where', {}).get(('bill_lobbying', 'crawford'), 15), lob_note))   # round 13: his committee is on his bills card
     import cards_money2 as M2
     pc = M2._three_cells()['people'][2]
     assert pc['mast'][2] == 'fellow, ex-aide' and pc['moolenaar'][2] == 'fellow, adviser, 2 ex-staff', pc
-    body = ('<div class="box" style="padding:9px 12px 7px">%s</div>' % svg + '<div class="note">%s</div>' % e(notes))
+    # reader 12 #21 (Nov 30): the values' colours had no key on this card (the colours _circle_matrix gives each kind)
+    key18 = ('<div class="cap" style="margin-top:5px">Orange: Anthropic or the group it funds; purple: Open Philanthropy and the groups it '
+             'funds; dark grey: Nvidia. A pale “–”: checked, none found; “?”: the record cannot tell.</div>')
+    body = ('<div class="box" style="padding:9px 12px 7px">%s%s</div>' % (svg, key18) + '<div class="note">%s</div>' % e(notes))
     src = ('Sources: FEC reports to Oct. 14, 2026; House witness lists, transcripts and the Majority Leader’s recap; Fortune; ARI’s letter of Aug. 7, '
            '2025; Google’s ads report and the stations’ files; House pay records; lobbying reports.')
     return C.card(ctx, 'Side by side', hl, body, deck, kcls='net', nxt=ctx.get('nxt'), src=src)

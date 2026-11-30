@@ -23,7 +23,7 @@ POST = [
     # the givers who gave to more than one chairman, right after the rivals: it answers the lead at once and needs nothing from
     # card 4 (readers 4, 5, 6 each asked for it earlier; DESIGN_NOTE round 7)
     ('givers', 'all', 'Two people gave to all three'),
-    ('circle', 'all', 'Who is who: five people who tie Anthropic to Open Philanthropy'),   # reader 10 #14: say who
+    ('circle', 'all', 'Who is who: the grant-maker behind the policy groups in this story'),   # reader 10 #14; reader 12 #8: introduce Open Philanthropy
     # DESIGN_NOTE round 8: who paid folds into the ads card as a panel, so Crawford can have two cards and the post stays at 20
     ('the_ads', 'all', 'The ads, and who paid for them'),
     # each chairman in the same order (reader 1, Nov 30): his gifts in order, his bills and the lobbying, his committee, its people
@@ -35,8 +35,9 @@ POST = [
     ('committee', 'moolenaar', 'Moolenaar: before his committee'),
     ('people', 'moolenaar', 'Moolenaar: his committee’s people'),
     ('in_order', 'crawford', 'Crawford: the gifts in order'),
-    ('bill_lobbying', 'crawford', 'Crawford: his bills and the lobbying'),
-    ('lobby_committee', 'crawford', 'Crawford: lobbyists’ gifts and his committee'),
+    # reader 12 #6, DESIGN_NOTE round 13: his committee joins his bills card (as Mast's and Moolenaar's have one); card 16 keeps the gifts
+    ('bill_lobbying', 'crawford', 'Crawford: his bills and his committee'),
+    ('lobby_committee', 'crawford', 'Crawford: lobbyists’ gifts'),
     ('said', 'all', 'What the three said'),
     ('meets', 'all', 'The three side by side'),
     ('every_side_three', 'all', 'Every side’s money, by the same rules'),

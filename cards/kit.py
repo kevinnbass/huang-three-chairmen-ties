@@ -393,26 +393,30 @@ def dot_timeline(lanes, a, b, width=372, label_months=True, window=None, events_
         if wl:
             parts.append(T(min(max((xa + xb) / 2, 60), width - 60), plot_top + 8, wl, 8.8, 700, ANTH_D, 'middle', halo=True))
     # guide lines for top events
-    badges = []
-    for x, ty, col, num in ev_lines:
-        parts.insert(0, '<line x1="%.1f" y1="%.1f" x2="%.1f" y2="%.1f" stroke="%s" stroke-width="0.9" stroke-dasharray="2 2.6" stroke-opacity="0.75"/>' % (x, ty, x, plot_bottom, col))
-        # the line's number at its foot, just above the axis (story reader 6 #14); badges that would touch stack upward (round 7 look:
-        # "1" and "2" side by side read as 12)
-        # round 8 (story reader 7 #26): stacking upward put a badge over the marks of the lane above (card 14's July star); a badge
-        # that would touch another moves sideways, 16 px apart (not 12: side by side "1" "2" read as 12), with a short leader
-        by, bx_ = plot_bottom - 1, x
-        for dx in (0, 16, -16, 32, -32):
-            if not any(abs(x + dx - bx) < 14 and abs(by - bby) < 12 for bx, bby in badges):
-                bx_ = x + dx
-                break
+    # round 13 (story reader 12 #9): a badge that moved sideways (16 or 32 px) sat on another month, and a phone reader misdated it.
+    # Lines whose feet would touch now share one badge, centred on them and listing their numbers ("1·2·3"), so every badge stays on
+    # its dates; a shared badge pushed by its neighbour moves only as far as it must.
+    groups = []
+    for x, ty, col, num in sorted(ev_lines, key=lambda r: (r[0], r[3])):
+        if groups and x - groups[-1][-1][0] < 14:
+            groups[-1].append((x, ty, col, num))
         else:
-            while any(abs(x - bx) < 12 and abs(by - bby) < 12 for bx, bby in badges):
-                by -= 12
-        badges.append((bx_, by))
-        if bx_ != x:
-            parts.append('<line x1="%.1f" y1="%.1f" x2="%.1f" y2="%.1f" stroke="%s" stroke-width="0.9"/>' % (x, by - 6, bx_, by, col))
-        parts.append('<circle cx="%.1f" cy="%.1f" r="5.4" fill="%s"/>' % (bx_, by, col))
-        parts.append(T(bx_, by + 3.2, str(num), 7.6, 700, '#FFFFFF', 'middle'))
+            groups.append([(x, ty, col, num)])
+    by, last_r = plot_bottom - 1, -1e9
+    for grp in groups:
+        for x, ty, col, num in grp:
+            parts.insert(0, '<line x1="%.1f" y1="%.1f" x2="%.1f" y2="%.1f" stroke="%s" stroke-width="0.9" stroke-dasharray="2 2.6" stroke-opacity="0.75"/>' % (x, ty, x, plot_bottom, col))
+        lab = '\u00b7'.join(str(n) for *_, n in sorted(grp, key=lambda r: r[3]))
+        w_ = 10.8 if len(grp) == 1 else 4.6 * sum(c.isdigit() for c in lab) + 2.6 * lab.count('\u00b7') + 7
+        cx = sum(x for x, *_ in grp) / len(grp)
+        cx = max(cx, last_r + w_ / 2 + 2)
+        col = grp[0][2] if len({c for _, _, c, _ in grp}) == 1 else INK
+        if len(grp) == 1:
+            parts.append('<circle cx="%.1f" cy="%.1f" r="5.4" fill="%s"/>' % (cx, by, col))
+        else:
+            parts.append('<rect x="%.1f" y="%.1f" width="%.1f" height="10.8" rx="5.4" fill="%s"/>' % (cx - w_ / 2, by - 5.4, w_, col))
+        parts.append(T(cx, by + 3.2, lab, 7.6, 700, '#FFFFFF', 'middle'))
+        last_r = cx + w_ / 2
     # grid + axis
     grid = []
     for d in ax.months():

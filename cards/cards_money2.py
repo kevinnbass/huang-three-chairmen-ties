@@ -584,8 +584,9 @@ def every_side_three(u, ctx):
     # reader 10 #10 (Nov 30): the headline shorter; the employees' share opens the deck (the route stays in the headline: DESIGN_NOTE 10)
     # reader 11 #10, DESIGN_NOTE round 12: the headline names the parts, not "Anthropic's side gave" (employees' gifts are their own money)
     assert (ant, nvt) == side_totals()
-    hl = ('Counted the same way, Anthropic’s employees, its PAC and lobbyists at its firms gave %s to the three and their fundraising '
-          'committees; Nvidia’s side, %s' % (usd(ant), usd(nvt)))
+    # reader 12 #11 (Nov 30): five lines, and near card 1's sentence word for word: shorter, the parts still named, the route kept
+    hl = ('%s from Anthropic’s employees, PAC and lobbyists to the three and their fundraising committees; %s from Nvidia’s side'
+          % (usd(ant), usd(nvt)))
     jn = M.jfc_not_on_own()
     jn_t = sum(v[1] for v in jn.values())
     jn_who = [k for k in UNITS if jn[k][1] > 0.005]
