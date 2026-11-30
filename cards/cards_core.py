@@ -164,6 +164,15 @@ def in_order(u, ctx):
     else:
         who = '%d of the %d people who listed Anthropic as employer gave in that window.' % (people_w, npeople)
     deck = who + (across if across else ('.' if not who.endswith('.') else ''))
+    # reader 7 #10 (Nov 30): say what the window falls near, only from this timeline's own events (his acts and the ad naming him);
+    # never an outside date (DESIGN_NOTE round 8)
+    deck += ' ' + _near(evs, a, b)
+    # reader 7 #21 (Nov 30): the AI OVERWATCH Act is named here before its own card explains it: say what it does, from its bill row
+    if 'the AI OVERWATCH Act (' in deck:
+        ow = D.one('lobbying', 'bills', row_id='LB-BL031')
+        assert ow['unit'] == u and 'licence before certain integrated circuits (advanced AI chips) are exported' in ow['words']
+        deck = deck.replace('the AI OVERWATCH Act (', 'his AI OVERWATCH Act, a bill to license exports of advanced AI chips (card %d; '
+                            % ctx.get('where', {}).get(('bill_lobbying', u), 8), 1)
     left = []
     if pac:
         left.append('AnthroPAC’s %s' % ' and '.join('%s (%s)' % (usd(r['usd']), dfmt(r['date'])) for r in pac))
@@ -171,12 +180,57 @@ def in_order(u, ctx):
         _to = lambda r: 'his joint fundraising committee' if re.search(r'to [A-Z ]*(VICTORY|FUND)[A-Z ]* on ', r['words']) else 'his campaign'
         left.append('ARI’s PAC’s %s' % ' and '.join('%s (%s, to %s)' % (usd(r['usd']), dfmt(r['date']), _to(r)) for r in ari))
     if lob:
-        left.append('%s from %s at firms Anthropic hired (next card)' % (usd(sum(D.num(r['usd']) for r in lob)),
-                                                                        'a lobbyist' if len(lob) == 1 else '%s lobbyists' % word_n(len(lob))))
+        # round 8: Crawford's lobbyists' gifts are two cards on now (lobby_committee); the number is computed
+        left.append('%s from %s at firms Anthropic hired (card %d)' % (usd(sum(D.num(r['usd']) for r in lob)),
+                                                                        'a lobbyist' if len(lob) == 1 else '%s lobbyists' % word_n(len(lob)),
+                                                                        ctx.get('where', {}).get(('lobby_committee', u)) or ctx.get('where', {}).get(('bill_lobbying', u), 0)))
     note = ('A joint fundraising committee raises money and splits it among the committees it serves.' if route_in_deck else went(u)) + (
         ' Not in the running total: %s.' % '; '.join(left) if left else '')
     body = '<div class="box chart">' + svg + leg + '</div>' + '<div class="note">%s</div>' % e_(note)
     return card(ctx, '%s: the gifts in order' % W['short'], hl, body, deck, nxt=ctx.get('nxt'))
+
+
+def _clause(e):
+    """A past-tense clause for an event of a chairman's timeline (his acts, and the ad naming him), from its label."""
+    lab = e['label']
+    if e['tag'] == 'vote':
+        m = re.match(r'Foreign Affairs approves (the .+?) \(H\.R\. \d+\), \d+–\d+$', lab)
+        assert m, lab
+        return 'Foreign Affairs approved %s' % m.group(1)
+    if e['tag'] == 'adrun':
+        assert lab.startswith('Ad naming him runs'), lab
+        return 'the ad naming him began to run'
+    if e['tag'] == 'hearing':
+        m = re.match(r'(.+?) testifies at his committee$', lab)
+        assert m, lab
+        return '%s testified at his committee' % m.group(1)
+    if e['tag'] == 'summons':
+        assert lab.startswith('First letter to Huang'), lab
+        return 'the chairmen released their first letter to Huang'
+    if e['tag'] == 'bill':
+        m = re.match(r'(Introduces|Original cosponsor|Cosponsors) (the .+?) \(H\.R\. \d+\)$', lab)
+        assert m, lab
+        return {'Introduces': 'he introduced %s', 'Original cosponsor': 'he became an original cosponsor of %s',
+                'Cosponsors': 'he cosponsored %s'}[m.group(1)] % m.group(2)
+    raise AssertionError('no clause for %s %s' % (e['tag'], lab))
+
+
+def _near(evs, a, b):
+    """What a gift window falls near: his own events (lane him) and the ad naming him, from the timeline's rows."""
+    mine = [e for e in evs if (e['lane'] == 'him' or e['tag'] == 'adrun')]
+    inside = [e for e in mine if a <= e['date'] <= b]
+    if inside:
+        return 'In the window: %s.' % '; '.join('%s, %s' % (_clause(e), dfmt(e['date'])) for e in sorted(inside, key=lambda e: e['date']))
+    bef = max((e for e in mine if e['date'] < a), key=lambda e: e['date'], default=None)
+    aft = min((e for e in mine if e['date'] > b), key=lambda e: e['date'], default=None)
+    parts = []
+    one = a == b
+    if bef:
+        parts.append('%s %d days after %s (%s)' % ('came' if one else 'began', M.days_between(bef['date'], a) - 1, _clause(bef), dfmt(bef['date'], False)))
+    if aft:
+        parts.append('%s%d days before %s (%s)' % ('' if one else 'ended ', M.days_between(b, aft['date']) - 1, _clause(aft), dfmt(aft['date'], False)))
+    return ('No event of his on this timeline falls on that day; it %s.' if one else
+            'No event of his on this timeline falls in the window; it %s.') % ' and '.join(parts)
 
 
 def word_n(n):

@@ -1025,7 +1025,7 @@ cf7491d3c8fb589dcd6c4142b4ea504f3a4303a36542b44e624ae7d51eb902e6	65189	raw/relea
 93b34c89d970a215c28318164b280cce811307c1713a17bc76d08d4b7bbce931	63922	raw/releases/zs/index-p8.html	https://chinaselectcommittee.house.gov/media/press-releases?page=8	2026-11-30T01:58:31Z
 e2b724283d09974059a5afaa9fe7091a2d383920915b10b209bc8bc1ffe96088	64105	raw/releases/zs/index-p9.html	https://chinaselectcommittee.house.gov/media/press-releases?page=9	2026-11-30T01:58:33Z
 5744ec49a66470fcfd60dcc20e3e36a7c07fd71e900f9c0e59cc99f03e448f72	108	raw/sod/searched_names.txt	lines copied whole from the House statements of disbursements listed in raw/sod/sod_files.tsv (work/sod_extract.py)	2026-11-30T02:29:31Z
-f5f75325a2d9de1f0c6b1655d00ddd5e925aa9814523d60737d5adf943cd23c2	3110	raw/sod/sod_files.tsv	lines copied whole from the House statements of disbursements listed in raw/sod/sod_files.tsv (work/sod_extract.py)	2026-11-30T02:07:03Z
+603f8377e0c303bb5dd35988ee5523610f51f66504f834776ce872663dd00a8a	2890	raw/sod/sod_files.tsv	lines copied whole from the House statements of disbursements listed in raw/sod/sod_files.tsv (work/sod_extract.py)	2026-11-30T02:07:03Z
 90d01fcc4432c242bf297a59294ff8da98414934b3d90fdba2b52f540d03da1a	4138	raw/sod/sod_lines.tsv	lines copied whole from the House statements of disbursements listed in raw/sod/sod_files.tsv (work/sod_extract.py)	2026-11-30T02:07:03Z
 760a7d14a109655d354982c116dc518d95f4c1a955dcdfc99ee3619bbe39b012	61	raw/xapi/committees_all.q	query or id list given to ~/nvidia/scripts/x_api_search.py	2026-11-30T01:57:42Z
 1d7e4757b8b181adb1dbcf16315b5b60ba2ed6bfbd281b55e04e807fe31b6fd2	384	raw/xapi/committees_anthropic.q	query or id list given to ~/nvidia/scripts/x_api_search.py	2026-11-30T01:57:42Z

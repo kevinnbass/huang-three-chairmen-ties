@@ -1,5 +1,5 @@
 # sha256	bytes	path	source_url	fetched_utc
-024c3e9359d6fc74a7a7fcd13e852e99813c59be1ada2a838b454c069f8e0318	37518	raw/congress/card_totals.tsv	congress pack /mnt/data/projects/anthropic/congress/research/money-trace-20261126/card_totals.tsv (used only as a second route)	2026-11-29
+024c3e9359d6fc74a7a7fcd13e852e99813c59be1ada2a838b454c069f8e0318	37518	raw/congress/card_totals.tsv	congress pack <congress-pack>/research/money-trace-20261126/card_totals.tsv (used only as a second route)	2026-11-29
 4b335ba424d03bbc30c305626a70240b9fc4122719d05dd618cbf0adc3164ac0	11213	raw/congress/lb_network_windows.csv	congress pack research/lb_network_windows.csv (LD-1 effective date to termination per network registrant and client; derived from LDA records)	2026-11-26
 adb05e2760eafa16d983a4386076a531fcf8f683576b0b1207e78d17942a8572	54837	raw/congress/roster_serving.csv	congress pack key table: House Clerk member list (dated 2026-11-03) and Senate list (2026-11-18), checked 2026-11-26	2026-11-26
 ec13182e7955e088c6eb2e3a93dc5028e17160a925099eb0667e7d35e1bfc83d	634172	raw/fec/all_members/counted_lines.tsv	each line re-read from the filing named (docquery.fec.gov/dcdev/posted/<file>.fec) in the congress pack copy; see filings_read.tsv	2026-11-30

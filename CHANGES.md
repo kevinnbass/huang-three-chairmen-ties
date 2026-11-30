@@ -367,7 +367,23 @@ release of Dec 19, 2025 already listed ARI as a supporter of Mast's bill.
     Anthropic's position on the GAIN AI Act; Mast's bill card says none of ARI's 35 current lobbying reports names a bill
     of the three; the money card says why Nvidia's employees are not counted across Congress (the House-wide ledger holds
     Anthropic's lines only).
-- **Seventh readings** of the cards as changed are owed and follow this version.
+- **Seventh readings** (a story reader and a number reader, both on all 20 cards; each found both faults planted in its
+  copy). Real faults in the version of Nov 30, 06:52 UTC: card 19's deck said "$38,000 of that went to joint fundraising
+  committees", where $52,000 went through them and $38,000 of it was not on the chairmen's own reports; card 17 dated a
+  quotation of Mast's post of Jan 19 as Jan 16. An eighth round corrected both and changed the structure again:
+  - Crawford's section has two cards like the others': his bills and the lobbying (with the report counts in the
+    headline), and the lobbyists' gifts with his committee; the card on who paid for the ads is now a panel of the ads
+    card, so the post stays at 20.
+  - Crawford's committee card says the witness list gives Ben Buchanan under Johns Hopkins SAIS; the gift cards say what
+    each window falls near only from the dated rows on their own timelines; the side-by-side card adds a row for anyone
+    tied to Nvidia on each committee or staff (a new committees row, PP-nvidia-lobbyists); Mast's bill card says no record
+    gives Nvidia's position on the AI OVERWATCH Act, attributes Anthropic's support to Axios, and says Mast's
+    cosponsorship of the 2024 ENFORCE Act falls outside the window of 2025 to 2026.
+- **Local paths.** The releases of Nov 30 carried the local folder of the congress pack on the machine that built them (a
+  path on its data disk) in six files of `data/` (the money and ads streams' saved-copy notes, one row's source, a tool's
+  constant). The release copy now writes that folder as `<congress-pack>`, as it writes the home folder as `~/`, and the
+  push refuses any path on that disk.
+- **Eighth readings** of the cards as changed are owed and follow this version.
 
 ## Second correction of Nov 24, 2026: the Carnegie Endowment's awards, read again from the funder's grants index
 

@@ -379,12 +379,21 @@ def dot_timeline(lanes, a, b, width=372, label_months=True, window=None, events_
         parts.insert(0, '<line x1="%.1f" y1="%.1f" x2="%.1f" y2="%.1f" stroke="%s" stroke-width="0.9" stroke-dasharray="2 2.6" stroke-opacity="0.75"/>' % (x, ty, x, plot_bottom, col))
         # the line's number at its foot, just above the axis (story reader 6 #14); badges that would touch stack upward (round 7 look:
         # "1" and "2" side by side read as 12)
-        by = plot_bottom - 1
-        while any(abs(x - bx) < 12 and abs(by - bby) < 12 for bx, bby in badges):
-            by -= 12
-        badges.append((x, by))
-        parts.append('<circle cx="%.1f" cy="%.1f" r="5.4" fill="%s"/>' % (x, by, col))
-        parts.append(T(x, by + 3.2, str(num), 7.6, 700, '#FFFFFF', 'middle'))
+        # round 8 (story reader 7 #26): stacking upward put a badge over the marks of the lane above (card 14's July star); a badge
+        # that would touch another moves sideways, 16 px apart (not 12: side by side "1" "2" read as 12), with a short leader
+        by, bx_ = plot_bottom - 1, x
+        for dx in (0, 16, -16, 32, -32):
+            if not any(abs(x + dx - bx) < 14 and abs(by - bby) < 12 for bx, bby in badges):
+                bx_ = x + dx
+                break
+        else:
+            while any(abs(x - bx) < 12 and abs(by - bby) < 12 for bx, bby in badges):
+                by -= 12
+        badges.append((bx_, by))
+        if bx_ != x:
+            parts.append('<line x1="%.1f" y1="%.1f" x2="%.1f" y2="%.1f" stroke="%s" stroke-width="0.9"/>' % (x, by - 6, bx_, by, col))
+        parts.append('<circle cx="%.1f" cy="%.1f" r="5.4" fill="%s"/>' % (bx_, by, col))
+        parts.append(T(bx_, by + 3.2, str(num), 7.6, 700, '#FFFFFF', 'middle'))
     # grid + axis
     grid = []
     for d in ax.months():

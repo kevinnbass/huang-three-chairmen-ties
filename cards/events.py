@@ -128,8 +128,9 @@ def stream_events(unit):
                 assert 'an outside advisor to AI and cybersecurity companies, such as Anthropic' in r['words'] and 'Intelligence Committee' in r['words']
             if unit == 'mast':
                 assert 'Dario Amodei' in r['words']
-            lab = {'mast': 'Roundtable with Anthropic CEO Dario Amodei', 'moolenaar': 'Anthropic co-founder Jack Clark testifies',
-                   'crawford': 'Ben Buchanan testifies (next card)'}[unit]   # his own words on card 16 and in the legend (round 7 look: the longer label ran off the card)
+            # reader 7 #24 (Nov 30): before whom; round 8: Crawford's committee is two cards on, so no "next card"
+            lab = {'mast': 'Roundtable with Anthropic CEO Dario Amodei', 'moolenaar': 'Anthropic co-founder Jack Clark testifies at his committee',
+                   'crawford': 'Ben Buchanan testifies at his committee'}[unit]   # his own words on card 16 and in the legend (round 7 look: the longer label ran off the card)
             txt = {'mast': 'He hosts a closed roundtable of his committee with Anthropic’s chief executive, Dario Amodei.',
                    'moolenaar': 'Anthropic’s co-founder Jack Clark testifies to his committee, with him presiding.',
                    'crawford': 'Ben Buchanan, who calls himself an outside adviser to Anthropic, testifies to his committee.'}[unit]

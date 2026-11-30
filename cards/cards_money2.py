@@ -628,10 +628,14 @@ def every_side_three(u, ctx):
     # reader 5 #27 (Nov 30): the groups' money is not in the headline's first figure; say so, with its parts
     ari_t = sum(D.num(r['usd']) for r in D.rows('money', 'ari_pac', kind='ari_pac_gift', status='found'))
     net_l = sum(D.num(D.one('money', 'lobbyist_gifts', unit=k, kind='lobbyist_total', side='network')['usd']) for k in UNITS)
-    deck = ('%s of the first is the employees’ own money; %s of that went to joint fundraising committees and was on none of the chairmen’s own '
-            'reports by Oct. 14 (card%s %s). None of the second came from Nvidia’s employees or its PAC. The groups’ %s (ARI’s PAC %s, lobbyists '
-            'at their firms %s) is counted apart.'
-            % (usd(three['usd']), usd(jn_t), 's' if len(jn_who) > 1 else '', jn_ref.replace(', ', ' and '), usd(ari_t + net_l), usd(ari_t), usd(net_l)))
+    # reader 7 #3, number reader 7 (Nov 30): the joint-committee amount and the part not passed on, always together
+    jg_t = sum(v[0] for v in jn.values())
+    jg_who = [k for k in UNITS if jn[k][0] > 0.005]
+    assert jg_who == jn_who, (jg_who, jn_who)
+    deck = ('%s of the first is the employees’ own money; %s of that went through joint fundraising committees, and %s of it was on none of '
+            'the chairmen’s own reports by Oct. 14 (card%s %s). None of the second came from Nvidia’s employees or its PAC. The groups’ %s (ARI’s '
+            'PAC %s, lobbyists at their firms %s) is counted apart.'
+            % (usd(three['usd']), usd(jg_t), usd(jn_t), 's' if len(jn_who) > 1 else '', jn_ref.replace(', ', ' and '), usd(ari_t + net_l), usd(ari_t), usd(net_l)))
     key18 = ('<div class="cap" style="margin:0 0 6px">Bars compare the three in each row. Darker part of a bar, and (amount): only lobbyists '
              'the firm named for that client.</div>')
     ld = D.rows('money', 'lobbyist_gifts', kind='lobbyist_total', side='other')
@@ -790,8 +794,9 @@ def givers(u, ctx):
         assert held_k == ['crawford'], held_k
         big = max(ppl[p]['to'].get('crawford', 0) for p in ppl)
         assert abs(big - jn['crawford'][2]) < 0.005, (big, jn['crawford'])
+        # reader 7 #4 (Nov 30): the term is glossed where a reader first needs it (the lead has no room)
         deck = ('<b>%s from %s people</b> who listed Anthropic as their employer went to the three chairmen or their joint fundraising '
-                'committees. %s gave to all three and %s to %s; the other %s gave to one chairman each. The thick line to %s, %s, went to his joint '
+                'committees (a joint committee raises money for several committees and splits it). %s gave to all three and %s to %s; the other %s gave to one chairman each. The thick line to %s, %s, went to his joint '
                 'fundraising committee, which still held it on Oct. 14 (card %d).') % (
             usd(three['usd']), three['people'], NUM[len(m3)], {1: 'one', 2: 'two'}[len(m2)], ' and '.join(pair),
             {7: 'seven', 8: 'eight', 9: 'nine', 10: 'ten'}.get(n1, C.word_n(n1)), SHORT['crawford'], usd(big),
@@ -801,7 +806,7 @@ def givers(u, ctx):
             usd(three['usd']), three['people'], usd(three['window_usd']), wa, wb,
             NUM[len(m3)], ' and '.join(usd(v) for v in m3), {1: 'one', 2: 'two'}[len(m2)],
             SHORT[[k for k in UNITS if k in ppl[m2[0]]['to']][0]], SHORT[[k for k in UNITS if k in ppl[m2[0]]['to']][1]], usd(ppl[m2[0]]['total']))
-    dot = ('<svg width="12" height="12"><circle cx="6" cy="6" r="5" fill="%s"/></svg>' % ANTH, 'one person, no name; size: what they gave the three')
+    dot = ('<svg width="12" height="12"><circle cx="6" cy="6" r="5" fill="%s"/></svg>' % ANTH, 'one person, no name; dot size: what that person gave the three chairmen in all')
     if u == 'all':
         leg = legend([dot, ('<svg width="16" height="10"><line x1="1" y1="5" x2="15" y2="5" stroke="%s" stroke-opacity="0.62" stroke-width="3" stroke-linecap="round"/></svg>' % ANTH,
                             'gifts to a chairman, width by amount')])
@@ -972,7 +977,7 @@ def _next_dates(u):
     assert m
     rein = D.one('committees', 'summons', row_id='SU-20261123-reinstated')
     out.append(('2026-12-%02d' % int(m.group(1)), 'Interviews of Huang and Nvidia’s general counsel',
-                'closed-door; whether they take place', [ag['row_id'], rein['row_id']], 'Dec. %s–%s' % (m.group(1), m.group(2))))
+                'closed-door; still to learn whether they take place', [ag['row_id'], rein['row_id']], 'Dec. %s–%s' % (m.group(1), m.group(2))))
     fec = D.one('money', 'not_public', kind='fec_post_general')
     held = [w for w in D.rows('money', 'where_it_went', unit=(UNITS if u == 'all' else u), kind='jfc_reach') if w['status'] == fec['status']]
     what = 'every committee here, %s to %s' % (dfmt(fec['date'], False), dfmt(fec['end_date'], False))
@@ -1174,13 +1179,20 @@ def closing(u, ctx):
     NW = {2: 'two', 3: 'three', 4: 'four', 5: 'five'}
     hl = 'The records give dates and amounts, not motives; %s more sets of filings are due by %s' % (NW.get(len(filings), len(filings)), dfmt(filings[-1][0]))
     # reader 6 #29 (Nov 30): the closing line floated between two boxes: it is the deck's first sentence
-    deck = 'What the records show: who gave, who lobbied and who ran ads, and when. Any of these could change what the cards before this one show.'
+    # reader 7 #29 (Nov 30): "these" was unclear
+    deck = ('What the records show: who gave, who lobbied and who ran ads, and when. Any of the filings still to come could change what the '
+            'cards before this one show.')
     lis = ''.join('<li>%s: <span style="display:inline;font-size:10.2px">%s</span></li>' % (e(t), e(s_)) for t, s_ in uns)
     SHORTSRC = {'FEC': 'committee reports', 'LDA': 'LD-2, LD-203 filings', 'BILL': 'Congress.gov bills', 'HOUSE': 'committee records, pay',
                 'FCC': 'station files', 'ADS': 'Google’s ads report', 'IRS': 'Form 990s', 'GRANT': 'Open Philanthropy’s grants',
                 'SEC': 'filings, prospectus', 'X': 'X’s API', 'PRESS': 'news reports', 'ORGS': 'the groups’ own pages'}
     allr = _all_rows()
     chips = []
+    # reader 7 #29 (Nov 30): the chips did not add up to the heading's count; say how many rows rest on none of the listed groups (other
+    # rows, filing deadlines, saved readings, other pages: checked, not all are other rows)
+    sl = lambda r: (r.get('src') or '') + ' ' + (r.get('locator') or '')
+    n_other = sum(1 for r in allr if not any(fn(sl(r)) for _t, _ti, _w, fn, _th in SOURCES))
+    assert 0 < n_other < len(allr)
     for tag, title, what, fn, thr in SOURCES:
         c = sum(1 for r in allr if fn((r.get('src') or '') + ' ' + (r.get('locator') or '')))
         assert c > 0, title
@@ -1193,10 +1205,10 @@ def closing(u, ctx):
             '<div class="box" style="padding:8px 12px 2px"><div class="sec" style="margin-bottom:0">Not shown by any record</div><ul class="m2ns" style="font-size:10.2px">%s</ul></div>' % lis +
             '<div class="box" style="padding:8px 10px 6px"><div class="sec" style="margin-left:2px">Not yet public when the records were read, %s</div>' % dfmt(read) +
             timeline_svg(items, read) + '</div>' +
-            ('<div class="box" style="padding:8px 10px 9px"><div class="sec" style="margin-bottom:5px">Sources, and how many of the %s records behind these cards (gifts, filings, posts, listings) rest on each</div><div class="cap" style="margin:-2px 0 5px">A row can rest on several; some rest on other rows.</div><div class="m2ch">%s</div>'
+            ('<div class="box" style="padding:8px 10px 9px"><div class="sec" style="margin-bottom:5px">Sources, and how many of the %s records behind these cards (gifts, filings, posts, listings) rest on each</div><div class="cap" style="margin:-2px 0 5px">A row can rest on several; %s rest on other rows or on records outside these %s groups (deadlines, saved readings, other pages).</div><div class="m2ch">%s</div>'
              '<div class="m2repo" style="margin-top:8px;padding:7px 11px 8px"><div class="k" style="font-size:8px">Data, code and the one command that rebuilds it all</div>'
              '<div class="u" style="margin-top:3px;font-size:11.2px">github.com/kevinnbass/huang-three-chairmen-ties</div>'
-             '<code style="margin-top:5px;font-size:10.6px;padding:4px 8px">python3 scripts/build_all.py</code></div></div>') % ('{:,}'.format(len(allr)), ''.join(chips)))
+             '<code style="margin-top:5px;font-size:10.6px;padding:4px 8px">python3 scripts/build_all.py</code></div></div>') % ('{:,}'.format(len(allr)), '{:,}'.format(n_other), C.word_n(len(SOURCES)), ''.join(chips)))
     return C.card(ctx, 'Not shown, still to come, sources', hl, body, deck, nxt=ctx.get('nxt'),
                   src='Sources: the records listed; FEC and lobbying-disclosure deadlines.')
 

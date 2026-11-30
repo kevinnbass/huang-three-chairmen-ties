@@ -93,3 +93,9 @@ summons 22, news_pages 6). Builder before these edits: session scratchpad build_
 - Fleischman's dates in Mast's office (pay records before 2024).
 - Whether the Dec 1-2 interviews take place.
 - Not saved: the Nov 17 Kessler letter and Nov 19 licence documents (Scribd only); Mast's Hudson Institute remarks of Jun 25, 2026.
+
+## Round 8 of the cards (2026-11-30): one new row
+- `PP-nvidia-lobbyists` (people.tsv, appended; no other row id moved): the same covered-position scan, read for Nvidia's 42 filings of
+  2025-26, finds one lobbyist whose past post names a committee of the three ("Intern, House Foreign Affairs Committee", Mast's;
+  row PP-mast-nvidia-lobbyist-intern) and none naming Moolenaar, Crawford, their offices, the Select Committee or the Intelligence
+  Committee. It lets the side-by-side card check Nvidia's side for all three chairmen (story reader 7 #12). `--check` exit 0.

@@ -2,7 +2,7 @@
 so not copied into raw/), each with the passage relied on, checked here against the saved copy on this machine."""
 import csv, json, os, re, html, sys
 P = '~/nvidia/research/primary'
-SW = '/mnt/data/projects/anthropic/congress/research/money-trace-20261126'
+SW = '<congress-pack>/research/money-trace-20261126'
 L = []
 def pg(id, passage, use):
     m = json.load(open(f'{P}/{id}/meta.json'))

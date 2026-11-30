@@ -394,6 +394,16 @@ def build_people(rows):
     row(rows, row_id='PP-network-lobbyists', unit='', kind='former_staff_lobbyist', side='network', status='none',
         words=f'In the filings of 2025 and 2026 for Americans for Responsible Innovation, the Center for AI Safety Action Fund, the Future of Life Institute and the Foundation for American Innovation, no lobbyist\'s covered position names the three, their offices or their committees. The Institute for Progress, CNAS, Carnegie and Horizon have no filings in those years.',
         src='raw/lda/', locator='covered_position', quote='')
+    # Nvidia's side of the same check, for all three chairmen (story reader 7 #12, Nov 30: the side-by-side card checks one side only)
+    nvh = [k for k in hits if 'NVIDIA' in k[0]]
+    nn = sum(1 for fl, _ in F.values() if 'NVIDIA' in fl['client']['name'])
+    assert len(nvh) == 1 and 'Foreign Affairs' in nvh[0][3], nvh
+    assert not any(re.search(r'Moolenaar|Crawford|Select Committee|Permanent Select|HPSCI|Intelligence|Strategic Competition', k[3], re.I) for k in nvh)
+    row(rows, row_id='PP-nvidia-lobbyists', unit='', kind='former_staff_lobbyist', side='nvidia', status='none',
+        words=f'In the {nn} lobbying filings for Nvidia of 2025 and 2026, one lobbyist\'s covered position names a committee of the three: "{nvh[0][3]}", '
+              f'Mast\'s committee (row PP-mast-nvidia-lobbyist-intern). None names Moolenaar, Crawford, their offices, the Select Committee on the CCP or '
+              f'the Intelligence Committee. Control: the same scan finds the former Mast aide in Open Philanthropy Action Fund\'s filings.',
+        src='raw/lda/nvidia-2025-p1.json ; raw/lda/nvidia-2026-p1.json', locator='covered_position', quote='')
 
 
 # ---------------------------------------------------------------- posts on X
