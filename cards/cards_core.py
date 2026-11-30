@@ -93,7 +93,8 @@ def in_order(u, ctx):
     # reader 8 #18 (Nov 30): gifts on nearby days drop below one another (the chart's beeswarm): say so
     # story reader 20 #15 (round 21): a dot labelled with its date (kit: a gift outside the window that dropped under gifts inside it) is explained
     items = [('<svg width="10" height="10"><circle cx="5" cy="5" r="4" fill="%s"/></svg>' % ANTH, 'employee’s gift, sized by amount; gifts on nearby days stack downward'
-              + ('; a dot with its date beside it fell outside the headline’s window' if ml.get('dated') else ''))]
+              # story reader 21 #6 (round 22): undated dots outside the band read as inside: say what the band is
+              + ('; the shaded band is the headline’s window: dots outside it, and a dot marked with its date, fell outside it' if ml.get('dated') else ''))]
     if 'jfc' in kinds:
         items.append(('<svg width="12" height="12"><circle cx="6" cy="6" r="5.2" fill="%s"/><circle cx="6" cy="6" r="2.4" fill="none" stroke="#FFFFFF"/></svg>' % ANTH, 'to a joint fundraising committee'))
     if 'pac' in kinds:
@@ -116,7 +117,8 @@ def in_order(u, ctx):
         assert _tk == ({'roundtable'} if u == 'mast' else {'testimony'}), (u, _tk)
         items.append((legend_icon('cross'), {'mast': 'Anthropic’s chief executive at a closed roundtable of his committee',
                                              'moolenaar': 'Anthropic’s co-founder testifying at his committee',
-                                             'crawford': 'a self-described adviser to Anthropic testifying at his committee'}[u]))
+                                             # story reader 21 #8 (round 22): his own words, as cards 16 and 18 give them
+                                             'crawford': 'a witness who calls himself an outside adviser to companies such as Anthropic, testifying at his committee'}[u]))
     if 'letter' in kinds:
         items.append((legend_icon('letter'), 'letter to Huang'))
     if 'doc' in kinds:
@@ -188,7 +190,7 @@ def in_order(u, ctx):
     if 0.005 < jw < s - 0.005:
         # story reader 18 #10 (round 19): the amount was told twice (deck and "The money"); the deck names the route, the note the amount
         # story reader 19 #14 (round 20): $52,000 meant the window here and the joint committees' total on cards 1 and 19: name it
-        route_deck = ' Part of the window’s %s went through his joint fundraising committee (note below).' % usd(s)
+        route_deck = ' Part of the window’s %s went to his joint fundraising committee (note below).' % usd(s)
     assert jw < 0.005 or 'joint fundraising committee' in hl or route_deck
     npeople = len({x[2] for x in g})
     if people_w == 1:
@@ -299,8 +301,19 @@ def in_order(u, ctx):
     assert len(gl) == 1
     if gl[0] > 0.005:
         # story reader 20 #3 (round 21): which groups: the policy groups Open Philanthropy funds, counted apart on card 19 (rows LOB030, LOB034)
-        left.append('%s from lobbyists at firms hired by the policy groups Open Philanthropy funds (on neither company’s side; card %d)'
-                    % (usd(gl[0]), ctx.get('where', {}).get(('every_side_three', 'all'), 19)))
+        # number reader 21 (round 22): $1,000 of Mast's came via Open Philanthropy Action Fund's firm, not a policy group's: each client
+        # named from the rows, with its amount; the firms' own PACs are in the sum (rule RUL005: filer type "organization")
+        _CL = {'FUTURE OF LIFE INSTITUTE': 'the Future of Life Institute', 'OPEN PHILANTHROPY ACTION FUND': 'Open Philanthropy Action Fund',
+               'AMERICANS FOR RESPONSIBLE INNOVATION': 'ARI', 'CENTER FOR AI SAFETY ACTION FUND': 'the Center for AI Safety Action Fund'}
+        _g = [r for r in D.rows('money', 'lobbyist_gifts', unit=u, kind='lobbyist_gift', side='network', status='found') if r['rule_firm'] == 'counted']
+        _by = {}
+        for r in _g:
+            _by[_CL[r['client'].strip()]] = _by.get(_CL[r['client'].strip()], 0) + D.num(r['usd'])
+        assert abs(sum(_by.values()) - gl[0]) < 0.005, (u, _by, gl[0])
+        _pac = any(r['filer_type'] == 'organization' for r in _g)
+        left.append('%s from lobbyists%s of firms hired by %s (counted on the groups’ side, card %d, not either company’s)'
+                    % (usd(gl[0]), ' and PACs' if _pac else '', and_list([('%s (%s)' % (k, usd(v))) for k, v in sorted(_by.items(), key=lambda x: -x[1])]),
+                       ctx.get('where', {}).get(('every_side_three', 'all'), 19)))
     if lob:
         # round 8: Crawford's lobbyists' gifts are two cards on now (lobby_committee); the number is computed
         left.append('%s from %s at firms Anthropic hired (card %d)' % (usd(sum(D.num(r['usd']) for r in lob)),
@@ -314,7 +327,11 @@ def in_order(u, ctx):
     sf = M2.side_for(u)
     nv_parts = []
     if sf['nv_lob'] > 0.005:
-        nv_parts.append('%s from %s at firms it hired' % (usd(sf['nv_lob']), 'a lobbyist' if sf['nv_lob_items'] == 1 else 'lobbyists'))
+        # number reader 21 (round 22): the firms' own PACs are in this sum where the rows hold one (filer type "organization"; rule RUL005)
+        _npac = any(r['filer_type'] == 'organization' for r in D.rows('money', 'lobbyist_gifts', unit=u, kind='lobbyist_gift', side='nvidia', status='found')
+                    if r['rule_firm'] == 'counted')
+        nv_parts.append('%s from %s %s firms it hired' % (usd(sf['nv_lob']), 'a lobbyist' if sf['nv_lob_items'] == 1 else 'lobbyists',
+                                                          'and PACs of' if _npac else 'at'))
     if sf['nv_trade'] > 0.005:
         nv_parts.append('%s from %s trade groups’ PACs' % (usd(sf['nv_trade']), word_n(sf['nv_trade_groups'])))
     assert nv_parts and abs(sf['nv_lob'] + sf['nv_trade'] - sf['nv']) < 0.005
@@ -591,7 +608,7 @@ def went(u, named=None, jfc_card=None, window=None):
         reached = D.num(t['jfc_reached_own_committees_usd'])
         # story reader 19 #14 (round 20): when all of it came in the headline's window, say it is part of the window's sum
         part = ('%s of the window’s %s' % (usd(jfc_in), usd(window[1]))) if window and abs(window[0] - jfc_in) < 0.005 else usd(jfc_in)
-        return ('%s went through %s; %s of that reached his campaign and his PAC by Oct. 14. %s' % (part, jfc, usd(reached), gloss)).strip()
+        return ('%s went to %s; %s of that reached his campaign and his PAC by Oct. 14. %s' % (part, jfc, usd(reached), gloss)).strip()
     return 'All %s went straight to his campaign.' % usd(t['usd'])
 
 

@@ -635,11 +635,12 @@ def lead_three(u, ctx):
     # story reader 20 #4 (round 21): AnthroPAC's part printed too, so the reader can add the side's parts to its total
     apac = sum(D.num(r['usd']) for r in D.rows('money', 'anthropac', kind='anthropac_gift', status='found') if r['unit'] in D.UNITS)
     assert abs(D.num(t3['usd']) + apac + nl['anthropic'][0] - ant) < 0.005, (t3['usd'], apac, nl['anthropic'][0], ant)
-    ppl = ('%s people; %s gave to all three (card %d). Counted as on card %d, '
-           'Anthropic’s side, adding AnthroPAC, its own PAC (%s), and lobbyists at firms it hired (%s), comes to %s; Nvidia’s side comes to %s: its '
-           'employees and PAC nothing, lobbyists at firms it hired %s, two trade groups’ PACs %s.' % (
+    # number reader 21 (round 22): the firms' sums include their own PACs' gifts (rule RUL005): one term for both sides
+    ppl = ('%s people; %s gave to all three (card %d). Counted as on card %d: '
+           'Anthropic’s side %s, adding AnthroPAC (%s) and lobbyists and PACs of firms it hired (%s); Nvidia’s side %s: its '
+           'employees and PAC nothing, lobbyists and PACs of firms it hired %s, two trade groups’ PACs %s.' % (
                t3['people'], C.word_n(len(all3)), ctx.get('where', {}).get(('givers', 'all'), 4), ctx.get('where', {}).get(('every_side_three', 'all'), 19),
-               usd(apac), usd(nl['anthropic'][0]), usd(ant), usd(nvt), usd(nv_lob), usd(nv_tr)))
+               usd(ant), usd(apac), usd(nl['anthropic'][0]), usd(nvt), usd(nv_lob), usd(nv_tr)))
     # DESIGN_NOTE round 10 (readers 2-6, 9): the lead carries the reinstatement; other lead text is cut to hold 538 px
     ev = {r['row_id']: r for r in D.rows('ads', 'shared_events')}
     assert 'resignation' in ev['AK-EV-2026-11-11']['words'] and 'reinstates' in ev['AK-EV-2026-11-22']['words']
@@ -658,11 +659,10 @@ def lead_three(u, ctx):
             'Nvidia’s chief %s (reinstated %s): sit for an interview or face a subpoena. Each gift here (FEC, to %s) predates '
             # story reader 17 #8 (round 18): kept: a pointer to card 2 pushes "(card 3)" onto a line of its own and the lead past its 4:5
             # frame (1614 px); card 2, next, tells the report
-            'the %s Times report behind their letters; no record here links the gifts to the summons. Anthropic and Nvidia '
-            'clashed over chip exports in %s (card&nbsp;%d).</div></div>' % (
+            # story readers 19 #23 and 21 #5 (round 22): the clash sentence is card 3's; cut so the lead holds its frame with the held money said
+            'the %s Times report behind their letters; no record here links the gifts to the summons.</div></div>' % (
                 dfmt(ev['AK-EV-2026-11-11']['date'], False), dfmt(ev['AK-EV-2026-11-22']['date'], False), dfmt(split['end_date'], False),
-                dfmt(times['date'], False).replace(' ', '&nbsp;'),
-                D.one('ads', 'stakes', row_id='AK-ST-CS07')['date'][:4], ctx.get('where', {}).get(('rivals', 'all'), 3)) +
+                dfmt(times['date'], False).replace(' ', '&nbsp;')) +
             # number reader 14 (round 15): the rows count employer or occupation (one giver listed Anthropic only as occupation)
             '<div class="sec" style="margin:7px 0 3px;color:#9A3E20">Givers listing Anthropic as employer or occupation</div>'   # one line: the lead holds 1614 px
             '<div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px">%s</div>' % ''.join(cols) +
@@ -678,8 +678,11 @@ def lead_three(u, ctx):
             # reader 13 #8 (round 14): the ranks' period, from the base-rate row (FEC reports through its end date)
             # story readers 19 #14 and 20 #6 (round 21): the joint-committee money is given by its parts only; its sum equals card 7's window
             # sum, and one amount with two meanings was merged by readers (build check: one_meaning_hold)
-            '<div class="cap">%s came through joint fundraising committees, %s.</div>'
-            % (C.and_list(['%s’s %s' % (W(k)['short'], usd(v[0])) for k, v in M.jfc_not_on_own().items() if v[0] > 0.005]), C.GLOSS_LONG['jfc']) +
+            # story reader 21 #4 (round 22): "came through" implied the money reached the chairmen; it went to the committees, and the part
+            # not on the chairmen's own reports by the reports' end date is said in the same sentence (the round-7 "reached" class)
+            '<div class="cap">%s went to joint fundraising committees, %s; %s of it was not on the chairmen’s own reports by %s.</div>'
+            % (C.and_list(['%s’s %s' % (W(k)['short'], usd(v[0])) for k, v in M.jfc_not_on_own().items() if v[0] > 0.005]), C.GLOSS_LONG['jfc'],
+               usd(jn_t), dfmt(split['end_date'], False)) +
             # DESIGN_NOTE round 10: the ads-and-lobbying bullet is cut to make room for the reinstatement (cards 6, 8, 11, 15 carry them)
             foot(C.FAIR, ctx.get('nxt')))
     return dict(kicker='Lead', headline=title, html=page(body, 'lead'))
@@ -791,7 +794,8 @@ def _paid_panel():
         # reader 13 #23 (round 14): each statement named, so the sources line's Mission Local supports a statement on the card
         tile % ('', '$%d–%dM' % (lo_ / 1e6, hi_ / 1e6), 'what it said it had raised: its release, %s; Reuters, %s; Mission Local, %s' % tuple(
             dfmt(fu[k]['date'], False).replace(' ', '\u00a0') for k in ('AK-FU-04', 'AK-FU-05', 'AK-FU-06'))),   # reader 12 #16
-        tile % ('', '$0', 'donations on its one FEC report; none filed on these ads')))
+        # story reader 21 #7 (round 22): what the $0 is (the row: its one FEC report, on an ad naming another member, lists $0 in donations)
+        tile % ('', '$0', 'in donations listed on its one FEC report, for an ad on another member; no FEC report on these ads')))
     assert fu['AK-FU-04']['date'] == '2026-06-30' and r80 == 80e6 and r100 == 100e6 and half == 80e6 and fec_usd > 0
     terms = quote_in(fu['AK-FU-03']['words'].replace('""', '"'), 0)
     coal = quote_in(fu['AK-FU-05']['words'].replace('""', '"'), 1)
@@ -977,7 +981,8 @@ def bill_lobbying(u, ctx):
                 'his committee approved it %s–%s on '
                 'Jan. 21, 2026. The committee’s release introducing it listed ARI, a policy group Open Philanthropy funds (card %d), among the bill’s backers. Axios '
                 'reported that Anthropic supports it; no record here gives Nvidia’s position. A report names a bill, not the side the lobbyist took.'
-                % (v['yeas'], v['nays'], ctx.get('where', {}).get(C.GLOSS_FIRST['ari'], 5)))
+                # story reader 21 #16 (round 22): the fact cited is the funding, set out on the who-is-who card (GLOSS_FIRST['funds'])
+                % (v['yeas'], v['nays'], ctx['where'][C.GLOSS_FIRST['funds']]))
         assert net_bills == ['H.R. 5300'], net_bills
         # number reader 2: the third report covers Oct-Dec 2025 and was filed Jan 20, 2026, after the AI bill was introduced
         assert all(r['period'].startswith('2025-') for r in rs if r['side'] == 'network')

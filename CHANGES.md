@@ -591,7 +591,21 @@ release of Dec 19, 2025 already listed ARI as a supporter of Mast's bill.
     a build check holds it.
   - The ads card keeps only the spokesperson's words inside quotation marks; the Crawford bills card says the report covers a
     quarter that ended before he introduced H.R. 9624 (it was posted July 20); one term for each thing across the cards.
-- **Twenty-first readings** of the cards as changed are owed and follow this version.
+- **Twenty-first readings** (a story reader and a number reader, both on all 20 cards). The number reader found both faults
+  planted in its copy; the story reader found one and missed the other (the posts card's search period stretched to "never"). A
+  twenty-second round, which also extended the design note:
+  - Correction: the Mast gift card said his $4,500 from the groups' side came from lobbyists at firms hired by the policy groups;
+    $1,000 of it came through a firm hired by Open Philanthropy Action Fund. The gift cards now name each hiring client with its
+    amount, summed by the build.
+  - "Lobbyists at firms it hired" included some gifts from those firms' own PACs: the cards now say "lobbyists and PACs of firms
+    it hired" and give the PAC parts (Nvidia's side $3,500, the groups' $3,500, Anthropic's none).
+  - The side-by-side money card draws each side's total on one scale above its table, and its label says the sides are counted
+    alike for the three (Nvidia's employees were not counted across Congress, as its footnote says).
+  - The lead card says the joint-committee money went to those committees and that $38,000 of it was not on the chairmen's own
+    reports by Oct. 14.
+  - New build checks, each with a planted control: one printed term per concept; no typed description of a hearing's subject;
+    no typed card numbers; no reporter's clause inside a speaker's quotation marks.
+- **Twenty-second readings** of the cards as changed are owed and follow this version.
 
 ## Second correction of Nov 24, 2026: the Carnegie Endowment's awards, read again from the funder's grants index
 

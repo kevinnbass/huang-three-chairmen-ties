@@ -271,7 +271,7 @@ def _circle_matrix(extra=False, title='WHERE EACH MEETS IT'):
         assert len(rs) == 1
         r = rs[0]
         to = _re(r'to (.+?) on \d{4}', r['words'])
-        pac[k] = (usd(r['usd']), 'joint fund' if 'VICTORY' in to or 'FUND' in to else 'campaign', r['date'][:4])
+        pac[k] = (usd(r['usd']), 'joint committee' if 'VICTORY' in to or 'FUND' in to else 'campaign', r['date'][:4])
     yrs = sorted({v[2] for v in pac.values()})
     cells['ARI’s PAC gave, %s' % (_yy(yrs[0], yrs[-1]))] = {k: ('net', pac[k][0], pac[k][1]) for k in U}
     lt = _crows('statements', kind='letter_to_chairmen', status='found')
@@ -1376,8 +1376,13 @@ def _said_all(ctx):
     fl = [_cone('statements', row_id='CR-%s-%s-none' % (k, s)) for k in U for s in ('anthropic', 'nvidia')]
     assert all(r['status'] == 'none' for r in fl)
     nsec = _re(r'In the (\d+) Congressional Record sections', fl[0]['words'])
+    # story readers 20 #12 and 21 #20 (round 22): the deck carried three checks; the ARI search moves to the box below, beside the other
+    # searches' results (the deck keeps the scope, the control and the counterweight)
+    ari_note = ('The same accounts named neither ARI, by full name, short name or handle, nor its president, Brad Carson; the same words find '
+                'the one ARI repost, by Moolenaar’s committee account (card %d).' % ctx['where'][('bill_lobbying', 'moolenaar')])
     lst = _mini_list('', items, extra='<div class="note" style="margin-top:7px">%s</div>' % e(
-        'No floor passage of the three in the Congressional Record names Anthropic or Nvidia (%s sections searched; a control search finds another member’s).' % nsec), dw=56,
+        'No floor passage of the three in the Congressional Record names Anthropic or Nvidia (%s sections searched; a control search finds another member’s). '
+        % nsec + ari_note), dw=56,
         key={'letter': 'letters', 'bullet': 'posts and remarks'})   # story reader 18 #15 (round 19): the list's marks keyed
     # reader 3 (Nov 30): one finding in the headline; Mast's count goes to the deck
     # reader 14 #14 (round 15): "of his own" was trivially true for a chairman who posts little; the accounts and the count named
@@ -1409,11 +1414,9 @@ def _said_all(ctx):
         assert ra['status'] == 'none' and 'finds no post or repost from %s since Jan 1, 2025' % ' or '.join(hand[k]) in ra['words'], ra['words']
         assert "the same words on the three committees' accounts return one post, @ChinaSelect's repost of @americans4ri" in ra['words']
     deck = ('The five accounts: ' + acc + '. Their committees’ accounts are counted apart (grey, left). As a control, the same search '
-            'finds %s posts naming Anthropic by three other members. None named ARI either, by full name, short name or handle, or its '
-            'president, Brad Carson; the same words find the one ARI repost, by Moolenaar’s committee account (card %d). '
+            'finds %s posts naming Anthropic by three other members. '
             'Moolenaar did name Anthropic aloud at two %s hearings, and his committee’s account named Anthropic '
-            'in %d posts (below).') % (ctl, ctx.get('where', {}).get(('bill_lobbying', 'moolenaar'), 11),
-                                       hear[0]['date'][:4], len(anth_c))   # round 17: Mast's 14 posts are in the chart; the UTC note in the sources
+            'in %d posts (below).') % (ctl, hear[0]['date'][:4], len(anth_c))   # round 17: Mast's 14 posts are in the chart; the UTC note in the sources
     body = '<div class="box chart">%s%s</div>%s' % (svg, leg, lst)
     src = ('Sources: X’s full-archive search (its own API), Nov. 30, 2026 (post dates are X’s own, in UTC); the committees’ releases and '
            'letters; hearing transcripts; the Congressional Record.')

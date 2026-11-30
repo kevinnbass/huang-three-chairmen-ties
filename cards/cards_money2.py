@@ -463,8 +463,23 @@ def named_lobby():
 def named_sentence():
     """Story reader 18 #5 (round 19): one sentence, both sides in the same form (cards 1 and 19 print it word for word)."""
     nl = named_lobby()
-    return ('Lobbyists the firms named on their filings for each company gave %s of Anthropic’s %s from lobbyists and %s of Nvidia’s %s.'
-            % (usd(nl['anthropic'][1]), usd(nl['anthropic'][0]), usd(nl['nvidia'][1]), usd(nl['nvidia'][0])))
+    # number reader 21 (round 22): the sums include gifts from the firms' own PACs (filer type "organization"; rule RUL005): said, per side
+    fp = firm_pacs()
+    return ('Of the money from firms each company hired, lobbyists the firm named for that company gave %s of Anthropic’s %s and %s of '
+            'Nvidia’s %s; firms’ own PACs gave %s of Anthropic’s and %s of Nvidia’s.'
+            % (usd(nl['anthropic'][1]), usd(nl['anthropic'][0]), usd(nl['nvidia'][1]), usd(nl['nvidia'][0]),
+               usd(fp['anthropic']) if fp['anthropic'] else 'none', usd(fp['nvidia']) if fp['nvidia'] else 'none'))
+
+
+def firm_pacs():
+    """Number reader 21 (round 22): per side, the part of "lobbyists at firms it hired" given by the firms' own PACs (rows with filer type
+    "organization", counted by rule RUL005), summed over the three chairmen."""
+    out = {}
+    for side in ('anthropic', 'nvidia', 'network'):
+        out[side] = sum(D.num(r['usd']) for k in UNITS for r in D.rows('money', 'lobbyist_gifts', unit=k, kind='lobbyist_gift', side=side, status='found')
+                        if r['rule_firm'] == 'counted' and r['filer_type'] == 'organization')
+    assert out['anthropic'] == 0 and out['nvidia'] > 0 and out['network'] > 0, out
+    return out
 
 
 def side_for(u):
@@ -562,7 +577,9 @@ def every_side(u, ctx):
     note = ('Committees’ reports through Oct. 14, 2026. Lobbyists’ contribution reports (LD-203), Jan. 2024 to June 2026; those for '
             'July to Dec. 2026 are not public until %s. %s, which lists both companies, gave him none.') % (dfmt(pub), tn)
     body += '<div class="note" style="margin:2px 2px 2px">%s</div></div>' % note
-    return C.card(ctx, 'Every side, same rules', hl, body, deck, nxt=ctx.get('nxt'),
+    # story reader 21 #3 (round 22): "same rules" said more than the card: the last column counts Anthropic's employees across Congress, not
+    # Nvidia's (footnote †); the money for the three is what is counted alike
+    return C.card(ctx, 'Every side, counted alike for the three', hl, body, deck, nxt=ctx.get('nxt'),
                   src='Sources: FEC reports through Oct. 14, 2026; Senate LD-203 reports, Jan. 2024 to June 2026; the trade groups’ member lists, read Nov. 30, 2026.')
 
 
@@ -667,7 +684,8 @@ def every_side_three(u, ctx):
         # reader 8 #12 (Nov 30): "SIA, ITI: Nvidia only" was cryptic
         fixed = {'AnthroPAC, its own PAC': ('AnthroPAC', ''), 'Trade groups’ PACs': ('Trade PACs', 'groups that list Nvidia, not Anthropic'),
                  # round 14 (reader 13 #7): "at firms it hired": a lobbyist at such a firm need not be on its filings for the company
-                 'Lobbyists at its firms': ('Lobbyists', 'at firms it hired, 2024 on'), 'Lobbyists at their firms': ('Lobbyists', 'at firms they hired, 2024 on')}
+                 # number reader 21 (round 22): the sums include gifts from the firms' own PACs (rule RUL005)
+                 'Lobbyists at its firms': ('Lobbyists, firm PACs', 'of firms it hired, 2024 on'), 'Lobbyists at their firms': ('Lobbyists, firm PACs', 'of firms they hired, 2024 on')}
         lab_s, sub_l = fixed.get(lab, (lab, ''))
         h.append('<div class="l">%s%s</div>' % (e(lab_s), '<small>%s</small>' % e(sub_l) if sub_l else ''))
         mx = max(per[k][i][3] for k in UNITS) or 1
@@ -724,16 +742,28 @@ def every_side_three(u, ctx):
     assert all(FULLG[g].split(' (')[0].replace('the ', '', 1) in _tw_ for g in nv_only_g)
     # story readers 19 #14 and 20 #6 (round 21): by its parts only (its sum equals card 7's window sum; build check one_meaning_hold)
     jparts = C.and_list(['%s’s %s' % (D.WHO[k]['short'], usd(jn[k][0])) for k in jg_who])
-    deck = ('%s of it is the employees’ own money. Of that, %s went through joint fundraising committees, and %s of those sums was not on '
-            'the chairmen’s campaign or PAC reports by Oct. 14 (card%s %s). Nvidia’s side is lobbyists at firms it hired and the PACs of '
+    deck = ('%s of it is the employees’ own money. Of that, %s went to joint fundraising committees, and %s of those sums was not on '
+            'the chairmen’s campaign or PAC reports by Oct. 14 (card%s %s). Nvidia’s side is the lobbyists and PACs of firms it hired, and the PACs of '
             '%s, %s trade groups that list Nvidia but not Anthropic; its employees and PAC gave nothing. '
-            'The groups’ %s (ARI’s PAC %s, lobbyists at firms they hired %s) is counted apart.'
+            'The groups’ %s (ARI’s PAC %s; lobbyists and PACs of firms they hired %s) is counted apart.'
             % (usd(emp), jparts, usd(jn_t), 's' if len(jn_who) > 1 else '', jn_ref.replace(', ', ' and '),
                ' and '.join(FULLG[g] for g in nv_only_g), C.word_n(len(nv_only_g)), usd(ari_t + net_l), usd(ari_t), usd(net_l)))
     # round 16 look: the footnote already says that TechNet, which lists both, gave nothing (asserted above); told once
     # story reader 18 #5 (round 19): the named parts summed for both sides, in the one sentence card 1 also carries (named_sentence)
-    key18 = ('<div class="cap" style="margin:0 0 6px">Bars compare the three in each row. Darker part of a bar, and (amount): only lobbyists '
-             'the firm named for that client. %s</div>' % named_sentence())
+    # story reader 21 #2 (round 22): the table's bars compare the three chairmen within a row, so Nvidia's $13,625 bar was as long as the
+    # employees' $57,000: each side's total first, on one scale, so the figure carries the headline's contrast
+    gt = ari_t + net_l
+    assert abs(ant - sum(per[k][i][3] for k in UNITS for i in an_rows)) < 0.005
+    tot_rows = [('anthropic', ant), ('network', gt), ('nvidia', nvt)]
+    tmx = max(v for _, v in tot_rows)
+    tb = ''.join('<div style="display:grid;grid-template-columns:150px 1fr 62px;align-items:center;gap:6px;margin:2px 0">'
+                 '<div style="font-size:9.6px;font-weight:600;color:%s">%s</div><div style="height:9px;background:#EEEBE2;border-radius:2px">'
+                 '<div style="height:9px;width:%.1f%%;background:%s;border-radius:2px"></div></div>'
+                 '<div style="font-size:10px;font-weight:700;color:#141413;text-align:right">%s</div></div>'
+                 % (SIDE[sd][2], e(SIDE[sd][0].split(':')[0]), max(100 * v / tmx, 1.2), SIDE[sd][1], usd(v)) for sd, v in tot_rows)
+    tot_block = ('<div class="sec" style="margin:0 0 3px">Each side, to the three and their fundraising committees, on one scale</div>%s' % tb)
+    key18 = ('<div class="cap" style="margin:8px 0 6px">In the table, bars compare the three chairmen within each row. Darker part of a bar, and '
+             '(amount): only lobbyists the firm named for that client. %s</div>' % named_sentence())
     ld = D.rows('money', 'lobbyist_gifts', kind='lobbyist_total', side='other')
     pub = {r['status'] for r in ld}
     assert len(pub) == 1
@@ -756,8 +786,10 @@ def every_side_three(u, ctx):
         '; '.join(cand_notes), ctx.get('where', {}).get(('lead_three', 'all'), 1), int(_hb['serving']),
         dfmt(pub.pop().split(':', 1)[1]), ' and '.join('TechNet' if g == 'technet' else g.upper() for g in both),
         ctx.get('where', {}).get(('the_ads', 'all'), 6))
-    body = '<div class="box" style="padding:8px 10px 6px">' + key18 + ''.join(h) + '<div class="note" style="margin:6px 2px 0">%s</div></div>' % note
-    return C.card(ctx, 'Every side, same rules', hl, body, deck, nxt=ctx.get('nxt'),
+    body = '<div class="box" style="padding:8px 10px 6px">' + tot_block + key18 + ''.join(h) + '<div class="note" style="margin:6px 2px 0">%s</div></div>' % note
+    # story reader 21 #3 (round 22): "same rules" said more than the card: the last column counts Anthropic's employees across Congress, not
+    # Nvidia's (footnote †); the money for the three is what is counted alike
+    return C.card(ctx, 'Every side, counted alike for the three', hl, body, deck, nxt=ctx.get('nxt'),
                   src='Sources: FEC reports through Oct. 14, 2026; Senate LD-203 reports, Jan. 2024 to June 2026; the trade groups’ member lists, read Nov. 30, 2026.')
 
 

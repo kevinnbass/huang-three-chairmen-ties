@@ -43,7 +43,7 @@ POST = [
     ('bill_lobbying', 'crawford', 'Crawford: his bills and his committee'),
     ('said', 'all', 'What the three said'),
     ('meets', 'all', 'The three side by side'),
-    ('every_side_three', 'all', 'Every side’s money, by the same rules'),
+    ('every_side_three', 'all', 'Every side’s money, counted alike for the three'),   # round 22 (story reader 21 #3)
     ('closing', 'all', 'What the records do not show, and the sources'),
 ]
 assert len(POST) <= 20
@@ -101,6 +101,7 @@ def build(only, out, final):
         check_glosses(made)
         check_rules(made)
         check_quotes(made)
+        check_round22(made)
         check_headlines(made, heads)
     return made
 
@@ -309,6 +310,10 @@ def quotes_hold(texts, hay):
                 if len(pn.rstrip('.')) < 3:
                     continue
                 assert pn.rstrip('.') in hay, '%s: quoted “%s” is in no row (quote, passage, quoted words or title)' % (tag, pn[:120])
+            # DESIGN_NOTE round 22 rule 3 (story reader 20 #5): one speaker's words inside the marks; a reporter's participle clause after
+            # them ("..., declining to disclose ...") is the reporter's, never inside a speaker's quotation
+            rc = re.search(r',\s*(declining|adding|saying|noting|citing|according)\b', m.group(1))
+            assert not rc, '%s: quoted “%s” holds a reporter’s clause (“%s”): quote only the speaker’s words' % (tag, m.group(1)[:100], rc.group(0))
 
 
 def check_quotes(made):
@@ -323,7 +328,93 @@ def check_quotes(made):
         sys.exit('check_quotes: the control (an altered quotation) was not refused')
     quotes_hold({'control clean': 'He wrote “the U.S. government should control the proliferation of powerful AI systems by maintaining '
                                   'and strengthening export controls of advanced semiconductors to China”.'}, hay)
+    # round 22 control: card 5's Reuters sentence as it stood before round 21 (the reporter's clause inside the spokesperson's quotation)
+    try:
+        quotes_hold({'control reporter clause': 'Reuters wrote that a spokesperson said its money “comes from a broad coalition of donors, '
+                                                'declining to disclose the rest of them”.'}, hay)
+    except AssertionError:
+        pass
+    else:
+        sys.exit('check_quotes: the control (a reporter’s clause inside a quotation) was not refused')
     quotes_hold({os.path.basename(f)[:-5]: visible_text(f) for f in made}, hay)
+
+
+# DESIGN_NOTE round 22 (readers 17-21): three kinds of wording came back after each fix: a source described by a subject it does not give,
+# two words for one thing (or one for two), and a reporter's words inside a speaker's quotation (in quotes_hold). Rule 1: one printed
+# term per concept; the variants below are refused outside quotation marks (card 18's narrow table cell keeps "CEO").
+TERM_VARIANTS = [(r'\bemployer or job\b', 'employer or occupation'), (r'\bspokesman\b', 'spokesperson'), (r'\bFunds\*', 'Funds²'),
+                 (r'\bjoint fund\b', 'joint fundraising committee (a table cell: joint committee)'),
+                 (r'\b(?:came|went) through (?:his |the )?joint\b', 'went to joint fundraising committees'),
+                 (r'\bappearing before\b', 'testified (a hearing), or a closed meeting or roundtable'),
+                 (r'\bCEO\b', 'chief executive')]
+TERM_OK = {r'\bCEO\b': {'18-meets-all'}}
+# Rule 2: a hearing is described by its own title (in quotation marks, which quotes_hold ties to a row), never by a typed subject
+# ("two 2026 hearings of his committee on Chinese labs ..." called both hearings by a subject neither had: round 20)
+DESCRIBE = r'\bhearings?\s+(?:of\s+(?:his|its|the)\s+committee\s+)?(?:on|about)\b'
+
+
+def _unquoted(t):
+    import re
+    return re.sub(r'“[^”]*”', '“”', t)
+
+
+def terms_hold(texts):
+    import re
+    for tag, txt in texts.items():
+        u = _unquoted(txt)
+        for pat, want in TERM_VARIANTS:
+            m = re.search(pat, u)
+            assert not m or tag in TERM_OK.get(pat, ()), '%s: "%s" (the post prints: %s)' % (tag, m.group(0), want)
+        for m in re.finditer(DESCRIBE, u):
+            # a hearing someone asked for (a letter "urging a hearing on ...") is the letter's request, not a held hearing's subject
+            if re.search(r'\b(urg\w*|ask\w*|call\w* for|convene|request\w*)\s+(?:\w+\s+){0,3}$', u[max(0, m.start() - 40):m.start()]):
+                continue
+            raise AssertionError('%s: "%s" describes a hearing by a subject; give its title from the row' % (tag, u[max(0, m.start() - 40):m.end() + 40]))
+
+
+# Rule 2b (story reader 21 #16): every "card N" a card prints is computed from POST. A typed number went stale when round 21 reordered
+# cards. The builders' string literals are scanned (docstrings and assert statements aside): none may hold "card <digit>".
+BUILDERS = ('cards_core.py', 'cards_story.py', 'cards_ties.py', 'cards_money2.py', 'kit.py', 'events.py', 'money_cards.py', 'data.py')
+TYPED_REF = r'\bcards?(?:\s|&nbsp;|\u00a0)+\d'
+
+
+def typed_refs(sources):
+    """sources: {name: python source}. Returns [(name, line, text)] of string literals holding a typed card number."""
+    import ast, re
+    out = []
+    for name, src in sources.items():
+        tree = ast.parse(src)
+        skip = set()
+        for node in ast.walk(tree):
+            if isinstance(node, (ast.Module, ast.FunctionDef, ast.ClassDef)) and node.body and isinstance(node.body[0], ast.Expr) \
+                    and isinstance(node.body[0].value, ast.Constant):
+                skip.add(id(node.body[0].value))
+            if isinstance(node, ast.Assert):
+                skip.update(id(x) for x in ast.walk(node))
+        for node in ast.walk(tree):
+            if isinstance(node, ast.Constant) and isinstance(node.value, str) and id(node) not in skip and re.search(TYPED_REF, node.value):
+                out.append((name, node.lineno, node.value[:80]))
+    return out
+
+
+def check_round22(made):
+    texts = {os.path.basename(f)[:-5]: visible_text(f) for f in made}
+    for name, txt in (('employer or job', 'Givers listing Anthropic as employer or job.'), ('CEO', 'Anthropic’s CEO met his committee.'),
+                      ('describe', 'He named Anthropic at two 2026 hearings of his committee on Chinese labs copying models.'),
+                      ('came through', 'Mast’s $17,000 came through joint fundraising committees.')):
+        try:
+            terms_hold({'control-' + name: txt})
+        except AssertionError:
+            continue
+        sys.exit('check_round22: the control "%s" was not refused' % name)
+    terms_hold({'control-clean': 'Anthropic’s chief executive met it; Buchanan, who called it “the CEO of risk”, testified at a hearing titled “X”; '
+                                 'a letter urging a hearing on chip smuggling.',
+                '18-meets-all': 'CEO, Mar. 2025'})
+    terms_hold(texts)
+    if not typed_refs({'control.py': 'x = 1\ny = "see card 5 for the rest"\n'}):
+        sys.exit('check_round22: the control (a typed card number) was not refused')
+    bad = typed_refs({n: open(os.path.join(HERE, n), encoding='utf-8').read() for n in BUILDERS if os.path.exists(os.path.join(HERE, n))})
+    assert not bad, 'typed card numbers in builder strings (compute them from POST): %s' % bad[:6]
 
 
 # DESIGN_NOTE round 15 (readers 11-14): a headline states one finding. A second clause after a semicolon is allowed only where it is the
