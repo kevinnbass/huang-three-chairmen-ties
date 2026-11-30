@@ -81,8 +81,8 @@ def in_order(u, ctx):
     # it holds, from the shapes drawn in it
     sh = {x[1] for x in lanes_him}
     n_up = len({e['label'] for e in evs if e['lane'] == 'him' and e['shape'] == 'up'})
-    # reader 12 #17 (Nov 30): Mast's row draws one bill: name it so (his other bill, H.R. 5300, is not a chip bill; card 8)
-    held = [w for k, w in (('up', 'his bills' if n_up > 1 else 'his chip bill'), ('cross', 'his committee'), ('letter', 'the letters to Huang')) if k in sh]
+    # reader 12 #17 (Nov 30): a row of one bill is named so; round 26: Mast's row draws his two bills (events.timeline_bills)
+    held = [w for k, w in (('up', 'his bills' if n_up > 1 else 'his bill'), ('cross', 'his committee'), ('letter', 'the letters to Huang')) if k in sh]
     if u == 'mast' and 'down' in sh and 'his committee' not in held:
         held.insert(1, 'his committee')
     lane_title = '%s: %s' % (W['short'], ', '.join(held[:-1]) + ' and ' + held[-1] if len(held) > 1 else held[0]) if held else W['short']
@@ -106,8 +106,11 @@ def in_order(u, ctx):
         items.append((legend_icon('square', NET), 'ARI’s PAC (ARI: a policy group Open Philanthropy funds)'))
     if 'lob' in kinds:
         items.append((legend_icon('diamond', ANTH_D), 'lobbyist at a firm Anthropic hired'))
+    # story reader 25 #3 (round 26): the bills drawn follow one rule on the three cards (events.timeline_bills); the mark's words follow
+    # the roles drawn (Mast sponsors both of his)
+    _roles = {b['role'] for b in E.timeline_bills(u) if b['role_date'] >= t0}
     if 'up' in kinds:
-        items.append((legend_icon('up'), 'his bill' if u == 'mast' else 'a bill he backs'))
+        items.append((legend_icon('up'), 'a bill he introduces' if _roles == {'sponsor'} else 'a bill he backs'))
     if 'down' in kinds:
         own = any(e['tag'] == 'vote' and not e['label'].startswith('Foreign Affairs') for e in evs)
         items.append((legend_icon('down'), 'his committee’s vote on it (Foreign Affairs)' if u == 'mast' else
@@ -144,10 +147,12 @@ def in_order(u, ctx):
         if e['shape'] == 'up':
             up_d.setdefault(m_.group(1), e['date'])
         tri.setdefault(m_.group(1), []).append(('▲' if e['shape'] == 'up' else '▼') + '\u00a0' + MONTHS[int(e['date'][5:7]) - 1] + '\u00a0' + e['date'][:4])
+    # story reader 25 #3 (round 26): on every gift card, one or more bills, the bills drawn are the bills the reports read here name (the
+    # bills card's set); before, this ran only where more than one bill was drawn, and Mast's one bill passed unchecked
+    named = {r['bill'] for r in D.rows('lobbying', 'reports_naming_bills', unit=u, status='found') if r['year'] >= '2025'}
+    assert set(num_.values()) == named, (u, sorted(num_.values()), sorted(named))
     if len(tri) > 1:
         # reader 16 #7 (round 17): the bill-by-bill key named five or six bills before their card; one line points to that card
-        named = {r['bill'] for r in D.rows('lobbying', 'reports_naming_bills', unit=u, status='found') if r['year'] >= '2025'}
-        assert set(num_.values()) == named, (sorted(num_.values()), sorted(named))
         before = []
         for k in tri:
             if not any(x.startswith('▼') for x in tri[k]):
@@ -159,9 +164,11 @@ def in_order(u, ctx):
                         k, ord_[0]['committee'].replace(' Committee', ''), dfmt(ord_[0]['date']), dfmt(up_d[k])))
         own_v = any(e['tag'] == 'vote' and not e['label'].startswith('Foreign Affairs') for e in evs)
         bl_card = ctx.get('where', {}).get(('bill_lobbying', u))
-        leg += ('<div class="cap" style="margin:4px 2px 0;font-size:10.6px;color:#4A4843">The ▲ and ▼ in his row are the %s bills on card %d: '
-                '▲ he signs on, ▼ %s approves it%s.</div>'
-                % (word_n(len(tri)), bl_card, 'a committee (Foreign Affairs, or his own for his own bill)' if own_v else 'Foreign Affairs',
+        # story reader 25 #3 (round 26): the rule is stated where the marks are keyed, the same words on the three cards
+        leg += ('<div class="cap" style="margin:4px 2px 0;font-size:10.6px;color:#4A4843">The ▲ and ▼ in his row are the %s bills on card %d, '
+                'every bill of his that a lobbying report here names: ▲ he %s, ▼ %s approves it%s.</div>'
+                % (word_n(len(tri)), bl_card, 'introduces it' if _roles == {'sponsor'} else 'signs on',
+                   'a committee (Foreign Affairs, or his own for his own bill)' if own_v else 'Foreign Affairs',
                    ('; one vote is not drawn: ' + '; '.join(before)) if before else ''))
     if False:
         # a bill with no ▼ whose committee did vote (in another committee, before he signed on) says why its vote is not drawn
@@ -300,9 +307,12 @@ def in_order(u, ctx):
     left = []
     if pac:
         left.append('AnthroPAC’s %s' % ' and '.join('%s (%s)' % (usd(r['usd']), dfmt(r['date'])) for r in pac))
+    # story readers 24 #4 and 25 #8 (round 26, rule 4): the groups' side was used here before card 19 defines it, and ARI's PAC stood apart
+    # from the phrase: the groups' items are one item, led by the side's name; its definition (card 19's words) at its first use
+    grp = []
     if ari:
         _to = lambda r: 'his joint fundraising committee' if re.search(r'to [A-Z ]*(VICTORY|FUND)[A-Z ]* on ', r['words']) else 'his campaign'
-        left.append('ARI’s PAC’s %s' % ' and '.join('%s (%s, to %s)' % (usd(r['usd']), dfmt(r['date']), _to(r)) for r in ari))
+        grp.append('ARI’s PAC’s %s' % ' and '.join('%s (%s, to %s)' % (usd(r['usd']), dfmt(r['date']), _to(r)) for r in ari))
     # story reader 19 #18 (round 20): card 19 counts the groups' lobbyists' gifts to him; the reader met them first there
     import cards_money2 as _M2
     gl = [r[3] for r in _M2._side_rows(u)[0] if r[0] == 'network' and r[1] == 'Lobbyists at their firms']
@@ -320,14 +330,19 @@ def in_order(u, ctx):
         assert abs(sum(_by.values()) - gl[0]) < 0.005, (u, _by, gl[0])
         _pac = any(r['filer_type'] == 'organization' for r in _g)
         # story reader 22 #13 (round 23): no parentheses inside parentheses
-        left.append('%s from lobbyists%s of firms hired by %s, counted on the groups’ side (card %d), not either company’s'
-                    % (usd(gl[0]), ' and PACs' if _pac else '', and_list([('%s (%s)' % (k, usd(v))) for k, v in sorted(_by.items(), key=lambda x: -x[1])]),
-                       ctx.get('where', {}).get(('every_side_three', 'all'), 19)))
+        grp.append('%s from lobbyists%s of firms hired by %s'
+                   % (usd(gl[0]), ' and PACs' if _pac else '', and_list([('%s (%s)' % (k, usd(v))) for k, v in sorted(_by.items(), key=lambda x: -x[1])])))
     if lob:
         # round 8: Crawford's lobbyists' gifts are two cards on now (lobby_committee); the number is computed
         left.append('%s from %s at firms Anthropic hired (card %d)' % (usd(sum(D.num(r['usd']) for r in lob)),
                                                                         'a lobbyist' if len(lob) == 1 else '%s lobbyists' % word_n(len(lob)),
                                                                         ctx.get('where', {}).get(('lobby_committee', u)) or ctx.get('where', {}).get(('bill_lobbying', u), 0)))
+    if grp:
+        _wh = ctx.get('where', {})
+        _c19 = _wh.get(('every_side_three', 'all'), 19)
+        _first = min((_wh[('in_order', k)], k) for k in D.UNITS if ('in_order', k) in _wh)[1] if any(('in_order', k) in _wh for k in D.UNITS) else u
+        _def = ('Open Philanthropy, the policy groups it funds and their action funds; card %d' % _c19) if _first == u else 'card %d' % _c19
+        left.append('on the groups’ side (%s), not either company’s: %s' % (_def, ' and '.join(grp)))
     # reader 12 #18 (Nov 30): a gift the near-event sentence already named is not given again in full in the list below it
     left = [('that AnthroPAC gift' if x.startswith('AnthroPAC’s ') and x[len('AnthroPAC’s '):] in near_note else x) for x in left]
     # DESIGN_NOTE round 16 (reader 15 #7): the reader meets both sides where the reader meets the chairman: Nvidia's side for him, counted
@@ -424,8 +439,9 @@ def _clause(e, u=None, where=None):
 NEAR_DAYS = 3      # "within a few days" (DESIGN_NOTE round 11)
 
 
-def _short(e, u=None):
-    """A short past-tense phrase for a drawn event, for the near-gift sentence."""
+def _short(e, u=None, brief=False):
+    """A short past-tense phrase for a drawn event, for the near-gift sentence. brief (round 26, story readers 24 #8 and 25 #9): a
+    report is named by the bills it names, without which of the quarter's reports it was (the note's long clause)."""
     lab = e['label']
     if e['tag'] == 'bill':
         m = re.match(r'(Introduces|Original cosponsor|Cosponsors) (the .+?) \((H\.R\. \d+)\)$', lab)
@@ -454,6 +470,10 @@ def _short(e, u=None):
             assert first, (u, lab, e['date'])
             names = sorted({r['bill_title'].replace(' of 2025', '') for r in first})
             nm = ' and the '.join(names)
+            if brief:
+                # round 26 look: "the A and the B and the C" read as a run-on; a list
+                nmb = names[0] if len(names) == 1 else ', the '.join(names[:-1]) + (',' if len(names) > 2 else '') + ' and the ' + names[-1]
+                return 'a lobbying report for Anthropic naming the %s was posted' % nmb
             return ('a lobbying report for Anthropic naming the %s, the first of its reports for %s %s to name a bill of his, was posted'
                     % (nm, span, qy))
         return 'the first of Anthropic’s lobbying reports for %s %s that name a bill of his was posted' % (span, qy)
@@ -489,7 +509,7 @@ def _near_gifts(u, money, evs, a, b, where):
             gap = M.days_between(min(d, e['date']), max(d, e['date'])) - 1
             if gap <= NEAR_DAYS:
                 rel = 'the same day as' if gap == 0 else '%s %s' % ('a day' if gap == 1 else '%s days' % word_n(gap), 'after' if e['date'] < d else 'before')
-                near.append((rel, _short(e, u), dfmt(e['date'], False)))
+                near.append((rel, _short(e, u, brief=True), dfmt(e['date'], False)))
         if near:
             # DESIGN_NOTE round 18 (story reader 17 #4): one sentence per gift; each event its own clause with its own date, in date order,
             # every bill named (no "that bill", which bound a report's bill to the committee's vote on another)
@@ -512,7 +532,7 @@ def _near_gifts(u, money, evs, a, b, where):
     miss_note = ''
     if miss:
         gap, d, v, k, e = min(miss, key=lambda x: (x[0], x[1]))
-        _e = _short(e, u)
+        _e = _short(e, u, brief=True)
         miss_note = ('The nearest pair beyond the test is %s days apart: %s %s came on %s, and %s on %s.'
                      % (word_n(gap), who[k], usd(v), dfmt(d), _e, dfmt(e['date'], False)))
         assert re.search(r' (was|were|is|are|approved|approves|introduced|introduces|testified|testifies|wrote|signed|ran|began|announced|gave|named|posted)\b', _e), _e
@@ -623,8 +643,9 @@ def word_n(n):
 
 
 # story readers 18 #8 and 19 #9 (round 20): Buchanan introduced in a sentence of its own, after the day count (row TS-crawford-buchanan)
-BUCHANAN_WHO = ('Buchanan was listed as an assistant professor at Johns Hopkins; he calls himself “an outside advisor to AI and cybersecurity '
-                'companies, such as Anthropic”.')
+# story readers 24 #8 and 25 #9 (round 26, rule 4): card 14's Timing was 12-13 lines; his listing is card 16's (it prints it whole), his
+# words stay here, where he is first named
+BUCHANAN_WHO = 'Buchanan calls himself “an outside advisor to AI and cybersecurity companies, such as Anthropic”.'
 
 
 def went(u, named=None, jfc_card=None, window=None):

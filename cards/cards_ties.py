@@ -270,7 +270,7 @@ assert 'ARI and CRI' in FOLLOWED and len(_fl) == N_FOLLOWED, _fl
 ANTH_SELF = '#D9967C'   # story reader 18 #3 (round 19): a self-described tie, lighter than ANTH_D
 
 
-def _circle_matrix(extra=False, title='WHERE EACH MEETS IT'):
+def _circle_matrix(extra=False, title='WHERE EACH MEETS IT', people_card=None):
     """Where each of the three chairmen meets the circle: only ties with a found row or a checked negative for every chairman."""
     U = D.UNITS
     cells = collections.OrderedDict()
@@ -360,6 +360,15 @@ def _circle_matrix(extra=False, title='WHERE EACH MEETS IT'):
                     # story reader 19 #6 (round 20): the count names its kinds (Mast: a Horizon fellow and an ex-aide who lobbies for an
                     # action fund, as card 9 lists them; Moolenaar: card 13's four), so it can be traced
                     pp[k] = ('net', big.split()[0], sub) if has else ('none', '', '')
+                # story reader 25 #11 (round 26): card 13's qualification travels with the count: one of Moolenaar's two ex-staff began as an
+                # intern of the minority staff, and the pay records do not mark his later post's side (row PP-moolenaar-dorshow)
+                _dor = _cone('people', row_id='PP-moolenaar-dorshow')
+                _w = _dor['words']
+                assert 'paid intern of the committee (2024-01-09 to 2024-05-07, marked minority)' in _w and 'POLICY ASSISTANT from 2024-06-03' in _w
+                assert 'marked' not in _w.split('POLICY ASSISTANT', 1)[1].split('. The Speaker', 1)[0], _w
+                assert pp['moolenaar'][2].endswith('2 ex-staff'), pp['moolenaar']
+                pp['moolenaar'] = (pp['moolenaar'][0], pp['moolenaar'][1], pp['moolenaar'][2] + ' (one first a minority intern; card %d)'
+                                   % (people_card or 13))
                 # reader 16 #5 (round 17): worded as card 13 words it; round 20: "at or for", since Mast's ex-aide lobbies for an action fund
                 # through a firm (card 9) and holds no post at it
                 new['People who have worked both on his committee or staff and at or for these groups'] = pp
@@ -1351,6 +1360,8 @@ def _said_all(ctx):
     assert 'distillation' in hear[0]['words'] and 'distillation attack' in hear[1]['quote']
     clark = _cone('testimony', row_id='TS-moolenaar-clark-hearing')
     assert clark['date'] == '2025-06-25'
+    # round 26: "a year to the day after" holds only if the second hearing is the same month and day, one year on, at the same committee
+    assert hear[1]['date'][5:] == clark['date'][5:] and int(hear[1]['date'][:4]) == int(clark['date'][:4]) + 1 and clark['unit'] == 'moolenaar'
     anth_c = _crows('posts', unit='moolenaar', side='anthropic', kind='post', status='found')
     # reader 10 #12 (Nov 30): "on Anthropic's reports" read as lobbying reports; say what the posts were about, from their words
     _spy = [r for r in anth_c if re.search(r'cyber espionage', r['words'])]
@@ -1369,7 +1380,9 @@ def _said_all(ctx):
     assert 'It does not say that Amodei paid for the bill' in sp['words'] and '"Correct"' in sk['words'] and 'the AI Overwatch Act "is being orchestrated' in sp['words']
     q_rows = [r for r in burst if r['quote'].startswith('My bill is simple')]
     assert len(q_rows) == 1
-    q_bill = _re(r'(My bill is simple: It keeps America.s advanced AI chips out of the hands of the Chinese commie military)', q_rows[0]['quote'])
+    # number reader 25 (round 26): the quotation stopped mid-sentence ("... commie military" and "codifies guardrails ..."): to the sentence's end
+    q_bill = _re(r'(My bill is simple: It keeps America.s advanced AI chips out of the hands of the Chinese commie military and codifies guardrails that '
+                 r'President Trump has already put into place)\.', q_rows[0]['quote'])
     from datetime import datetime as _dt
     m_et = re.search(r'at \d{4}-\d\d-\d\d \d\d:\d\d UTC \((\w{3}) (\d+), (\d+:\d\d) ([ap]m) Eastern\)', sk['words'])
     assert m_et, sk['words'][:200]
@@ -1381,15 +1394,15 @@ def _said_all(ctx):
               % (to[0], dfmt(letters[0]['date']), subj[0], to[1], dfmt(letters[1]['date']), subj[1], dfmt(letters[2]['date']), subj[2])),
              # reader 4 #10: the same day and month a year apart in one sentence; markers that meant other things on other cards
              ('%s' % hear[0]['date'][:4], 'bullet', 'Moolenaar named Anthropic aloud at two %s hearings of his committee, both times speaking of Chinese labs copying '
-              'American AI models (“distillation attacks”): %s (“%s”) and %s (“%s”); neither is the %s hearing where a co-founder of Anthropic, Jack Clark, '
-              'testified (card %d). His committee’s account %s.' % (
-                  hear[0]['date'][:4], dfmt(hear[0]['date']), h_ttl[0], dfmt(hear[1]['date']), h_ttl[1], clark['date'][:4],   # reader 8 #26: years on every date
+              'American AI models (“distillation attacks”): %s (“%s”) and %s (“%s”), a year to the day after a co-founder of Anthropic, Jack Clark, '
+              'testified there (card %d). His committee’s account %s.' % (
+                  hear[0]['date'][:4], dfmt(hear[0]['date']), h_ttl[0], dfmt(hear[1]['date']), h_ttl[1],   # reader 8 #26: years on every date
                   ctx.get('where', {}).get(('committee', 'moolenaar'), 12), anth_about)),
              # reader 5 #12 (Nov 30): say what Mast's posts said; number reader 5: X's dates are UTC, Sacks's post was the evening before in Eastern time
              # reader 6 #11 (Nov 30): the Sacks and Register item is about what others said, not the three: one line, Mast's own posts
              # reader 6 #28 (Nov 30): the ten posts are counted once, in the chart's row; the bullet keeps his own words
              # number reader 7 (Nov 30): the label is the quoted post's own date (X's date, UTC), not the first of the run
-             (q_rows[0]['date'], 'bullet', 'One of Mast’s posts of %s to %s: “%s”.' % (
+             (q_rows[0]['date'], 'bullet', 'One of Mast’s posts of %s to %s: “%s.”' % (
                   dfmt(min(r['date'] for r in burst), False), dfmt(max(r['date'] for r in burst), False), q_bill))]
     assert min(r['date'] for r in burst) == sk['date']
     # reader 9 #28 (Nov 30): the panel in date order: the letters (from 2025), Mast's post (Jan. 2026), then Moolenaar's 2026 hearings
@@ -1553,7 +1566,7 @@ POST = [('all', 'circle', circle), ('mast', 'committee', committee), ('moolenaar
 def meets(u, ctx):
     """The ties other than the employees' gifts, one row per kind, the same check for each chairman (reader 1, Nov 30: card 4's table
     was too dense to read on a phone; it gets its own card here, with two more ties checked for all three)."""
-    svg, cells = _circle_matrix(extra=True, title='THE SAME CHECKS FOR EACH')
+    svg, cells = _circle_matrix(extra=True, title='THE SAME CHECKS FOR EACH', people_card=ctx.get('where', {}).get(('people', 'moolenaar'), 13))
     U = D.UNITS
     has = {lab: [k for k in U if row[k][0] not in ('none', 'nd')] for lab, row in cells.items()}
     allk = [lab for lab, ks in has.items() if len(ks) == 3]
@@ -1578,8 +1591,11 @@ def meets(u, ctx):
     # story reader 18 #3 (round 19): "each heard from someone tied to Anthropic" set three ties of different strength level and read against
     # card 15 (no listing at Crawford's committee came from Anthropic): each tie named at its own strength, one sentence (no semicolon)
     assert [bc[k][0] for k in U] == ['anth', 'anth', 'anth_self'], [bc[k][0] for k in U]
-    hl = ('Anthropic’s chief executive met Mast’s committee, a co-founder testified at Moolenaar’s, and a self-described outside adviser '
-          'testified at Crawford’s')
+    # story readers 24 #19 and 25 #10 (round 26, rule 4): the headline listed what cards 9, 12 and 14 had given; it states what the table
+    # shows, counted from its cells (rows that hold for all three; rows that hold for Mast and Moolenaar only); the three people go to the deck
+    hl = ('Of the ties checked alike for each chairman, %s involve all three and %s more only Mast and Moolenaar'
+          % (C.word_n(len(allk)), C.word_n(len([lab for lab, ks in has.items() if ks == ['mast', 'moolenaar']]))))
+    assert len(allk) == 3 and len([lab for lab, ks in has.items() if ks == ['mast', 'moolenaar']]) == 3, (allk, has)
     assert len([lab for lab in allk if not lab.startswith('Lobbying reports')]) == 2, allk   # the lobbying row is "beyond" by the headline
     two = [lab for lab, ks in has.items() if ks == ['mast', 'moolenaar']]
     assert any(l.startswith('ARI’s president wrote') for l in two) and any(l.startswith('Named in a Public First Action ad') for l in two)
@@ -1587,10 +1603,11 @@ def meets(u, ctx):
     # reader 8 #11 (Nov 30): the deck no longer repeats the headline, and no "reach"
     _bb = _cone('testimony', row_id='TS-crawford-buchanan')
     assert 'an outside advisor to AI and cybersecurity companies, such as Anthropic' in _bb['words']   # round 15: his words, whole
-    deck = ('The co-founder is Jack Clark. At Crawford’s, Ben Buchanan, listed under his university, calls himself “an outside advisor to AI and '
-            'cybersecurity companies, such as Anthropic” (card %d); no witness listing there came from Anthropic (card %d). ARI’s PAC '
-            'gave to all three too. The other ties split: ARI’s letter, the ads and people tied to the groups involve Mast and Moolenaar, not Crawford. '
-            'Each row is the same check for all three.'   # story reader 17 #22 (round 18): the dash and "?" are keyed once, under the table
+    # round 26: the three people, each at his own strength (story reader 18 #3), move here from the headline
+    deck = ('All three: lobbying reports naming their bills, ARI’s PAC, and someone tied to Anthropic at their committees: its chief executive '
+            'met Mast’s, a co-founder, Jack Clark, testified at Moolenaar’s, and Ben Buchanan testified at Crawford’s; he calls himself “an outside '
+            'advisor to AI and cybersecurity companies, such as Anthropic” (card %d), and no witness listing there came from Anthropic (card %d). '
+            'ARI’s letter, the ads and people tied to the groups involve Mast and Moolenaar, not Crawford.'   # story reader 17 #22 (round 18): the dash and "?" are keyed once, under the table
             % (ctx.get('where', {}).get(('in_order', 'crawford'), 14), ctx.get('where', {}).get(('bill_lobbying', 'crawford'), 15)))
     # reader 7 #12 (Nov 30): the lobbying row's counts overlap; do not let a reader add them
     S = {}

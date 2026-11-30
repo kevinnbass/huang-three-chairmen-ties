@@ -241,6 +241,29 @@ def own_bill_count_hold(texts, counted):
                     % (tag, m.group(0)[:120], u, 'a report'))
 
 
+def bill_rule_hold():
+    """Story reader 25 #3 (round 26; DESIGN_NOTE round 26): the bills drawn on the three gift timelines follow one rule
+    (events.timeline_bills: every bill of his that a lobbying report read here names), and cards_core.in_order asserts on every card
+    that the bills drawn equal the bills those reports name. Control: the rule before round 26 ("a report for Anthropic or Nvidia
+    names") must be refused, since it left Mast's H.R. 5300 off his timeline."""
+    import csv as _csv
+    import events as E, money_cards as M, cards_core as C, data as D
+    where = {(r['card'], r['unit']): int(r['n']) for r in _csv.DictReader(open(os.path.join(HERE, 'story_post.tsv'), encoding='utf-8'), delimiter='\t')}
+    cx = lambda u: {'where': where, 'unit': u, 'n': where[('in_order', u)], 'N': len({v for v in where.values()})}
+    for u in D.UNITS:
+        C.in_order(u, cx(u))
+    orig = E.timeline_bills
+    E.timeline_bills = lambda unit: M.chip_bills(unit)
+    try:
+        C.in_order('mast', cx('mast'))
+    except AssertionError:
+        pass
+    else:
+        raise AssertionError('bill_rule_hold: the control (the old rule) was not refused: the check proves nothing')
+    finally:
+        E.timeline_bills = orig
+
+
 def one_meaning_hold(texts, amt):
     """Story readers 19 #14 and 20 #6 (round 21): the joint-committee money summed to the same amount as card 7's window, and readers merged
     the two. The joint-committee money is printed by its parts only; its sum may appear only on Mast's gift card, as that window's sum."""
@@ -307,6 +330,7 @@ def check_rules(made):
         sys.exit('check_rules: the control "own bill count" (%s) was not refused' % name)
     own_bill_count_hold({'control-by-number': 'No report for Anthropic or Nvidia named Crawford’s own bill by its number; one Anthropic report named its Senate counterpart.'}, cnt)
     own_bill_count_hold({os.path.basename(f)[:-5]: visible_text(f) for f in made}, cnt)
+    bill_rule_hold()
     import money_cards as M
     jg = usd(sum(v[0] for v in M.jfc_not_on_own().values()))
     try:

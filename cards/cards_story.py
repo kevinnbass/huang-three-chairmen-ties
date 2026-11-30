@@ -820,7 +820,8 @@ def _paid_panel():
         tile % ('', '$%d–%dM' % (lo_ / 1e6, hi_ / 1e6), 'what it said it had raised: its release, %s; Reuters, %s; Mission Local, %s' % tuple(
             dfmt(fu[k]['date'], False).replace(' ', '\u00a0') for k in ('AK-FU-04', 'AK-FU-05', 'AK-FU-06'))),   # reader 12 #16
         # story reader 21 #7 (round 22): what the $0 is (the row: its one FEC report, on an ad naming another member, lists $0 in donations)
-        tile % ('', '$0', 'in donations listed on its one FEC report, for an ad on another member; no FEC report on these ads')))
+        # story readers 24 #16 and 25 #17 (round 26, rule 4): the tile in plain words, the same facts (rows AK-ADE-all-1, AK-ADE-*-0)
+        tile % ('', '$0', 'in donations on its only FEC report (for an ad about another member); it filed no FEC report on these ads')))
     assert fu['AK-FU-04']['date'] == '2026-06-30' and r80 == 80e6 and r100 == 100e6 and half == 80e6 and fec_usd > 0
     terms = quote_in(fu['AK-FU-03']['words'].replace('""', '"'), 0)
     coal = quote_in(fu['AK-FU-05']['words'].replace('""', '"'), 1)
@@ -1147,7 +1148,11 @@ def bill_lobbying(u, ctx):
             # number reader 24 and story reader 24 #6 (round 25): round 24's headline said no report named it, while row LB-BL529 counts
             # one Anthropic report by the companion rule the cards use for every bill (S. 4615); the headline states both, within the
             # reports read (Anthropic's and Nvidia's), true without its footnote (build check: own_bill_count_hold)
-            hl = 'No report for Anthropic or Nvidia named Crawford’s own bill by its number, but one Anthropic report named its Senate counterpart'
+            # story readers 24 #6 and 25 #4 (round 26, rule 4): round 25's headline needed two readings and read against the table's "1†"; the
+            # headline is the card's main finding (the 12 reports each, the same as Moolenaar's), computed; his own bill's one report goes
+            # to the deck's first sentence, within the reports read, "by its number" (own_bill_count_hold)
+            hl = ('Lobbyists for Anthropic and for Nvidia named chip bills Crawford cosponsors in %d reports each, the same reports as for Moolenaar'
+                  % n_co['anthropic'])
             # DESIGN_NOTE round 18 (story reader 17 #3, #15; number reader 17): "each named the four" read as every report naming all four,
             # and Nvidia's reports name three of them; "named it, under its Senate number" called a Senate bill named before his House bill
             # existed his own. The route from the rows: one or more of the bills, per side; the Senate bill by its number and title, and
@@ -1165,11 +1170,11 @@ def bill_lobbying(u, ctx):
             # story reader 18 #4 (round 19): S. 4615 told once (the dagger); the five bills card 14 points to are the table's two rows
             # (the four shared, by title, and his own); the listings finding in one clause, from the committee rows (asserted below)
             # story reader 19 #15 (round 20): "Each of the 12 names one or more of the four in the table" was hard to parse
-            deck = ('Lobbyists for Anthropic and for Nvidia named chip bills he cosponsors in %d reports each, the same %d as for Moolenaar (card %d); '
-                    'each names at least one of the %s he shares with Moolenaar (the table), and Nvidia’s never named the %s. His own bill (H.R.\u00a09624) '
-                    'passed his committee by %s vote on %s. '
-                    'A report names a bill, not a side.'
-                    % (n_co['anthropic'], n_co['nvidia'], c12, C.word_n(len(shared)), bills[miss_nv[0]]['title'],
+            deck = ('Each company’s %d reports (card %d) name at least one of the %s bills he shares with Moolenaar (the table), and Nvidia’s never '
+                    'named the %s. No report for Anthropic or Nvidia named his own bill by its number (H.R.\u00a09624); one Anthropic report, for a '
+                    'quarter that ended before he introduced it, named the Senate bill of the same title (†). His bill passed his committee by %s '
+                    'vote on %s. A report names a bill, not a side.'
+                    % (n_co['anthropic'], c12, C.word_n(len(shared)), bills[miss_nv[0]]['title'],
                        'voice' if ivt[0] == 'voice' else 'a %s' % ivt[0], when_v))
             assert 'AI OVERWATCH Act (Mast’s)' in ', '.join(bills[k]['title'] + (' (Mast’s)' if k in mast_sp else '') for k in shared)
         else:
@@ -1241,11 +1246,13 @@ def bill_lobbying(u, ctx):
     if u == 'crawford':
         # reader 12 #6, DESIGN_NOTE round 13: his committee on this card, as Mast's and Moolenaar's have theirs; card 16 keeps the gifts
         clause, cm_html, cm_src, n_wit = crawford_cmte(u, ctx)
-        deck += ' ' + clause
+        # story readers 24 #6 and 25 #5 (round 26, rule 4): the 82-listings sentence was said twice (deck and committee section): once,
+        # in the section that draws it
         # DESIGN_NOTE round 18 rule 3, story reader 18 #4 (round 19): the headline is the lobbying finding the card's table draws; the
         # committee's witness finding is the deck's last clause (the committee section below draws it)
         assert strip_rows[1][2] == [1, 0, 0]
         assert 'none comes from Anthropic, Nvidia or a policy group Open Philanthropy funds' in cm_html and str(n_wit) in clause
+        assert str(n_wit) in cm_html and str(n_wit) not in deck, (n_wit, deck)
         body += cm_html
         src = src.rstrip('.') + '; ' + cm_src + '.'
     kick = {'mast': 'Mast: his bills and the lobbying', 'moolenaar': 'Moolenaar: his bills and the lobbying',

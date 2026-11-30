@@ -649,7 +649,19 @@ release of Dec 19, 2025 already listed ARI as a supporter of Mast's bill.
   read, from its capture index, with the answers saved whole and the table rebuilt and checked by `scripts/links_archive.py`
   (a tenth step of `build_all.py`). A "none" is written only when a control page known to be captured came back with a
   capture. The captures were not compared with the copies read for these records.
-- **Twenty-fifth readings** of the cards as changed are owed and follow this version.
+- **Twenty-fifth readings** (a story reader and a number reader, both on all 20 cards; each found both faults planted in its
+  copy). A twenty-sixth round:
+  - Correction (one rule for all three): Mast's gift timeline drew only his AI OVERWATCH Act, while Moolenaar's and Crawford's
+    drew every bill of theirs a lobbying report names. Mast's State Department bill, H.R. 5300 (introduced Sept. 11, 2025;
+    Foreign Affairs 27-24 on Sept. 17), is now drawn, and the rule is stated in the same words on all three cards and computed
+    by one function; the three-day test, run again, still finds no gift within three days of an event drawn on his card.
+  - The side-by-side card notes that one of Moolenaar's two former staff tied to the groups began as a minority-staff intern
+    (card 13), and its headline says what its table shows.
+  - Crawford's bills card leads with the 12 reports each from Anthropic and Nvidia and gives the own-bill fact in its deck;
+    the groups' side is defined where it is first used; a shorter timing paragraph on Crawford's gift card; Mast's post is
+    quoted to the end of its sentence; Moolenaar's hearing of June 25, 2026 is marked a year to the day after Jack Clark's
+    testimony; plainer wording on the ads card's "$0".
+- **Twenty-sixth readings** of the cards as changed are owed and follow this version.
 
 ## Second correction of Nov 24, 2026: the Carnegie Endowment's awards, read again from the funder's grants index
 

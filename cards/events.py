@@ -22,10 +22,25 @@ def short_title(title):
     return re.sub(r' (of \d{4}|for Fiscal Year \d{4})$', '', title.strip())
 
 
+def timeline_bills(unit):
+    """Story reader 25 #3 (round 26; DESIGN_NOTE round 26): ONE rule for the bills drawn on each chairman's gift timeline: every bill of his
+    that a lobbying report read here names (filed for Anthropic, for Nvidia, or for the groups' action funds), i.e. the bills on his
+    bills card. Before, the rule was "a report for Anthropic or Nvidia names", which left out only Mast's H.R. 5300 (named by the action
+    funds' reports alone), so his timeline drew one bill and the three-day test ran on fewer events for him than for the others."""
+    import money_cards as M
+    out = [r for r in D.rows('lobbying', 'bills', unit=unit, kind='bill_role')
+           if D.num(r['reports_anthropic']) or D.num(r['reports_nvidia']) or D.num(r['reports_network'])]
+    # the old rule's bills are all kept; the new rule adds only bills the groups' reports alone name
+    assert {b['row_id'] for b in M.chip_bills(unit)} <= {r['row_id'] for r in out}, unit
+    # the same set as the bills the reports read here name, 2025 on, every side (the bills card's set), for the bills drawn from 2025
+    named = {r['bill'] for r in D.rows('lobbying', 'reports_naming_bills', unit=unit, status='found') if r['year'] >= '2025'}
+    assert named <= {r['bill'] for r in out}, (unit, named)
+    return out
+
+
 def bill_events(unit):
     out = []
-    import money_cards as M
-    for b in M.chip_bills(unit):
+    for b in timeline_bills(unit):
         role = b['role']
         verb = {'sponsor': 'Introduces', 'original cosponsor': 'Original cosponsor of', 'cosponsor': 'Cosponsors'}.get(role, role)
         # reader 2 (Nov 30): name the bill before its number
@@ -35,9 +50,8 @@ def bill_events(unit):
 
 
 def vote_events(unit):
-    """Committee votes to report one of the member's chip bills (the bills a report for Anthropic or Nvidia names)."""
-    import money_cards as M
-    titles = {b['bill']: b['title'] for b in M.chip_bills(unit)}
+    """Committee votes to report one of the bills drawn on his timeline (timeline_bills: the bills a report read here names)."""
+    titles = {b['bill']: b['title'] for b in timeline_bills(unit)}
     mine = set(titles)
     out, seen = [], set()
     for v in D.rows('lobbying', 'committee_actions', unit=unit, kind='committee_vote_record'):
@@ -55,7 +69,7 @@ def vote_events(unit):
                       'vote', 'lobbying/rows/committee_actions.tsv ' + v['row_id']))
     # DESIGN_NOTE round 11 (reader 10 #3): the chairman's own committee's vote on his own bill, where that bill is not a Foreign Affairs
     # bill (Crawford's Intelligence Authorization Act: Intelligence ordered it reported by voice vote, row LB-CA0224)
-    for b in M.chip_bills(unit):
+    for b in timeline_bills(unit):
         if b['role'] != 'sponsor' or 'Foreign Affairs' in b['committees']:
             continue
         com = re.match(r'(.+?)(?: \(Permanent Select\))? Committee$', b['committees'].split(';')[0].strip()).group(1)
