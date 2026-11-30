@@ -134,6 +134,25 @@ def in_order(u, ctx):
             up_d.setdefault(m_.group(1), e['date'])
         tri.setdefault(m_.group(1), []).append(('▲' if e['shape'] == 'up' else '▼') + '\u00a0' + MONTHS[int(e['date'][5:7]) - 1] + '\u00a0' + e['date'][:4])
     if len(tri) > 1:
+        # reader 16 #7 (round 17): the bill-by-bill key named five or six bills before their card; one line points to that card
+        named = {r['bill'] for r in D.rows('lobbying', 'reports_naming_bills', unit=u, status='found') if r['year'] >= '2025'}
+        assert set(num_.values()) == named, (sorted(num_.values()), sorted(named))
+        before = []
+        for k in tri:
+            if not any(x.startswith('▼') for x in tri[k]):
+                ord_ = [r for r in D.rows('lobbying', 'committee_actions', kind='bill_action')
+                        if r['words'].startswith(num_[k] + ':') and 'Ordered to be Reported' in r['words']]
+                if ord_:
+                    assert ord_[0]['date'] < up_d[k], (k, ord_[0]['date'], up_d[k])
+                    before.append('the %s’s (%s, %s) came before he signed on (%s)' % (
+                        k, ord_[0]['committee'].replace(' Committee', ''), dfmt(ord_[0]['date']), dfmt(up_d[k])))
+        own_v = any(e['tag'] == 'vote' and not e['label'].startswith('Foreign Affairs') for e in evs)
+        bl_card = ctx.get('where', {}).get(('bill_lobbying', u))
+        leg += ('<div class="cap" style="margin:4px 2px 0;font-size:10.6px;color:#4A4843">The ▲ and ▼ in his row are the %s bills on card %d: '
+                '▲ he signs on, ▼ %s approves it%s.</div>'
+                % (word_n(len(tri)), bl_card, 'a committee (Foreign Affairs, or his own for his own bill)' if own_v else 'Foreign Affairs',
+                   ('; one vote is not drawn: ' + '; '.join(before)) if before else ''))
+    if False:
         # a bill with no ▼ whose committee did vote (in another committee, before he signed on) says why its vote is not drawn
         for k in tri:
             if not any(x.startswith('▼') for x in tri[k]):
@@ -284,11 +303,14 @@ def in_order(u, ctx):
             'a lobbyist at firms it hired', 'a lobbyist at a firm it hired'))
     else:
         nv_txt = '%s (%s; its employees and PAC nothing)' % (usd(sf['nv']), ' and '.join(nv_parts))
-    both = ('Counted as on card %d, Anthropic’s side (its employees, AnthroPAC, lobbyists at firms it hired) comes to %s for him; '
-            'Nvidia’s side, to %s.' % (ctx.get('where', {}).get(('every_side_three', 'all'), 19), usd(sf['ant']), nv_txt))
-    note = (near_note + ' ' + ('' if route_in_deck else went(u, jfc_card=ctx.get('where', {}).get(GLOSS_FIRST['jfc']))) + (
-        ' Not in the running total: %s.' % '; '.join(left) if left else '') + ' ' + both).strip()
-    body = '<div class="box chart">' + svg + leg + '</div>' + '<div class="note">%s</div>' % e_(note)
+    # reader 16 #8 (round 17): both sides in one short sentence; the note in two labelled parts, timing and money
+    both = ('Both sides for him, counted as on card %d: Anthropic’s side %s; Nvidia’s side %s.' % (
+        ctx.get('where', {}).get(('every_side_three', 'all'), 19), usd(sf['ant']), nv_txt))
+    money_note = ((('' if route_in_deck else went(u, jfc_card=ctx.get('where', {}).get(GLOSS_FIRST['jfc']))) + (
+        ' Not in the running total: %s.' % '; '.join(left) if left else '')).strip() + ' ' + both).strip()
+    body = ('<div class="box chart">' + svg + leg + '</div>' +
+            '<div class="note"><b>Timing.</b> %s</div><div class="note" style="margin-top:4px"><b>The money.</b> %s</div>' % (
+                e_(near_note), e_(money_note)))
     return card(ctx, '%s: the gifts in order' % W['short'], hl, body, deck, nxt=ctx.get('nxt'))
 
 
@@ -333,7 +355,7 @@ def _clause(e, u=None, where=None):
             assert 'listed as "Dmitri Alperovitch Assistant Professor, Johns Hopkins School of Advanced International Studies"' in rb[0]['words']
             # reader 15 #20 (round 16): his spelling, said once where his words first appear (the post's own word is "adviser")
             who = ('Ben Buchanan, listed as an assistant professor at Johns Hopkins, who calls himself “an outside advisor to AI and '
-                   'cybersecurity companies, such as Anthropic” (his spelling),')
+                   'cybersecurity companies, such as Anthropic” (he spells it “advisor”),')   # reader 16 #15 (round 17): an aside a reader can decode
         return '%s testified at his committee (%s)' % (who, when)
     if e['tag'] == 'ownletter':
         return 'he and his committee’s senior minority member wrote to Huang (%s)' % when
@@ -372,11 +394,26 @@ def _short(e):
         return 'the chairmen released a letter to Huang'
     if e['tag'] == 'ownletter':
         return 'he wrote to Huang'
+    # number reader 16 (round 17): the check runs over every drawn mark, Anthropic's lane too
+    if e['tag'] == 'lobbying':
+        qy, qn = re.match(r'(\d{4}) Q(\d) report', lab).groups()
+        span = {'1': 'Jan.–Mar.', '2': 'Apr.–June', '3': 'July–Sept.', '4': 'Oct.–Dec.'}[qn]
+        return 'the first of Anthropic’s lobbying reports for %s %s that name a bill of his was posted' % (span, qy)
+    if e['tag'] == 'event' and re.match(r'Anthropic gives (the group|it) \$\d+M', lab):
+        # a noun phrase (the banned-phrase check refuses "Anthropic gave", which elsewhere counted employees' money as the company's)
+        m = re.match(r'Anthropic gives (?:the group|it) (\$\d+M)( more)?$', lab)
+        return 'Anthropic’s %s%s gift to Public First Action' % ('second ' if m.group(2) else '', m.group(1))
+    if e['tag'] == 'tvrun':
+        return 'the group’s TV spots began to run'
     raise AssertionError(lab)
 
 
 def _near_gifts(u, money, evs, a, b, where):
-    mine = [e for e in evs if (e['lane'] == 'him' or e['tag'] == 'adrun')]
+    # number reader 16 (round 17): every mark the chart draws (his lane and Anthropic's), not only his own events
+    mine = [e for e in evs if e['lane'] in ('him', 'anth')]
+    # a TV run that starts with the online ad is one start, said once
+    _ad = {e['date'] for e in mine if e['tag'] == 'adrun'}
+    mine = [e for e in mine if not (e['tag'] == 'tvrun' and e['date'] in _ad)]
     who = {'emp': 'an employee’s', 'jfc': 'an employee’s', 'pac': 'AnthroPAC’s', 'netpac': 'ARI’s PAC’s', 'lob': 'a lobbyist’s'}
     parts = []
     # DESIGN_NOTE round 16 (reader 15 #8): every gift drawn is checked (the window's too), and the result is said on all three cards
@@ -388,7 +425,9 @@ def _near_gifts(u, money, evs, a, b, where):
                 rel = 'the same day as' if gap == 0 else '%s %s' % ('a day' if gap == 1 else '%s days' % word_n(gap), 'after' if e['date'] < d else 'before')
                 near.append('%s %s' % (rel, _short(e)) if gap == 0 else '%s %s' % (rel, _short(e)))
         if near:
-            parts.append('%s %s (%s), %s' % (who[k], usd(v), dfmt(d), ' and '.join(near)))
+            # round 17 look: four events near one gift read as a chain of "and"s; a list
+            lst = near[0] if len(near) == 1 else (', '.join(near[:-1]) + (', and ' if len(near) > 2 else ' and ') + near[-1])
+            parts.append('%s %s (%s), %s' % (who[k], usd(v), dfmt(d), lst))
     word_head = 'One gift falls' if len(parts) == 1 else '%s gifts fall' % word_n(len(parts)).capitalize()
     if not parts:
         return ' No gift drawn here falls within %s days of an event drawn here.' % word_n(NEAR_DAYS)
@@ -404,6 +443,9 @@ def _near(evs, a, b, u=None, where=None):
     """What a gift window falls near: his own events (lane him) and the ad naming him, from the timeline's rows; and the events named."""
     mine = [e for e in evs if (e['lane'] == 'him' or e['tag'] == 'adrun')]
     inside = [e for e in mine if a <= e['date'] <= b]
+    # number reader 16 (round 17): "none of the events drawn ... falls in the window" covers Anthropic's lane too: checked here
+    if not inside:
+        assert not [e for e in evs if e['lane'] == 'anth' and a <= e['date'] <= b], [(e['date'], e['label']) for e in evs if e['lane'] == 'anth' and a <= e['date'] <= b]
     if inside:
         return ('In the window: %s.' % '; '.join(_clause(e, u, where) for e in sorted(inside, key=lambda e: e['date'])), inside)
     bef = max((e for e in mine if e['date'] < a), key=lambda e: e['date'], default=None)

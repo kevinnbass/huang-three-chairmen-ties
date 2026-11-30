@@ -518,7 +518,17 @@ release of Dec 19, 2025 already listed ARI as a supporter of Mast's bill.
   - The who-is-who card keeps the prospectus's "generally" (the trust generally can elect a majority of the board); the
     posts card scopes its ARI search to the chairmen's five accounts and points to the committee account's repost of ARI
     (card 11); Moolenaar's card dates the Ratepayer bill's committee vote (July 21, 2026) and his sign-on (Sept. 2, 2026).
-- **Sixteenth readings** of the cards as changed are owed and follow this version.
+- **Sixteenth readings** (a story reader and a number reader, both on all 20 cards; each found both faults planted in its
+  copy; no real major from the story reader, the third in a row). A seventeenth round:
+  - The posts card had said a search of the chairmen's accounts "finds none naming ARI"; that search looked for ARI's full
+    name and its president's name only, not the short name or ARI's handle, the form of the one ARI repost by Moolenaar's
+    committee account. The card now says what was searched and what was not, and names the five accounts.
+  - The check for gifts within three days of a drawn event now runs over every mark a gift card draws, Anthropic's included:
+    Crawford's July 22 gift is listed against the four events it falls near; Mast's and Moolenaar's cards still have none.
+  - Each gift card's note is in two parts, timing and money, with both sides for the chairman in one sentence.
+  - The ads card gives Reuters's indirect speech as Reuters's words, not as the spokesperson's; Crawford's bills card leads with
+    what is new for him; the people card says the four "have held posts both at" the committee and the groups.
+- **Seventeenth readings** of the cards as changed are owed and follow this version.
 
 ## Second correction of Nov 24, 2026: the Carnegie Endowment's awards, read again from the funder's grants index
 

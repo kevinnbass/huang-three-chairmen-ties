@@ -8,8 +8,8 @@ House records, tax returns, Google's ad report, TV stations' political files, th
 in [`data/`](data/), and one command rebuilds every table, the figure, the cards and this file from them and checks the
 result: see [Rebuild everything](#rebuild-everything). The fourth version corrects several statements of the third; each
 correction, and its cause, is in [`CHANGES.md`](CHANGES.md). Three independent audits read the third version. In the
-fourth, the rows are checked by script, and the cards have been read fifteen times for their story and fifteen times for
-their numbers (see [The audits](#the-audits)); the fixes the readings asked for are in this version, and a sixteenth
+fourth, the rows are checked by script, and the cards have been read sixteen times for their story and sixteen times for
+their numbers (see [The audits](#the-audits)); the fixes the readings asked for are in this version, and a seventeenth
 reading of the cards as changed follows it. A tie is a record with a date. Nothing here says why anyone acted.
 
 ![The figure](figures/nv13-three-chairmen.png)
@@ -34,7 +34,7 @@ each kind of record searched for, and whether it was found, found absent, not ye
 | [2](cards/png/02-summons-all.png) | All three | Three chairmen gave Jensen Huang a choice: an interview, or a subpoena |
 | [3](cards/png/03-rivals-all.png) | All three | Anthropic and Nvidia clashed over chip exports in 2025, and do business together |
 | [4](cards/png/04-givers-all.png) | All three | Two people gave to all three chairmen, $49,000 and $21,000, and a third person gave to Mast and Moolenaar |
-| [5](cards/png/05-circle-all.png) | All three | Five people have held roles on both sides: at Open Philanthropy or groups it funds, and at Anthropic, its trust or Public First Action |
+| [5](cards/png/05-circle-all.png) | All three | Five people have had a role or a stake on both sides: at Open Philanthropy or groups it funds, and at Anthropic, its trust or Public First Action |
 | [6](cards/png/06-the_ads-all.png) | All three | A group Anthropic funds ran ads praising Mast and Moolenaar for backing export controls on AI chips |
 | [7](cards/png/07-in_order-mast.png) | Mast | $52,000 of the $57,000 from Anthropic’s employees came in 13 days, April 29–May 11, 2026 |
 | [8](cards/png/08-bill_lobbying-mast.png) | Mast | Anthropic’s lobbyists named Mast’s AI chip-export bill in 8 reports; Nvidia’s named it in 6 |
@@ -42,14 +42,14 @@ each kind of record searched for, and whether it was found, found absent, not ye
 | [10](cards/png/10-in_order-moolenaar.png) | Moolenaar | $21,000 of the $31,750 from Anthropic’s employees came in 5 days, May 16–20, 2026 |
 | [11](cards/png/11-bill_lobbying-moolenaar.png) | Moolenaar | Anthropic’s and Nvidia’s lobbyists each named bills Moolenaar sponsors or cosponsors in 12 reports |
 | [12](cards/png/12-committee-moolenaar.png) | Moolenaar | Anthropic co-founder Jack Clark testified before Moolenaar’s committee, with Moolenaar presiding |
-| [13](cards/png/13-people-moolenaar.png) | Moolenaar | Four people link Moolenaar’s committee to groups funded by Open Philanthropy or its related foundation, Good Ventures |
+| [13](cards/png/13-people-moolenaar.png) | Moolenaar | Four people have held posts both at Moolenaar’s committee and at groups funded by Open Philanthropy or its related foundation, Good Ventures |
 | [14](cards/png/14-in_order-crawford.png) | Crawford | $35,000 of the $45,500 from Anthropic’s employees went to his joint fundraising committee on a single day, Oct. 5, 2026 |
-| [15](cards/png/15-bill_lobbying-crawford.png) | Crawford | Anthropic’s and Nvidia’s lobbyists each named the chip bills Crawford cosponsors in 12 reports, the same 12 counted for Moolenaar |
+| [15](cards/png/15-bill_lobbying-crawford.png) | Crawford | One Anthropic lobbying report named Crawford’s own bill, and none of the 82 witness listings at his committee came from either company |
 | [16](cards/png/16-lobby_committee-crawford.png) | Crawford | Only Crawford got gifts from lobbyists at firms Anthropic hired: $6,000, in April 2026 |
-| [17](cards/png/17-said-all.png) | All three | None of the three chairmen’s five accounts named Anthropic in 4,279 posts and reposts since Jan. 2025 |
+| [17](cards/png/17-said-all.png) | All three | None of the three chairmen’s own five X accounts named Anthropic in 4,279 posts and reposts since Jan. 2025 |
 | [18](cards/png/18-meets-all.png) | All three | Each chairman’s committee heard from someone tied to Anthropic, at Crawford’s a self-described adviser |
 | [19](cards/png/19-every_side_three-all.png) | All three | $143,750 from Anthropic’s employees, PAC and lobbyists at firms it hired, to the three and their fundraising committees; $22,000 from Nvidia’s side |
-| [20](cards/png/20-closing-all.png) | All three | Three more sets of filings, due by Feb. 2, 2027, could change what these cards show |
+| [20](cards/png/20-closing-all.png) | All three | The Dec. 1–2 interviews and three sets of filings due by Feb. 2, 2027 could change what these cards show |
 
 ## What this is
 
@@ -370,12 +370,12 @@ disposition of every finding are in [`audit/`](audit/). They read records of the
 re-read every record from its source, and where it found the third version wrong it says so in `CHANGES.md`. This fourth
 version has been checked by script only (`scripts/verify_nv13.py`); its rows have not been read by an independent reader.
 
-The 20 cards were read in fifteen rounds, each time by readers new to them: Claude, the model that drafted them, in fresh
+The 20 cards were read in sixteen rounds, each time by readers new to them: Claude, the model that drafted them, in fresh
 sessions given only the cards and the rows. In each round a story reader judged whether each card, and the post as a
 whole, reads clearly and fairly, and a number reader looked up the row behind every number printed (the committee vote
-tallies from page images of the vote records). Each reader's copy held two faults planted on purpose; all thirty readers
-found both of theirs. The findings of all fifteen rounds are worked into the cards, as [`CHANGES.md`](CHANGES.md) lists;
-a sixteenth round reads the cards as changed. No reader from another maker has read the cards.
+tallies from page images of the vote records). Each reader's copy held two faults planted on purpose; all thirty-two readers
+found both of theirs. The findings of all sixteen rounds are worked into the cards, as [`CHANGES.md`](CHANGES.md) lists;
+a seventeenth round reads the cards as changed. No reader from another maker has read the cards.
 
 ## What is in this repository
 

@@ -18,8 +18,12 @@ def _src_summons():
     newest = re.search(r'newest (\d{4}-\d\d-\d\d)', su['SU-subpoena-none']['words']).group(1)
     a, b = su['SU-20261104-letter-pdf']['date'], newest
     assert a[:7] == b[:7]
-    return ('Sources: the three committees’ releases and letters, %s–%d, %s; Nvidia’s filings of Nov. 12 and 23, 2026; The New York Times, '
-            'Oct. 29, 2026.' % (dfmt(a, False), int(b[8:10]), a[:4]))
+    # reader 16 #14 (round 17): the filings' dates against the events' dates (Nov. 11, 22): each filed the next day, from the event rows
+    ev = {r['row_id']: r for r in D.rows('ads', 'shared_events')}
+    fd = [re.search(r"8-K of (\w+ \d+), 2026", ev[k]['words']).group(1) for k in ('AK-EV-2026-11-11', 'AK-EV-2026-11-22')]
+    assert fd == ['Nov 12', 'Nov 23'] and [ev[k]['date'] for k in ('AK-EV-2026-11-11', 'AK-EV-2026-11-22')] == ['2026-11-11', '2026-11-22']
+    return ('Sources: the three committees’ releases and letters, %s–%d, %s; Nvidia’s filings, each made the day after the event (Nov. 12 and '
+            '23, 2026); The New York Times, Oct. 29, 2026.' % (dfmt(a, False), int(b[8:10]), a[:4]))
 
 
 def tok(s):
@@ -762,8 +766,9 @@ def _paid_panel():
     # the row quotes Reuters' sentence: the spokesperson's words end at "donors"; "declining to disclose the rest of them" is Reuters'
     said, rest = coal.split(', declining to disclose')
     assert said == 'comes from a broad coalition of donors' and rest.strip() == 'the rest of them', (said, rest)
-    note = ('The group need not name its donors; a spokesperson told Reuters its money “%s” and, Reuters wrote, declined to name the rest. '
-            'Anthropic says its gifts “%s”. No record shows whose money paid for these ads.' % (e(said), e(terms)))   # reader 8 #14: said once
+    # number reader 16 (round 17): Reuters gives the spokesperson's answer in indirect speech: the quoted words are Reuters's, said so
+    note = ('The group need not name its donors; Reuters wrote that a spokesperson said its money “%s”. '
+            'Anthropic says its gifts “%s”. No record shows whose money paid for these ads.' % (e(coal), e(terms)))   # reader 8 #14: said once
     return tiles, note
 
 
@@ -932,7 +937,7 @@ def bill_lobbying(u, ctx):
         # reader 11 #13 (Nov 30): "passed" read as the House; the release listed ARI among the bill's backers (not the committee's)
         # number reader 14 (round 15): the words are the spelled-out short title's, not the official ("full") title's
         # reader 15 #14 (round 16): "spelled-out short title" was jargon: the term, and where it comes from, in plain words
-        deck = ('His AI OVERWATCH Act would require a license to export advanced AI chips to “Covered High-Risk Actors” (the term in the bill’s short title); '
+        deck = ('His AI OVERWATCH Act would require a license to export advanced AI chips to “Covered High-Risk Actors” (the bill’s own term); '
                 'his committee approved it %s–%s on '
                 'Jan. 21, 2026. The committee’s release introducing it listed ARI, a policy group Open Philanthropy funds (card %d), among the bill’s backers. Axios '
                 'reported that Anthropic supports it; no record here gives Nvidia’s position. A report names a bill, not the side the lobbyist took.'
@@ -1084,7 +1089,7 @@ def bill_lobbying(u, ctx):
                       '<td class="w">%s</td></tr>' % (lab, sub, *[('%d%s' % (v, '†' if (i == 1 and j == 0) else '')) if v else '–' for j, v in enumerate(vals)])
                       for i, (lab, sub, vals) in enumerate(strip_rows))
         table_c = ('<table style="width:100%%;border-collapse:collapse;font-size:10.4px;line-height:1.28"><tr style="color:#77736A;font-size:8.6px;'
-                   'font-weight:700"><td>Reports naming</td><td class="a">Anthropic</td><td class="n">Nvidia</td><td class="w">Funds²</td></tr>%s</table>'
+                   'font-weight:700"><td>Reports naming</td><td class="a">Anthropic</td><td class="n">Nvidia</td><td class="w">Funds*</td></tr>%s</table>'
                    '<style>td{padding:3px 2px;border-top:1px solid #EEEBE2;vertical-align:top}td.a,td.n,td.w{text-align:right;font-weight:700;white-space:nowrap;width:58px}'
                    'td.a{color:#9A3E20}td.n{color:#4A4843}td.w{color:#5B4182}</style>') % trs
         note = ''
@@ -1094,13 +1099,29 @@ def bill_lobbying(u, ctx):
     grid_box = '' if u == 'crawford' else '<div class="box chart"><div class="sec" style="margin:0 0 4px">%s</div>%s%s</div>' % (chart_title, grid, leg)
     if u == 'crawford':
         table = table_c
-        defn = '²Action funds as on card %d; one report can name several bills.' % ctx['where'][('bill_lobbying', first_bl)]
+        # reader 16 #18 (round 17): no ¹ on this card, so the mark is an asterisk
+        defn = '*Action funds as on card %d; one report can name several bills.' % ctx['where'][('bill_lobbying', first_bl)]
     body = (grid_box + lobby_box + '<div class="box">%s</div>' % table +
             '<div class="note">%s %s</div>' % (defn, (note + ' ' + dagger).strip()) + extra)
     if u == 'crawford':
         # reader 12 #6, DESIGN_NOTE round 13: his committee on this card, as Mast's and Moolenaar's have theirs; card 16 keeps the gifts
-        clause, cm_html, cm_src = crawford_cmte(u, ctx)
+        clause, cm_html, cm_src, n_wit = crawford_cmte(u, ctx)
         deck += ' ' + clause
+        if same:
+            # reader 16 #4 (round 17): the headline says what is new for Crawford; the shared-12 finding stays first in the deck
+            own_n = strip_rows[1][2]
+            assert own_n == [1, 0, 0]
+            hl = ('One Anthropic lobbying report named Crawford’s own bill, and none of the %d witness listings at his committee came '
+                  'from either company' % n_wit)
+            first = ('The %s chip bills he cosponsors, Mast’s %s among them, are counted for Moolenaar too (card %d), with the same reports. '
+                     % (C.word_n(len(shared)), bills[mast_sp[0]]['title'], c12))
+            assert deck.startswith(first), deck[:160]
+            deck = ('Anthropic’s and Nvidia’s lobbyists each named the %s chip bills he cosponsors, Mast’s %s among them, in %d reports, the '
+                    'same %d counted for Moolenaar (card %d). ' % (C.word_n(len(shared)), bills[mast_sp[0]]['title'], n_co['anthropic'],
+                                                                n_co['nvidia'], c12)) + deck[len(first):]
+            # the headline now carries the committee's witness finding: the deck does not repeat it
+            assert deck.endswith(' ' + clause)
+            deck = deck[:-len(' ' + clause)]
         body += cm_html
         src = src.rstrip('.') + '; ' + cm_src + '.'
     kick = {'mast': 'Mast: his bills and the lobbying', 'moolenaar': 'Moolenaar: his bills and the lobbying',
@@ -1213,4 +1234,4 @@ def crawford_cmte(u, ctx):
             'Anthropic; dashed, a briefing whose release names no one; navy, an open event.</div>')
     html = ('<div class="sec" style="margin:10px 0 4px">His committee, Intelligence</div>' +
             '<div class="box"><ul class="feed">%s</ul>%s</div>' % (feed, ckey) + '<div class="note">%s</div>' % com_note)
-    return clause, html, 'the Intelligence Committee’s witness lists, hearing statement and release'
+    return clause, html, 'the Intelligence Committee’s witness lists, hearing statement and release', int(n_list)

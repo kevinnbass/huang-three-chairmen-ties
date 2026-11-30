@@ -565,7 +565,8 @@ def _base_rates():
         # reader 4 #12: Nvidia's employees were not counted across Congress (say so); its PAC gave to no one at all (rows ANT007-009)
         # reader 6 #16 (Nov 30): say why: the ledger of every member's lines was built for Anthropic's employees only
         # reader 8 #12 (Nov 30): plain words for the ledger note
-        5: ('not counted for all of Congress: only Anthropic’s employees were counted member by member', None, []),
+        # reader 16 #13 (round 17): the narrow column wrapped this to six lines; the reason goes to the footnote (†)
+        5: ('not counted†', None, []),
         6: ('0 of %d: its reports list no contribution at all' % serving, 0.0, [r['row_id'] for r in nvp]),
         8: (', '.join('%s %s' % (g.upper(), tr[g]['candidates']) for g in nv_only) + ' candidates, members or not', None, [tr[g]['row_id'] for g in nv_only]),
     }
@@ -694,12 +695,16 @@ def every_side_three(u, ctx):
     assert len(both_g) == 1
     bg = [r for r in D.rows('money', 'trade_pacs', kind='trade_pac_gift:' + both_g[0])]
     assert len(bg) == 3 and all(r['status'] == 'none' for r in bg), [r['row_id'] for r in bg]
+    # reader 16 #13 (round 17): SIA and ITI spelled out at first use (the deck), from the trade groups' rows
+    FULLG = {'sia': 'the Semiconductor Industry Association (SIA)', 'iti': 'the Information Technology Industry Council (ITI)'}
+    _tw_ = ' '.join(r['words'] for r in D.rows('money', 'trade_pacs'))
+    assert all(FULLG[g].split(' (')[0].replace('the ', '', 1) in _tw_ for g in nv_only_g)
     deck = ('%s of it is the employees’ own money. Of that, %s went through joint fundraising committees (%s), and %s of it was not on '
             'the chairmen’s campaign or PAC reports by Oct. 14 (card%s %s). Nvidia’s side is lobbyists at firms it hired and the PACs of '
             '%s, %s trade groups that list Nvidia but not Anthropic; its employees and PAC gave nothing. '
             'The groups’ %s (ARI’s PAC %s, lobbyists at firms they hired %s) is counted apart.'
             % (usd(emp), usd(jg_t), jparts, usd(jn_t), 's' if len(jn_who) > 1 else '', jn_ref.replace(', ', ' and '),
-               ' and '.join(GN[g] for g in nv_only_g), C.word_n(len(nv_only_g)), usd(ari_t + net_l), usd(ari_t), usd(net_l)))
+               ' and '.join(FULLG[g] for g in nv_only_g), C.word_n(len(nv_only_g)), usd(ari_t + net_l), usd(ari_t), usd(net_l)))
     # round 16 look: the footnote already says that TechNet, which lists both, gave nothing (asserted above); told once
     key18 = ('<div class="cap" style="margin:0 0 6px">Bars compare the three in each row. Darker part of a bar, and (amount): only lobbyists '
              'the firm named for that client.</div>')
@@ -719,8 +724,9 @@ def every_side_three(u, ctx):
     note = ('*Counted by candidate, members of Congress or not: %s. The last column counts both chambers; card %d counts the %d House members '
             'alone. FEC reports through Oct. 14, 2026 (no employee gift to the three before 2025), Nvidia’s PAC’s through ' + dfmt(nvp_end.pop()) +
             '. Lobbyists’ reports Jan. 2024 to June 2026; '
-            'the rest public %s. SIA: the Semiconductor Industry Association; ITI: the Information Technology Industry Council. %s, which lists '
-            'both companies, gave nothing. Not counted: Public First Action’s ads (card %d), which are not gifts to the chairmen.') % (
+            'the rest public %s. %s, which lists '
+            'both companies, gave nothing. Not counted: Public First Action’s ads (card %d), which are not gifts to the chairmen. †Nvidia’s '
+            'employees were not counted across Congress: only Anthropic’s employees were counted member by member.') % (
         '; '.join(cand_notes), ctx.get('where', {}).get(('lead_three', 'all'), 1), int(_hb['serving']),
         dfmt(pub.pop().split(':', 1)[1]), ' and '.join('TechNet' if g == 'technet' else g.upper() for g in both),
         ctx.get('where', {}).get(('the_ads', 'all'), 6))
@@ -1258,7 +1264,11 @@ def closing(u, ctx):
     filings = [i for i in items if 'report' in i[1].lower()]
     NW = {2: 'two', 3: 'three', 4: 'four', 5: 'five'}
     # reader 11 #26 (Nov 30): one finding in the headline; "dates and amounts, not motives" opens the deck
-    hl = '%s more sets of filings, due by %s, could change what these cards show' % (NW.get(len(filings), len(filings)).capitalize(), dfmt(filings[-1][0]))
+    # reader 16 #20 (round 17): the strip has the interviews too (not filings): the headline counts both, from the items
+    iv = [i for i in items if i[1].startswith('Interviews')]
+    assert len(iv) == 1 and len(items) == len(filings) + 1 and iv[0][4]
+    hl = 'The %s interviews and %s sets of filings due by %s could change what these cards show' % (
+        iv[0][4], NW.get(len(filings), len(filings)), dfmt(filings[-1][0]))
     # reader 6 #29 (Nov 30): the closing line floated between two boxes: it is the deck's first sentence
     # reader 7 #29 (Nov 30): "these" was unclear
     deck = ('The records give dates and amounts, not motives: who gave, who lobbied and who ran ads, and when. Below, what no record shows, '
