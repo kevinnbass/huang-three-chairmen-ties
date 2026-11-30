@@ -2,33 +2,38 @@
 
 <!-- This file is written by scripts/build_readme.py from docs/README.template.md: edit the template, not README.md. Every number below is filled from research/. -->
 
-**Status: draft, fourth version (Nov 30, 2026).** Every record behind the figure, the tables and the post of 20 cards
+**Status: draft, fourth version (Nov 30, 2026).** Every record behind the post of 20 cards, the figure and the tables
 was read again from its source on Nov 29 to 30, 2026. The official ones (FEC filings, lobbying reports, bill records,
 House records, tax returns, Google's ad report, TV stations' political files, the funder's grants index) are saved whole
 in [`data/`](data/), and one command rebuilds every table, the figure, the cards and this file from them and checks the
 result: see [Rebuild everything](#rebuild-everything). The fourth version corrects several statements of the third; each
 correction, and its cause, is in [`CHANGES.md`](CHANGES.md). Three independent audits read the third version. In the
-fourth, the rows are checked by script, and the cards have been read twenty-two times for their story and twenty-two times for
-their numbers (see [The audits](#the-audits)); the fixes the readings asked for are in this version, and a twenty-third
+fourth, the rows are checked by script, and the cards have been read twenty-three times for their story and twenty-three times for
+their numbers (see [The audits](#the-audits)); the fixes the readings asked for are in this version, and a twenty-fourth
 reading of the cards as changed follows it. A tie is a record with a date. Nothing here says why anyone acted.
-
-![The figure](figures/nv13-three-chairmen.png)
-
-Also as [HTML](figures/nv13-three-chairmen.html) (point at a mark on the timeline to read it) and [JPG](figures/nv13-three-chairmen.jpg).
-The image is wide (12,000 pixels): open it and zoom in.
 
 ## The post: 20 cards
 
-The same records are also told as one post of 20 cards, made for social media: who summoned Huang and what is at stake
-between the two companies, the people who gave to more than one chairman, who is who, and the ads and who paid for them;
-then each chairman in turn (the gifts in order, his bills and the lobbying, his committee); then the three side by side, every side counted the same way, and what the records do not show. The cards are in
-[`cards/png/`](cards/png/), 1,290 pixels wide. [`cards/build_cards.py`](cards/build_cards.py) builds every card from the
-rows in `data/`, and each card checks the numbers it prints against those rows as it is built. With `--final --check` it
-stops unless every card's page is the one recorded in `cards/html_sha256.tsv` and the post's order and headlines are those
-in `cards/story_post.tsv`, and unless the completeness matrix in [`matrix/`](matrix/) has no open row: for each chairman,
-each kind of record searched for, and whether it was found, found absent, not yet public or not decidable.
+The records are told as one post of 20 cards, made for social media: who summoned Huang and what is at stake between the
+two companies, the people who gave to more than one chairman, who is who, and the ads and who paid for them; then each
+chairman in turn (the gifts in order, his bills and the lobbying, his committee); then the three side by side, every side
+counted the same way, and what the records do not show. Each card opens full size (1,290 pixels wide) when clicked.
+
+{{CARDS:images}}
+
+[`cards/build_cards.py`](cards/build_cards.py) builds every card from the rows in `data/`, and each card checks the numbers
+it prints against those rows as it is built. With `--final --check` it stops unless every card's page is the one recorded
+in `cards/html_sha256.tsv` and the post's order and headlines are those in `cards/story_post.tsv`, and unless the
+completeness matrix in [`matrix/`](matrix/) has no open row: for each chairman, each kind of record searched for, and
+whether it was found, found absent, not yet public or not decidable. The cards in order:
 
 {{TABLE:cards}}
+
+## The figure
+
+The same records are also drawn as one wide timeline, 12,000 pixels wide:
+[PNG](figures/nv13-three-chairmen.png) (open it and zoom in), [HTML](figures/nv13-three-chairmen.html) (point at a mark on
+the timeline to read it) and [JPG](figures/nv13-three-chairmen.jpg).
 
 ## What this is
 
@@ -282,15 +287,15 @@ disposition of every finding are in [`audit/`](audit/). They read records of the
 re-read every record from its source, and where it found the third version wrong it says so in `CHANGES.md`. This fourth
 version has been checked by script only (`scripts/verify_nv13.py`); its rows have not been read by an independent reader.
 
-The 20 cards were read in twenty-two rounds, each time by readers new to them: Claude, the model that drafted them, in fresh
+The 20 cards were read in twenty-three rounds, each time by readers new to them: Claude, the model that drafted them, in fresh
 sessions given only the cards and the rows. In each round a story reader judged whether each card, and the post as a
 whole, reads clearly and fairly, and a number reader looked up the row behind every number printed (the committee vote
-tallies from page images of the vote records). Each reader's copy held two faults planted on purpose; forty-two of the forty-four
+tallies from page images of the vote records). Each reader's copy held two faults planted on purpose; forty-four of the forty-six
 readers found both of theirs. The nineteenth and twenty-first story readers each found one of their two and missed a fault of
 the same kind, a narrowed scope or a missing side in a headline or lead (Nvidia's side left out of the lead card's comparison;
 the posts card's search period stretched to "never"); the build refuses the first in the cards as published, and builds the
-second's period from the search's own start date. The findings of all twenty-two rounds are worked into the cards, as [`CHANGES.md`](CHANGES.md) lists;
-a twenty-third round reads the cards as changed. No reader from another maker has read the cards.
+second's period from the search's own start date. The findings of all twenty-three rounds are worked into the cards, as [`CHANGES.md`](CHANGES.md) lists;
+a twenty-fourth round reads the cards as changed. No reader from another maker has read the cards.
 
 ## What is in this repository
 

@@ -599,7 +599,20 @@ def build_statements(rows):
         # round 20 (story reader 19 lead): a hearing's subject is its own title, read from the source the row cites
         for ttl in re.findall(r'titled "([^"]+)"', w): need(ttl, t, rel + ' (hearing title)')
         if 'distillation attacks' in w: need('distillation attacks', t, rel)
-        row(rows, row_id=rid, unit=u, kind='release_passage', side=side, date=date, status='found', words=w, src='raw/' + rel, locator='', quote=' || '.join(qs))
+        src = 'raw/' + rel
+        if rid == 'ST-moolenaar-anthropic-opening-20260416':
+            # round 24 (number reader 23 note): the card says he named Anthropic "aloud"; the release is "as prepared for delivery", so
+            # the hearing transcript is cited too: the same sentence in his opening statement, title and date on its first page
+            tr16 = read('house_docs/docs/HHRG-119-ZS00-Transcript-20260416.txt'); n16 = norm(tr16)
+            for q in qs: need(q, tr16, 'transcript 2026-04-16')
+            need('CHINA’S CAMPAIGN TO STEAL AMERICA’S AI EDGE', tr16[:3000], 'transcript 2026-04-16 (title, first page)')
+            need('Thursday, April 16, 2026', tr16[:3000], 'transcript 2026-04-16 (date, first page)')
+            i = n16.find(norm(qs[0])); j = n16.rfind('Chairman Moolenaar. ', 0, i)
+            if i < 0 or j < 0 or re.search(r'(Mr|Ms|Mrs|Chairman)\. [A-Z][a-z]+\. ', n16[j + 20:i]):
+                sys.exit('build stopped: the 2026-04-16 sentence is not in Moolenaar\'s own turn in the transcript')
+            w = w.replace('raised Chinese labs\' "distillation attacks" on American models:', 'raised Chinese labs\' "distillation attacks" on American models and said:') + ' (hearing transcript; the committee\'s release of the statement has the same words)'
+            src += ' ; raw/house_docs/docs/HHRG-119-ZS00-Transcript-20260416.txt'
+        row(rows, row_id=rid, unit=u, kind='release_passage', side=side, date=date, status='found', words=w, src=src, locator='', quote=' || '.join(qs))
     tr = read('house_docs/docs/HHRG-119-ZS00-Transcript-20260625.txt')
     q = need("This week, news broke that Alibaba targeted Anthropic with a distillation attack to steal Anthropic's intellectual property.", tr, 'transcript 2026-06-25')
     ttl = 'China’s Economic Espionage and Subnational Influence in the United States'

@@ -506,8 +506,12 @@ def funding():
     out.append(linkrow('AK-FU-05', 'all', 'pfa_raised', 'pfa', '2026-08-27',
                        "Reuters, Aug 27, 2026: the group \"has raised $100 million to spend on the midterms, according to a "
                        "spokesperson\", who said its money \"comes from a broad coalition of donors, declining to disclose "
-                       "the rest of them\".", 'financetime.org', 'a nonprofit that has raised $100 million to spend on the midterms',
+                       "the rest of them\" (the copy cited carries Reuters' dateline; the earlier-saved FinanceTime copy does not "
+                       "name Reuters).", 'srnnews.com', 'a nonprofit that has raised $100 million to spend on the midterms',
                        amount='100000000'))
+    # round 24 (number reader 23): "Reuters" rests on a copy that names Reuters
+    L.cite('srnnews.com', 'By Dawn Kopecki NEW YORK, Aug 27 (Reuters)')
+    L.cite('srnnews.com', 'said its money comes from a broad coalition of donors, declining to disclose the rest of them')
     out.append(linkrow('AK-FU-06', 'all', 'pfa_raised', 'pfa', '2026-10-14',
                        "Mission Local, Oct 14, 2026: Anthropic's $40 million is \"half of its total fundraising, a "
                        "spokesperson said\"; and a group spokesperson said \"none of the $3.5 million we contributed\" to a "

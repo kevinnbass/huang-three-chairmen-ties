@@ -2,31 +2,68 @@
 
 <!-- This file is written by scripts/build_readme.py from docs/README.template.md: edit the template, not README.md. Every number below is filled from research/. -->
 
-**Status: draft, fourth version (Nov 30, 2026).** Every record behind the figure, the tables and the post of 20 cards
+**Status: draft, fourth version (Nov 30, 2026).** Every record behind the post of 20 cards, the figure and the tables
 was read again from its source on Nov 29 to 30, 2026. The official ones (FEC filings, lobbying reports, bill records,
 House records, tax returns, Google's ad report, TV stations' political files, the funder's grants index) are saved whole
 in [`data/`](data/), and one command rebuilds every table, the figure, the cards and this file from them and checks the
 result: see [Rebuild everything](#rebuild-everything). The fourth version corrects several statements of the third; each
 correction, and its cause, is in [`CHANGES.md`](CHANGES.md). Three independent audits read the third version. In the
-fourth, the rows are checked by script, and the cards have been read twenty-two times for their story and twenty-two times for
-their numbers (see [The audits](#the-audits)); the fixes the readings asked for are in this version, and a twenty-third
+fourth, the rows are checked by script, and the cards have been read twenty-three times for their story and twenty-three times for
+their numbers (see [The audits](#the-audits)); the fixes the readings asked for are in this version, and a twenty-fourth
 reading of the cards as changed follows it. A tie is a record with a date. Nothing here says why anyone acted.
-
-![The figure](figures/nv13-three-chairmen.png)
-
-Also as [HTML](figures/nv13-three-chairmen.html) (point at a mark on the timeline to read it) and [JPG](figures/nv13-three-chairmen.jpg).
-The image is wide (12,000 pixels): open it and zoom in.
 
 ## The post: 20 cards
 
-The same records are also told as one post of 20 cards, made for social media: who summoned Huang and what is at stake
-between the two companies, the people who gave to more than one chairman, who is who, and the ads and who paid for them;
-then each chairman in turn (the gifts in order, his bills and the lobbying, his committee); then the three side by side, every side counted the same way, and what the records do not show. The cards are in
-[`cards/png/`](cards/png/), 1,290 pixels wide. [`cards/build_cards.py`](cards/build_cards.py) builds every card from the
-rows in `data/`, and each card checks the numbers it prints against those rows as it is built. With `--final --check` it
-stops unless every card's page is the one recorded in `cards/html_sha256.tsv` and the post's order and headlines are those
-in `cards/story_post.tsv`, and unless the completeness matrix in [`matrix/`](matrix/) has no open row: for each chairman,
-each kind of record searched for, and whether it was found, found absent, not yet public or not decidable.
+The records are told as one post of 20 cards, made for social media: who summoned Huang and what is at stake between the
+two companies, the people who gave to more than one chairman, who is who, and the ads and who paid for them; then each
+chairman in turn (the gifts in order, his bills and the lobbying, his committee); then the three side by side, every side
+counted the same way, and what the records do not show. Each card opens full size (1,290 pixels wide) when clicked.
+
+[![Card 1 of 20: Anthropic’s employees gave $134,250 to the three chairmen who summoned Jensen Huang and to their fundraising committees](cards/png/01-lead_three-all.png)](cards/png/01-lead_three-all.png)
+
+[![Card 2 of 20: Three chairmen gave Jensen Huang a choice: an interview, or a subpoena](cards/png/02-summons-all.png)](cards/png/02-summons-all.png)
+
+[![Card 3 of 20: Anthropic and Nvidia clashed over chip exports in 2025, and do business together](cards/png/03-rivals-all.png)](cards/png/03-rivals-all.png)
+
+[![Card 4 of 20: Two people gave to all three chairmen: $49,000 and $21,000](cards/png/04-givers-all.png)](cards/png/04-givers-all.png)
+
+[![Card 5 of 20: A group Anthropic funds ran ads praising Mast and Moolenaar for backing export controls on AI chips](cards/png/05-the_ads-all.png)](cards/png/05-the_ads-all.png)
+
+[![Card 6 of 20: Five people have had a role or a stake in both circles: Open Philanthropy’s and Anthropic’s](cards/png/06-circle-all.png)](cards/png/06-circle-all.png)
+
+[![Card 7 of 20: $52,000 of the $57,000 from Anthropic’s employees came in 13 days, April 29–May 11, 2026](cards/png/07-in_order-mast.png)](cards/png/07-in_order-mast.png)
+
+[![Card 8 of 20: Anthropic’s lobbyists named Mast’s AI chip-export bill in 8 reports; Nvidia’s named it in 6](cards/png/08-bill_lobbying-mast.png)](cards/png/08-bill_lobbying-mast.png)
+
+[![Card 9 of 20: Anthropic’s and Nvidia’s chiefs met Mast’s committee only in private: none of its 209 witness listings came from either company](cards/png/09-committee-mast.png)](cards/png/09-committee-mast.png)
+
+[![Card 10 of 20: $21,000 of the $31,750 from Anthropic’s employees came in 5 days, May 16–20, 2026](cards/png/10-in_order-moolenaar.png)](cards/png/10-in_order-moolenaar.png)
+
+[![Card 11 of 20: Anthropic’s and Nvidia’s lobbyists each named bills Moolenaar sponsors or cosponsors in 12 reports](cards/png/11-bill_lobbying-moolenaar.png)](cards/png/11-bill_lobbying-moolenaar.png)
+
+[![Card 12 of 20: Anthropic co-founder Jack Clark testified before Moolenaar’s committee, with Moolenaar presiding](cards/png/12-committee-moolenaar.png)](cards/png/12-committee-moolenaar.png)
+
+[![Card 13 of 20: Four people have held posts both at Moolenaar’s committee and at groups funded by Open Philanthropy or its related foundation, Good Ventures](cards/png/13-people-moolenaar.png)](cards/png/13-people-moolenaar.png)
+
+[![Card 14 of 20: $35,000 of the $45,500 from Anthropic’s employees went to his joint fundraising committee on a single day, Oct. 5, 2026](cards/png/14-in_order-crawford.png)](cards/png/14-in_order-crawford.png)
+
+[![Card 15 of 20: Only Crawford got gifts from lobbyists at firms Anthropic hired: $6,000, in April 2026](cards/png/15-lobby_committee-crawford.png)](cards/png/15-lobby_committee-crawford.png)
+
+[![Card 16 of 20: No lobbying report named Crawford’s own bill, the yearly intelligence authorization](cards/png/16-bill_lobbying-crawford.png)](cards/png/16-bill_lobbying-crawford.png)
+
+[![Card 17 of 20: On their own five X accounts, the three chairmen never named Anthropic in 4,279 posts and reposts since Jan. 2025](cards/png/17-said-all.png)](cards/png/17-said-all.png)
+
+[![Card 18 of 20: Anthropic’s chief executive met Mast’s committee, a co-founder testified at Moolenaar’s, and a self-described outside adviser testified at Crawford’s](cards/png/18-meets-all.png)](cards/png/18-meets-all.png)
+
+[![Card 19 of 20: $143,750 from Anthropic’s employees, PAC and lobbyists at firms it hired, to the three and their fundraising committees; $22,000 from Nvidia’s side](cards/png/19-every_side_three-all.png)](cards/png/19-every_side_three-all.png)
+
+[![Card 20 of 20: The Dec. 1–2 interviews and three sets of filings due by Feb. 2, 2027 could change what these cards show](cards/png/20-closing-all.png)](cards/png/20-closing-all.png)
+
+[`cards/build_cards.py`](cards/build_cards.py) builds every card from the rows in `data/`, and each card checks the numbers
+it prints against those rows as it is built. With `--final --check` it stops unless every card's page is the one recorded
+in `cards/html_sha256.tsv` and the post's order and headlines are those in `cards/story_post.tsv`, and unless the
+completeness matrix in [`matrix/`](matrix/) has no open row: for each chairman, each kind of record searched for, and
+whether it was found, found absent, not yet public or not decidable. The cards in order:
 
 | Card | Whose | Headline |
 |---|---|---|
@@ -45,11 +82,17 @@ each kind of record searched for, and whether it was found, found absent, not ye
 | [13](cards/png/13-people-moolenaar.png) | Moolenaar | Four people have held posts both at Moolenaar’s committee and at groups funded by Open Philanthropy or its related foundation, Good Ventures |
 | [14](cards/png/14-in_order-crawford.png) | Crawford | $35,000 of the $45,500 from Anthropic’s employees went to his joint fundraising committee on a single day, Oct. 5, 2026 |
 | [15](cards/png/15-lobby_committee-crawford.png) | Crawford | Only Crawford got gifts from lobbyists at firms Anthropic hired: $6,000, in April 2026 |
-| [16](cards/png/16-bill_lobbying-crawford.png) | Crawford | No lobbying report names Crawford’s own bill, the yearly intelligence authorization, by its own number |
+| [16](cards/png/16-bill_lobbying-crawford.png) | Crawford | No lobbying report named Crawford’s own bill, the yearly intelligence authorization |
 | [17](cards/png/17-said-all.png) | All three | On their own five X accounts, the three chairmen never named Anthropic in 4,279 posts and reposts since Jan. 2025 |
 | [18](cards/png/18-meets-all.png) | All three | Anthropic’s chief executive met Mast’s committee, a co-founder testified at Moolenaar’s, and a self-described outside adviser testified at Crawford’s |
 | [19](cards/png/19-every_side_three-all.png) | All three | $143,750 from Anthropic’s employees, PAC and lobbyists at firms it hired, to the three and their fundraising committees; $22,000 from Nvidia’s side |
 | [20](cards/png/20-closing-all.png) | All three | The Dec. 1–2 interviews and three sets of filings due by Feb. 2, 2027 could change what these cards show |
+
+## The figure
+
+The same records are also drawn as one wide timeline, 12,000 pixels wide:
+[PNG](figures/nv13-three-chairmen.png) (open it and zoom in), [HTML](figures/nv13-three-chairmen.html) (point at a mark on
+the timeline to read it) and [JPG](figures/nv13-three-chairmen.jpg).
 
 ## What this is
 
@@ -370,15 +413,15 @@ disposition of every finding are in [`audit/`](audit/). They read records of the
 re-read every record from its source, and where it found the third version wrong it says so in `CHANGES.md`. This fourth
 version has been checked by script only (`scripts/verify_nv13.py`); its rows have not been read by an independent reader.
 
-The 20 cards were read in twenty-two rounds, each time by readers new to them: Claude, the model that drafted them, in fresh
+The 20 cards were read in twenty-three rounds, each time by readers new to them: Claude, the model that drafted them, in fresh
 sessions given only the cards and the rows. In each round a story reader judged whether each card, and the post as a
 whole, reads clearly and fairly, and a number reader looked up the row behind every number printed (the committee vote
-tallies from page images of the vote records). Each reader's copy held two faults planted on purpose; forty-two of the forty-four
+tallies from page images of the vote records). Each reader's copy held two faults planted on purpose; forty-four of the forty-six
 readers found both of theirs. The nineteenth and twenty-first story readers each found one of their two and missed a fault of
 the same kind, a narrowed scope or a missing side in a headline or lead (Nvidia's side left out of the lead card's comparison;
 the posts card's search period stretched to "never"); the build refuses the first in the cards as published, and builds the
-second's period from the search's own start date. The findings of all twenty-two rounds are worked into the cards, as [`CHANGES.md`](CHANGES.md) lists;
-a twenty-third round reads the cards as changed. No reader from another maker has read the cards.
+second's period from the search's own start date. The findings of all twenty-three rounds are worked into the cards, as [`CHANGES.md`](CHANGES.md) lists;
+a twenty-fourth round reads the cards as changed. No reader from another maker has read the cards.
 
 ## What is in this repository
 

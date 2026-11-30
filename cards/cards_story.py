@@ -139,7 +139,9 @@ def summons(u, ctx):
     assert 'gathering information for the Chinese' in su['SU-nyt-knew']['words'] and 'Singaporean company' in su['SU-nyt-debunk']['words']
     assert 'customers like Megaspeed' in su['SU-nyt-zero']['words']
     # round 11 (number reader 10 #3, card height): the sub-line repeated the deck; dropped to make room for the Nov. 22 grounds
-    E.append((su['SU-nyt-rizzo']['date'], 'The Times on Alice Huang, a Megaspeed executive', NV, 'tick', ''))
+    # story readers 16 and 23 #16 (round 24): the newspaper had Nvidia's mark: a press mark of its own
+    PRESS = '#B08A3E'
+    E.append((su['SU-nyt-rizzo']['date'], 'The Times on Alice Huang, a Megaspeed executive', PRESS, 'tick', ''))
     # number reader 3 (Nov 30): the release is of Nov 5, the letter itself dated Nov 4
     assert '(letter dated Nov 4)' in su['SU-20261105-letter']['words'] and su['SU-20261105-letter']['date'] == '2026-11-05'
     # reader 6 #18 (Nov 30): who was asked to brief; no row says whether the briefing took place, only that the second letters came first
@@ -236,7 +238,8 @@ def summons(u, ctx):
     kk = [(legend_icon('letter'), 'the chairmen’s letters and statements')]
     if any(x[2] == INK and x[3] == 'tick' for x in E):
         kk.append((legend_icon('tick', INK), 'a chairman’s act'))
-    kk.append((legend_icon('tick', NV), 'Nvidia, Jensen Huang, the Times'))
+    kk.append((legend_icon('tick', NV), 'Nvidia and Jensen Huang'))
+    kk.append((legend_icon('tick', PRESS), 'the press'))
     if any(x[3] == 'tick_open' for x in E):
         kk.append((legend_icon('tick_open', INK), 'still to come'))
     assert {x[3] for x in E} <= {'letter', 'tick', 'tick_open'}
@@ -639,10 +642,17 @@ def lead_three(u, ctx):
     # number reader 21 (round 22): the firms' sums include their own PACs' gifts (rule RUL005): one term for both sides
     # story readers 21 #5 and 22 #3 (round 23, rule 4): the lead's sides note was card 19's arithmetic before the reader knew its terms: one
     # line that keeps both sides, counted alike (like-for-like check), and Nvidia's employees and PAC at nothing; the parts are card 19's
-    ppl = ('%s people; %s gave to all three (card %d). Counting AnthroPAC, its own PAC, and lobbyists and PACs of firms it hired, '
-           'Anthropic’s side comes to %s; Nvidia’s side, counted the same way, to %s (its employees and PAC gave nothing; card %d).' % (
+    # story reader 23 #3 and #10 (round 24): Nvidia's $22,000 holds two trade groups' PACs, which "counted the same way" left out, so the
+    # named parts added to $17,500; and "side" put people's own gifts under a company's name: a side is defined once, here, with every
+    # part, and the caveat that no record shows a company directing a gift (the trade rule was read only for SIA, ITI and TechNet)
+    trade_lists = {r['kind'].split(':')[1]: r['words'] for r in D.rows('money', 'trade_pacs') if r['kind'].startswith('member_list:')}
+    assert all('Nvidia listed, Anthropic not listed' in trade_lists[g] for g in ('sia', 'iti')) and 'Anthropic listed' in trade_lists['technet']
+    assert abs(D.num(t3['usd']) + apac + nl['anthropic'][0] - ant) < 0.005 and abs(nv_lob + nv_tr - nvt) < 0.005
+    ppl = ('%s people; %s gave to all three (card %d). A side is a company’s employees, PAC, and lobbyists and PACs of firms it hired, '
+           'and for Nvidia two trade groups’ PACs; no record shows either company directing a gift. Anthropic’s side: %s; Nvidia’s: %s, '
+           '%s of it the trade groups’; its employees and PAC gave nothing (card %d).' % (
                t3['people'], C.word_n(len(all3)), ctx.get('where', {}).get(('givers', 'all'), 4),
-               usd(ant), usd(nvt), ctx.get('where', {}).get(('every_side_three', 'all'), 19)))
+               usd(ant), usd(nvt), usd(nv_tr), ctx.get('where', {}).get(('every_side_three', 'all'), 19)))
     # DESIGN_NOTE round 10 (readers 2-6, 9): the lead carries the reinstatement; other lead text is cut to hold 538 px
     ev = {r['row_id']: r for r in D.rows('ads', 'shared_events')}
     assert 'resignation' in ev['AK-EV-2026-11-11']['words'] and 'reinstates' in ev['AK-EV-2026-11-22']['words']
@@ -1119,7 +1129,9 @@ def bill_lobbying(u, ctx):
             # drawn in the committee section below, go to the deck
             # story readers 20 #9 and 22 #9 (round 23, rule 4): the headline repeated card 11; it states the card's new finding (the table's
             # second row: no report names his own bill by its number), and the shared 12 open the deck
-            hl = 'No lobbying report names Crawford’s own bill, the yearly intelligence authorization, by its own number'
+            # story reader 23 #8 (round 24; readers 22 and 23 on this headline): "by its own number" was a technicality the headline leaned
+            # on; the plain finding, true of every report (no report names H.R. 9624, asserted below); the Senate counterpart stays in the footnote
+            hl = 'No lobbying report named Crawford’s own bill, the yearly intelligence authorization'
             # DESIGN_NOTE round 18 (story reader 17 #3, #15; number reader 17): "each named the four" read as every report naming all four,
             # and Nvidia's reports name three of them; "named it, under its Senate number" called a Senate bill named before his House bill
             # existed his own. The route from the rows: one or more of the bills, per side; the Senate bill by its number and title, and

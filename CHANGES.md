@@ -619,7 +619,21 @@ release of Dec 19, 2025 already listed ARI as a supporter of Mast's bill.
   - The posts card's period ("since Jan. 2025") is built from the search's own start date.
   - Smaller fixes and shorter headlines on the lead, givers, bills and closing cards; Anthropic's statement on its first gift
     to Public First Action now sits on the ads card.
-- **Twenty-third readings** of the cards as changed are owed and follow this version.
+- **Twenty-third readings** (a story reader and a number reader, both on all 20 cards; each found both faults planted in its
+  copy). A twenty-fourth round:
+  - The lead card now defines a side once with all its parts: Nvidia's $22,000 includes $4,500 from two trade groups' PACs,
+    which the card had left out of its list while saying both sides were counted the same way. It also says that no record
+    shows either company directing a gift.
+  - Moolenaar's sentence of Apr 16, 2026 on the posts card is now cited to the hearing transcript, where he says it in his own
+    opening turn, and no longer only to his statement as prepared for delivery.
+  - The ads card's "Reuters wrote" now rests on a saved copy that carries Reuters' dateline (SRN News); the copy saved before
+    named Reuters only in an image address.
+  - The three gift cards say "no other event" falls within three days of a gift, name the three-day test, and date the
+    nearest pair beyond it; narrow window bands are drawn wide enough to see; AnthroPAC is drawn in Anthropic's colour; the
+    New York Times has its own mark on the summons card; the closing card asks whose money paid for the ads; plainer wording on
+    the Crawford bills card and the side-by-side card.
+  - The README now opens with the 20 cards, in order, instead of the wide figure, which it links.
+- **Twenty-fourth readings** of the cards as changed are owed and follow this version.
 
 ## Second correction of Nov 24, 2026: the Carnegie Endowment's awards, read again from the funder's grants index
 

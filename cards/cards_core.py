@@ -95,11 +95,13 @@ def in_order(u, ctx):
     items = [('<svg width="10" height="10"><circle cx="5" cy="5" r="4" fill="%s"/></svg>' % ANTH, 'employee’s gift, sized by amount; gifts on nearby days stack downward'
               # story reader 21 #6 (round 22): undated dots outside the band read as inside: say what the band is
               # story reader 22 #12 (round 23): one plain sentence
-              + ('; the shaded band is the headline’s window, and every dot outside the band, the one marked with its date too, fell outside it' if ml.get('dated') else ''))]
+              # story reader 23 #5 (round 24): the sentence looped; the band named, and the dated dot said to fall before it (dates from the kit)
+              + (('; the shaded band is the headline’s window; the dot marked %s falls outside it' % ' and '.join(dfmt(x, False) for x in sorted(set(ml['dated']))))
+                 if ml.get('dated') else ''))]
     if 'jfc' in kinds:
         items.append(('<svg width="12" height="12"><circle cx="6" cy="6" r="5.2" fill="%s"/><circle cx="6" cy="6" r="2.4" fill="none" stroke="#FFFFFF"/></svg>' % ANTH, 'to a joint fundraising committee'))
     if 'pac' in kinds:
-        items.append((legend_icon('square', INKT), 'AnthroPAC, Anthropic’s own PAC'))
+        items.append((legend_icon('square', ANTH_D), 'AnthroPAC, Anthropic’s own PAC'))
     if 'netpac' in kinds:
         items.append((legend_icon('square', NET), 'ARI’s PAC (ARI: a policy group Open Philanthropy funds)'))
     if 'lob' in kinds:
@@ -264,7 +266,7 @@ def in_order(u, ctx):
     # never an outside date (DESIGN_NOTE round 8)
     # reader 11 #6, DESIGN_NOTE round 12: the deck carries the finding and its one qualification (no event drawn falls on that day or
     # in the window); the day counts and the near-gift sentence go to the note under the chart
-    if near_txt.startswith('None of the events drawn'):
+    if near_txt.startswith('No other event drawn'):
         near_first, near_rest = near_txt.split('. ', 1)
         near_first += '.'
     else:
@@ -499,16 +501,34 @@ def _near_gifts(u, money, evs, a, b, where):
                     who[k], usd(v), dfmt(d), word_n(NEAR_DAYS), word_n(len(near)), '; '.join('%s (%s)' % (ph, dd) for _, ph, dd in near)))
     # story reader 22 #7 (round 23): the result goes into the deck on all three gift cards in one form (cards 7 and 10 had it only in the
     # note, card 14's two gifts only in the small print); the per-gift sentences stay in the note. Returns (deck sentence, note text).
+    # story reader 23 #6 (round 24): a gift and a mark that look close at the chart's scale but pass the test: the nearest such pair
+    # within a week is named with both dates, on every gift card alike
+    miss = []
+    for d, v, k in sorted(money):
+        for e in mine:
+            gap = M.days_between(min(d, e['date']), max(d, e['date'])) - 1
+            if NEAR_DAYS < gap <= 7:
+                miss.append((gap, d, v, k, e))
+    miss_note = ''
+    if miss:
+        gap, d, v, k, e = min(miss, key=lambda x: (x[0], x[1]))
+        _e = _short(e, u)
+        miss_note = ('The nearest pair beyond the test is %s days apart: %s %s came on %s, and %s on %s.'
+                     % (word_n(gap), who[k], usd(v), dfmt(d), _e, dfmt(e['date'], False)))
+        assert re.search(r' (was|were|is|are|approved|approves|introduced|introduces|testified|testifies|wrote|signed|ran|began|announced|gave|named|posted)\b', _e), _e
     if not parts:
-        return 'No gift falls within %s days of an event drawn here.' % word_n(NEAR_DAYS), ''
+        # story reader 23 #4 (round 24): why three days: one clause, the same on the three gift cards
+        return 'No gift falls within %s days of an event drawn here (the test used on each chairman’s card).' % word_n(NEAR_DAYS), miss_note
     gifts = [('%s %s' % (who[k], usd(v))) for d, v, k in sorted(money) if any(p.startswith('%s %s (%s)' % (who[k], usd(v), dfmt(d))) for p in parts)]
     assert len(gifts) == len(parts), (gifts, parts)
     if len(parts) == 1:
-        head = 'One gift, %s, falls within %s days of an event drawn here (note below).' % (gifts[0], word_n(NEAR_DAYS))
+        head = 'One gift, %s, falls within %s days of an event drawn here, the test used on each chairman’s card (note below).' % (gifts[0], word_n(NEAR_DAYS))
     else:
-        head = '%s gifts, %s, fall within %s days of events drawn here (note below).' % (word_n(len(parts)).capitalize(), and_list(gifts), word_n(NEAR_DAYS))
+        head = '%s gifts, %s, fall within %s days of events drawn here, the test used on each chairman’s card (note below).' % (word_n(len(parts)).capitalize(), and_list(gifts), word_n(NEAR_DAYS))
     note = ' '.join(p[0].upper() + p[1:] for p in parts)
     assert 'that bill' not in note, note
+    if miss_note:
+        note += ' ' + miss_note
     return head, note
 
 
@@ -534,8 +554,9 @@ def _near(evs, a, b, u=None, where=None):
     # reader 9 #15 (Nov 30): one long chain with two dates; split it in two sentences
     # reader 11 #6, DESIGN_NOTE round 12: the deck keeps the first sentence (the qualification); the day counts go to the note under the
     # chart, where "It" would be unclear: name the day or the window
-    txt = (('None of the events drawn on this timeline falls on that day. That day %s.' if one else
-            'None of the events drawn on this timeline falls in the window. The window %s.') % ' and '.join(parts))
+    # story reader 23 #4 (round 24): the window is itself marked on the chart: "no other event"
+    txt = (('No other event drawn on this timeline falls on that day. That day %s.' if one else
+            'No other event drawn on this timeline falls in the window. The window %s.') % ' and '.join(parts))
     if any(x and x['label'].startswith('Ben Buchanan testifies') for x in (bef, aft)):
         txt += ' ' + BUCHANAN_WHO
     # reader 14 #16 (round 15): a lobbying report drawn in Anthropic's lane can sit nearer the window than any of his own events

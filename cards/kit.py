@@ -382,7 +382,8 @@ def dot_timeline(lanes, a, b, width=372, label_months=True, window=None, events_
                 if k == 'jfc':
                     parts.append('<circle cx="%.1f" cy="%.1f" r="%.1f" fill="none" stroke="%s" stroke-width="1"/>' % (xx, cy, max(r - 2.6, 1.2), '#FFFFFF'))
             elif k == 'pac':
-                parts.append(shape('square', xx, cy, r * 0.9, INKT))
+                # story reader 23 #7 (round 24): AnthroPAC was dark ink, the colour the post uses for Nvidia: Anthropic's orange, as on card 19
+                parts.append(shape('square', xx, cy, r * 0.9, ANTH_D))
             elif k == 'lob':
                 parts.append(shape('diamond', xx, cy, r * 1.1, ANTH_D))
             elif k == 'netpac':
@@ -420,7 +421,9 @@ def dot_timeline(lanes, a, b, width=372, label_months=True, window=None, events_
     if window:
         wa, wb, wl = window
         xa, xb = ax.x(wa), ax.x(wb)
-        parts.insert(0, '<rect x="%.1f" y="%.1f" width="%.1f" height="%.1f" fill="%s" fill-opacity="0.07"/>' % (xa, plot_top, max(xb - xa, 2), plot_bottom - plot_top, ANTH))
+        # story reader 23 #5 (round 24): a window of a few days drew 2-3 px at 7% and could not be seen: at least 7 px, darker when narrow
+        _w = max(xb - xa, 7); _x = (xa + xb) / 2 - _w / 2 if xb - xa < 7 else xa
+        parts.insert(0, '<rect x="%.1f" y="%.1f" width="%.1f" height="%.1f" fill="%s" fill-opacity="%s"/>' % (_x, plot_top, _w, plot_bottom - plot_top, ANTH, '0.16' if xb - xa < 12 else '0.07'))
         if wl:
             parts.append(T(min(max((xa + xb) / 2, 60), width - 60), plot_top + 8, wl, 8.8, 700, ANTH_D, 'middle', halo=True))
     # guide lines for top events

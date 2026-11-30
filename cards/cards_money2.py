@@ -782,8 +782,9 @@ def every_side_three(u, ctx):
                  '<div style="font-size:10px;font-weight:700;color:#141413;text-align:right">%s</div></div>'
                  % (SIDE[sd][2], e(SIDE[sd][0].split(':')[0]), max(100 * v / tmx, 1.2), SIDE[sd][1], usd(v)) for sd, v in tot_rows)
     tot_block = ('<div class="sec" style="margin:0 0 3px">Each side, to the three and their fundraising committees, on one scale</div>%s' % tb)
-    key18 = ('<div class="cap" style="margin:8px 0 6px">In the table, bars compare the three chairmen within each row. Darker part of a bar, and '
-             '(amount): only lobbyists the firm named for that client. %s</div>' % named_sentence())
+    # story reader 23 #12 (round 24): the note in plain words, at the deck's grey size
+    key18 = ('<div class="cap" style="margin:8px 0 6px;font-size:10.4px">In the table, each row\u2019s bars compare the three chairmen. The darker '
+             'part of a bar, and the amount in brackets: gifts from lobbyists the firm listed on its filings for that company. %s</div>' % named_sentence())
     ld = D.rows('money', 'lobbyist_gifts', kind='lobbyist_total', side='other')
     pub = {r['status'] for r in ld}
     assert len(pub) == 1
@@ -1261,7 +1262,8 @@ _PRESS = ('nytimes.com', 'techspot.com', 'fortune.com', 'nbcnews.com', 'reuters.
           'datacenterdynamics.com', 'cnbc.com', 'apnews.com', 'semafor.com', 'politico.com', 'bloomberg.com', 'wsj.com', 'washingtonpost.com',
           # number reader 17 (round 18): sites that carry a news agency's or outlet's report (Axios on Yahoo Finance, AP on Global News,
           # Reuters on innoparkit and financetime); the rows read them for the report, so they count as news reports
-          'finance.yahoo.com', 'globalnews.ca', 'innoparkit.com', 'financetime.org')
+          'finance.yahoo.com', 'globalnews.ca', 'innoparkit.com', 'financetime.org',
+          'srnnews.com')   # round 24: SRN News carries Reuters' report of Aug 27, 2026 with its dateline (AK-FU-05)
 RELAY_ROWS = ('AK-FU-05', 'ST-anthropic-iti-20260908', 'SU-20261117-ap', 'SU-202611-mast-spokesperson')
 _ORGS = ('anthropic.com', 'publicfirstaction.us', 'horizonpublicservice.org', 'ari.us', 'cset.georgetown.edu', 'safe.ai', 'ifp.org',
          'cnas.org', 'majorityleader.gov')
@@ -1355,6 +1357,9 @@ def closing(u, ctx):
     assert q.startswith('Nor are they ') and 'for the benefit of Anthropic as an AI developer' in q, q
     uns.append(('Anthropic’s statement, on its first gift to Public First Action, that the policies it backs are not for its own benefit as an AI developer (card %d)'
                 % ctx.get('where', {}).get(('the_ads', 'all'), 5), 'no record here tests that.'))
+    # story reader 23 #15 (round 24): the ads card ends on an open question that this list left out
+    uns.append(('Whose money paid for Public First Action’s ads naming Mast and Moolenaar (card %d)' % ctx.get('where', {}).get(('the_ads', 'all'), 5),
+                'the group need not name its donors, and Anthropic is the only donor any record names.'))
     filings = [i for i in items if 'report' in i[1].lower()]
     NW = {2: 'two', 3: 'three', 4: 'four', 5: 'five'}
     # reader 11 #26 (Nov 30): one finding in the headline; "dates and amounts, not motives" opens the deck

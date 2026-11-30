@@ -10,7 +10,8 @@ Placeholders in the template:
   {{C:key}}  the same as a whole number with commas, 1,316            {{D:key}}  a date of the table as Jul 7, 2026
   {{TIE:CT01}}, {{KEY:ifp}}, {{STAKE:CS09}}  the words of a row of nv13_ties.csv, nv13_key.csv or nv13_stake.csv
   {{TABLE:short}}, {{TABLE:employees}}, {{TABLE:lobbyists}}, {{TABLE:stake}}, {{TABLE:key}}  tables built from those files
-  {{TABLE:cards}}  the post's cards, from cards/story_post.tsv"""
+  {{TABLE:cards}}  the post's cards, from cards/story_post.tsv
+  {{CARDS:images}}  the same cards as images in the post's order, each linked to its PNG in cards/png/"""
 import csv, re, sys
 from pathlib import Path
 
@@ -73,6 +74,12 @@ def build():
     sec = {'all': 'All three', **{m: who[m]['name'].split()[-1] for m in THREE}}
     T['cards'] = ('| Card | Whose | Headline |\n|---|---|---|\n'
                   + ''.join(f'| [{int(r["n"])}](cards/png/{int(r["n"]):02d}-{r["card"]}-{r["unit"]}.png) | {sec[r["unit"]]} | {cell(r["headline"])} |\n' for r in post))
+    # the same cards as images, in the post's order, each linked to its full-size PNG
+    pngs = [f'cards/png/{int(r["n"]):02d}-{r["card"]}-{r["unit"]}.png' for r in post]
+    missing = [f for f in pngs if not (ROOT / f).exists()]
+    assert not missing and [int(r['n']) for r in post] == list(range(1, len(post) + 1)), ('cards/png does not match cards/story_post.tsv', missing)
+    alt = lambda h: re.sub(r'[\[\]]', '', h).replace('\n', ' ')
+    T['card_images'] = '\n\n'.join(f'[![Card {int(r["n"])} of {len(post)}: {alt(r["headline"])}]({f})]({f})' for r, f in zip(post, pngs))
     tpl = (ROOT / 'docs' / 'README.template.md').read_text(encoding='utf-8')
 
     def sub(m_):
@@ -87,8 +94,9 @@ def build():
         if kind == 'KEY': return next(r['words'] for r in key if r['id'] == arg)
         if kind == 'STAKE': return next(r['words'] for r in stake if r['row_id'] == arg)
         if kind == 'TABLE': return T[arg].rstrip('\n')
+        if kind == 'CARDS' and arg == 'images': return T['card_images']
         raise KeyError(m_.group(0))
-    out = re.sub(r'\{\{(N|M|U|W|C|D|TIE|KEY|STAKE|TABLE):([^}]+)\}\}', sub, tpl)
+    out = re.sub(r'\{\{(N|M|U|W|C|D|TIE|KEY|STAKE|TABLE|CARDS):([^}]+)\}\}', sub, tpl)
     assert '{{' not in out, 'a placeholder was not filled'
     return out
 
