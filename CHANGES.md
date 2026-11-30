@@ -350,7 +350,24 @@ release of Dec 19, 2025 already listed ARI as a supporter of Mast's bill.
     bill (for example, a report naming only H.R. 8595 was said to name H.R. 22 and H.R. 7296, which reach it only as
     portions of H.R. 8595, not decidable). The sentence now lists under "of them" only the chairmen's bills among the numbers
     named, and words the rest by their route. No count changes, and no row id moved.
-- **Sixth readings** of the cards as changed are owed and follow this version.
+- **Sixth readings** (a story reader on all 20 cards, a number reader on the 19 that changed and on the corrected lobbying
+  sentences; each found both faults planted in its copy). The number reader found every number new in the sixth round,
+  and every corrected lobbying sentence, right. The story reader found one real error, in the version published on Nov 30
+  at 06:15 UTC: card 19's headline said money tied to Anthropic "reached the three" at $143,750, and the lead's totals
+  count gifts to the chairmen's joint fundraising committees in full, but $38,000 of it was not on the chairmen's own
+  committees' reports by Oct 14 ($35,000 still held by Crawford's joint committee; $3,000 of the $17,000 given through
+  Mast's). A seventh round corrected it and worked in the rest:
+  - No card says the money "reached" the chairmen; totals that include joint-committee money say it went to the three or
+    their joint fundraising committees, and the lead, the givers card and the money card give the $38,000 not passed on,
+    computed from the rows.
+  - The card on the people who gave to more than one chairman is now 4th, right after the two companies' rivalry; the
+    groups are named by their funder ("the policy groups Open Philanthropy funds") on every card, and the two action
+    funds by name where they are a table row; each mark means one thing across the post.
+  - Card 3 says Nvidia was answering Anthropic's case about chip smuggling; Moolenaar's bill card says no record gives
+    Anthropic's position on the GAIN AI Act; Mast's bill card says none of ARI's 35 current lobbying reports names a bill
+    of the three; the money card says why Nvidia's employees are not counted across Congress (the House-wide ledger holds
+    Anthropic's lines only).
+- **Seventh readings** of the cards as changed are owed and follow this version.
 
 ## Second correction of Nov 24, 2026: the Carnegie Endowment's awards, read again from the funder's grants index
 

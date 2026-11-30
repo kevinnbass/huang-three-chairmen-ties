@@ -20,11 +20,12 @@ POST = [
     ('lead_three', 'all', None),
     ('summons', 'all', 'What the chairmen asked of Huang'),
     ('rivals', 'all', 'The two companies in this story'),
+    # the givers who gave to more than one chairman, right after the rivals: it answers the lead at once and needs nothing from
+    # card 4 (readers 4, 5, 6 each asked for it earlier; DESIGN_NOTE round 7)
+    ('givers', 'all', 'Two people gave to all three'),
     ('circle', 'all', 'Who is who'),
     ('the_ads', 'all', 'The ads that praised two of the chairmen'),
     ('who_paid', 'all', 'Who paid for the group behind the ads'),
-    # the givers who gave to more than one chairman, before the chairmen's sections that point to them (readers 2, 3, 4; DESIGN_NOTE 1)
-    ('givers', 'all', 'Two people gave to all three'),
     # each chairman in the same order (reader 1, Nov 30): his gifts in order, his bills and the lobbying, his committee, its people
     ('in_order', 'mast', 'Mast: the gifts in order'),
     ('bill_lobbying', 'mast', 'Mast: his bills and the lobbying'),
@@ -43,8 +44,9 @@ POST = [
 assert len(POST) <= 20
 # the fairness line ("A person's gift is that person's own money. A record shows a date, not a motive.") on the lead, the two cards
 # that set the money side by side, and the three timing charts, where a reader is most likely to read cause (reader 2, Nov 30: seven
-# times was a refrain; reader 4, Nov 30: the timing charts need it; DESIGN_NOTE 5); closing: its headline says it
-MONEY_CARDS = {'lead_three', 'every_side_three', 'givers', 'in_order'}
+# times was a refrain; reader 4, Nov 30: the timing charts need it; DESIGN_NOTE 5); closing: its headline says it.
+# Reader 6 #28 (Nov 30): still a refrain on six cards: keep it on the lead and the three timing charts (and card 20's headline)
+MONEY_CARDS = {'lead_three', 'in_order'}
 
 
 def functions():

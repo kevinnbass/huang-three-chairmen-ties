@@ -81,20 +81,20 @@ def in_order(u, ctx):
     if 'pac' in kinds:
         items.append((legend_icon('square', INKT), 'AnthroPAC, Anthropic’s own PAC'))
     if 'netpac' in kinds:
-        items.append((legend_icon('square', NET), 'ARI’s PAC (ARI: one of the groups this post follows)'))
+        items.append((legend_icon('square', NET), 'ARI’s PAC (ARI: a policy group Open Philanthropy funds)'))
     if 'lob' in kinds:
         items.append((legend_icon('diamond', ANTH_D), 'lobbyist at a firm Anthropic hired'))
     if 'up' in kinds:
         items.append((legend_icon('up'), 'his bill' if u == 'mast' else 'a bill he backs'))
     if 'down' in kinds:
         items.append((legend_icon('down'), 'his committee’s vote on it (Foreign Affairs)' if u == 'mast' else
-                      'vote on it in Foreign Affairs, Mast’s committee, where the chip bills sit'))
+                      'vote on it in Foreign Affairs (Mast’s committee)'))   # reader 6 #28: the full sentence once, on card 12
     if 'cross' in kinds:
         items.append((legend_icon('cross'), {'mast': 'roundtable with Anthropic’s chief, Dario Amodei', 'moolenaar': 'Anthropic testimony', 'crawford': 'testimony by an adviser to Anthropic, in his words'}[u]))
     if 'letter' in kinds:
         items.append((legend_icon('letter'), 'letter to Huang'))
     if 'doc' in kinds:
-        items.append((legend_icon('doc', ANTH), 'Anthropic lobbying reports naming it'))
+        items.append((legend_icon('doc', ANTH), 'Anthropic lobbying reports naming his bills'))   # reader 6 #23
     if 'star' in kinds:
         items.append((legend_icon('star', ANTH), 'Anthropic’s gift to the group'))
     # reader 4 (Nov 30): the online ad and the TV spots are two shades with one legend line; key them apart

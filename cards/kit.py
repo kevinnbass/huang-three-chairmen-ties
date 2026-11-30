@@ -167,6 +167,12 @@ def T(x, y, s, size=9, w=400, fill=INK2, anchor='start', halo=False, family='Int
 
 def shape(kind, x, y, s=4.2, fill=INK, stroke=None, sw=1.2):
     st = ' stroke="%s" stroke-width="%.1f"' % (stroke, sw) if stroke else ''
+    if kind == 'tick':
+        # a dated event, nothing more (story reader 6 #27: card 2 and the people card borrowed marks that mean other things elsewhere)
+        return '<rect x="%.1f" y="%.1f" width="%.1f" height="%.1f" rx="0.9" fill="%s"%s/>' % (x - s * .42, y - s, s * .84, s * 2, fill, st)
+    if kind == 'tick_open':
+        return ('<rect x="%.1f" y="%.1f" width="%.1f" height="%.1f" rx="0.9" fill="#FFFFFF" stroke="%s" stroke-width="1.1" '
+                'stroke-dasharray="1.6 1.1"/>') % (x - s * .42, y - s, s * .84, s * 2, fill)
     if kind == 'up':
         return '<path d="M%.1f,%.1f L%.1f,%.1f L%.1f,%.1f Z" fill="%s"%s/>' % (x, y - s, x + s, y + s * .8, x - s, y + s * .8, fill, st)
     if kind == 'down':
@@ -258,10 +264,14 @@ def dot_timeline(lanes, a, b, width=372, label_months=True, window=None, events_
     top_h = 14 * len(events_top) + (6 if events_top else 0)
     y = top_h
     ev_lines = []
+    FS = 9.8                                          # story reader 6 #14 (Nov 30): a step up from 9.4
     for i, (iso, text, col) in enumerate(events_top):
         ty = 11 + 14 * i
         x = ax.x(iso)
-        tw = len(text) * 9.4 * 0.6                    # Inter 600 at 9.4 px: about 0.6 em a character (reader 5 #16: the box was too short for the text)
+        # story reader 6 #14: each note and its dashed line carry the same number, so a reader need not match dates by eye
+        text = '%d  %s' % (i + 1, text)
+        fs = min(FS, (width - 6) / (len(text) * 0.6))    # a note too long for the chart's width is set smaller, never cut (round 7 look)
+        tw = len(text) * fs * 0.6                     # Inter 600: about 0.6 em a character (reader 5 #16: the box was too short for the text)
         anchor = 'end' if x > width * 0.5 else 'start'
         if anchor == 'start' and x + 3 + tw > width:
             anchor = 'end'
@@ -275,8 +285,8 @@ def dot_timeline(lanes, a, b, width=372, label_months=True, window=None, events_
         bx = tx if anchor == 'start' else tx - tw
         rx0, rx1 = max(bx - 3, 0), min(bx + tw + 3, width)       # the paper box stays inside the chart
         parts.append('<rect x="%.1f" y="%.1f" width="%.1f" height="13" fill="#FFFFFF"/>' % (rx0, ty - 10, rx1 - rx0))
-        parts.append(T(tx, ty, text, 9.4, 600, col, anchor, halo=True))
-        ev_lines.append((x, ty + 3, col))
+        parts.append(T(tx, ty, text, fs, 600, col, anchor, halo=True))
+        ev_lines.append((x, ty + 3, col, i + 1))
     plot_top = y + 4
     body = []
     # money lane
@@ -364,8 +374,17 @@ def dot_timeline(lanes, a, b, width=372, label_months=True, window=None, events_
         if wl:
             parts.append(T(min(max((xa + xb) / 2, 60), width - 60), plot_top + 8, wl, 8.8, 700, ANTH_D, 'middle', halo=True))
     # guide lines for top events
-    for x, ty, col in ev_lines:
+    badges = []
+    for x, ty, col, num in ev_lines:
         parts.insert(0, '<line x1="%.1f" y1="%.1f" x2="%.1f" y2="%.1f" stroke="%s" stroke-width="0.9" stroke-dasharray="2 2.6" stroke-opacity="0.75"/>' % (x, ty, x, plot_bottom, col))
+        # the line's number at its foot, just above the axis (story reader 6 #14); badges that would touch stack upward (round 7 look:
+        # "1" and "2" side by side read as 12)
+        by = plot_bottom - 1
+        while any(abs(x - bx) < 12 and abs(by - bby) < 12 for bx, bby in badges):
+            by -= 12
+        badges.append((x, by))
+        parts.append('<circle cx="%.1f" cy="%.1f" r="5.4" fill="%s"/>' % (x, by, col))
+        parts.append(T(x, by + 3.2, str(num), 7.6, 700, '#FFFFFF', 'middle'))
     # grid + axis
     grid = []
     for d in ax.months():

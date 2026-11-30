@@ -67,7 +67,9 @@ def report_events(unit, side='anthropic'):
         d = min(r['posted'][:10] for r in rs)
         uu = sorted({r['uuid'] for r in rs})
         bills = sorted({r['bill_title'].replace(' of 2025', '') for r in rs})
-        who = 'Anthropic' if side == 'anthropic' else ('Nvidia' if side == 'nvidia' else 'the groups this post follows')
+        # reader 6 #4 (Nov 30): the groups' lobbying reports are the two action funds': name them, from the rows' clients
+        AF = {'OPEN PHILANTHROPY ACTION FUND': 'Open Philanthropy’s action fund', 'CENTER FOR AI SAFETY ACTION FUND, INC.': 'the Center for AI Safety’s action fund'}
+        who = 'Anthropic' if side == 'anthropic' else ('Nvidia' if side == 'nvidia' else ' and '.join(sorted({AF[r['client']] for r in rs})))
         out.append(ev(d, 'anth' if side == 'anthropic' else side, 'doc', ANTH if side == 'anthropic' else NV,
                       '%s Q%s report%s' % (q[0], q[1][-1], 's' if len(uu) > 1 else ''),
                       '%d lobbying report%s filed for %s for %s %s name%s the %s.' % (len(uu), 's' if len(uu) > 1 else '', who, q[1], q[0],
@@ -127,7 +129,7 @@ def stream_events(unit):
             if unit == 'mast':
                 assert 'Dario Amodei' in r['words']
             lab = {'mast': 'Roundtable with Anthropic CEO Dario Amodei', 'moolenaar': 'Anthropic co-founder Jack Clark testifies',
-                   'crawford': 'Ben Buchanan, who advises companies “such as Anthropic”, testifies'}[unit]   # full phrase on card 15 (look, Nov 30: the long label ran off the card)
+                   'crawford': 'Ben Buchanan testifies (next card)'}[unit]   # his own words on card 16 and in the legend (round 7 look: the longer label ran off the card)
             txt = {'mast': 'He hosts a closed roundtable of his committee with Anthropic’s chief executive, Dario Amodei.',
                    'moolenaar': 'Anthropic’s co-founder Jack Clark testifies to his committee, with him presiding.',
                    'crawford': 'Ben Buchanan, who calls himself an outside adviser to Anthropic, testifies to his committee.'}[unit]

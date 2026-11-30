@@ -23,6 +23,21 @@ def house_totals():
     return tot
 
 
+def jfc_not_on_own(unit=None):
+    """Employees' gifts given to a chairman's joint fundraising committee that are on none of his own committees' reports by the
+    end of the records (Oct. 14, 2026): {unit: (given_to_jfc, not_on_own, still_held)} from where_it_went.tsv, asserted against
+    employee_totals' jfc_reached_own_committees_usd (story reader 6 #3: a total that includes this money must not say "reached")."""
+    out = {}
+    for k in D.UNITS:
+        rs = [r for r in D.rows('money', 'where_it_went', unit=k, kind='jfc_reach') if r['usd']]
+        given = sum(D.num(r['usd']) for r in rs)
+        reached = sum(D.num(r['reached_own_committees_usd'] or 0) for r in rs)
+        assert abs(reached - D.num(D.total(k)['jfc_reached_own_committees_usd'] or 0)) < 0.01, k
+        held = sum(D.num(r['usd']) - D.num(r['reached_own_committees_usd'] or 0) for r in rs if r['status'].startswith('not_public'))
+        out[k] = (given, given - reached, held)
+    return out if unit is None else out[unit]
+
+
 def densest_window(g, days=21):
     """The window of at most `days` days holding the most dollars: (first, last, usd, n)."""
     g = sorted(g)
