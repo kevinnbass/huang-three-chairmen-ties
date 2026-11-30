@@ -450,6 +450,11 @@ release of Dec 19, 2025 already listed ARI as a supporter of Mast's bill.
   - Also: gift-timeline decks keep the finding, with day counts in the note below; the joint fundraising committee is
     defined on the lead; one ad colour key on cards 6, 7 and 10; card 18's headline gives one finding; card 19's headline
     names the parts of each side's money.
+- **The figure's letter dates.** Its subtitle said the chairmen "signed the letters of Nov 5 and Nov 12, 2026", and its
+  timeline said on Nov 5 "The three ask Huang to brief them". The first letter is dated Nov 4 and was released Nov 5
+  (rows SU-20261104-letter-pdf and SU-20261105-letter), as the cards and this README say: the subtitle now reads "the
+  letters dated Nov 4 and Nov 12, 2026 (the first released Nov 5)", the timeline "Released: their letter of Nov 4 asking
+  Huang to brief them", and `scripts/derive_research.py` asserts both dates from the rows.
 - **Twelfth readings** of the cards as changed are owed and follow this version.
 
 ## Second correction of Nov 24, 2026: the Carnegie Endowment's awards, read again from the funder's grants index

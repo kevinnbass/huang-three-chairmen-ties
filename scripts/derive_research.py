@@ -858,7 +858,8 @@ event('CE21', 'all', '2026-02-12', '', 'money', clean(se['AK-EV-CE21']), [se['AK
 event('CE22', 'all', '2026-07-21', '', 'money', clean(se['AK-EV-CE22']), [se['AK-EV-CE22']])
 event('CE04', 'all', '2026-08-06', '', 'clash', clean(se['AK-EV-CE04']), [se['AK-EV-CE04']])
 event('CE05', 'all', '2026-10-29', '', 'press', clean(se['AK-EV-CE05']), [se['AK-EV-CE05']])
-event('CE06', 'all', '2026-11-05', '', 'letter', 'The three ask Huang to brief them', [su['SU-20261105-letter']])
+assert 'letter dated Nov 4' in su['SU-20261105-letter']['words'] and su['SU-20261104-letter-pdf']['date'] == '2026-11-04'   # dated Nov 4, released Nov 5
+event('CE06', 'all', '2026-11-05', '', 'letter', 'Released: their letter of Nov 4 asking Huang to brief them', [su['SU-20261105-letter']])
 event('CE24', 'all', '2026-11-11', '', 'nvidia', 'Huang resigns', [se['AK-EV-2026-11-11']])
 event('CE07', 'all', '2026-11-12', '', 'letter', 'Their letter: interview on Dec 1, or a subpoena', [su['SU-20261112-letter-huang'], su['SU-20261112-second']])
 event('CE25', 'all', '2026-11-17', '', 'letter', 'Huang agrees to interviews, Dec 1–2', [su['SU-20261117-agree']])

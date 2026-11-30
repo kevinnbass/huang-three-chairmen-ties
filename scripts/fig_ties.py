@@ -307,7 +307,7 @@ def fig_ties(KICKER, DRAFT, partial=False, scope='both', stem=None):
         title = (f'The three chairmen who summoned Huang: an Anthropic-funded group ran ads praising two of them on chip export controls, '
                  f'and Anthropic\'s employees gave their committees {emp_a}')
     art = next(k for k in links if k['id'] == 'article'); times = next(k for k in links if k['id'] == 'times'); times_more = next(k for k in links if k['id'] == 'times_more')
-    sub = ('Reps. Brian Mast, John Moolenaar and Rick Crawford signed the letters of Nov 5 and Nov 12, 2026 calling Nvidia\'s founder, Jensen Huang, before their committees. '
+    sub = ('Reps. Brian Mast, John Moolenaar and Rick Crawford signed the letters dated Nov 4 and Nov 12, 2026 (the first released Nov 5) calling Nvidia\'s founder, Jensen Huang, before their committees. '
            + esc(times['words']) + ' ' + esc(art['words']) + ' This figure lists every tie found, in the records searched, between each chairman and Anthropic or a group linked to it' + (', with the same records for Nvidia. ' if NV else '. ') +
            'A tie is a record with a date: the date of a gift, filing, hearing or page, not of when any relationship began or ended. None shows why anyone acted, and nothing here shows that any overlap caused or coordinated the coverage.')
     left_out = ('' if NV else
