@@ -482,6 +482,26 @@ def firm_pacs():
     return out
 
 
+def firm_pac_amounts():
+    """Round 23 (story reader 22 #8, number reader 22): every sum of "lobbyists ... at firms" a card can print (per chairman and side, and
+    per side over the three) that includes a gift from a firm's own PAC (filer type "organization", counted by rule RUL005), with the
+    words that tie a sentence to that side. build_cards.firm_pac_hold refuses such a sum credited to "lobbyists at firms" alone."""
+    side_re = {'nvidia': r'Nvidia', 'network': r'group|Future of Life|Open Philanthropy|ARI\b|action fund'}
+    out = []
+    for side in ('nvidia', 'network'):
+        tot, has = 0.0, False
+        for k in UNITS:
+            rs = [r for r in D.rows('money', 'lobbyist_gifts', unit=k, kind='lobbyist_gift', side=side, status='found') if r['rule_firm'] == 'counted']
+            v = sum(D.num(r['usd']) for r in rs); tot += v
+            if any(r['filer_type'] == 'organization' for r in rs):
+                has = True
+                out.append((usd(v), side_re[side]))
+        if has:
+            out.append((usd(tot), side_re[side]))
+    assert out, 'no firm PAC in the counted rows: the check would pass vacuously'
+    return out
+
+
 def side_for(u):
     """DESIGN_NOTE round 16 (reader 15 #7): one chairman's sides, counted as card 19 counts them (the rows of _side_rows): Anthropic's
     side (employees, AnthroPAC, lobbyists at its firms) and Nvidia's side (lobbyists at its firms, trade groups' PACs), with Nvidia's parts."""
@@ -888,9 +908,9 @@ def givers(u, ctx):
         pair = [SHORT[k] for k in UNITS if k in ppl[m2[0]]['to']] if m2 else []
         # DESIGN_NOTE round 15: one finding (the givers overlap), no second clause after a semicolon
         # story readers 18 #12 and 19 #24 (round 20): the third giver's amount too
-        hl = '%s people gave to all three chairmen, %s, and %s gave %s to %s' % (
-            NUM[len(m3)], ' and '.join(usd(v) for v in m3), 'a third person' if len(m2) == 1 else '%d more' % len(m2),
-            ' and '.join(usd(ppl[p]['total']) for p in m2), ' and '.join(pair))   # reader 8 #21
+        # story readers 21 #15 and 22 #14 (round 23, rule 4): four lines and three amounts: the headline keeps the two who gave to all three;
+        # the third giver's amount goes to the deck
+        hl = '%s people gave to all three chairmen: %s' % (NUM[len(m3)], ' and '.join(usd(v) for v in m3))
     else:
         sh = SHORT[u]
         mine = [p for p, d in ppl.items() if u in d['to']]
@@ -934,9 +954,9 @@ def givers(u, ctx):
         # reader 7 #4 (Nov 30): the term is glossed where a reader first needs it; reader 11 #5, DESIGN_NOTE round 12: that is now the
         # lead (cards_core.GLOSS_FIRST['jfc']), so the gloss is not repeated here
         deck = ('<b>%s from %s people</b> who listed Anthropic as employer or occupation went to the three chairmen or their joint fundraising '   # round 15: the rows' rule (number reader 14)
-                'committees. %s gave to all three and %s to %s; the other %s gave to one chairman each. The thick line to %s, %s, went to his joint '
+                'committees. %s gave to all three and %s, %s, to %s; the other %s gave to one chairman each. The thick line to %s, %s, went to his joint '
                 'fundraising committee, which still held it on Oct. 14 (card %d).') % (
-            usd(three['usd']), three['people'], NUM[len(m3)], {1: 'one', 2: 'two'}[len(m2)], ' and '.join(pair),
+            usd(three['usd']), three['people'], NUM[len(m3)], {1: 'one', 2: 'two'}[len(m2)], ' and '.join(usd(ppl[p]['total']) for p in m2), ' and '.join(pair),
             {7: 'seven', 8: 'eight', 9: 'nine', 10: 'ten'}.get(n1, C.word_n(n1)), SHORT['crawford'], usd(big),
             ctx.get('where', {}).get(('in_order', 'crawford'), 0))
     else:
@@ -1330,8 +1350,11 @@ def closing(u, ctx):
             uns.append(('Who briefed %s’s committee on the AI race with China on %s' % (SHORT[k], dfmt(r['date'])), 'its release names no company or person.'))
     st = D.one('ads', 'stakes', row_id='AK-ST-CS10')
     q = re.search(r'"([^"]+)"', st['words'].replace('""', '"')).group(1)
-    uns.append(('Anthropic said, on its first gift to Public First Action, that the policies it backs are not “%s”' % q.replace('Nor are they ', ''),
-                'no record here tests that.'))
+    # story readers 19 #26 and 22 #17 (round 23): the statement is quoted on the ads card beside Anthropic's other statement on these gifts;
+    # here a pointer to it
+    assert q.startswith('Nor are they ') and 'for the benefit of Anthropic as an AI developer' in q, q
+    uns.append(('Anthropic’s statement, on its first gift to Public First Action, that the policies it backs are not for its own benefit as an AI developer (card %d)'
+                % ctx.get('where', {}).get(('the_ads', 'all'), 5), 'no record here tests that.'))
     filings = [i for i in items if 'report' in i[1].lower()]
     NW = {2: 'two', 3: 'three', 4: 'four', 5: 'five'}
     # reader 11 #26 (Nov 30): one finding in the headline; "dates and amounts, not motives" opens the deck

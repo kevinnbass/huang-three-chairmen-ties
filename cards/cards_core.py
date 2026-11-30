@@ -94,7 +94,8 @@ def in_order(u, ctx):
     # story reader 20 #15 (round 21): a dot labelled with its date (kit: a gift outside the window that dropped under gifts inside it) is explained
     items = [('<svg width="10" height="10"><circle cx="5" cy="5" r="4" fill="%s"/></svg>' % ANTH, 'employee’s gift, sized by amount; gifts on nearby days stack downward'
               # story reader 21 #6 (round 22): undated dots outside the band read as inside: say what the band is
-              + ('; the shaded band is the headline’s window: dots outside it, and a dot marked with its date, fell outside it' if ml.get('dated') else ''))]
+              # story reader 22 #12 (round 23): one plain sentence
+              + ('; the shaded band is the headline’s window, and every dot outside the band, the one marked with its date too, fell outside it' if ml.get('dated') else ''))]
     if 'jfc' in kinds:
         items.append(('<svg width="12" height="12"><circle cx="6" cy="6" r="5.2" fill="%s"/><circle cx="6" cy="6" r="2.4" fill="none" stroke="#FFFFFF"/></svg>' % ANTH, 'to a joint fundraising committee'))
     if 'pac' in kinds:
@@ -268,10 +269,15 @@ def in_order(u, ctx):
         near_first += '.'
     else:
         near_first, near_rest = near_txt, ''
-    deck += ' ' + near_first
     # DESIGN_NOTE round 11 (reader 10 #3): every gift outside the window that falls within three days of an event drawn here is named,
     # with its distance, computed (Crawford: AnthroPAC's $1,000 two days before his bill; an employee's $3,500 the day after Buchanan)
-    near_note = (near_rest + _near_gifts(u, money, evs, a, b, ctx.get('where', {}))).strip()
+    near_deck, near_gift_note = _near_gifts(u, money, evs, a, b, ctx.get('where', {}))
+    deck += ' ' + near_first + ' ' + near_deck
+    near_note = (near_rest + ' ' + near_gift_note).strip()
+    # round 23: the deck's count of near gifts equals the computation, and each gift it names is told in the note
+    _n = len(re.findall(r'\([A-Z][a-z]+\.? \d+, \d{4}\) came ', near_gift_note))
+    assert (_n == 0) == near_deck.startswith('No gift'), (near_deck, near_gift_note)
+    assert _n == 0 or all(gv in near_gift_note for gv in re.findall(r'\$\d[\d,]*\d', near_deck)), (near_deck, near_gift_note)
     # reader 7 #21 (Nov 30): the AI OVERWATCH Act is named here before its own card explains it: say what it does, from its bill row
     # story reader 17 #23 (round 18): the date in the sentence, the card pointer alone in the brackets
     ow_card = ctx.get('where', {}).get(('bill_lobbying', u), 8)
@@ -311,7 +317,8 @@ def in_order(u, ctx):
             _by[_CL[r['client'].strip()]] = _by.get(_CL[r['client'].strip()], 0) + D.num(r['usd'])
         assert abs(sum(_by.values()) - gl[0]) < 0.005, (u, _by, gl[0])
         _pac = any(r['filer_type'] == 'organization' for r in _g)
-        left.append('%s from lobbyists%s of firms hired by %s (counted on the groups’ side, card %d, not either company’s)'
+        # story reader 22 #13 (round 23): no parentheses inside parentheses
+        left.append('%s from lobbyists%s of firms hired by %s, counted on the groups’ side (card %d), not either company’s'
                     % (usd(gl[0]), ' and PACs' if _pac else '', and_list([('%s (%s)' % (k, usd(v))) for k, v in sorted(_by.items(), key=lambda x: -x[1])]),
                        ctx.get('where', {}).get(('every_side_three', 'all'), 19)))
     if lob:
@@ -457,6 +464,14 @@ def _short(e, u=None):
     raise AssertionError(lab)
 
 
+def letter_subject(r):
+    """Round 23 (number reader 22): a letter's subject as its row words it from the letter's own text (DESIGN_NOTE round 22 rule 2); the
+    cards print this, never a typed gloss."""
+    m = re.search(r' (?:about|on) ((?:the possible use|Nvidia).+?)\.$', r['words'])
+    assert m, r['words']
+    return m.group(1).replace("'", '’')   # the rows keep straight apostrophes; the cards print curly ones
+
+
 def _near_gifts(u, money, evs, a, b, where):
     # number reader 16 (round 17): every mark the chart draws (his lane and Anthropic's), not only his own events
     mine = [e for e in evs if e['lane'] in ('him', 'anth')]
@@ -482,12 +497,19 @@ def _near_gifts(u, money, evs, a, b, where):
             else:
                 parts.append('%s %s (%s) came within %s days of %s events drawn here: %s.' % (
                     who[k], usd(v), dfmt(d), word_n(NEAR_DAYS), word_n(len(near)), '; '.join('%s (%s)' % (ph, dd) for _, ph, dd in near)))
+    # story reader 22 #7 (round 23): the result goes into the deck on all three gift cards in one form (cards 7 and 10 had it only in the
+    # note, card 14's two gifts only in the small print); the per-gift sentences stay in the note. Returns (deck sentence, note text).
     if not parts:
-        return ' No gift drawn here falls within %s days of an event drawn here.' % word_n(NEAR_DAYS)
-    word_head = 'One gift falls' if len(parts) == 1 else '%s gifts fall' % word_n(len(parts)).capitalize()
-    out = ' %s within %s days of an event drawn here. %s' % (word_head, word_n(NEAR_DAYS), ' '.join(p[0].upper() + p[1:] for p in parts))
-    assert 'that bill' not in out, out
-    return out
+        return 'No gift falls within %s days of an event drawn here.' % word_n(NEAR_DAYS), ''
+    gifts = [('%s %s' % (who[k], usd(v))) for d, v, k in sorted(money) if any(p.startswith('%s %s (%s)' % (who[k], usd(v), dfmt(d))) for p in parts)]
+    assert len(gifts) == len(parts), (gifts, parts)
+    if len(parts) == 1:
+        head = 'One gift, %s, falls within %s days of an event drawn here (note below).' % (gifts[0], word_n(NEAR_DAYS))
+    else:
+        head = '%s gifts, %s, fall within %s days of events drawn here (note below).' % (word_n(len(parts)).capitalize(), and_list(gifts), word_n(NEAR_DAYS))
+    note = ' '.join(p[0].upper() + p[1:] for p in parts)
+    assert 'that bill' not in note, note
+    return head, note
 
 
 def _near(evs, a, b, u=None, where=None):

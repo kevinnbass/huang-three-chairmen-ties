@@ -136,7 +136,8 @@ def stream_events(unit):
         # reader 11 #4, DESIGN_NOTE round 12: every letter to Huang a chairman signed is drawn on his own lane (statements rows, kind letter)
         import re as _re
         for r in D.rows('committees', 'statements', unit=unit, kind='letter', status='found'):
-            m = _re.match(r"^(\w+) and the Select Committee's ranking member wrote to Huang on [A-Z][a-z]{2} \d+, \d{4} about (.+)\.$", r['words'])
+            # round 23: the row words the letter's subject from the letter ("of their concerns about the possible use ...")
+            m = _re.match(r"^(\w+) and the Select Committee's ranking member wrote to Huang on [A-Z][a-z]{2} \d+, \d{4} (?:of their concerns )?about (.+)\.$", r['words'])
             if not m:
                 assert 'to Huang' not in r['words'], r['row_id']      # a letter to Huang in another form would need its own wording
                 continue

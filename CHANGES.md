@@ -605,7 +605,21 @@ release of Dec 19, 2025 already listed ARI as a supporter of Mast's bill.
     reports by Oct. 14.
   - New build checks, each with a planted control: one printed term per concept; no typed description of a hearing's subject;
     no typed card numbers; no reporter's clause inside a speaker's quotation marks.
-- **Twenty-second readings** of the cards as changed are owed and follow this version.
+- **Twenty-second readings** (a story reader and a number reader, both on all 20 cards; each found both faults planted in its
+  copy). A twenty-third round:
+  - Correction: two of Moolenaar's letters were summarised beyond their words. The letter of Apr 16, 2025 is about the potential
+    use by DeepSeek of export-controlled chips, not "chips used by DeepSeek"; the letter of Jan 28, 2026 is about Nvidia's
+    technical support to DeepSeek, which it says is now in the Chinese military's systems, not "products used by ... the Chinese
+    military". The rows now take each letter's subject from its saved text.
+  - Crawford's lobbyists'-gifts card credited $3,500 of a firm's PAC money to its lobbyists; it now says "lobbyists and PACs",
+    and a build check refuses the old form.
+  - Crawford's gift card now states in its deck, as Mast's and Moolenaar's do, that two smaller gifts fell within three days of
+    events drawn on it; Mast's ads are dated Aug.-Sept. 2026 on the side-by-side card; the Mast bills chart says the action
+    funds' three reports name H.R. 5300, not the chip bill.
+  - The posts card's period ("since Jan. 2025") is built from the search's own start date.
+  - Smaller fixes and shorter headlines on the lead, givers, bills and closing cards; Anthropic's statement on its first gift
+    to Public First Action now sits on the ads card.
+- **Twenty-third readings** of the cards as changed are owed and follow this version.
 
 ## Second correction of Nov 24, 2026: the Carnegie Endowment's awards, read again from the funder's grants index
 

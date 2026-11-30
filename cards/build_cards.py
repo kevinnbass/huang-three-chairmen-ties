@@ -102,6 +102,7 @@ def build(only, out, final):
         check_rules(made)
         check_quotes(made)
         check_round22(made)
+        check_round23(made)
         check_headlines(made, heads)
     return made
 
@@ -200,6 +201,10 @@ def own_bill_hold(texts, ok):
             for m in re.finditer(r'\breports?\b[^.;:]{0,80}\b(?:names?|named|naming)\b[^.;:]{0,60}?' + OWN_BILL + '|' + OWN_BILL.replace('(his|', '(?P<w2>his|')
                                  + r'[^.;:]{0,40}\b(?:named|cited)\b[^.;:]{0,40}\breports?\b', s, re.I):
                 who = m.group(1) or m.group('w2')
+                # round 23 (readers 20 #9, 22 #9: card 16's headline states that no report names his own bill): a negated claim ("No
+                # lobbying report names ...", "... is named in no report") ties no report to the bill; the controls below keep both forms
+                if re.search(r'\b(?:no|none of the|not one)\s+(?:\w+\s+){0,2}$', s[max(0, m.start() - 30):m.start()], re.I) or re.search(r'\bin no\b', m.group(0)):
+                    continue
                 u = names.get(who) or tag.rsplit('-', 1)[-1]
                 assert u in ok, '%s: "%s" ties a report to %s own bill; no report names it by its own number in a quarter after he introduced it: "%s"' % (
                     tag, m.group(0)[:120], u, s[:160])
@@ -255,6 +260,7 @@ def check_rules(made):
         except AssertionError:
             continue
         sys.exit('check_rules: the control "own bill" (%s) was not refused' % name)
+    own_bill_hold({'control-negated': 'No lobbying report names Crawford’s own bill, the yearly intelligence authorization, by its own number.'}, ok)
     own_bill_hold({'control-mast': 'Anthropic’s reports named his own bill in 14 quarters.',
                    'control-crawford3': 'vote in his own committee for his own bill; Anthropic lobbying reports naming his bills',
                    'control-crawford2': 'Senate counterpart of his own bill: S. 4615 (one report).'}, ok)
@@ -395,6 +401,33 @@ def typed_refs(sources):
             if isinstance(node, ast.Constant) and isinstance(node.value, str) and id(node) not in skip and re.search(TYPED_REF, node.value):
                 out.append((name, node.lineno, node.value[:80]))
     return out
+
+
+# Round 23 (story reader 22 #8): round 22 named the firms' own PACs on cards 1, 7 and 19, but card 15 still credited Mast's $13,625
+# (which holds $3,500 from Brownstein's PAC) to "lobbyists at firms Nvidia hired". A sentence that prints such a sum and calls its givers
+# "lobbyists at firms" (or "a lobbyist at a firm") without the PACs is refused.
+def firm_pac_hold(texts, amounts):
+    import re
+    for tag, txt in texts.items():
+        for sent in re.split(r'(?<=[.;])\s+', _unquoted(txt)):
+            if not re.search(r'\blobbyists? at (?:a |the )?firms?\b', sent, re.I) or re.search(r'PACs? of (?:the )?firms|firm PACs|lobbyists and PACs', sent, re.I):
+                continue
+            for amt, side_re in amounts:
+                assert not (re.search(re.escape(amt) + r'(?![\d,])', sent) and re.search(side_re, sent)), \
+                    '%s: "%s" counts a firm PAC\'s gift as a lobbyist\'s: "%s" (the post prints: lobbyists and PACs of firms)' % (tag, amt, sent[:160])
+
+
+def check_round23(made):
+    import cards_money2 as M2
+    amounts = M2.firm_pac_amounts()
+    try:
+        firm_pac_hold({'control card 15 r22': 'Lobbyists at firms Nvidia hired gave him $1,000, Mast $13,625 and Moolenaar $2,875 (card 19).'}, amounts)
+    except AssertionError:
+        pass
+    else:
+        sys.exit('check_round23: the control (card 15\'s round-22 sentence) was not refused')
+    firm_pac_hold({'control clean': 'Lobbyists and PACs of firms Nvidia hired gave him $1,000, Mast $13,625 and Moolenaar $2,875 (card 19).'}, amounts)
+    firm_pac_hold({os.path.basename(f)[:-5]: visible_text(f) for f in made}, amounts)
 
 
 def check_round22(made):

@@ -130,6 +130,15 @@ def _my(iso):
     return '%s %d' % (MONTHS[m - 1], y)
 
 
+def _mspan(a, b):
+    """Round 23: months of a run, "Aug. 2026" or "Aug.–Sept. 2026" (or across years), from its start and end dates."""
+    if a[:7] == b[:7]:
+        return _my(a)
+    if a[:4] == b[:4]:
+        return '%s–%s %s' % (MONTHS[int(a[5:7]) - 1], MONTHS[int(b[5:7]) - 1], a[:4])
+    return '%s–%s' % (_my(a), _my(b))
+
+
 def _yy(a, b):
     return '%s–%s' % (a[:4], b[2:4]) if a[:4] != b[:4] else a[:4]
 
@@ -287,7 +296,8 @@ def _circle_matrix(extra=False, title='WHERE EACH MEETS IT'):
         f = D.rows('ads', 'pfa_ads', row_id='AK-ADG-%s-1' % k, status='found')
         n = D.rows('ads', 'pfa_ads', row_id='AK-ADG-%s-0' % k, status='none')
         assert len(f) + len(n) == 1
-        ad[k] = ('pfa', 'yes', _my(f[0]['date'])) if f else ('none', '', '')
+        # story reader 22 #19 (round 23): the run's months, start to end, from the row (Mast's ran Aug. 19 to Sept. 2)
+        ad[k] = ('pfa', 'yes', _mspan(f[0]['date'], f[0]['end_date'] or f[0]['date'])) if f else ('none', '', '')
     mon = sorted({v[2] for v in ad.values() if v[2]})
     cells['Named in a Public First Action ad'] = ad
     wit = {}
@@ -604,7 +614,7 @@ def circle(u, ctx):
         assert 'grant' in op['words'].lower(), op['words'][:120]
         # story readers 19 #5 and 20 #7 (round 21): the card follows the ads; its first sentence bridges from them (Carson leads both)
         deck = ('The group behind the ads shares its president with ARI, one of the policy groups Open Philanthropy, a grant-maker, funds. '
-                'They come back later in this post: in the lobbying on the chairmen’s bills, around their committees, and through ARI’s PAC, '
+                'The policy groups it funds come back later in this post: in the lobbying on the chairmen’s bills, around their committees, and through ARI’s PAC, '
                 'which gave to all three. Each line below is a role or a payment on record, not a sign that anyone acted for another.')   # round 16 look: the headline now says "have held roles on both sides"; the deck does not repeat it
         assert any(c.startswith('Muehlhauser') or 'left Anthropic' in c for r_ in rungs.values() for _, _, c in r_)   # a role since left
     else:
@@ -1318,7 +1328,10 @@ def _said_all(ctx):
     letters = sorted(_crows('statements', unit='moolenaar', kind='letter', side='nvidia', status='found'), key=lambda r: r['date'])
     assert len(letters) == 3
     to = [('Huang' if 'wrote to Huang' in r['words'] else 'Commerce') for r in letters]
-    assert to[1] == to[2] == 'Commerce' and 'chips used by DeepSeek' in letters[0]['words'] and 'H20 sales to China' in letters[1]['words'] and 'used by DeepSeek and the Chinese military' in letters[2]['words']
+    assert to[1] == to[2] == 'Commerce'
+    # round 23 (number reader 22): each letter's subject from its row, worded from the letter itself
+    subj = [C.letter_subject(r) for r in letters]
+    assert 'DeepSeek' in subj[0] and 'H20' in subj[1] and 'technical support to DeepSeek' in subj[2], subj
     hear = sorted([_cone('statements', row_id='ST-moolenaar-anthropic-opening-20260416'), _cone('statements', row_id='ST-moolenaar-anthropic-hearing-20260625')], key=lambda r: r['date'])
     assert 'distillation' in hear[0]['words'] and 'distillation' in hear[1]['quote']
     # reader 3 (Nov 30): June 25, 2026 was read as the 2025 Clark hearing; say which hearings
@@ -1355,8 +1368,8 @@ def _said_all(ctx):
     assert et_day < sk['date']
     et_sk = 'the evening of %s, %s %s' % (dfmt(et_day, False), m_et.group(3), m_et.group(4).replace('pm', 'p.m.').replace('am', 'a.m.'))
     items = [('%s–%s' % (letters[0]['date'][:4], letters[-1]['date'][2:4]), 'letter',
-              'Letters Moolenaar signed on Nvidia: to %s, %s (chips used by DeepSeek); to %s, %s (sales of Nvidia’s H20 chip to China) and %s (products used by '
-              'DeepSeek and the Chinese military).' % (to[0], dfmt(letters[0]['date']), to[1], dfmt(letters[1]['date']), dfmt(letters[2]['date']))),
+              'Letters Moolenaar signed on Nvidia: to %s, %s (%s); to %s, %s (%s) and %s (%s).'
+              % (to[0], dfmt(letters[0]['date']), subj[0], to[1], dfmt(letters[1]['date']), subj[1], dfmt(letters[2]['date']), subj[2])),
              # reader 4 #10: the same day and month a year apart in one sentence; markers that meant other things on other cards
              ('%s' % hear[0]['date'][:4], 'bullet', 'Moolenaar named Anthropic aloud at two %s hearings of his committee, both times speaking of Chinese labs copying '
               'American AI models (“distillation attacks”): %s (“%s”) and %s (“%s”); neither is the %s hearing where a co-founder of Anthropic, Jack Clark, '
@@ -1389,7 +1402,13 @@ def _said_all(ctx):
     # story readers 17 #20 and 18 #15 (round 19): the headline was clumsy ("chairmen's own five")
     # readers 18 #15 and 19 #2 (round 20): the scope in the headline's first words (their own accounts; the committee accounts and the
     # hearings are in the deck), one plain finding
-    hl = 'On their own five X accounts, the three chairmen never named Anthropic in %s posts and reposts since Jan. 2025' % tot
+    # after reader 21 (its missed plant stretched this period to "never"): the period comes from the search rows' own start date
+    _starts = {_cone('posts', row_id='PO-%s-anthropic-none' % k)['date'] for k in ('mast', 'moolenaar', 'crawford')}
+    assert len(_starts) == 1, _starts
+    _s = next(iter(_starts))
+    _since = '%s %s' % (['Jan.', 'Feb.', 'March', 'April', 'May', 'June', 'July', 'Aug.', 'Sept.', 'Oct.', 'Nov.', 'Dec.'][int(_s[5:7]) - 1], _s[:4])
+    hl = 'On their own five X accounts, the three chairmen never named Anthropic in %s posts and reposts since %s' % (tot, _since)
+    assert hl.endswith(' since ' + _since) and ' ever' not in hl and 'any post' not in hl, hl
     r_an = _cone('posts', row_id='PO-mast-anthropic-none')
     assert 'Americans for Responsible Innovation' in r_an['words'] and '@RepBrianMast or @BrianMastFL' in r_an['words']
     # reader 13 #9 (round 14): whether reposts were counted and searched, from the row (neither query filters them out)

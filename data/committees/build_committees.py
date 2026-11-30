@@ -610,10 +610,16 @@ def build_statements(rows):
         src='raw/house_docs/docs/HHRG-119-ZS00-Transcript-20260625.txt', locator='EventID=119385', quote=q)
     # letters to Nvidia and on its chips (pdftotext copies of the committees' PDFs)
     for rid, u, date, f, q, w in [
-        ('ST-moolenaar-letter-nvidia-20250416', 'moolenaar', '2025-04-16', 'letters/2025-04-16_Nvidia-Letter.txt', 'Huang', 'Moolenaar and the Select Committee\'s ranking member wrote to Huang on Apr 16, 2025 about Nvidia chips used by DeepSeek.'),
+        ('ST-moolenaar-letter-nvidia-20250416', 'moolenaar', '2025-04-16', 'letters/2025-04-16_Nvidia-Letter.txt', 'Huang', 'Moolenaar and the Select Committee\'s ranking member wrote to Huang on Apr 16, 2025 of their concerns about the possible use by DeepSeek of Nvidia chips subject to U.S. export controls.'),
         ('ST-moolenaar-letter-h20-20250718', 'moolenaar', '2025-07-18', 'letters/2025-07-18_letter-to-commerce-h20-chip.txt', 'H20', 'Moolenaar\'s letter to the Commerce Secretary of Jul 18, 2025, on Nvidia\'s plan to resume H20 sales to China.'),
-        ('ST-moolenaar-letter-deepseek-pla-20260128', 'moolenaar', '2026-01-28', 'letters/2026-01-28_letter-to-doc-nvidia-deepseek-pla-use_final.txt', 'NVIDIA', 'Moolenaar\'s letter to Commerce of Jan 28, 2026 on Nvidia products used by DeepSeek and the Chinese military.')]:
+        ('ST-moolenaar-letter-deepseek-pla-20260128', 'moolenaar', '2026-01-28', 'letters/2026-01-28_letter-to-doc-nvidia-deepseek-pla-use_final.txt', 'NVIDIA', 'Moolenaar\'s letter to Commerce of Jan 28, 2026 on Nvidia\'s technical support to DeepSeek, which the letter says is now integrated into the Chinese military\'s systems.')]:
         need(q, read(f), f)
+        # round 23 (number reader 22): each letter's subject as the letter itself states it (DESIGN_NOTE round 22 rule 2), not a typed
+        # gloss: "chips used by DeepSeek" and "products used by ... the Chinese military" said more than the letters
+        for _p in {'ST-moolenaar-letter-nvidia-20250416': ('express our concerns about the potential use by', 'of NVIDIA chips that are subject to U.S. export controls'),
+                   'ST-moolenaar-letter-h20-20250718': ('begin filing applications to resume sales of the H20',),
+                   'ST-moolenaar-letter-deepseek-pla-20260128': ('NVIDIA provided extensive technical support that enabled DeepSeek', 'now integrated into People’s Liberation Army (PLA) systems')}[rid]:
+            need(_p, read(f), f + ' (subject)')
         row(rows, row_id=rid, unit=u, kind='letter', side='nvidia', date=date, status='found', words=w, src='raw/' + f.replace('.reading.txt', '.pdf').replace('.txt', '.pdf') + (' (read by eye: raw/' + f + ')' if 'reading' in f else ''), locator='', quote=q)
     # others' words about the chairmen's bills and committees
     L = link('LK-ARI-LETTER'); L2 = link('LK-ARI-LETTER-TO')
