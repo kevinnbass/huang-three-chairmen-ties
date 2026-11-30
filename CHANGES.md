@@ -186,6 +186,11 @@ Corrected:
   Act, the day after the committee announced that Moolenaar "is introducing" it (new record CT80).
 - **"The search responses themselves were not saved."** They are saved whole, through X's own API, in
   `data/committees/raw/xapi/`.
+- **ARI on X, searched in every form.** The first search looked for Americans for Responsible Innovation by its full name and
+  its president's name, Brad Carson, not by the short name ARI or its handle. A second search (Nov 30, 2026) of the chairmen's
+  five accounts for ARI, @americans4ri or a repost of that account finds none since Jan 2025; run on the committees'
+  accounts, the same words find exactly @ChinaSelect's repost of Oct 31, 2025, the control (rows `PO-*-ari-none`). The
+  stream's reconciliation had said ARI was among the words of the first search, and "three accounts" for the five; both fixed.
 - **"Crawford has the fewest records ... all of his are gifts of money ... no fellow, adviser or witness."** He still has the
   fewest, but not all are money: an outside adviser to Anthropic testified to his committee, and its open roundtable on AI
   data centres (Sep 15, 2026) had three CSIS briefers (CSIS is in the funder's index, not in the key).
@@ -528,6 +533,9 @@ release of Dec 19, 2025 already listed ARI as a supporter of Mast's bill.
   - Each gift card's note is in two parts, timing and money, with both sides for the chairman in one sentence.
   - The ads card gives Reuters's indirect speech as Reuters's words, not as the spokesperson's; Crawford's bills card leads with
     what is new for him; the people card says the four "have held posts both at" the committee and the groups.
+- **After the sixteenth readings, a gap filled:** the posts card now states the result of the second X search: none of the five
+  accounts named ARI by full name, short name or handle, or its president; the same words find the one ARI repost by
+  Moolenaar's committee account. The closing card's counts rise by the three new records (2,791; X's API 348).
 - **Seventeenth readings** of the cards as changed are owed and follow this version.
 
 ## Second correction of Nov 24, 2026: the Carnegie Endowment's awards, read again from the funder's grants index

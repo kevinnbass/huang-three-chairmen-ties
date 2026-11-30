@@ -1,0 +1,45 @@
+{
+ "data": [
+  {
+   "author_id": "1619059471484948480",
+   "conversation_id": "1984278724561555571",
+   "created_at": "2025-10-31T15:18:08.000Z",
+   "edit_history_tweet_ids": [
+    "1984278724561555571"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 16,
+      "id": "1750249293770825728",
+      "start": 3,
+      "username": "americans4ri"
+     }
+    ]
+   },
+   "id": "1984278724561555571",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 0,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 11
+   },
+   "referenced_tweets": [
+    {
+     "id": "1984230264772723140",
+     "type": "retweeted"
+    }
+   ],
+   "text": "RT @americans4ri: This week, national security experts including former officials are calling on Congress to pass the GAIN AI Act.\n\nGAIN en…"
+  }
+ ],
+ "meta": {
+  "newest_id": "1984278724561555571",
+  "next_token": "b26v89c19zqg8o3fsck6fnachiqss7s340vorv9zmq5j1",
+  "oldest_id": "1984278724561555571",
+  "result_count": 1
+ }
+}

@@ -485,6 +485,29 @@ def build_posts(rows):
                   f'The five accounts of the three posted {tot_m} times in that window, reposts included; the search reads reposts too (the same search on the Nvidia-side words returns {n_rt} of their reposts). Control: the same words find {c_ctl} posts from three other members; the committees\' accounts have 5 (all @ChinaSelect, on reports by Anthropic). A word search misses images and link-only posts.',
             src='raw/xapi/nv13v4-h4-x-members_anthropic-p01 ; raw/xapi/members_anthropic.q ; raw/xapi/counts_members_all.txt ; raw/xapi/nv13v4-h4-x-control_members_anthropic-p01',
             locator='query: raw/xapi/members_anthropic.q', quote='')
+    # gap fill after number reader 16 (Nov 30, 2026, run 13:24Z): members_anthropic.q looked for ARI's full name and Brad Carson but not the
+    # short name ARI or ARI's handle, the form of the one ARI repost by a committee account. A second search on the same five accounts for
+    # those words; control: the same words on the three committees' accounts must return that repost (1984278724561555571) and only it.
+    qa, qc, qm = read('xapi/members_ari.q').strip(), read('xapi/committees_ari.q').strip(), read('xapi/members_all.q').strip()
+    terms = '(ARI OR americans4ri OR @americans4ri OR retweets_of:americans4ri)'
+    if qa != f'{qm} {terms}' or not qc.endswith(f') {terms}') or 'is:retweet' in qa:
+        sys.exit('build stopped: the ARI queries are not the five accounts (or the three committee accounts) with the same four terms')
+    a_hits, a_ctl = xpages('nv13v4-h4-x-members_ari'), xpages('nv13v4-h4-x-committees_ari')
+    if a_hits or counts('members_ari') != 0: sys.exit('build stopped: the ARI search returned posts by the five accounts; the none rows would be wrong')
+    if [t['id'] for t in a_ctl] != ['1984278724561555571'] or counts('committees_ari') != 1:
+        sys.exit('build stopped: the ARI control (the committees\' accounts) did not return exactly the @ChinaSelect repost of Oct 31, 2025')
+    need('RT @americans4ri:', a_ctl[0]['text'], 'ARI control')
+    n_word = counts('control_word_ari')
+    if not n_word: sys.exit('build stopped: the word ARI found no post of ARI\'s own account')
+    for u in ('mast', 'moolenaar', 'crawford'):
+        hs = [h for k, (uu, h, w) in HANDLE.items() if uu == u and 'committee' not in w]
+        row(rows, row_id=f'PO-{u}-ari-none', unit=u, kind='posts_search', side='anthropic', date='2025-01-01', end_date='2026-11-30', status='none',
+            words=f'A second search of X\'s full archive (its own API, run Nov 30, 2026, responses saved), for the short name ARI and the handle of Americans for Responsible Innovation '
+                  f'(@americans4ri, the word americans4ri, or a repost of that account), finds no post or repost from {" or ".join(hs)} since Jan 1, 2025. '
+                  f'Control: the same words on the three committees\' accounts return one post, @ChinaSelect\'s repost of @americans4ri on Oct 31, 2025 (row PO-moolenaar-reposts-ari); '
+                  f'the word ARI alone finds {n_word} posts by ARI\'s own account in the window. A word search misses images and link-only posts.',
+            src='raw/xapi/nv13v4-h4-x-members_ari-p01 ; raw/xapi/members_ari.q ; raw/xapi/counts_members_ari.txt ; raw/xapi/nv13v4-h4-x-committees_ari-p01..p02 ; raw/xapi/committees_ari.q ; raw/xapi/counts_control_word_ari.txt',
+            locator='query: raw/xapi/members_ari.q', quote='')
     # the post the White House adviser endorsed, which the Register reported on Jan 21, 2026
     sq = dict(xpages('nv13v4-h4-x-sacks-quoted')[0]); sq['text'] = (sq.get('note_tweet') or {}).get('text') or sq['text']; ss = next(t for t in xpages('nv13v4-h4-x-sacks-jan2026') if t['id'] == '2011959576678002710')
     need('This is being orchestrated by a several notable Never Trumpers and Obama/Biden former staffers.', sq['text'], 'quoted post')

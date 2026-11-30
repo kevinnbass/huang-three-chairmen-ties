@@ -1029,21 +1029,29 @@ e2b724283d09974059a5afaa9fe7091a2d383920915b10b209bc8bc1ffe96088	64105	raw/relea
 90d01fcc4432c242bf297a59294ff8da98414934b3d90fdba2b52f540d03da1a	4138	raw/sod/sod_lines.tsv	lines copied whole from the House statements of disbursements listed in raw/sod/sod_files.tsv (work/sod_extract.py)	2026-11-30T02:07:03Z
 760a7d14a109655d354982c116dc518d95f4c1a955dcdfc99ee3619bbe39b012	61	raw/xapi/committees_all.q	query or id list given to ~/nvidia/scripts/x_api_search.py	2026-11-30T01:57:42Z
 1d7e4757b8b181adb1dbcf16315b5b60ba2ed6bfbd281b55e04e807fe31b6fd2	384	raw/xapi/committees_anthropic.q	query or id list given to ~/nvidia/scripts/x_api_search.py	2026-11-30T01:57:42Z
+fc20356769a3c354e2a2ba97acbe77b943df69c87b48c9ad52379d34192a55b2	129	raw/xapi/committees_ari.q	query or id list given to ~/nvidia/scripts/x_api_search.py	2026-11-30T13:23:56Z
 2899e07ac1f0b94cfe7be12506d11ca18a4f9958377fe5d29818da758f753731	319	raw/xapi/committees_nvidia.q	query or id list given to ~/nvidia/scripts/x_api_search.py	2026-11-30T01:57:42Z
+f9d6137279a2c25177ff798a70cf4ca7fdef7a359be953f69dc41cf3835b2f68	86	raw/xapi/control_committees_ari.q	query or id list given to ~/nvidia/scripts/x_api_search.py	2026-11-30T13:21:56Z
 5de5d68c737a32c461748a8ec3c0dcf6b2abaa854ce2d807076d78193b2fdad6	46	raw/xapi/control_khanna_anthropic.q	query or id list given to ~/nvidia/scripts/x_api_search.py	2026-11-30T01:57:42Z
 3cbb9709f6d70febec6795aff60b674d2751e88f891cfecff72b5b90ef740c3b	380	raw/xapi/control_members_anthropic.q	query or id list given to ~/nvidia/scripts/x_api_search.py	2026-11-30T01:57:42Z
+1e24367da2d017d06c45b2652af99d5ded1708c2c77f3fa409a78a125e563323	24	raw/xapi/control_word_ari.q	query or id list given to ~/nvidia/scripts/x_api_search.py	2026-11-30T13:21:56Z
 496b4474962140c9ad582ad80287689d313c8b582d9c6418e160ffbb25da883c	13705	raw/xapi/counts_committees_all.txt	output of x_api_search.py counts (X API v2 /2/tweets/counts/all)	2026-11-30T01:59:05Z
 46cf85e4500c9b28b19cb2d1b346c614424c9bf269d77f3d28f584d51b8550ae	13492	raw/xapi/counts_committees_anthropic.txt	output of x_api_search.py counts (X API v2 /2/tweets/counts/all)	2026-11-30T02:00:51Z
+e7d3419b4eecc6c8aa3cc79bf0433fab486b6ccfcb6e0299cea6502941b57fba	13328	raw/xapi/counts_committees_ari.txt	output of x_api_search.py counts (X API v2 /2/tweets/counts/all)	2026-11-30T13:24:30Z
 03a2a661a7c53a11757e5c14db84027ca6b89640e2eddb97936d3f7402bece13	284	raw/xapi/counts_committees_nvidia.txt	output of x_api_search.py counts (X API v2 /2/tweets/counts/all)	2026-11-30T02:01:14Z
+e7d3419b4eecc6c8aa3cc79bf0433fab486b6ccfcb6e0299cea6502941b57fba	13328	raw/xapi/counts_control_committees_ari.txt	output of x_api_search.py counts (X API v2 /2/tweets/counts/all)	2026-11-30T13:23:12Z
 82d01f108c5065b292a2ab23983965fab48f14ee49f0a491a663f0aa90bb8f30	292	raw/xapi/counts_control_members_anthropic.txt	output of x_api_search.py counts (X API v2 /2/tweets/counts/all)	2026-11-30T02:01:17Z
+d86246e13728c2559896ddcbc047e69a9fdb36fd60b4b11bc79dcbd51bdd1429	13330	raw/xapi/counts_control_word_ari.txt	output of x_api_search.py counts (X API v2 /2/tweets/counts/all)	2026-11-30T13:23:45Z
 535cb0dd915777d82395d073349a20d35dd5801ba361be877031d81a5a06a9d1	13574	raw/xapi/counts_members_all.txt	output of x_api_search.py counts (X API v2 /2/tweets/counts/all)	2026-11-30T01:58:29Z
 7d4b16103485fd7188aedf960f4903cc375d2c1ee9c6bbaadd0ba264d502d514	13489	raw/xapi/counts_members_anthropic.txt	output of x_api_search.py counts (X API v2 /2/tweets/counts/all)	2026-11-30T01:59:38Z
+1746ebe214b7bc0b9a892dc195a40613a9e4a3fc3a4cc290bb1c8b980aae25c2	13328	raw/xapi/counts_members_ari.txt	output of x_api_search.py counts (X API v2 /2/tweets/counts/all)	2026-11-30T13:22:33Z
 9f141754482573ff3864fc2e4afab332ba1caf6139f97a8f43c2e07aa26dc068	13487	raw/xapi/counts_members_nvidia.txt	output of x_api_search.py counts (X API v2 /2/tweets/counts/all)	2026-11-30T02:00:17Z
 b0030f865aedf6e0e5568bdd532d3dc513c5b087d35f2778604b89f7ef1aa0a4	1480	raw/xapi/fulltext_ids.txt	query or id list given to ~/nvidia/scripts/x_api_search.py	2026-11-30T02:23:09Z
 ebd3de7b38bc4a55a9938b0bb02bf70b0b13c88523a1c138e8c3c6b87d126172	20	raw/xapi/heck_id.txt	query or id list given to ~/nvidia/scripts/x_api_search.py	2026-11-30T02:23:09Z
 dadd03f906fc76eb5135e7eab51cea6036c2a67fcebf7e2a1c28175f18182a00	10	raw/xapi/heck_user.txt	query or id list given to ~/nvidia/scripts/x_api_search.py	2026-11-30T02:23:09Z
 d55e609d2cd1e869b1b455641c1267dc9854c68dbce8f6e1c9b1eab9f6787bea	106	raw/xapi/members_all.q	query or id list given to ~/nvidia/scripts/x_api_search.py	2026-11-30T01:57:42Z
 e2aa3d55932ca70a461d572879268c79e6e3dc0cd83b843be2847ec1691d647c	429	raw/xapi/members_anthropic.q	query or id list given to ~/nvidia/scripts/x_api_search.py	2026-11-30T01:57:42Z
+d7d3bf9af549816d51a8164ff2fd18f9a289d57f3fc220d2bdaa6d6c9b0aeb1e	174	raw/xapi/members_ari.q	query or id list given to ~/nvidia/scripts/x_api_search.py	2026-11-30T13:21:56Z
 a276ac4e8ceb0c21a58dce8b592f06c42a05f378c0caf689a594c0790c26664b	364	raw/xapi/members_nvidia.q	query or id list given to ~/nvidia/scripts/x_api_search.py	2026-11-30T01:57:42Z
 5d35db7ab55e61d7275aace58de905fe77ecca7edee98f7f7d2cd810e9513379	5690	raw/xapi/nv13v4-h4-x-committees_anthropic-p01/body.json	https://api.twitter.com/2/tweets/search/all (X API v2; query in meta.json)	2026-11-30T01:56:52Z
 3d26b0f3139ec6ce3940a252474b8842541d8c7fda23f77fd37683c8d63e33c2	850	raw/xapi/nv13v4-h4-x-committees_anthropic-p01/meta.json	https://api.twitter.com/2/tweets/search/all (X API v2; query in meta.json)	2026-11-30T01:56:52Z
@@ -1051,6 +1059,12 @@ b9c7accc0a4555f77b38795027aab94f34cf133b52922822ab598afe8e938dbd	2480	raw/xapi/n
 6991f7f172e776c65e43ddbe95aaf5c8a77cbb828bbd68370225b1706a8871ec	50	raw/xapi/nv13v4-h4-x-committees_anthropic-p02/body.json	https://api.twitter.com/2/tweets/search/all (X API v2; query in meta.json)	2026-11-30T01:56:54Z
 1fb8611b091ecb00d121c90f5128a302eb2e85d0588985a2fb762a1bb72b2f31	850	raw/xapi/nv13v4-h4-x-committees_anthropic-p02/meta.json	https://api.twitter.com/2/tweets/search/all (X API v2; query in meta.json)	2026-11-30T01:56:54Z
 70331207f704c80a1c5575f6ff62b807bcb124a67b361bfce3dec1d27cb91e2e	339	raw/xapi/nv13v4-h4-x-committees_anthropic-p02/text.txt	https://api.twitter.com/2/tweets/search/all (X API v2; query in meta.json)	2026-11-30T01:56:54Z
+f9c588c370eda6864456654daf90dca3b758b5abe2fad035828d0a01f3345bec	1037	raw/xapi/nv13v4-h4-x-committees_ari-p01/body.json	https://api.twitter.com/2/tweets/search/all (X API v2; query in meta.json)	2026-11-30T13:24:35Z
+7e14b29c619718a51a78fbb8c10b0d1067e67a81d12f55ea2adfd02982395a70	570	raw/xapi/nv13v4-h4-x-committees_ari-p01/meta.json	https://api.twitter.com/2/tweets/search/all (X API v2; query in meta.json)	2026-11-30T13:24:35Z
+14d9031ace4b28f18431838de6f54b706aad1936e9e1ed22b0c3b73ee817a23f	612	raw/xapi/nv13v4-h4-x-committees_ari-p01/text.txt	https://api.twitter.com/2/tweets/search/all (X API v2; query in meta.json)	2026-11-30T13:24:35Z
+6991f7f172e776c65e43ddbe95aaf5c8a77cbb828bbd68370225b1706a8871ec	50	raw/xapi/nv13v4-h4-x-committees_ari-p02/body.json	https://api.twitter.com/2/tweets/search/all (X API v2; query in meta.json)	2026-11-30T13:24:36Z
+85c5d03a4976788266f18a0d69a3e177834f44e1b1a6fab633cffc14117f842c	570	raw/xapi/nv13v4-h4-x-committees_ari-p02/meta.json	https://api.twitter.com/2/tweets/search/all (X API v2; query in meta.json)	2026-11-30T13:24:36Z
+cc421c7e232c9d14a822f8efb336831e0f91e453b404a066819040c92c46332a	327	raw/xapi/nv13v4-h4-x-committees_ari-p02/text.txt	https://api.twitter.com/2/tweets/search/all (X API v2; query in meta.json)	2026-11-30T13:24:36Z
 e743687a885394cc586549211230f1469871f267832f85db96db8e22833ad365	116260	raw/xapi/nv13v4-h4-x-committees_nvidia-p01/body.json	https://api.twitter.com/2/tweets/search/all (X API v2; query in meta.json)	2026-11-30T01:56:59Z
 36fa9d3107aba59edb65796093c033be3a962ecbb9ad034cb0d3fd681d8cc5b0	777	raw/xapi/nv13v4-h4-x-committees_nvidia-p01/meta.json	https://api.twitter.com/2/tweets/search/all (X API v2; query in meta.json)	2026-11-30T01:56:59Z
 c33c1f84d59a5690c75ead0ce1c480257eb52b256372fefe80390746639fdbe9	38988	raw/xapi/nv13v4-h4-x-committees_nvidia-p01/text.txt	https://api.twitter.com/2/tweets/search/all (X API v2; query in meta.json)	2026-11-30T01:56:59Z
@@ -1081,6 +1095,9 @@ dd26bce07abb092131e84a7361e751241bc436592a1c8ab3e3df15386bcb6047	305	raw/xapi/nv
 6991f7f172e776c65e43ddbe95aaf5c8a77cbb828bbd68370225b1706a8871ec	50	raw/xapi/nv13v4-h4-x-members_anthropic-p01/body.json	https://api.twitter.com/2/tweets/search/all (X API v2; query in meta.json)	2026-11-30T01:56:50Z
 6f5ea7ae1808aa3bc1be769082488994bce432624b1324e2a830d8f533ceec91	892	raw/xapi/nv13v4-h4-x-members_anthropic-p01/meta.json	https://api.twitter.com/2/tweets/search/all (X API v2; query in meta.json)	2026-11-30T01:56:50Z
 3243287552199b09f314b9027070698120b92f1bdc42a8b52818a289b5b0bc8c	339	raw/xapi/nv13v4-h4-x-members_anthropic-p01/text.txt	https://api.twitter.com/2/tweets/search/all (X API v2; query in meta.json)	2026-11-30T01:56:50Z
+6991f7f172e776c65e43ddbe95aaf5c8a77cbb828bbd68370225b1706a8871ec	50	raw/xapi/nv13v4-h4-x-members_ari-p01/body.json	https://api.twitter.com/2/tweets/search/all (X API v2; query in meta.json)	2026-11-30T13:24:34Z
+d70588684fadbcf086ed6ce324995f9351df4b3d8028dd0ac41d9c445f065893	612	raw/xapi/nv13v4-h4-x-members_ari-p01/meta.json	https://api.twitter.com/2/tweets/search/all (X API v2; query in meta.json)	2026-11-30T13:24:34Z
+1e930fd098c73e1596560d79fd876efe75f250786f9ba01bccfb02387c471b09	339	raw/xapi/nv13v4-h4-x-members_ari-p01/text.txt	https://api.twitter.com/2/tweets/search/all (X API v2; query in meta.json)	2026-11-30T13:24:34Z
 aaced9724ddf4af3b936e45d86e505d0f34c42353f0aaa842519bc9f7c6fdc1f	57395	raw/xapi/nv13v4-h4-x-members_nvidia-p01/body.json	https://api.twitter.com/2/tweets/search/all (X API v2; query in meta.json)	2026-11-30T01:56:50Z
 a2dbc4cac74bfee925e648763b0e9c512739538180246268b8b05b885f87c053	819	raw/xapi/nv13v4-h4-x-members_nvidia-p01/meta.json	https://api.twitter.com/2/tweets/search/all (X API v2; query in meta.json)	2026-11-30T01:56:50Z
 cc2f720468b25fd1ec47e3da48fb2c639888c98312c61c037e3b2b8463822bc0	17893	raw/xapi/nv13v4-h4-x-members_nvidia-p01/text.txt	https://api.twitter.com/2/tweets/search/all (X API v2; query in meta.json)	2026-11-30T01:56:50Z

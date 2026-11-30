@@ -1358,14 +1358,18 @@ def _said_all(ctx):
         hand[k] = re.findall(r'@\w+', _re(r'finds no post from (.+?) since Jan 1, 2025', rr['words']))
     assert [len(hand[k]) for k in U] == [2, 2, 1], hand
     acc = '; '.join('%s’s %s' % (D.WHO[k]['short'], ' and '.join(hand[k])) for k in U)
-    # number reader 16 (round 17): the query looked for ARI's full name and its president, not the short name or its handle (the form of
-    # the committee account's one ARI repost); the posts themselves are not saved, so the claim is scoped to the words searched
+    # number reader 16 (round 17): the first query looked for ARI's full name and its president, not the short name or its handle (the form
+    # of the committee account's one ARI repost). Gap fill (Nov 30, 2026): a second search for those, with that repost as its control
+    # (rows PO-*-ari-none); the card states the result from the rows.
     _q = open(os.path.join(D.ROWS_ROOT, os.path.dirname(D.STREAMS['committees']), 'raw', 'xapi', 'members_anthropic.q'), encoding='utf-8').read()
-    assert '"Americans for Responsible Innovation"' in _q and '"Brad Carson"' in _q and 'americans4ri' not in _q.lower() and not re.search(r'\bARI\b', _q)
-    deck = ('The five accounts: ' + acc + '. Their committees’ accounts are counted apart (grey, left). Run as a control, the same search '
-            'finds %s posts naming Anthropic by three other members. It also looked for ARI’s full name and its president, Brad Carson, and '
-            'found none; it did not look for the short name ARI or ARI’s handle, the form of the one ARI repost by Moolenaar’s committee '
-            'account (card %d). '
+    assert '"Americans for Responsible Innovation"' in _q and '"Brad Carson"' in _q
+    for k in U:
+        ra = _cone('posts', row_id='PO-%s-ari-none' % k)
+        assert ra['status'] == 'none' and 'finds no post or repost from %s since Jan 1, 2025' % ' or '.join(hand[k]) in ra['words'], ra['words']
+        assert "the same words on the three committees' accounts return one post, @ChinaSelect's repost of @americans4ri" in ra['words']
+    deck = ('The five accounts: ' + acc + '. Their committees’ accounts are counted apart (grey, left). As a control, the same search '
+            'finds %s posts naming Anthropic by three other members. None named ARI either, by full name, short name or handle, or its '
+            'president, Brad Carson; the same words find the one ARI repost, by Moolenaar’s committee account (card %d). '
             'Moolenaar did name Anthropic aloud at two %s hearings, and his committee’s account named Anthropic '
             'in %d posts (below).') % (ctl, ctx.get('where', {}).get(('bill_lobbying', 'moolenaar'), 11),
                                        hear[0]['date'][:4], len(anth_c))   # round 17: Mast's 14 posts are in the chart; the UTC note in the sources

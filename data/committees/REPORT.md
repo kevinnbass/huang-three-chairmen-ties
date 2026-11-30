@@ -37,8 +37,10 @@ raw/MANIFEST.sha256. Every repo statement in scope has a line in RECONCILE.tsv: 
   confirms Nvidia executives held a closed-door meeting with Foreign Affairs (May 2025); on Jan 16-18, 2026 Mast's posts
   addressed Huang and @nvidia and tagged @WallStreetMav, the author of the post Sacks endorsed.
 - X since Jan 2025: no post by the three on Anthropic-side words, out of 4,279 posts by their five accounts (a control of three
-  other members found 11). On Nvidia and chips: Mast's own accounts posted 14 times (11 naming Nvidia or Huang), Moolenaar's 0
-  (37 reposts of his committee), Crawford's 4.
+  other members found 11). A second search (Nov 30, 2026) for ARI's short name and handle (@americans4ri), reposts of it
+  included, also found none; the same words on the committees' accounts find @ChinaSelect's one repost of ARI (Oct 31, 2025),
+  the control. On Nvidia and chips: Mast's own accounts posted 14 times (11 naming Nvidia or Huang), Moolenaar's 0 (21 reposts,
+  19 of them his committee's posts), Crawford's 4.
 - Moolenaar named Anthropic in hearing remarks (Apr 16 and Jun 25, 2026). No floor passage by the three names Anthropic or
   Nvidia (132 Congressional Record sections read).
 - News count: 93, 81 and 74 of 1,086 hold page for page. Of the 16,743 story pages saved after Nov 12, 600, 465 and 351 name
