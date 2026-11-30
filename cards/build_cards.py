@@ -7,7 +7,7 @@ Writes <out>/post/NN-<card>-<unit>.html, <out>/post/png/*.png and <out>/story_po
 --final refuses a card function that is missing or an event marked interim, and runs `gap-matrix gate` first (a chairman whose
 completeness matrix has an unchecked row is refused).
 """
-import argparse, csv, importlib, os, shutil, subprocess, sys
+import argparse, csv, glob, importlib, os, shutil, subprocess, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
@@ -96,6 +96,7 @@ def build(only, out, final):
             fh.write('\n'.join(lines) + '\n')
         check_glosses(made)
         check_rules(made)
+        check_quotes(made)
     return made
 
 
@@ -164,6 +165,62 @@ def check_rules(made):
         sys.exit('check_rules: the control "%s" was not refused' % name)
     rules_hold({'control clean': 'With AnthroPAC: %s; Nvidia’s side, counted the same way: %s (card 19).' % (usd(ant), usd(nvt))}, ant, nvt)
     rules_hold({os.path.basename(f)[:-5]: visible_text(f) for f in made}, ant, nvt)
+
+
+# DESIGN_NOTE round 14: a statement is printed in its speaker's words. Every span a card prints inside curly quotation marks must be
+# found verbatim in a row: its quote column (parts split on " || "), a "passage:" in its locator, a span quoted inside its words, or one of
+# the verbatim title columns the bill rows copy from the bill status files (title, official_title, senate_companions). An ellipsis or
+# a bracketed insertion splits a span into parts, each checked; parts under 3 characters are not checked. Story reader 13 found card
+# 12's "the government should control powerful AI" where Clark wrote "control the proliferation of powerful AI systems".
+QUOTE_TITLE_COLS = ('title', 'official_title', 'senate_companions')
+
+
+def _qnorm(s):
+    import re
+    s = s.replace('’', "'").replace('‘', "'").replace('“', '"').replace('”', '"').replace('\u00a0', ' ')
+    return re.sub(r'\s+', ' ', s).strip()
+
+
+def quote_haystack():
+    import re
+    import data as D
+    hay = []
+    for stream, sub in D.STREAMS.items():
+        for p in sorted(glob.glob(os.path.join(D.ROWS_ROOT, sub, '*.tsv'))):
+            with open(p, encoding='utf-8', newline='') as fh:
+                for r in csv.DictReader(fh, delimiter='\t'):
+                    hay += [_qnorm(x) for x in (r.get('quote') or '').split('||') if x.strip()]
+                    hay += [_qnorm(m.group(1)) for m in re.finditer(r'passage:\s*(.+?)(?=\s*;\s*passage:|$)', r.get('locator') or '')]
+                    hay += [_qnorm(m.group(1) or m.group(2)) for m in re.finditer(r'"([^"]{3,})"|“([^”]{3,})”', r.get('words') or '')]
+                    hay += [_qnorm(r[c]) for c in QUOTE_TITLE_COLS if r.get(c)]
+    return '\n'.join(hay)
+
+
+def quotes_hold(texts, hay):
+    """texts: {card tag: visible text}. Raises AssertionError on the first quoted part no row holds verbatim."""
+    import re
+    for tag, txt in texts.items():
+        for m in re.finditer(r'“([^”]+)”', txt):
+            for part in re.split(r'…|\.\.\.|\[[^\]]*\]', m.group(1)):
+                pn = _qnorm(part).strip(' ,;:')
+                if len(pn.rstrip('.')) < 3:
+                    continue
+                assert pn.rstrip('.') in hay, '%s: quoted “%s” is in no row (quote, passage, quoted words or title)' % (tag, pn[:120])
+
+
+def check_quotes(made):
+    hay = quote_haystack()
+    # control first: Clark's clause as round 13 paraphrased it must be refused, the clause as he wrote it must pass
+    try:
+        quotes_hold({'control altered': 'Clark told the committee “the government should control powerful AI by maintaining and '
+                                        'strengthening export controls”.'}, hay)
+    except AssertionError:
+        pass
+    else:
+        sys.exit('check_quotes: the control (an altered quotation) was not refused')
+    quotes_hold({'control clean': 'He wrote “the U.S. government should control the proliferation of powerful AI systems by maintaining '
+                                  'and strengthening export controls of advanced semiconductors to China”.'}, hay)
+    quotes_hold({os.path.basename(f)[:-5]: visible_text(f) for f in made}, hay)
 
 
 def main():

@@ -746,13 +746,15 @@ def stakes():
                        "chips for sale.", 'datacenterdynamics.com',
                        'confirmed that the company was building an in-house silicon team to design custom chips for Claude'))
     cl = text('house/hearing-20250625-clark-written-statement.txt')
-    need(norm('maintaining and strengthening export controls of advanced semiconductors to China') in norm(cl), 'Clark passage')
+    # cards round 14 (story reader 13; DESIGN_NOTE round 14): the whole clause, not "the government should control powerful AI"
+    cs06 = ('the U.S. government should control the proliferation of powerful AI systems by maintaining and strengthening export '
+            'controls of advanced semiconductors to China')
+    need(norm(cs06) in norm(cl), 'Clark passage')
     out.append(row('AK-ST-CS06', 'all', 'stake', 'anthropic', '2025-06-25', '', '', 'found',
                    "Anthropic asks for tighter limits on chip exports: its co-founder's written statement to Moolenaar's "
-                   "committee, Jun 25, 2025, says the government should control powerful AI \"by maintaining and strengthening "
-                   "export controls of advanced semiconductors to China\". That is its general position, not a statement on "
+                   "committee, Jun 25, 2025, says \"" + cs06 + "\". That is its general position, not a statement on "
                    "either bill.", 'raw/house/hearing-20250625-clark-written-statement.txt',
-                   'passage: maintaining and strengthening export controls of advanced semiconductors to China'))
+                   'passage: ' + cs06))
     out.append(linkrow('AK-ST-CS07', 'all', 'stake', 'both', '2025-05-01',
                        "May 1, 2025: an Nvidia spokesperson said American firms should \"rise to the challenge, rather than tell "
                        "tall tales\" about chip smuggling, and: \"America cannot manipulate regulators to capture victory in AI.\"",

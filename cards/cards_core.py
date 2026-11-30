@@ -58,7 +58,7 @@ def in_order(u, ctx):
     # reader 11 #4 (Nov 30): a letter to Huang he signed himself (Moolenaar, Apr 16, 2025) has its own label
     for e in evs:
         if e['tag'] == 'ownletter':
-            cand.append((4, e['date'], '%s: he and his committee’s ranking member write to Huang' % dfmt(e['date']), INK))
+            cand.append((4, e['date'], '%s: he and his committee’s senior minority member write to Huang' % dfmt(e['date']), INK))
     letters = [e for e in evs if e['shape'] == 'letter' and e['tag'] == 'summons']
     if letters:
         assert letters[-1]['date'][:4] == '2026'
@@ -110,7 +110,7 @@ def in_order(u, ctx):
                        'vote on it in Foreign Affairs (Mast’s committee)')))   # reader 6 #28: the full sentence once, on card 12
     if 'cross' in kinds:
         # reader 8 #17 (Nov 30): one mark, one wording on the three cards (the numbered label says who)
-        items.append((legend_icon('cross'), 'someone from or tied to Anthropic before his committee'))
+        items.append((legend_icon('cross'), 'someone from or tied to Anthropic appearing before his committee'))   # reader 13 #18: not a time
     if 'letter' in kinds:
         items.append((legend_icon('letter'), 'letter to Huang'))
     if 'doc' in kinds:
@@ -122,7 +122,7 @@ def in_order(u, ctx):
         items.append(('<svg width="14" height="8"><rect width="14" height="8" rx="2" fill="%s"/></svg>' % ANTH, 'the group’s online ad runs'))
     if 'tvrun' in kinds:
         items.append(('<svg width="14" height="8"><rect width="14" height="8" rx="2" fill="%s"/></svg>' % TV_BAND, 'its TV spots ordered'))   # reader 11 #11: card 6's colour   # reader 9 #20: the ads card's term
-    leg = legend(items)
+    leg = legend(items, size=10.6)   # reader 13 #11 (round 14): the legend was about 9 px on a phone
     # reader 12 #10 (Nov 30): the bill row drew triangles a reader could not name; a key names each bill's marks, in date order, from the
     # same events the chart draws (Mast's one bill is labelled on the chart already)
     tri, num_, up_d = collections.OrderedDict(), {}, {}
@@ -142,7 +142,7 @@ def in_order(u, ctx):
                 if ord_:
                     assert ord_[0]['date'] < up_d[k], (k, ord_[0]['date'], up_d[k])
                     tri[k].append('approved in committee before he signed on, card %d' % ctx.get('where', {}).get(('bill_lobbying', u), 0))
-        leg += ('<div class="cap" style="margin:4px 2px 0">Bills in his row, ▲ he signs on, ▼ a committee approves it: %s.</div>'
+        leg += ('<div class="cap" style="margin:4px 2px 0;font-size:10.6px;color:#4A4843">Bills in his row, ▲ he signs on, ▼ a committee approves it: %s.</div>'
                 % '; '.join('%s (%s)' % (k, ', '.join(v)) for k, v in tri.items()))
     share = 100 * s / tot
     # DESIGN_NOTE round 10 (readers 6, 8, 9): a headline total that includes joint-committee money names the route
@@ -312,7 +312,7 @@ def _clause(e, u=None, where=None):
                    'cybersecurity companies, such as Anthropic”,')
         return '%s testified at his committee (%s)' % (who, when)
     if e['tag'] == 'ownletter':
-        return 'he and his committee’s ranking member wrote to Huang (%s)' % when
+        return 'he and his committee’s senior minority member wrote to Huang (%s)' % when
     if e['tag'] == 'summons':
         assert lab.startswith('First joint letter to Huang'), lab
         # number reader 8 (Nov 30): the days run to the release; say so, with the letter's own date (rows SU-20261105-letter, -20261104-letter-pdf)

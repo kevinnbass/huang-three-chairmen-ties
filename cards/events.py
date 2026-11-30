@@ -141,7 +141,7 @@ def stream_events(unit):
                 assert 'to Huang' not in r['words'], r['row_id']      # a letter to Huang in another form would need its own wording
                 continue
             assert m.group(1) == D.WHO[unit]['short'], r['row_id']
-            out.append(ev(r['date'], 'him', 'letter', INK, 'He and his committee’s ranking member write to Huang',
+            out.append(ev(r['date'], 'him', 'letter', INK, 'He and his committee’s senior minority member write to Huang',
                           r['words'], 'ownletter', 'ties/committees/rows/statements.tsv ' + r['row_id']))
         seen = set()
         for r in D.rows('committees', 'testimony', unit=unit, status='found'):

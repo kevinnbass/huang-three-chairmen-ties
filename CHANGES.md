@@ -469,7 +469,23 @@ release of Dec 19, 2025 already listed ARI as a supporter of Mast's bill.
     "poses no national security risk". Crawford's card says the Anthropic report naming his own bill is one of the three
     Anthropic reports for April to June 2026 that name a bill of his (of 10 Anthropic filed that quarter).
   - Timeline markers stay on their dates, and each bill's marks are named in a key on Moolenaar's and Crawford's cards.
-- **Thirteenth readings** of the cards as changed are owed and follow this version.
+- **Thirteenth readings** (a story reader and a number reader, both on all 20 cards; each found both faults planted in its
+  copy). A fourteenth round worked in what the two asked for:
+  - Moolenaar's committee card paraphrased Jack Clark as saying "the government should control powerful AI" by export
+    controls. His written statement says "the U.S. government should control the proliferation of powerful AI systems by
+    maintaining and strengthening export controls of advanced semiconductors to China". The card, the figure and the two
+    rows that carried the shortening (TS-moolenaar-clark-hearing, AK-ST-CS06) now quote his whole clause.
+  - A new build check: every span in quotation marks on any card must appear word for word in the rows, tested on a
+    planted altered quote. It found one more: card 8 quoted "high-risk actors", where the bill's title reads "Covered
+    High-Risk Actors"; the card now quotes the title.
+  - The summons card quotes Nvidia's release whole: the board was "satisfied with respect to Mr. Huang's candor and
+    ability to lead NVIDIA" and had "input from senior levels of the United States government".
+  - Mast's bills card had said he "cosponsors none of their other bills"; he has a role on 31 other bills of theirs. It
+    now says that none of their other bills that a report names is one he sponsors or cosponsors.
+  - The lead scopes its negative ("no record here links them"), names Anthropic and Nvidia in the clash line, gives the
+    ranks' period, and says "lobbyists at firms it hired" on both sides, as card 19 now does; card 19 adds that none of the
+    three trade groups read lists Anthropic and not Nvidia. The posts card says the 4,279 posts searched include reposts.
+- **Fourteenth readings** of the cards as changed are owed and follow this version.
 
 ## Second correction of Nov 24, 2026: the Carnegie Endowment's awards, read again from the funder's grants index
 

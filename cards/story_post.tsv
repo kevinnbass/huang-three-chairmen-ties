@@ -1,21 +1,21 @@
 n	card	unit	kicker	headline
 1	lead_three	all	Lead	Anthropic’s employees gave $134,250 to the three chairmen who summoned Jensen Huang and to their fundraising committees
 2	summons	all	The summons	Three chairmen gave Jensen Huang a choice: an interview, or a subpoena
-3	rivals	all	The rivals	Anthropic and Nvidia clashed over chip exports in 2025, and do business together
+3	rivals	all	Two companies, two sides	Anthropic and Nvidia clashed over chip exports in 2025, and do business together
 4	givers	all	The same people	Two people gave to all three chairmen, $49,000 and $21,000; a third person gave to Mast and Moolenaar
-5	circle	all	Who is who	Five people link Anthropic, its trust or the group it funds to Open Philanthropy and its grantees
+5	circle	all	Who is who	Five people link Anthropic, its trust or Public First Action, which Anthropic funds, to Open Philanthropy and its grantees
 6	the_ads	all	The ads, and who paid	A group Anthropic funds ran ads praising Mast and Moolenaar for backing export controls on AI chips
 7	in_order	mast	Mast: the gifts in order	$52,000 of the $57,000 from Anthropic’s employees came in 13 days, April 29–May 11, 2026
 8	bill_lobbying	mast	Mast: his bills and the lobbying	Anthropic’s lobbyists named Mast’s AI chip-export bill in 8 reports; Nvidia’s named it in 6
 9	committee	mast	Mast: before his committee	Anthropic’s and Nvidia’s chiefs met Mast’s committee only in private; none of its 209 witness listings came from either company
 10	in_order	moolenaar	Moolenaar: the gifts in order	$21,000 of the $31,750 from Anthropic’s employees came in 5 days, May 16–20, 2026
 11	bill_lobbying	moolenaar	Moolenaar: his bills and the lobbying	Anthropic’s and Nvidia’s lobbyists each named bills Moolenaar sponsors or cosponsors in 12 reports
-12	committee	moolenaar	Moolenaar: before his committee	Anthropic’s co-founder told Moolenaar’s committee the government should control powerful AI “by maintaining and strengthening export controls”
+12	committee	moolenaar	Moolenaar: before his committee	Anthropic co-founder Jack Clark came before Moolenaar’s committee to recommend “maintaining and strengthening export controls of advanced semiconductors to China”
 13	people	moolenaar	Moolenaar: his committee’s people	Four people link Moolenaar’s committee to groups funded by Open Philanthropy or its related foundation, Good Ventures
 14	in_order	crawford	Crawford: the gifts in order	$35,000 of the $45,500 from Anthropic’s employees went to his joint fundraising committee on a single day, Oct. 5, 2026
-15	bill_lobbying	crawford	Crawford: his bills and his committee	Crawford’s four chip bills, Mast’s among them, are Moolenaar’s too, and so are the reports that name them
+15	bill_lobbying	crawford	Crawford: his bills and his committee	Crawford cosponsors four chip bills Moolenaar also backs, Mast’s among them, so the same 12 Anthropic and 12 Nvidia reports name them
 16	lobby_committee	crawford	Crawford: lobbyists’ gifts	Only Crawford got gifts from lobbyists at firms Anthropic hired: $6,000, in April 2026
 17	said	all	What they said	None of the three chairmen named Anthropic in a post of his own
-18	meets	all	Side by side	Someone tied to Anthropic came before each chairman’s committee: its chief executive, its co-founder and a self-described adviser
-19	every_side_three	all	Every side, same rules	$143,750 from Anthropic’s employees, PAC and lobbyists to the three and their fundraising committees; $22,000 from Nvidia’s side
+18	meets	all	Side by side	Someone tied to Anthropic came before each chairman’s committee: its chief executive, a co-founder and a self-described adviser
+19	every_side_three	all	Every side, same rules	$143,750 from Anthropic’s employees, PAC and lobbyists at firms it hired, to the three and their fundraising committees; $22,000 from Nvidia’s side
 20	closing	all	Not shown, still to come, sources	Three more sets of filings, due by Feb. 2, 2027, could change what these cards show

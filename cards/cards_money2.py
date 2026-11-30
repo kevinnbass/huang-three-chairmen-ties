@@ -585,26 +585,28 @@ def every_side_three(u, ctx):
     # reader 11 #10, DESIGN_NOTE round 12: the headline names the parts, not "Anthropic's side gave" (employees' gifts are their own money)
     assert (ant, nvt) == side_totals()
     # reader 12 #11 (Nov 30): five lines, and near card 1's sentence word for word: shorter, the parts still named, the route kept
-    hl = ('%s from Anthropic’s employees, PAC and lobbyists to the three and their fundraising committees; %s from Nvidia’s side'
+    # reader 13 #7 (round 14): "lobbyists at firms it hired" on both sides (some are not on the firm's filings for the company)
+    hl = ('%s from Anthropic’s employees, PAC and lobbyists at firms it hired, to the three and their fundraising committees; %s from Nvidia’s side'
           % (usd(ant), usd(nvt)))
     jn = M.jfc_not_on_own()
     jn_t = sum(v[1] for v in jn.values())
     jn_who = [k for k in UNITS if jn[k][1] > 0.005]
     jn_ref = ', '.join(str(ctx.get('where', {}).get(('in_order', k), 0)) for k in jn_who)
     cols = ' '.join(['98px'] + ['58px'] * 3 + ['1fr'])
+    # reader 13 #11 (round 14): the table's small lines up from 8.2-8.6 px to 9.2-9.4 px (about 28 px at 3x), as far as the columns hold
     css = ('<style>.m2t{display:grid;grid-template-columns:%s;align-items:stretch;font-size:10px;line-height:1.2;margin:0 -1px}'
            '.m2t>div{padding:4px 3px 4px 2px;border-bottom:1px solid #EEEBE2}'
            '.m2t .h{font-size:9.6px;font-weight:700;color:#141413;text-align:center;border-bottom:1.5px solid #E1DCD0;padding-bottom:4px}'
-           '.m2t .h.b{text-align:left;color:#4A4843;font-weight:600;font-size:8.6px;line-height:1.2}'
+           '.m2t .h.b{text-align:left;color:#4A4843;font-weight:600;font-size:9.4px;line-height:1.2}'
            '.m2t .g{grid-column:1/-1;font-size:8.2px;letter-spacing:0.8px;font-weight:700;text-transform:uppercase;padding:7px 2px 2px;border-bottom:0;display:flex;align-items:center;gap:5px}'
            '.m2t .l{font-weight:600;font-size:9.6px;color:#141413}'
-           '.m2t .l small{display:block;font-weight:400;font-size:8.2px;color:#77736A;margin-top:1px}'
+           '.m2t .l small{display:block;font-weight:400;font-size:9.2px;color:#77736A;margin-top:1px}'
            '.m2t .c{text-align:center;font-weight:700;color:#141413}'
            '.m2t .c.no{color:#A8A296;font-weight:500}'
-           '.m2t .c small{display:block;font-size:8.2px;font-weight:600;margin-top:1px}'
+           '.m2t .c small{display:block;font-size:9.2px;font-weight:600;margin-top:1px}'
            '.m2t .bar{height:4px;border-radius:2px;margin:3px auto 0;background:#EEEBE2;width:50px;position:relative;overflow:hidden}'
            '.m2t .bar i{position:absolute;left:0;top:0;bottom:0;border-radius:2px}'
-           '.m2t .r{font-size:8.6px;color:#4A4843;line-height:1.25}'
+           '.m2t .r{font-size:9.4px;color:#4A4843;line-height:1.25}'
            '.m2t .r .bar{margin:3px 0 0;width:72px}</style>') % cols
     h = [css, '<div class="m2t"><div class="h" style="border-bottom:1.5px solid #E1DCD0"></div>']
     for k in UNITS:
@@ -626,7 +628,8 @@ def every_side_three(u, ctx):
             last = side
         # reader 8 #12 (Nov 30): "SIA, ITI: Nvidia only" was cryptic
         fixed = {'AnthroPAC, its own PAC': ('AnthroPAC', ''), 'Trade groups’ PACs': ('Trade PACs', 'groups that list Nvidia, not Anthropic'),
-                 'Lobbyists at its firms': ('Lobbyists', 'its firms, 2024 on'), 'Lobbyists at their firms': ('Lobbyists', 'their firms, 2024 on')}
+                 # round 14 (reader 13 #7): "at firms it hired": a lobbyist at such a firm need not be on its filings for the company
+                 'Lobbyists at its firms': ('Lobbyists', 'at firms it hired, 2024 on'), 'Lobbyists at their firms': ('Lobbyists', 'at firms they hired, 2024 on')}
         lab_s, sub_l = fixed.get(lab, (lab, ''))
         h.append('<div class="l">%s%s</div>' % (e(lab_s), '<small>%s</small>' % e(sub_l) if sub_l else ''))
         mx = max(per[k][i][3] for k in UNITS) or 1
@@ -664,11 +667,17 @@ def every_side_three(u, ctx):
     assert abs(D.num(three['usd']) - emp) < 0.005
     # DESIGN_NOTE round 11 (reader 10 #11): the joint-committee $52,000 is labelled with its parts, so it is not read as card 7's sum
     jparts = ', '.join('%s’s %s' % (D.WHO[k]['short'], usd(jn[k][0])) for k in jg_who)
+    # reader 13 #7 (round 14): the trade groups read, from their member-list rows: which list Nvidia only, and that none lists Anthropic only
+    tl_all = {r['kind'].split(':')[1]: r for r in D.rows('money', 'trade_pacs', kind=lambda k: k.startswith('member_list:'))}
+    nv_only_g = [g for g, r in tl_all.items() if r['lists_nvidia'] == 'yes' and r['lists_anthropic'] == 'no']
+    an_only_g = [g for g, r in tl_all.items() if r['lists_anthropic'] == 'yes' and r['lists_nvidia'] == 'no']
+    assert not an_only_g and len(nv_only_g) == 2 and len(tl_all) == 3, (nv_only_g, an_only_g, list(tl_all))
     deck = ('%s of it is the employees’ own money. Of that, %s went through joint fundraising committees (%s), and %s of it was on none of '
-            'the chairmen’s own reports by Oct. 14 (card%s %s). Nvidia’s side is lobbyists at its firms and two trade groups’ PACs, none of it from its employees or PAC. The groups’ %s '
-            '(ARI’s PAC %s, lobbyists at their firms %s) is counted apart.'
-            % (usd(emp), usd(jg_t), jparts, usd(jn_t), 's' if len(jn_who) > 1 else '', jn_ref.replace(', ', ' and '), usd(ari_t + net_l),
-               usd(ari_t), usd(net_l)))
+            'the chairmen’s own reports by Oct. 14 (card%s %s). Nvidia’s side is lobbyists at firms it hired and %s trade groups’ PACs, none of it from its '
+            'employees or PAC; of the %s trade groups read, none lists Anthropic and not Nvidia. The groups’ %s '
+            '(ARI’s PAC %s, lobbyists at firms they hired %s) is counted apart.'
+            % (usd(emp), usd(jg_t), jparts, usd(jn_t), 's' if len(jn_who) > 1 else '', jn_ref.replace(', ', ' and '), C.word_n(len(nv_only_g)),
+               C.word_n(len(tl_all)), usd(ari_t + net_l), usd(ari_t), usd(net_l)))
     key18 = ('<div class="cap" style="margin:0 0 6px">Bars compare the three in each row. Darker part of a bar, and (amount): only lobbyists '
              'the firm named for that client.</div>')
     ld = D.rows('money', 'lobbyist_gifts', kind='lobbyist_total', side='other')
@@ -1192,6 +1201,11 @@ def sources(u, ctx):
 
 
 # ================================================================== 7. closing: not shown, still to come, sources
+def _followed():
+    import cards_ties as CT          # round 14: the scope list of the policy groups, moved here from card 5
+    return CT.FOLLOWED
+
+
 def closing(u, ctx):
     items = _next_dates('all')
     read = '2026-11-30'
@@ -1249,9 +1263,10 @@ def closing(u, ctx):
             '<div class="box" style="padding:8px 10px 6px"><div class="sec" style="margin-left:2px">Not yet public when the records were read, %s</div>' % dfmt(read) +
             timeline_svg(items, read) + '</div>' +
             ('<div class="box" style="padding:8px 10px 9px"><div class="sec" style="margin-bottom:5px">Sources, and how many of the %s records behind these cards (gifts, filings, posts, listings) rest on each</div><div class="cap" style="margin:-2px 0 5px">A record can rest on several; %s rest on other records or on sources outside these %s groups (deadlines, saved readings, other pages).</div><div class="m2ch">%s</div>'
+             '<div class="cap" style="margin:7px 2px 0;font-size:10.6px">%s</div>'
              '<div class="m2repo" style="margin-top:8px;padding:7px 11px 8px"><div class="k" style="font-size:8px">Data, code and the one command that rebuilds it all</div>'
              '<div class="u" style="margin-top:3px;font-size:11.2px">github.com/kevinnbass/huang-three-chairmen-ties</div>'
-             '<code style="margin-top:5px;font-size:10.6px;padding:4px 8px">python3 scripts/build_all.py</code></div></div>') % ('{:,}'.format(len(allr)), '{:,}'.format(n_other), C.word_n(len(SOURCES)), ''.join(chips)))
+             '<code style="margin-top:5px;font-size:10.6px;padding:4px 8px">python3 scripts/build_all.py</code></div></div>') % ('{:,}'.format(len(allr)), '{:,}'.format(n_other), C.word_n(len(SOURCES)), ''.join(chips), e(_followed())))
     return C.card(ctx, 'Not shown, still to come, sources', hl, body, deck, nxt=ctx.get('nxt'),
                   src='Sources: the records listed; FEC and lobbying-disclosure deadlines.')
 

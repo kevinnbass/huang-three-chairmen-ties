@@ -213,9 +213,28 @@ def legend_icon(kind, fill=INK):
     return '<svg width="11" height="11" viewBox="-5.5 -5.5 11 11" style="display:inline-block;vertical-align:-1.5px">%s</svg>' % shape(kind, 0, 0, 3.6, fill)
 
 
-def legend(items):
-    """items: [(svg_icon_html, label)]"""
-    return ('<div style="display:flex;flex-wrap:wrap;gap:3px 11px;font-size:9.4px;line-height:1.3;color:#4A4843;margin:2px 4px 0">' +
+_MFC = {}
+
+
+def measure(s, size, w=600):
+    """Width of s in Inter at size px (PIL, the same font files the pages use); 0.6 em a character if a font is missing.
+    Round 14 (story reader 13 #15): the timeline label boxes were sized at 0.6 em a character, narrower than wide text, so the event
+    lines showed through the labels."""
+    key = w if ('Inter', w) in FONTS else 400
+    if key not in _MFC:
+        try:
+            from PIL import ImageFont
+            _MFC[key] = ImageFont.truetype(os.path.join(FONT_DIR, FONTS[('Inter', key)]), 100)
+        except Exception:
+            _MFC[key] = None
+    if _MFC[key] is not None:
+        return _MFC[key].getlength(s) * size / 100.0
+    return len(s) * size * 0.6
+
+
+def legend(items, size=9.4):
+    """items: [(svg_icon_html, label)]; size: the label size in px (round 14: the gift timelines' legends at 10.6)"""
+    return ('<div style="display:flex;flex-wrap:wrap;gap:3px 11px;font-size:%spx;line-height:1.3;color:#4A4843;margin:2px 4px 0">' % size +
             ''.join('<span style="display:inline-flex;align-items:center;gap:4px">%s<span>%s</span></span>' % (ic, lb) for ic, lb in items) +
             '</div>')
 
@@ -289,7 +308,7 @@ def dot_timeline(lanes, a, b, width=372, label_months=True, window=None, events_
         row += len(ls)
         x = ax.x(iso)
         fs = min(FS, (width - 6) / (max(len(l) for l in ls) * 0.6))    # only a single word too long for the width is set smaller
-        tw = max(len(l) for l in ls) * fs * 0.6       # Inter 600: about 0.6 em a character (reader 5 #16: the box was too short for the text)
+        tw = max(measure(l, fs, 600) for l in ls) * 1.03 + 1   # round 14 (reader 13 #15): measured; the estimate left text outside its box
         anchor = 'end' if x > width * 0.5 else 'start'
         if anchor == 'start' and x + 3 + tw > width:
             anchor = 'end'
@@ -480,7 +499,7 @@ def rank_strip(values, highlight, width=372, height=120, label_fmt=None, colour=
     parts.append('<line x1="%.1f" y1="%.1f" x2="%.1f" y2="%.1f" stroke="%s" stroke-width="2.4"/>' % (zx, base, x1, base, '#CFC8B8'))
     # reader 10 #15 (Nov 30): "received something" was vague; the section title above says gifts from whom
     parts.append(T((zx + x1) / 2, base + 12, '%d got none' % (n - nz), 8.6, 600, GREY, 'middle'))
-    parts.append(T((x0 + zx) / 2, base + 12, '%d got gifts' % nz, 8.6, 600, GREY, 'middle'))
+    parts.append(T((x0 + zx) / 2, base + 12, '%d House members got gifts' % nz, 8.6, 600, GREY, 'middle'))   # round 14: the caption's 'House members' moved here
     j = 0
     for i, (k, v) in enumerate(vs):
         if k in highlight:

@@ -227,15 +227,18 @@ def build_testimony(ev, rows):
     # Clark before the Select Committee: the witness list, the transcript, his statement and his answers for the record
     tr = read('house_docs/docs/HHRG-119-ZS00-Transcript-20250625.txt'); st = read('house_docs/docs/HHRG-119-ZS00-Wstate-ClarkJ-20250625.txt')
     q1 = need('Moolenaar [chairman of the select committee] presiding', tr, 'transcript 2025-06-25')
-    q2 = need('maintaining and strengthening export controls of advanced semiconductors to China', st, 'Clark statement')
+    # DESIGN_NOTE round 14 (story reader 13): the whole clause, not a paraphrase of its first half
+    q2 = need('the U.S. government should control the proliferation of powerful AI systems by maintaining and strengthening export controls '
+              'of advanced semiconductors to China', st, 'Clark statement')
     q3 = need('ongoing work to prevent China from obtaining advanced semiconductor chips', st, 'Clark statement')
+    q5 = need('we have a few recommendations', st, 'Clark statement')   # round 14: the act the clause belongs to
     q4 = need('speak to this need to both control the exports of chips', tr, 'transcript 2025-06-25')
     row(rows, row_id='TS-moolenaar-clark-hearing', unit='moolenaar', kind='testimony', side='anthropic', date='2025-06-25', status='found',
         words='Jack Clark, then Anthropic\'s co-founder and head of policy, testified to the Select Committee on the CCP on Jun 25, 2025, at its hearing "Algorithms and Authoritarians: Why U.S. AI Must Lead"; '
-              'the transcript shows Moolenaar presiding. Clark\'s written statement says the government should control powerful AI "by maintaining and strengthening export controls of advanced semiconductors to China" '
+              'the transcript shows Moolenaar presiding. Clark\'s written statement says "' + q5 + '"; the first: "' + q2 + '" '
               'and thanks the committee for its "ongoing work to prevent China from obtaining advanced semiconductor chips".',
         src='raw/house_docs/docs/HHRG-119-ZS00-Transcript-20250625.txt ; raw/house_docs/docs/HHRG-119-ZS00-Wstate-ClarkJ-20250625.txt ; raw/house_docs/events/118428.html',
-        locator='EventID=118428', quote=f'{q1} || {q2} || {q3}')
+        locator='EventID=118428', quote=f'{q1} || {q2} || {q3} || {q5}')
     row(rows, row_id='TS-moolenaar-clark-question', unit='moolenaar', kind='testimony', side='anthropic', date='2025-06-25', status='found',
         words='At that hearing Moolenaar put a question to Clark on the "need to both control the exports of chips" and promote American AI abroad (transcript).',
         src='raw/house_docs/docs/HHRG-119-ZS00-Transcript-20250625.txt', locator='EventID=118428', quote=q4)
@@ -469,11 +472,17 @@ def build_posts(rows):
         words=f'On {t["created_at"][:10]}, the day after his committee announced that he "is introducing" the GAIN AI Act (release of Oct 30, 2025), his committee\'s account, @ChinaSelect, reposted a post of Americans for Responsible Innovation (@americans4ri): "{one(t["text"])[len("RT @americans4ri: "):]}" '
               '(the repost as X returns it, cut short). This note row repeats the repost row PO-nvidia-1984278724561555571 for its tie; it is not counted as a post.',
         src='raw/xapi/nv13v4-h4-x-committees_nvidia-p02', locator='PO-nvidia-1984278724561555571 ; https://x.com/i/status/1984278724561555571', quote=one(t['text']))
+    # cards round 14 (story reader 13 #9): say that reposts are counted and searched. Neither query excludes them (no is:retweet), and the
+    # same form of search on the Nvidia-side words returned the members' reposts (counted here from the saved responses).
+    for qn in ('members_all', 'members_anthropic', 'members_nvidia'):
+        if 'is:retweet' in read(f'xapi/{qn}.q'): sys.exit(f'build stopped: {qn}.q filters reposts; the posts_search words say it does not')
+    n_rt = sum(1 for t in xpages('nv13v4-h4-x-members_nvidia') if any(r['type'] == 'retweeted' for r in t.get('referenced_tweets', [])))
+    if not n_rt: sys.exit('build stopped: the Nvidia-side search returned no repost; the words say it does')
     for u in ('mast', 'moolenaar', 'crawford'):
         hs = [h for k, (uu, h, w) in HANDLE.items() if uu == u and 'committee' not in w]
         row(rows, row_id=f'PO-{u}-anthropic-none', unit=u, kind='posts_search', side='anthropic', date='2025-01-01', end_date='2026-11-30', status='none',
             words=f'X\'s full-archive search (its own API, run Nov 30, 2026, responses saved) finds no post from {" or ".join(hs)} since Jan 1, 2025 with any of the evidence set\'s eleven words or Claude, Mythos, Jack Clark, Americans for Responsible Innovation, Brad Carson or the companies\' handles. '
-                  f'The five accounts of the three posted {tot_m} times in that window. Control: the same words find {c_ctl} posts from three other members; the committees\' accounts have 5 (all @ChinaSelect, on reports by Anthropic). A word search misses images and link-only posts.',
+                  f'The five accounts of the three posted {tot_m} times in that window, reposts included; the search reads reposts too (the same search on the Nvidia-side words returns {n_rt} of their reposts). Control: the same words find {c_ctl} posts from three other members; the committees\' accounts have 5 (all @ChinaSelect, on reports by Anthropic). A word search misses images and link-only posts.',
             src='raw/xapi/nv13v4-h4-x-members_anthropic-p01 ; raw/xapi/members_anthropic.q ; raw/xapi/counts_members_all.txt ; raw/xapi/nv13v4-h4-x-control_members_anthropic-p01',
             locator='query: raw/xapi/members_anthropic.q', quote='')
     # the post the White House adviser endorsed, which the Register reported on Jan 21, 2026

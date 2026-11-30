@@ -8,8 +8,8 @@ House records, tax returns, Google's ad report, TV stations' political files, th
 in [`data/`](data/), and one command rebuilds every table, the figure, the cards and this file from them and checks the
 result: see [Rebuild everything](#rebuild-everything). The fourth version corrects several statements of the third; each
 correction, and its cause, is in [`CHANGES.md`](CHANGES.md). Three independent audits read the third version. In the
-fourth, the rows are checked by script, and the cards have been read twelve times for their story and twelve times for
-their numbers (see [The audits](#the-audits)); the fixes the readings asked for are in this version, and a thirteenth
+fourth, the rows are checked by script, and the cards have been read thirteen times for their story and thirteen times for
+their numbers (see [The audits](#the-audits)); the fixes the readings asked for are in this version, and a fourteenth
 reading of the cards as changed follows it. A tie is a record with a date. Nothing here says why anyone acted.
 
 ![The figure](figures/nv13-three-chairmen.png)
@@ -34,21 +34,21 @@ each kind of record searched for, and whether it was found, found absent, not ye
 | [2](cards/png/02-summons-all.png) | All three | Three chairmen gave Jensen Huang a choice: an interview, or a subpoena |
 | [3](cards/png/03-rivals-all.png) | All three | Anthropic and Nvidia clashed over chip exports in 2025, and do business together |
 | [4](cards/png/04-givers-all.png) | All three | Two people gave to all three chairmen, $49,000 and $21,000; a third person gave to Mast and Moolenaar |
-| [5](cards/png/05-circle-all.png) | All three | Five people link Anthropic, its trust or the group it funds to Open Philanthropy and its grantees |
+| [5](cards/png/05-circle-all.png) | All three | Five people link Anthropic, its trust or Public First Action, which Anthropic funds, to Open Philanthropy and its grantees |
 | [6](cards/png/06-the_ads-all.png) | All three | A group Anthropic funds ran ads praising Mast and Moolenaar for backing export controls on AI chips |
 | [7](cards/png/07-in_order-mast.png) | Mast | $52,000 of the $57,000 from Anthropic’s employees came in 13 days, April 29–May 11, 2026 |
 | [8](cards/png/08-bill_lobbying-mast.png) | Mast | Anthropic’s lobbyists named Mast’s AI chip-export bill in 8 reports; Nvidia’s named it in 6 |
 | [9](cards/png/09-committee-mast.png) | Mast | Anthropic’s and Nvidia’s chiefs met Mast’s committee only in private; none of its 209 witness listings came from either company |
 | [10](cards/png/10-in_order-moolenaar.png) | Moolenaar | $21,000 of the $31,750 from Anthropic’s employees came in 5 days, May 16–20, 2026 |
 | [11](cards/png/11-bill_lobbying-moolenaar.png) | Moolenaar | Anthropic’s and Nvidia’s lobbyists each named bills Moolenaar sponsors or cosponsors in 12 reports |
-| [12](cards/png/12-committee-moolenaar.png) | Moolenaar | Anthropic’s co-founder told Moolenaar’s committee the government should control powerful AI “by maintaining and strengthening export controls” |
+| [12](cards/png/12-committee-moolenaar.png) | Moolenaar | Anthropic co-founder Jack Clark came before Moolenaar’s committee to recommend “maintaining and strengthening export controls of advanced semiconductors to China” |
 | [13](cards/png/13-people-moolenaar.png) | Moolenaar | Four people link Moolenaar’s committee to groups funded by Open Philanthropy or its related foundation, Good Ventures |
 | [14](cards/png/14-in_order-crawford.png) | Crawford | $35,000 of the $45,500 from Anthropic’s employees went to his joint fundraising committee on a single day, Oct. 5, 2026 |
-| [15](cards/png/15-bill_lobbying-crawford.png) | Crawford | Crawford’s four chip bills, Mast’s among them, are Moolenaar’s too, and so are the reports that name them |
+| [15](cards/png/15-bill_lobbying-crawford.png) | Crawford | Crawford cosponsors four chip bills Moolenaar also backs, Mast’s among them, so the same 12 Anthropic and 12 Nvidia reports name them |
 | [16](cards/png/16-lobby_committee-crawford.png) | Crawford | Only Crawford got gifts from lobbyists at firms Anthropic hired: $6,000, in April 2026 |
 | [17](cards/png/17-said-all.png) | All three | None of the three chairmen named Anthropic in a post of his own |
-| [18](cards/png/18-meets-all.png) | All three | Someone tied to Anthropic came before each chairman’s committee: its chief executive, its co-founder and a self-described adviser |
-| [19](cards/png/19-every_side_three-all.png) | All three | $143,750 from Anthropic’s employees, PAC and lobbyists to the three and their fundraising committees; $22,000 from Nvidia’s side |
+| [18](cards/png/18-meets-all.png) | All three | Someone tied to Anthropic came before each chairman’s committee: its chief executive, a co-founder and a self-described adviser |
+| [19](cards/png/19-every_side_three-all.png) | All three | $143,750 from Anthropic’s employees, PAC and lobbyists at firms it hired, to the three and their fundraising committees; $22,000 from Nvidia’s side |
 | [20](cards/png/20-closing-all.png) | All three | Three more sets of filings, due by Feb. 2, 2027, could change what these cards show |
 
 ## What this is
@@ -120,7 +120,7 @@ check it all. The same search was run on Nvidia's side; the figure does not draw
 | &nbsp; | Its own filings | Nvidia's latest quarterly report (quarter to Jul 26, 2026, filed Aug 26, 2026) does not name Anthropic. It names OpenAI. Its report for the quarter to Oct 25, 2026 was not yet filed on Nov 30, 2026. |
 | Anthropic | AI models | Anthropic runs its Claude models on other companies' chips; its prospectus of Nov 19, 2026: "We train and serve Claude natively across four major chip families (AWS Trainium, Google TPUs, NVIDIA GPUs, and AMD GPUs)". |
 | &nbsp; | Now also a chip-design team | In Aug 2026 its spokesperson confirmed "that the company was building an in-house silicon team to design custom chips for Claude". The prospectus says it depends on "third-party chip design and services companies" for "certain custom accelerator platforms". No record found describes finished chips or chips for sale. |
-| &nbsp; | On export controls | Anthropic asks for tighter limits on chip exports: its co-founder's written statement to Moolenaar's committee, Jun 25, 2025, says the government should control powerful AI "by maintaining and strengthening export controls of advanced semiconductors to China". That was its general position, not a statement on either House bill. Since then it has spoken on Mast's: Axios reported on Sep 8, 2026 that "Anthropic supports all three bills" (the AI OVERWATCH, Chip Security and MATCH Acts) and is ending its membership in ITI over them, and its head of policy posted on Nov 22, 2026: "We’ve long championed the AI OVERWATCH Act, the MATCH Act, and the Chip Security Act, and we urge Congress to swiftly pass them." |
+| &nbsp; | On export controls | Anthropic asks for tighter limits on chip exports: its co-founder's written statement to Moolenaar's committee, Jun 25, 2025, says "the U.S. government should control the proliferation of powerful AI systems by maintaining and strengthening export controls of advanced semiconductors to China". That was its general position, not a statement on either House bill. Since then it has spoken on Mast's: Axios reported on Sep 8, 2026 that "Anthropic supports all three bills" (the AI OVERWATCH, Chip Security and MATCH Acts) and is ending its membership in ITI over them, and its head of policy posted on Nov 22, 2026: "We’ve long championed the AI OVERWATCH Act, the MATCH Act, and the Chip Security Act, and we urge Congress to swiftly pass them." |
 | &nbsp; | Its own account | Announcing its first gift to Public First Action: "Nor are they for the benefit of Anthropic as an AI developer". That is the company's statement; no record here tests it. |
 | Both | May 1, 2025 | An Nvidia spokesperson said American firms should "rise to the challenge, rather than tell tall tales" about chip smuggling, and: "America cannot manipulate regulators to capture victory in AI." |
 | &nbsp; | &nbsp; | Anthropic's spokesperson told Fortune (published May 2, 2025): "National security is bigger than the interest of any single company." The article does not say when the spokesperson spoke. |
@@ -187,7 +187,7 @@ Moolenaar are among them, Crawford is not.
 **In person.**
 
 - Mast: On Mar 11, 2025 he hosted a closed full-committee roundtable with Anthropic's chief executive, Dario Amodei, "to discuss DeepSeek, export controls and the AI arms race", the House Majority Leader's weekly recap says. It was closed: no record of what was said was found.
-- Moolenaar: Jack Clark, then Anthropic's co-founder and head of policy, testified to the Select Committee on the CCP on Jun 25, 2025, at its hearing "Algorithms and Authoritarians: Why U.S. AI Must Lead"; the transcript shows Moolenaar presiding. Clark's written statement says the government should control powerful AI "by maintaining and strengthening export controls of advanced semiconductors to China" and thanks the committee for its "ongoing work to prevent China from obtaining advanced semiconductor chips". At the hearing Moolenaar put a question to Clark on the "need to both control the exports of chips" and promote American AI abroad; the committee published Clark's written answers to its questions on Sep 18, 2025.
+- Moolenaar: Jack Clark, then Anthropic's co-founder and head of policy, testified to the Select Committee on the CCP on Jun 25, 2025, at its hearing "Algorithms and Authoritarians: Why U.S. AI Must Lead"; the transcript shows Moolenaar presiding. Clark's written statement says "we have a few recommendations"; the first: "the U.S. government should control the proliferation of powerful AI systems by maintaining and strengthening export controls of advanced semiconductors to China" and thanks the committee for its "ongoing work to prevent China from obtaining advanced semiconductor chips". At the hearing Moolenaar put a question to Clark on the "need to both control the exports of chips" and promote American AI abroad; the committee published Clark's written answers to its questions on Sep 18, 2025.
 - Crawford: Ben Buchanan, listed as "Dmitri Alperovitch Assistant Professor, Johns Hopkins School of Advanced International Studies", testified at his committee's open hearing "25 Years After 9/11: Confronting the Next Generation of Threats" on Jul 21, 2026; his written statement describes him as "an outside advisor to AI and cybersecurity companies, such as Anthropic". He is not listed with Anthropic, and the statement does not say what the advice is.
 
 **Public support for the bills.**
@@ -370,12 +370,12 @@ disposition of every finding are in [`audit/`](audit/). They read records of the
 re-read every record from its source, and where it found the third version wrong it says so in `CHANGES.md`. This fourth
 version has been checked by script only (`scripts/verify_nv13.py`); its rows have not been read by an independent reader.
 
-The 20 cards were read in twelve rounds, each time by readers new to them: Claude, the model that drafted them, in fresh
+The 20 cards were read in thirteen rounds, each time by readers new to them: Claude, the model that drafted them, in fresh
 sessions given only the cards and the rows. In each round a story reader judged whether each card, and the post as a
 whole, reads clearly and fairly, and a number reader looked up the row behind every number printed (the committee vote
-tallies from page images of the vote records). Each reader's copy held two faults planted on purpose; all twenty-four readers
-found both of theirs. The findings of all twelve rounds are worked into the cards, as [`CHANGES.md`](CHANGES.md) lists;
-a thirteenth round reads the cards as changed. No reader from another maker has read the cards.
+tallies from page images of the vote records). Each reader's copy held two faults planted on purpose; all twenty-six readers
+found both of theirs. The findings of all thirteen rounds are worked into the cards, as [`CHANGES.md`](CHANGES.md) lists;
+a fourteenth round reads the cards as changed. No reader from another maker has read the cards.
 
 ## What is in this repository
 
