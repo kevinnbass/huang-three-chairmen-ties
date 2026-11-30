@@ -60,6 +60,12 @@ def in_order(u, ctx):
         l1, l2 = su['SU-20261104-letter-pdf']['date'], su['SU-20261112-letter-huang']['date']
         assert l1[:7] == l2[:7] and '(letter dated Nov 4)' in su['SU-20261105-letter']['words']
         cand.append((4, letters[-1]['date'], '%s and %d, %s: the letters to Huang' % (dfmt(l1, False), int(l2[8:10]), l1[:4]), INK))
+    # reader 8 #5 (Nov 30): an event the deck's "began N days after" names is marked on the timeline too
+    near_txt, near_evs = _near(evs, a, b, u, ctx.get('where', {}))
+    for ne in near_evs:
+        # the letters, the ad and his hearing or bill already have a label; a Foreign Affairs vote on a bill of another chairman may not
+        if ne['tag'] == 'vote' and not any(d == ne['date'] for _, d, _, _ in cand):
+            cand.append((1.5, ne['date'], '%s: %s' % (dfmt(ne['date']), ne['label']), INK))
     top = [(d, txt, c) for _, d, txt, c in sorted(cand)[:5]]
     top.append((a, '%s: %s from %d %s' % (M.span_text(a, b) if a != b else dfmt(a), usd(s), people_w, 'person' if people_w == 1 else 'people'), ANTH_D))
     top.sort()
@@ -75,7 +81,8 @@ def in_order(u, ctx):
                                                      'run_label': 'Running total of Anthropic employees’ gifts', 'run_end': '2026-11-20'},
                        events_top=top, window=(a, b, ''))
     kinds = {k for _, _, k in money} | {e['shape'] for e in evs if e['lane'] in ('him', 'anth')} | {e['tag'] for e in evs}
-    items = [('<svg width="10" height="10"><circle cx="5" cy="5" r="4" fill="%s"/></svg>' % ANTH, 'employee’s gift, sized by amount')]
+    # reader 8 #18 (Nov 30): gifts on nearby days drop below one another (the chart's beeswarm): say so
+    items = [('<svg width="10" height="10"><circle cx="5" cy="5" r="4" fill="%s"/></svg>' % ANTH, 'employee’s gift, sized by amount; gifts on nearby days stack downward')]
     if 'jfc' in kinds:
         items.append(('<svg width="12" height="12"><circle cx="6" cy="6" r="5.2" fill="%s"/><circle cx="6" cy="6" r="2.4" fill="none" stroke="#FFFFFF"/></svg>' % ANTH, 'to a joint fundraising committee'))
     if 'pac' in kinds:
@@ -90,7 +97,8 @@ def in_order(u, ctx):
         items.append((legend_icon('down'), 'his committee’s vote on it (Foreign Affairs)' if u == 'mast' else
                       'vote on it in Foreign Affairs (Mast’s committee)'))   # reader 6 #28: the full sentence once, on card 12
     if 'cross' in kinds:
-        items.append((legend_icon('cross'), {'mast': 'roundtable with Anthropic’s chief, Dario Amodei', 'moolenaar': 'Anthropic testimony', 'crawford': 'testimony by an adviser to Anthropic, in his words'}[u]))
+        # reader 8 #17 (Nov 30): one mark, one wording on the three cards (the numbered label says who)
+        items.append((legend_icon('cross'), 'someone from or tied to Anthropic before his committee'))
     if 'letter' in kinds:
         items.append((legend_icon('letter'), 'letter to Huang'))
     if 'doc' in kinds:
@@ -166,7 +174,7 @@ def in_order(u, ctx):
     deck = who + (across if across else ('.' if not who.endswith('.') else ''))
     # reader 7 #10 (Nov 30): say what the window falls near, only from this timeline's own events (his acts and the ad naming him);
     # never an outside date (DESIGN_NOTE round 8)
-    deck += ' ' + _near(evs, a, b)
+    deck += ' ' + near_txt
     # reader 7 #21 (Nov 30): the AI OVERWATCH Act is named here before its own card explains it: say what it does, from its bill row
     if 'the AI OVERWATCH Act (' in deck:
         ow = D.one('lobbying', 'bills', row_id='LB-BL031')
@@ -184,60 +192,82 @@ def in_order(u, ctx):
         left.append('%s from %s at firms Anthropic hired (card %d)' % (usd(sum(D.num(r['usd']) for r in lob)),
                                                                         'a lobbyist' if len(lob) == 1 else '%s lobbyists' % word_n(len(lob)),
                                                                         ctx.get('where', {}).get(('lobby_committee', u)) or ctx.get('where', {}).get(('bill_lobbying', u), 0)))
-    note = ('A joint fundraising committee raises money and splits it among the committees it serves.' if route_in_deck else went(u)) + (
-        ' Not in the running total: %s.' % '; '.join(left) if left else '')
+    note = (('' if route_in_deck else went(u, jfc_card=gv)) + (
+        ' Not in the running total: %s.' % '; '.join(left) if left else '')).strip()
     body = '<div class="box chart">' + svg + leg + '</div>' + '<div class="note">%s</div>' % e_(note)
     return card(ctx, '%s: the gifts in order' % W['short'], hl, body, deck, nxt=ctx.get('nxt'))
 
 
-def _clause(e):
-    """A past-tense clause for an event of a chairman's timeline (his acts, and the ad naming him), from its label."""
+def _clause(e, u=None, where=None):
+    """A past-tense clause for an event of a chairman's timeline (his acts, and the ad naming him), from its label, with its date."""
     lab = e['label']
+    when = dfmt(e['date'], False)
     if e['tag'] == 'vote':
-        m = re.match(r'Foreign Affairs approves (the .+?) \(H\.R\. \d+\), \d+–\d+$', lab)
+        m = re.match(r'Foreign Affairs approves (the .+?) \((H\.R\. \d+)\), \d+–\d+$', lab)
         assert m, lab
-        return 'Foreign Affairs approved %s' % m.group(1)
+        if u and u != 'mast':
+            # reader 8 #5 (Nov 30): the bill and why a Foreign Affairs vote counts for him, where the bill is first named
+            br = [r for r in D.rows('lobbying', 'bills', unit=u, kind='bill_role') if r['bill'] == m.group(2)]
+            assert len(br) == 1 and br[0]['plain_words'], (u, m.group(2))
+            role = 'sponsors' if br[0]['role'] == 'sponsor' else 'cosponsors'
+            card_n = (where or {}).get(('bill_lobbying', u))
+            pw = br[0]['plain_words']
+            what = ('to restrict exports of ' + pw[len('export restrictions on '):]) if pw.startswith('export restrictions on ') else 'on ' + pw
+            return ('Foreign Affairs, where the chip bills sit, approved %s, a bill he %s %s (%s%s)' % (
+                m.group(1), role, what, when, '; card %d' % card_n if card_n else ''))
+        return 'Foreign Affairs approved %s (%s)' % (m.group(1), when)
     if e['tag'] == 'adrun':
         assert lab.startswith('Ad naming him runs'), lab
-        return 'the ad naming him began to run'
+        return 'the ad naming him began to run (%s)' % when
     if e['tag'] == 'hearing':
         m = re.match(r'(.+?) testifies at his committee$', lab)
         assert m, lab
-        return '%s testified at his committee' % m.group(1)
+        who = m.group(1)
+        if who == 'Ben Buchanan':
+            # reader 8 #6 (Nov 30): introduce him where he is first named, as he describes himself (row TS-crawford-buchanan)
+            rb = [r for r in D.rows('committees', 'testimony') if r['row_id'] == 'TS-crawford-buchanan']
+            assert len(rb) == 1 and 'an outside advisor to AI and cybersecurity companies, such as Anthropic' in rb[0]['words']
+            who = 'Ben Buchanan, who calls himself “an outside advisor to AI and cybersecurity companies, such as Anthropic”,'
+        return '%s testified at his committee (%s)' % (who, when)
     if e['tag'] == 'summons':
         assert lab.startswith('First letter to Huang'), lab
-        return 'the chairmen released their first letter to Huang'
+        # number reader 8 (Nov 30): the days run to the release; say so, with the letter's own date (rows SU-20261105-letter, -20261104-letter-pdf)
+        su = {r['row_id']: r for r in D.rows('committees', 'summons')}
+        assert e['date'] == su['SU-20261105-letter']['date'] and '(letter dated Nov 4)' in su['SU-20261105-letter']['words']
+        return 'the chairmen released their first letter to Huang (%s; it is dated %s)' % (when, dfmt(su['SU-20261104-letter-pdf']['date'], False))
     if e['tag'] == 'bill':
         m = re.match(r'(Introduces|Original cosponsor|Cosponsors) (the .+?) \(H\.R\. \d+\)$', lab)
         assert m, lab
-        return {'Introduces': 'he introduced %s', 'Original cosponsor': 'he became an original cosponsor of %s',
-                'Cosponsors': 'he cosponsored %s'}[m.group(1)] % m.group(2)
+        return ({'Introduces': 'he introduced %s', 'Original cosponsor': 'he became an original cosponsor of %s',
+                 'Cosponsors': 'he cosponsored %s'}[m.group(1)] % m.group(2)) + ' (%s)' % when
     raise AssertionError('no clause for %s %s' % (e['tag'], lab))
 
 
-def _near(evs, a, b):
-    """What a gift window falls near: his own events (lane him) and the ad naming him, from the timeline's rows."""
+def _near(evs, a, b, u=None, where=None):
+    """What a gift window falls near: his own events (lane him) and the ad naming him, from the timeline's rows; and the events named."""
     mine = [e for e in evs if (e['lane'] == 'him' or e['tag'] == 'adrun')]
     inside = [e for e in mine if a <= e['date'] <= b]
     if inside:
-        return 'In the window: %s.' % '; '.join('%s, %s' % (_clause(e), dfmt(e['date'])) for e in sorted(inside, key=lambda e: e['date']))
+        return ('In the window: %s.' % '; '.join(_clause(e, u, where) for e in sorted(inside, key=lambda e: e['date'])), inside)
     bef = max((e for e in mine if e['date'] < a), key=lambda e: e['date'], default=None)
     aft = min((e for e in mine if e['date'] > b), key=lambda e: e['date'], default=None)
     parts = []
     one = a == b
     if bef:
-        parts.append('%s %d days after %s (%s)' % ('came' if one else 'began', M.days_between(bef['date'], a) - 1, _clause(bef), dfmt(bef['date'], False)))
+        parts.append('%s %d days after %s' % ('came' if one else 'began', M.days_between(bef['date'], a) - 1, _clause(bef, u, where)))
     if aft:
-        parts.append('%s%d days before %s (%s)' % ('' if one else 'ended ', M.days_between(b, aft['date']) - 1, _clause(aft), dfmt(aft['date'], False)))
-    return ('No event of his on this timeline falls on that day; it %s.' if one else
-            'No event of his on this timeline falls in the window; it %s.') % ' and '.join(parts)
+        parts.append('%s%d days before %s' % ('' if one else 'ended ', M.days_between(b, aft['date']) - 1, _clause(aft, u, where)))
+    # number reader 8 (Nov 30): other things happened in the window (an unrelated bill of Mast's, say); the claim is about what is drawn
+    # reader 8 #18 (Nov 30): "it began" could be read as the timeline; the clause says the window (or the day)
+    return (('None of the events drawn on this timeline falls on that day, which %s.' if one else
+             'None of the events drawn on this timeline falls in the window, which %s.') % ' and '.join(parts), [x for x in (bef, aft) if x])
 
 
 def word_n(n):
     return {1: 'one', 2: 'two', 3: 'three', 4: 'four', 5: 'five', 6: 'six'}.get(n, str(n))
 
 
-def went(u, named=None):
+def went(u, named=None, jfc_card=None):
     """Where the gifts went, from where_it_went.tsv and employee_totals.tsv (reader 1: say what a joint fundraising committee is).
     named: the amount the sentence before named (reader 2: do not repeat it; 'It went to ...')."""
     t = D.total(u)
@@ -246,18 +276,21 @@ def went(u, named=None):
     names = sorted({re.search(r'given to ([A-Z][A-Z ]+?) by ', r['words']).group(1).title() for r in rows if r['usd']})
     assert len(names) <= 1, names
     jfc = 'his joint fundraising committee' + (', %s' % names[0] if names else '')
-    gloss = 'A joint fundraising committee raises money and splits it among the committees it serves.'
+    # reader 8 #19 (Nov 30): the term is explained once, on the givers card; here a pointer to it (or the old gloss where no card holds it)
+    gloss = '' if jfc_card else 'A joint fundraising committee raises money and splits it among the committees it serves.'
+    if jfc_card:
+        jfc += ' (card %d)' % jfc_card
     held = [r for r in rows if r['status'].startswith('not_public')]
     if held:
         h = sum(D.num(r['usd']) for r in held)
         due = dfmt(held[0]['status'].split(':', 1)[1])
         assert all(r['status'] == held[0]['status'] for r in held)
         subj = 'It' if named is not None and abs(named - h) < 0.005 else 'The %s' % usd(h)
-        return '%s went to %s, which still held it on Oct. 14; its next report, public from %s, will show where it goes. %s' % (subj, jfc, due, gloss)
+        return ('%s went to %s, which still held it on Oct. 14; its next report, public from %s, will show where it goes. %s' % (subj, jfc, due, gloss)).strip()
     found = [r for r in rows if r['status'] == 'found']
     if found:
         reached = D.num(t['jfc_reached_own_committees_usd'])
-        return ('%s went through %s; %s of that reached his campaign and his PAC by Oct. 14. %s' % (usd(jfc_in), jfc, usd(reached), gloss))
+        return ('%s went through %s; %s of that reached his campaign and his PAC by Oct. 14. %s' % (usd(jfc_in), jfc, usd(reached), gloss)).strip()
     return 'All %s went straight to his campaign.' % usd(t['usd'])
 
 

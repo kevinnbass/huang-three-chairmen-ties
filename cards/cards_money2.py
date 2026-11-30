@@ -16,7 +16,7 @@ SHORT = {k: D.WHO[k]['short'] for k in UNITS}
 GREY_L = '#CFC8B8'       # inactive lines and empty cells
 GREY_T = '#F1EEE7'
 
-MONEY_SRC = 'Sources: the committees’ own FEC reports through Oct. 14, 2026 (each gift line; Form 3 total receipts).'
+MONEY_SRC = 'Sources: the committees’ own FEC reports through Oct. 14, 2026 (each gift line; each campaign’s total receipts).'   # reader 8 #21
 
 
 # ------------------------------------------------------------------ small helpers
@@ -541,7 +541,8 @@ def _base_rates():
         3: ('%s candidates, members or not' % ari['candidates'], None, [ari['row_id']]),
         # reader 4 #12: Nvidia's employees were not counted across Congress (say so); its PAC gave to no one at all (rows ANT007-009)
         # reader 6 #16 (Nov 30): say why: the ledger of every member's lines was built for Anthropic's employees only
-        5: ('not counted across Congress: the ledger of every member’s lines covers Anthropic’s employees only', None, []),
+        # reader 8 #12 (Nov 30): plain words for the ledger note
+        5: ('not counted for all of Congress: only Anthropic’s employees were counted member by member', None, []),
         6: ('0 of %d: its reports list no contribution at all' % serving, 0.0, [r['row_id'] for r in nvp]),
         8: (', '.join('%s %s' % (g.upper(), tr[g]['candidates']) for g in nv_only) + ' candidates, members or not', None, [tr[g]['row_id'] for g in nv_only]),
     }
@@ -559,8 +560,14 @@ def every_side_three(u, ctx):
     an_rows = [i for i, r in enumerate(rows0) if r[0] == 'anthropic']
     ant = sum(per[k][i][3] for k in UNITS for i in an_rows)
     # reader 6 #3 (Nov 30): part of this went to joint fundraising committees and was not on the chairmen's own reports: not "reached"
-    hl = 'Counted the same way, money tied to Anthropic went to the three or their joint fundraising committees: %s; money tied to Nvidia, %s' % (
-        usd(ant), usd(nvt))
+    # reader 8 #12 (Nov 30): name the parts, not "money tied to": the post holds that a person's gift is that person's own money
+    an_parts = [rows0[i][1] for i in an_rows if sum(per[k][i][3] for k in UNITS) > 0.005]
+    nv_parts = [rows0[i][1] for i in nv_rows if sum(per[k][i][3] for k in UNITS) > 0.005]
+    assert an_parts == ['Its employees', 'AnthroPAC, its own PAC', 'Lobbyists at its firms'], an_parts
+    assert nv_parts == ['Lobbyists at its firms', 'Trade groups’ PACs'], nv_parts
+    # round 9 look: five lines; the deck says what Nvidia's side is (lobbyists at its firms and two trade groups' PACs)
+    hl = ('By the same count, Anthropic’s employees, its PAC and lobbyists at its firms gave the three %s; Nvidia’s side, %s'
+          % (usd(ant), usd(nvt)))
     jn = M.jfc_not_on_own()
     jn_t = sum(v[1] for v in jn.values())
     jn_who = [k for k in UNITS if jn[k][1] > 0.005]
@@ -597,7 +604,8 @@ def every_side_three(u, ctx):
             ic = '<svg width="12" height="6" style="flex:none"><rect width="12" height="4" y="1" rx="1.5" fill="%s"/></svg>' % col
             h.append('<div class="g" style="color:%s">%s%s</div>' % (dcol, ic, e(name)))
             last = side
-        fixed = {'AnthroPAC, its own PAC': ('AnthroPAC', ''), 'Trade groups’ PACs': ('Trade PACs', 'SIA, ITI: Nvidia only'),
+        # reader 8 #12 (Nov 30): "SIA, ITI: Nvidia only" was cryptic
+        fixed = {'AnthroPAC, its own PAC': ('AnthroPAC', ''), 'Trade groups’ PACs': ('Trade PACs', 'groups that list Nvidia, not Anthropic'),
                  'Lobbyists at its firms': ('Lobbyists', 'its firms, 2024 on'), 'Lobbyists at their firms': ('Lobbyists', 'their firms, 2024 on')}
         lab_s, sub_l = fixed.get(lab, (lab, ''))
         h.append('<div class="l">%s%s</div>' % (e(lab_s), '<small>%s</small>' % e(sub_l) if sub_l else ''))
@@ -632,10 +640,11 @@ def every_side_three(u, ctx):
     jg_t = sum(v[0] for v in jn.values())
     jg_who = [k for k in UNITS if jn[k][0] > 0.005]
     assert jg_who == jn_who, (jg_who, jn_who)
-    deck = ('%s of the first is the employees’ own money; %s of that went through joint fundraising committees, and %s of it was on none of '
-            'the chairmen’s own reports by Oct. 14 (card%s %s). None of the second came from Nvidia’s employees or its PAC. The groups’ %s (ARI’s '
-            'PAC %s, lobbyists at their firms %s) is counted apart.'
-            % (usd(three['usd']), usd(jg_t), usd(jn_t), 's' if len(jn_who) > 1 else '', jn_ref.replace(', ', ' and '), usd(ari_t + net_l), usd(ari_t), usd(net_l)))
+    deck = ('%s of the %s is the employees’ own money; %s of that went through joint fundraising committees, and %s of it was on none of '
+            'the chairmen’s own reports by Oct. 14 (card%s %s). Nvidia’s side is lobbyists at its firms and two trade groups’ PACs, none of it from its employees or PAC. The groups’ %s '
+            '(ARI’s PAC %s, lobbyists at their firms %s) is counted apart.'
+            % (usd(three['usd']), usd(ant), usd(jg_t), usd(jn_t), 's' if len(jn_who) > 1 else '', jn_ref.replace(', ', ' and '), usd(ari_t + net_l),
+               usd(ari_t), usd(net_l)))
     key18 = ('<div class="cap" style="margin:0 0 6px">Bars compare the three in each row. Darker part of a bar, and (amount): only lobbyists '
              'the firm named for that client.</div>')
     ld = D.rows('money', 'lobbyist_gifts', kind='lobbyist_total', side='other')
@@ -648,8 +657,12 @@ def every_side_three(u, ctx):
     # reader 2 (Nov 30): spell out SIA and ITI, from the trade groups' rows
     tw = ' '.join(r['words'] for r in D.rows('money', 'trade_pacs'))
     assert 'Semiconductor Industry Association' in tw and 'Information Technology Industry Council' in tw
+    # number reader 8 (Nov 30): Nvidia's PAC rows run to an earlier date than the others: give each its own
+    nvp_end = {r['end_date'] for r in D.rows('money', 'anthropac', kind='company_pac:nvidia')}
+    assert len(nvp_end) == 1, nvp_end
     note = ('*Counted by candidate, members of Congress or not: %s. The last column counts both chambers; card %d counts the %d House members '
-            'alone. FEC reports through Oct. 14, 2026 (no employee gift to the three before 2025). Lobbyists’ reports Jan. 2024 to June 2026; '
+            'alone. FEC reports through Oct. 14, 2026 (no employee gift to the three before 2025), Nvidia’s PAC’s through ' + dfmt(nvp_end.pop()) +
+            '. Lobbyists’ reports Jan. 2024 to June 2026; '
             'the rest public %s. SIA: the Semiconductor Industry Association; ITI: the Information Technology Industry Council. %s, which lists '
             'both companies, gave nothing.') % (
         '; '.join(cand_notes), ctx.get('where', {}).get(('lead_three', 'all'), 1), int(_hb['serving']),
@@ -753,7 +766,7 @@ def givers(u, ctx):
         sh = 'each chairman'
         pair = [SHORT[k] for k in UNITS if k in ppl[m2[0]]['to']] if m2 else []
         hl = '%s people gave to all three chairmen, %s; %s gave to %s' % (
-            NUM[len(m3)], ' and '.join(usd(v) for v in m3), 'a third' if len(m2) == 1 else '%d more' % len(m2), ' and '.join(pair))
+            NUM[len(m3)], ' and '.join(usd(v) for v in m3), 'a third person' if len(m2) == 1 else '%d more' % len(m2), ' and '.join(pair))   # reader 8 #21
     else:
         sh = SHORT[u]
         mine = [p for p, d in ppl.items() if u in d['to']]
@@ -806,7 +819,7 @@ def givers(u, ctx):
             usd(three['usd']), three['people'], usd(three['window_usd']), wa, wb,
             NUM[len(m3)], ' and '.join(usd(v) for v in m3), {1: 'one', 2: 'two'}[len(m2)],
             SHORT[[k for k in UNITS if k in ppl[m2[0]]['to']][0]], SHORT[[k for k in UNITS if k in ppl[m2[0]]['to']][1]], usd(ppl[m2[0]]['total']))
-    dot = ('<svg width="12" height="12"><circle cx="6" cy="6" r="5" fill="%s"/></svg>' % ANTH, 'one person, no name; dot size: what that person gave the three chairmen in all')
+    dot = ('<svg width="12" height="12"><circle cx="6" cy="6" r="5" fill="%s"/></svg>' % ANTH, 'one person, no name; dot size: that person’s total to the three')   # reader 8 #21: the line had wrapped one word
     if u == 'all':
         leg = legend([dot, ('<svg width="16" height="10"><line x1="1" y1="5" x2="15" y2="5" stroke="%s" stroke-opacity="0.62" stroke-width="3" stroke-linecap="round"/></svg>' % ANTH,
                             'gifts to a chairman, width by amount')])
@@ -985,7 +998,7 @@ def _next_dates(u):
         jfcs = sorted({re.search(r'given to ([A-Z][A-Z ]+?) by ', w['words']).group(1) for w in held})
         who = 'the joint committee’s' if u != 'all' else '%s’s' % ' and '.join(cname(j) for j in jfcs)
         what = 'where %s %s went; every committee, %s to %s' % (who, usd(sum(D.num(w['usd']) for w in held)), dfmt(fec['date'], False), dfmt(fec['end_date'], False))
-    out.append((fec['status'].split(':', 1)[1], 'FEC post-general reports', what, [fec['row_id']] + [w['row_id'] for w in held], None))
+    out.append((fec['status'].split(':', 1)[1], 'FEC reports for the weeks after the general election', what, [fec['row_id']] + [w['row_id'] for w in held], None))   # reader 8 #29
     lb = D.rows('lobbying', 'none', kind='not_yet_public')
     st = {r['status'] for r in lb}
     assert len(st) == 1

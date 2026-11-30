@@ -10,7 +10,7 @@ Colours (validated with the dataviz skill's validate_palette.js, light mode, on 
   INK   #3B4A5E  the member's own actions (bills, votes, letters, statements): a neutral ink, told apart by shape, never colour alone
 Nvidia is drawn in grey (#77736A) where it appears beside Anthropic: a comparison, labelled in words.
 """
-import html, math, os, base64
+import html, math, os, re, base64
 from datetime import date
 
 FONT_DIR = os.environ.get('CARD_FONT_DIR', '/usr/share/fonts')
@@ -261,17 +261,33 @@ def dot_timeline(lanes, a, b, width=372, label_months=True, window=None, events_
         every = 1 if ax.span <= 430 else 2
     parts, y = [], 0
     # labelled events above
-    top_h = 14 * len(events_top) + (6 if events_top else 0)
+    FS = 9.8                                          # story reader 6 #14 (Nov 30): a step up from 9.4
+    maxc = int((width - 6) / (FS * 0.6))
+
+    def _split(t):
+        # story reader 8 #16 (Nov 30): a note too long for one line wraps to a second at the same size (it had been set smaller)
+        t = re.sub(r'\b(H\.R\.|S\.) (\d)', '\\1\u00a0\\2', t)      # a bill number is not broken across lines (round 9 look)
+        if len(t) <= maxc:
+            return [t]
+        words, l1 = t.split(' '), ''
+        for i_, w_ in enumerate(words):
+            if len((l1 + ' ' + w_).strip()) > maxc:
+                return [l1.strip(), '   ' + ' '.join(words[i_:])]
+            l1 += ' ' + w_
+        return [t]
+    # story reader 6 #14: each note and its dashed line carry the same number, so a reader need not match dates by eye
+    lab_lines = [_split('%d  %s' % (i + 1, text)) for i, (iso, text, col) in enumerate(events_top)]
+    top_h = 14 * sum(len(ls) for ls in lab_lines) + (6 if events_top else 0)
     y = top_h
     ev_lines = []
-    FS = 9.8                                          # story reader 6 #14 (Nov 30): a step up from 9.4
+    row = 0
     for i, (iso, text, col) in enumerate(events_top):
-        ty = 11 + 14 * i
+        ls = lab_lines[i]
+        ty = 11 + 14 * row
+        row += len(ls)
         x = ax.x(iso)
-        # story reader 6 #14: each note and its dashed line carry the same number, so a reader need not match dates by eye
-        text = '%d  %s' % (i + 1, text)
-        fs = min(FS, (width - 6) / (len(text) * 0.6))    # a note too long for the chart's width is set smaller, never cut (round 7 look)
-        tw = len(text) * fs * 0.6                     # Inter 600: about 0.6 em a character (reader 5 #16: the box was too short for the text)
+        fs = min(FS, (width - 6) / (max(len(l) for l in ls) * 0.6))    # only a single word too long for the width is set smaller
+        tw = max(len(l) for l in ls) * fs * 0.6       # Inter 600: about 0.6 em a character (reader 5 #16: the box was too short for the text)
         anchor = 'end' if x > width * 0.5 else 'start'
         if anchor == 'start' and x + 3 + tw > width:
             anchor = 'end'
@@ -284,9 +300,10 @@ def dot_timeline(lanes, a, b, width=372, label_months=True, window=None, events_
             tx = min(tw, width)
         bx = tx if anchor == 'start' else tx - tw
         rx0, rx1 = max(bx - 3, 0), min(bx + tw + 3, width)       # the paper box stays inside the chart
-        parts.append('<rect x="%.1f" y="%.1f" width="%.1f" height="13" fill="#FFFFFF"/>' % (rx0, ty - 10, rx1 - rx0))
-        parts.append(T(tx, ty, text, fs, 600, col, anchor, halo=True))
-        ev_lines.append((x, ty + 3, col, i + 1))
+        parts.append('<rect x="%.1f" y="%.1f" width="%.1f" height="%d" fill="#FFFFFF"/>' % (rx0, ty - 10, rx1 - rx0, 13 + 14 * (len(ls) - 1)))
+        for j, l in enumerate(ls):
+            parts.append(T(tx, ty + 14 * j, l, fs, 600, col, anchor, halo=True))
+        ev_lines.append((x, ty + 14 * (len(ls) - 1) + 3, col, i + 1))
     plot_top = y + 4
     body = []
     # money lane

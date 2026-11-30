@@ -383,7 +383,19 @@ release of Dec 19, 2025 already listed ARI as a supporter of Mast's bill.
   path on its data disk) in six files of `data/` (the money and ads streams' saved-copy notes, one row's source, a tool's
   constant). The release copy now writes that folder as `<congress-pack>`, as it writes the home folder as `~/`, and the
   push refuses any path on that disk.
-- **Eighth readings** of the cards as changed are owed and follow this version.
+- **Eighth readings** (a story reader and a number reader, both on all 20 cards; each found both faults planted in its
+  copy). Real faults in the version of Nov 30, 07:28 UTC, corrected in a ninth round: the lead said "both companies'
+  lobbyists named the chairmen's own bills", which does not hold for Crawford (it now says bills each chairman backs);
+  Crawford's committee card counted 3 witness listings from other organizations Open Philanthropy has given to, where the
+  row gives 4 (Buchanan's own listing, under Johns Hopkins); the money card filed the employees' own gifts under "money
+  tied to Anthropic" (it now names the parts); the gift cards said no event of the chairman's falls in the window, which
+  holds only for the events their timelines draw (they now say so); the bills tables showed only Foreign Affairs votes,
+  so Crawford's own bill showed none, though his committee passed it by voice vote on Jul 20, 2026 (each bill's own
+  committee vote is now shown); the money card gives Nvidia's PAC's rows their own end date, Sep 30, 2026.
+  - Also: Crawford's bills card shows only what differs from Moolenaar's (the same 12 and 12 reports, and the one report
+    on his own bill); the resignation of Nov 11 is said to come without a reason in Nvidia's filing; the MATCH Act and Ben
+    Buchanan are introduced where they first appear; the joint fundraising committee is defined once.
+- **Ninth readings** of the cards as changed are owed and follow this version.
 
 ## Second correction of Nov 24, 2026: the Carnegie Endowment's awards, read again from the funder's grants index
 
