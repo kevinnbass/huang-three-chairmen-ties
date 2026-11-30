@@ -91,3 +91,10 @@ def for_unit(stream, name, unit, shared=True, **where):
         if unit in toks or (shared and (not toks or toks == ['all'])):
             out.append(r)
     return out
+
+def saved_text(stream, relpath):
+    """Round 27: a saved source's text (the stream's raw/ folder, beside its rows/), whitespace made single, for a card's gloss that
+    rests on the source's own words (DESIGN_NOTE round 22 rule 2: describe a source from its own text)."""
+    import re as _re
+    p = os.path.join(ROWS_ROOT, STREAMS[stream].rsplit('/', 1)[0], 'raw', relpath)
+    return _re.sub(r'\s+', ' ', open(p, encoding='utf-8', errors='replace').read())

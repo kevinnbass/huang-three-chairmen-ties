@@ -3,6 +3,7 @@ import collections, html, os, re
 import data as D
 import money_cards as M
 import cards_core as C
+import events as EV
 from kit import *
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -226,7 +227,11 @@ def summons(u, ctx):
         # reader 5 #24 (Nov 30): the China committee's own name, from the committees' rows
         assert any('Select Committee on the Chinese Communist Party' in r['words'] for r in D.rows('committees', 'people', unit='moolenaar'))
         # reader 8 #13 (Nov 30): a shorter deck; card 1 gives the three committees, so only the China committee's full name stays here
-        deck = 'Mast, Moolenaar (the China committee: the Select Committee on the Chinese Communist Party) and Crawford wrote after ' + about
+        # story readers 25 #15 and 26 #18 (round 27, rule 4): the parenthetical split the list and named one committee of three; each named
+        assert all(any(c in r['words'] for r in D.rows('committees', 'people', unit=k)) for k, c in
+                   (('mast', 'Foreign Affairs'), ('moolenaar', 'Select Committee on the Chinese Communist Party'), ('crawford', 'Intelligence')))
+        deck = ('Mast (Foreign Affairs), Moolenaar (the Select Committee on the Chinese Communist Party, or China committee) and Crawford '
+                '(Intelligence) wrote after ' + about)
     else:
         other = {'mast': 'Moolenaar (China committee) and Crawford (Intelligence)', 'moolenaar': 'Mast (Foreign Affairs) and Crawford (Intelligence)',
                  'crawford': 'Mast (Foreign Affairs) and Moolenaar (China committee)'}[u]
@@ -252,7 +257,7 @@ def summons(u, ctx):
         assert l25['status'] == 'found' and l25['date'] == '2025-04-16' and 'wrote to Huang on Apr 16, 2025' in l25['words']
         # round 23 (number reader 22): the letter's subject from its row, which words it from the letter ("concerns about the potential use")
         pre = ('<div class="note" style="margin-top:8px">This was not the first letter to Huang: Moolenaar and his committee’s senior minority '
-               'member wrote to him on %s about %s (card %d).</div>' % (dfmt(l25['date']), C.letter_subject(l25), ctx.get('where', {}).get(('said', 'all'), 17)))   # story reader 18 #13 (round 19): card 17 prints the letter's subject
+               'member wrote to him on %s about %s (card %d).</div>' % (dfmt(l25['date']), _ds_gloss(C.letter_subject(l25)), ctx.get('where', {}).get(('said', 'all'), 17)))   # story reader 18 #13 (round 19): card 17 prints the letter's subject
     body = ('<div class="box chart">%s%s</div>' % (svg, key) + pre +
             '<div class="box"><div class="qs" style="margin:0 0 9px"><b>The Times report</b>, Oct. 29, 2026: “%s” Then: “%s”%s</div>'
             '<div class="q nv">“%s”</div><div class="qs"><b>Nvidia’s spokesperson</b>, to the Times, Oct. 29, 2026</div></div>'
@@ -664,6 +669,13 @@ def lead_three(u, ctx):
     assert _cs7['date'] < _pt['date'], (_cs7['date'], _pt['date'])   # the clash (May 2025) came before the partnership (Nov. 2025)
     # "now": the prospectus of Nov. 19, 2026 still names the partnership (row AK-ST-COMPUTE)
     assert 'Our strategic partnership with NVIDIA' in D.one('ads', 'stakes', row_id='AK-ST-COMPUTE')['words']
+    # story readers 25 #6 and 26 #3 (round 27, rule 4): "now Nvidia's partner" was vaguer than card 3; what card 3 draws instead: Nvidia is
+    # among the buyers due to buy Anthropic's shares in its private sale (row AK-ST-CS09, Nvidia's amount in its usd column)
+    _c9 = D.one('ads', 'stakes', row_id='AK-ST-CS09')
+    assert D.num(_c9['usd']) > 0 and 'NVIDIA' in _c9['words'].upper() and 'Class N' in _c9['words'], _c9['words'][:160]
+    # the clause printed, "which Nvidia is to invest in": Nvidia committed on Nov 18, 2025 to invest up to $10 billion (the announcement's
+    # words, row AK-ST-PARTNER-2025) and is due to buy its shares in the private sale (AK-ST-CS09); both are future acts, said as such
+    assert 'NVIDIA and Microsoft are committing to invest up to $10 billion' in _pt['words'], _pt['words'][:120]
     # reader 12 #4, DESIGN_NOTE round 13: the one timing fact a fair reader needs on the lead: every gift counted here is dated before
     # the Times report the letters followed (latest gift from the rows; the Times row's date)
     last = max(r['date'] for r in D.rows('money', 'employee_gifts') if r['unit'] in D.UNITS and r['kind'] == 'employee_gift' and r['status'] == 'found')
@@ -674,17 +686,18 @@ def lead_three(u, ctx):
             '<div class="who"><div class="name" style="font-size:20px;line-height:1.14">%s</div>' % title +
             # round 12 look: the lead held 1614 px only with this clause shorter (the reinstatement stays in it: DESIGN_NOTE round 10)
             # reader 14 #7 (round 15): "the letters" was used before any letter was introduced: they wrote
-            '<div class="role" style="font-size:11.1px">On Nov. 12, 2026 three House chairmen wrote to Huang, who resigned as '
+            # round 27: "told" for "wrote to" and "the letters" for "their letters" give the lead the room for the concrete clause (1614 px)
+            '<div class="role" style="font-size:11.1px">On Nov. 12, 2026 three House chairmen told Huang, who resigned as '
             # round 14: the negative scoped ("no record here", the canon rule for negatives); reader 13 #4: the two companies named
             # story readers 23 #9 and 24 #3 (round 25, rule 4): why Anthropic: card 3's finding in one sentence, both halves of it (the
             # partnership: row AK-ST-PARTNER-2025 "a deep technology partnership"; the clash: AK-ST-CS07/CS08, before it), short enough for
             # the frame (no card pointer: card 3 is two cards on, and the pointer pushed the lead past 1614 px)
-            'Nvidia’s chief %s (reinstated %s): sit for an interview or face a subpoena. Anthropic, now Nvidia’s partner, clashed with it over '
-            'chip exports. Each gift here (FEC, to %s) predates '
+            'Nvidia’s chief %s (reinstated %s): sit for an interview or face a subpoena. Anthropic, which Nvidia is to invest in, clashed with '
+            'it over chip exports. Each gift here (FEC, to %s) predates '
             # story reader 17 #8 (round 18): kept: a pointer to card 2 pushes "(card 3)" onto a line of its own and the lead past its 4:5
             # frame (1614 px); card 2, next, tells the report
             # story readers 19 #23 and 21 #5 (round 22): the clash sentence is card 3's; cut so the lead holds its frame with the held money said
-            'the %s Times report behind their letters; no record here links the gifts to the summons.</div></div>' % (
+            'the %s Times report behind the letters; no record here links the gifts to the summons.</div></div>' % (
                 dfmt(ev['AK-EV-2026-11-11']['date'], False), dfmt(ev['AK-EV-2026-11-22']['date'], False),
                 dfmt(split['end_date'], False),
                 dfmt(times['date'], False).replace(' ', '&nbsp;')) +
@@ -865,6 +878,18 @@ def _own_cmte_votes(u, only=None):
         tally = '%s–%s' % (m.group(2), m.group(3)) if m.group(2) else ('voice' if m.group(4) else 'consent')
         out[m.group(1)] = (tally, cm[0])
     return out
+
+
+def _ds_gloss(subj):
+    """Story readers 25 #16a and 26 #19 (round 27, rule 4): DeepSeek glossed at its first use in the post (card 2), from the letter's own
+    text: it names "Hangzhou DeepSeek Artificial Intelligence Basic Technology Research Co., Ltd. (DeepSeek)", and the committee's letter of
+    Jul 18, 2025 sets DeepSeek among "PRC AI companies"."""
+    l1 = D.saved_text('committees', 'letters/2025-04-16_Nvidia-Letter.txt')
+    l2 = D.saved_text('committees', 'letters/2025-07-18_letter-to-commerce-h20-chip.txt')
+    assert 'Hangzhou DeepSeek Artificial Intelligence Basic Technology Research Co., Ltd. (DeepSeek)' in l1
+    assert 'Beyond their use by DeepSeek, there is growing evidence that Nvidia’s H20 chips are being used by PRC AI companies' in l2
+    assert subj.count('by DeepSeek of ') == 1, subj
+    return subj.replace('by DeepSeek of ', 'by DeepSeek, a Chinese AI company, of ')
 
 
 def bill_lobbying(u, ctx):
@@ -1051,8 +1076,11 @@ def bill_lobbying(u, ctx):
         assert shared_unnamed and not (shared_unnamed & others_chip), (len(shared_unnamed), shared_unnamed & others_chip)
         extra += ('<div class="note">How reports are counted, here and on cards %s: every bill a chairman sponsors or cosponsors that a '
                   'report of 2025–26 names. %s cosponsor his AI OVERWATCH Act, so its reports count for them too; their other bills that '
-                  'reports name are not his, so they are not counted here. In 2024 he cosponsored %s, the ENFORCE Act; %s Nvidia reports of 2024 name it.</div>'
-                  % (' and '.join(str(x) for x in oth), ' and '.join(D.WHO[k]['short'] for k in co_ow), old_b[0].replace(' ', '\u00a0'), C.word_n(n_old)))
+                  'reports name are not his, so they are not counted here. %s</div>'
+                  % (' and '.join(str(x) for x in oth), ' and '.join(D.WHO[k]['short'] for k in co_ow), EV.earlier_bills_sentence(u)))
+        # number reader 26 #3, #4 (round 27): the earlier bill's sentence comes from one function for the three bills cards
+        assert EV.earlier_bills_sentence(u) == 'In 2024 he cosponsored %s, the ENFORCE Act; %s Nvidia reports of 2024 name it.' % (
+            old_b[0].replace(' ', '\u00a0'), C.word_n(n_old)), EV.earlier_bills_sentence(u)
         # reader 15 #14 (round 16): the card cites 2024 reports (ARI's, Nvidia's on H.R. 8315) and shows no post on X
         assert n_old and ari_no
         src = 'Sources: lobbying reports (LD-2), 2024 to the third quarter of 2026; Congress.gov; Foreign Affairs markup records and releases; Axios, Sept. 8, 2026.'
@@ -1099,11 +1127,18 @@ def bill_lobbying(u, ctx):
         # DESIGN_NOTE round 10: why the votes are Foreign Affairs votes is said once, on his gifts card; here a pointer
         note = ('The chip bills’ votes are in Foreign Affairs, Mast’s committee (card %d). On %s his own committee’s X account, @ChinaSelect, reposted a post by '
                 'ARI: “%s”' % (ctx.get('where', {}).get(C.GLOSS_FIRST['fa_chip'], 0), dfmt(ari[0]['date']), ari_said))
-        src = 'Sources: lobbying reports (LD-2), 2025 to the third quarter of 2026; Congress.gov; Foreign Affairs markup records; TechSpot, Sept. 4, 2025; posts on X.'
+        # number reader 26 #4 (round 27): his 2024 bill named by 2024 reports is said as on card 8, from the same function
+        _eb = EV.earlier_bills_sentence(u)
+        assert _eb.startswith('In 2024 he was an original cosponsor of H.R.\u00a08315, the ENFORCE Act;'), _eb
+        note += ' ' + _eb
+        src = ('Sources: lobbying reports (LD-2), %s to the third quarter of 2026; Congress.gov; Foreign Affairs markup records; TechSpot, Sept. 4, 2025; posts on X.'
+               % min(r['year'] for b_, rs_ in EV.earlier_named_bills(u) for r in rs_))
     else:
         # DESIGN_NOTE round 8 (readers 3 #19, 4 #4, 5 #7, 7 #7): Crawford gets a bills card like the others'; his lobbyists' gifts and his
         # committee are the next card (lobby_committee)
         FULL_MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December']
+        # number reader 26 #3, #4 (round 27): one rule for the three bills cards; Crawford has no bill named only by earlier reports
+        assert EV.earlier_bills_sentence(u) == '' and not EV.earlier_named_bills(u)
         iaa = [r for r in rs if r['bill'] == 'H.R. 9624' and r['side'] == 'anthropic']
         assert len({r['uuid'] for r in iaa}) == 1 and iaa[0]['how_named'].startswith('companion number') and iaa[0]['period'] < iaa[0]['role_date']
         # number reader 3 (Nov 30): the report covers April to June and was filed July 20, after the House bill of July 9: word it by its period
@@ -1170,7 +1205,10 @@ def bill_lobbying(u, ctx):
             # story reader 18 #4 (round 19): S. 4615 told once (the dagger); the five bills card 14 points to are the table's two rows
             # (the four shared, by title, and his own); the listings finding in one clause, from the committee rows (asserted below)
             # story reader 19 #15 (round 20): "Each of the 12 names one or more of the four in the table" was hard to parse
-            deck = ('Each company’s %d reports (card %d) name at least one of the %s bills he shares with Moolenaar (the table), and Nvidia’s never '
+            # story readers 20 #9, 22 #9 and 26 #5 (the 12-reports headline repeated card 11) and 24 #6, 25 #4 (the own-bill headline was
+            # tangled), round 27: the headline is the committee finding (set below, from crawford_cmte); the 12 reports open the deck
+            deck = ('Anthropic’s and Nvidia’s lobbyists named chip bills he cosponsors in %d reports each, as for Moolenaar '
+                    '(card %d): each names one or more of the %s bills the two share (the table), and Nvidia’s never '
                     'named the %s. No report for Anthropic or Nvidia named his own bill by its number (H.R.\u00a09624); one Anthropic report, for a '
                     'quarter that ended before he introduced it, named the Senate bill of the same title (†). His bill passed his committee by %s '
                     'vote on %s. A report names a bill, not a side.'
@@ -1253,6 +1291,13 @@ def bill_lobbying(u, ctx):
         assert strip_rows[1][2] == [1, 0, 0]
         assert 'none comes from Anthropic, Nvidia or a policy group Open Philanthropy funds' in cm_html and str(n_wit) in clause
         assert str(n_wit) in cm_html and str(n_wit) not in deck, (n_wit, deck)
+        # round 27 (see the deck above): the headline is his committee's witness finding, with its period, and the one witness tied to
+        # Anthropic by his own description (story reader 18 #3: the listing and his own words must not read against each other)
+        _bb = D.one('committees', 'testimony', row_id='TS-crawford-buchanan')
+        assert 'an outside advisor to AI and cybersecurity companies, such as Anthropic' in _bb['words']
+        assert 'none comes from Anthropic, Nvidia or a policy group Open Philanthropy funds' in cm_html and 'since Jan. 2025' in cm_html
+        # round 27 look: five lines; shorter. "advises Anthropic": his words name Anthropic among the companies he advises (asserted above)
+        hl = 'No witness listed at Crawford’s committee since Jan. 2025 came from Anthropic or Nvidia, though one says he advises Anthropic'
         body += cm_html
         src = src.rstrip('.') + '; ' + cm_src + '.'
     kick = {'mast': 'Mast: his bills and the lobbying', 'moolenaar': 'Moolenaar: his bills and the lobbying',

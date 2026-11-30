@@ -1,5 +1,5 @@
 """Card functions. Each takes (unit, ctx) and returns dict(kicker, headline, body, rows, nxt). ctx carries n, N, series line, sources."""
-import math, collections, re
+import math, collections, re, datetime
 import data as D
 import money_cards as M
 import events as E
@@ -40,7 +40,7 @@ def in_order(u, ctx):
     t0 = '%s-%02d-01' % (first[:4], int(first[5:7]))
     lanes_him = [(e['date'], e['shape'], e['fill'], None, e['end'] or None) for e in evs if e['lane'] == 'him']
     lanes_anth = [(e['date'], e['shape'], e['fill'], None, e['end'] or None) for e in evs if e['lane'] == 'anth']
-    cand = []
+    cand, joined = [], []
     for e in evs:
         if e['tag'] == 'hearing':
             cand.append((0, e['date'], '%s: %s' % (dfmt(e['date']), (e['label'][0].lower() + e['label'][1:]) if e['label'].startswith('An ') else e['label']), INK))
@@ -49,9 +49,28 @@ def in_order(u, ctx):
         elif e['tag'] == 'vote' and not e['label'].startswith('Foreign Affairs'):
             # DESIGN_NOTE round 11: his own committee's vote on his own bill (label after the bill's introduction)
             cand.append((2, e['date'], '%s: his committee approves it, %s' % (dfmt(e['date']), e['label'].rsplit(', ', 1)[1]), INK))
-        elif e['tag'] == 'vote' and u == 'mast' and '6875' in e['label']:
+        elif e['tag'] == 'vote' and u == 'mast':
             # the bill is named in the label before it (he introduces the AI OVERWATCH Act); the vote is his committee's
-            cand.append((2, e['date'], '%s: Foreign Affairs approves it, %s' % (dfmt(e['date']), e['label'].rsplit(', ', 1)[1]), INK))
+            # story reader 26 #12 (round 27): H.R. 5300's vote (Sept. 17, 2025), drawn since round 26, was unlabelled; a vote within 14 days of
+            # his introducing that bill joins the introduction's label, a later one has its own (every Mast vote mark is labelled)
+            _bn = re.search(r'\((H\.R\. \d+)\)', e['label']).group(1)
+            _in = [x for x in evs if x['tag'] == 'bill' and x['label'].startswith('Introduces') and '(%s)' % _bn in x['label']]
+            assert len(_in) == 1, (_bn, e['label'])
+            if (datetime.date.fromisoformat(e['date']) - datetime.date.fromisoformat(_in[0]['date'])).days <= 14:
+                joined.append((_in[0]['date'], e))
+            else:
+                cand.append((2, e['date'], '%s: Foreign Affairs approves it, %s' % (dfmt(e['date']), e['label'].rsplit(', ', 1)[1]), INK))
+    for _d, _v in joined:
+        _i = [i for i, c_ in enumerate(cand) if c_[1] == _d and ': he introduces ' in c_[2]]
+        assert len(_i) == 1, (_d, _v['label'])
+        k_, d_, t_, c_ = cand[_i[0]]
+        # round 27 look: the joined label ran past two lines and was set smaller; the bill is named by its row's plain words (card 8's
+        # gloss), shortened, before its number (reader 2: the name before the number)
+        _bn = re.search(r'\((H\.R\. \d+)\)', _v['label']).group(1)
+        _pw = [r['plain_words'] for r in D.rows('lobbying', 'bills', unit=u, kind='bill_role') if r['bill'] == _bn][0]
+        assert _pw.startswith('a State Department policy bill'), _pw
+        cand[_i[0]] = (k_, d_, '%s: he introduces a State Department bill (%s); Foreign Affairs approves it %s, %s' % (
+            dfmt(_d), _bn, dfmt(_v['date'], False), _v['label'].rsplit(', ', 1)[1]), c_)
     ads = [e for e in evs if e['tag'] == 'adrun']
     if ads:
         cand.append((3, ads[0]['date'], '%s: an ad praising him runs' % dfmt(ads[0]['date']), ANTH_D))
@@ -110,7 +129,8 @@ def in_order(u, ctx):
     # the roles drawn (Mast sponsors both of his)
     _roles = {b['role'] for b in E.timeline_bills(u) if b['role_date'] >= t0}
     if 'up' in kinds:
-        items.append((legend_icon('up'), 'a bill he introduces' if _roles == {'sponsor'} else 'a bill he backs'))
+        # story reader 26 #14 (round 27; also 24 #17): one wording on the three cards, true for a sponsor and a cosponsor
+        items.append((legend_icon('up'), 'he signs on to a bill (sponsor or cosponsor)'))
     if 'down' in kinds:
         own = any(e['tag'] == 'vote' and not e['label'].startswith('Foreign Affairs') for e in evs)
         items.append((legend_icon('down'), 'his committee’s vote on it (Foreign Affairs)' if u == 'mast' else
@@ -166,8 +186,8 @@ def in_order(u, ctx):
         bl_card = ctx.get('where', {}).get(('bill_lobbying', u))
         # story reader 25 #3 (round 26): the rule is stated where the marks are keyed, the same words on the three cards
         leg += ('<div class="cap" style="margin:4px 2px 0;font-size:10.6px;color:#4A4843">The ▲ and ▼ in his row are the %s bills on card %d, '
-                'every bill of his that a lobbying report here names: ▲ he %s, ▼ %s approves it%s.</div>'
-                % (word_n(len(tri)), bl_card, 'introduces it' if _roles == {'sponsor'} else 'signs on',
+                'every bill of his that a lobbying report of 2025–26 names: ▲ he signs on (sponsor or cosponsor), ▼ %s approves it%s.</div>'
+                % (word_n(len(tri)), bl_card,
                    'a committee (Foreign Affairs, or his own for his own bill)' if own_v else 'Foreign Affairs',
                    ('; one vote is not drawn: ' + '; '.join(before)) if before else ''))
     if False:
@@ -330,8 +350,11 @@ def in_order(u, ctx):
         assert abs(sum(_by.values()) - gl[0]) < 0.005, (u, _by, gl[0])
         _pac = any(r['filer_type'] == 'organization' for r in _g)
         # story reader 22 #13 (round 23): no parentheses inside parentheses
-        grp.append('%s from lobbyists%s of firms hired by %s'
-                   % (usd(gl[0]), ' and PACs' if _pac else '', and_list([('%s (%s)' % (k, usd(v))) for k, v in sorted(_by.items(), key=lambda x: -x[1])])))
+        # story readers 25 #8 and 26 #6 (round 27, rule 4): the paragraph was dense with brackets; the groups' lobbyists' money is one sum,
+        # "firms they hired" (the side as card 19 defines it: Open Philanthropy, the groups it funds and their action funds, so Open
+        # Philanthropy Action Fund's firm is among them; number reader 21's point holds), the client split stays in the rows
+        assert set(_by) <= {'the Future of Life Institute', 'Open Philanthropy Action Fund', 'ARI', 'the Center for AI Safety Action Fund'}
+        grp.append('%s from lobbyists%s of firms they hired' % (usd(gl[0]), ' and PACs' if _pac else ''))
     if lob:
         # round 8: Crawford's lobbyists' gifts are two cards on now (lobby_committee); the number is computed
         left.append('%s from %s at firms Anthropic hired (card %d)' % (usd(sum(D.num(r['usd']) for r in lob)),
@@ -366,8 +389,11 @@ def in_order(u, ctx):
     else:
         nv_txt = '%s (%s; its employees and PAC nothing)' % (usd(sf['nv']), ' and '.join(nv_parts))
     # reader 16 #8 (round 17): both sides in one short sentence; the note in two labelled parts, timing and money
-    both = ('Both sides for him, counted as on card %d: Anthropic’s side %s; Nvidia’s side %s.' % (
-        ctx.get('where', {}).get(('every_side_three', 'all'), 19), usd(sf['ant']), nv_txt))
+    # story readers 25 #8 and 26 #6 (round 27, rule 4): both sides' totals and the one fact a reader needs (Nvidia's employees and PAC gave
+    # nothing); the parts of each side are card 19's table
+    assert nv_txt.startswith(usd(sf['nv'])) and 'its employees and PAC nothing' in nv_txt
+    both = ('Both sides for him, counted as on card %d: Anthropic’s side %s; Nvidia’s side %s, none of it from its employees or PAC.' % (
+        ctx.get('where', {}).get(('every_side_three', 'all'), 19), usd(sf['ant']), usd(sf['nv'])))
     money_note = ((('' if route_in_deck else went(u, jfc_card=ctx.get('where', {}).get(GLOSS_FIRST['jfc']), window=(jw, s) if a != b else None)) + (
         ' Not in the running total: %s.' % '; '.join(left) if left else '')).strip() + ' ' + both).strip()
     body = ('<div class="box chart">' + svg + leg + '</div>' +

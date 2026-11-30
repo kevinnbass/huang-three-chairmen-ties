@@ -661,7 +661,17 @@ release of Dec 19, 2025 already listed ARI as a supporter of Mast's bill.
     the groups' side is defined where it is first used; a shorter timing paragraph on Crawford's gift card; Mast's post is
     quoted to the end of its sentence; Moolenaar's hearing of June 25, 2026 is marked a year to the day after Jack Clark's
     testimony; plainer wording on the ads card's "$0".
-- **Twenty-sixth readings** of the cards as changed are owed and follow this version.
+- **Twenty-sixth readings** (a story reader and a number reader, both on all 20 cards; each found both faults planted in its
+  copy; the story reader found no other fault of fact, fairness or quotation). A twenty-seventh round:
+  - Correction (scope): the gift timelines' note said they draw every bill of the chairman's that a lobbying report names;
+    that holds for the reports of 2025-26 only, the period the bills cards count. Mast and Moolenaar both cosponsored the
+    ENFORCE Act (H.R. 8315) in 2024, which two Nvidia reports of 2024 name; the Mast bills card said so and the Moolenaar bills
+    card did not. Both now say it, by one rule (Crawford did not cosponsor it), and the notes give the period.
+  - The lead card says Nvidia is to invest in Anthropic (its commitment of Nov. 18, 2025) where it said "partner"; the
+    side-by-side card's headline says in words what its table shows; Crawford's bills-and-committee card leads with its
+    committee finding and points to card 11 for the 12 reports; glosses for DeepSeek and the H20; the summons card names the
+    three committees plainly; the nine policy groups in body type; lighter money paragraphs on the three gift cards.
+- **Twenty-seventh readings** of the cards as changed are owed and follow this version.
 
 ## Second correction of Nov 24, 2026: the Carnegie Endowment's awards, read again from the funder's grants index
 

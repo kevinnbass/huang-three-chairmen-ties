@@ -28,14 +28,51 @@ def timeline_bills(unit):
     bills card. Before, the rule was "a report for Anthropic or Nvidia names", which left out only Mast's H.R. 5300 (named by the action
     funds' reports alone), so his timeline drew one bill and the three-day test ran on fewer events for him than for the others."""
     import money_cards as M
-    out = [r for r in D.rows('lobbying', 'bills', unit=unit, kind='bill_role')
-           if D.num(r['reports_anthropic']) or D.num(r['reports_nvidia']) or D.num(r['reports_network'])]
-    # the old rule's bills are all kept; the new rule adds only bills the groups' reports alone name
-    assert {b['row_id'] for b in M.chip_bills(unit)} <= {r['row_id'] for r in out}, unit
-    # the same set as the bills the reports read here name, 2025 on, every side (the bills card's set), for the bills drawn from 2025
+    # number reader 26 #3, #4 (round 27): the rule has a period, 2025-26, the counting rule of the bills cards (8, 11, 16): a bill named
+    # only by reports of 2024 (H.R. 8315, the ENFORCE Act, for Mast and Moolenaar) is not in it; earlier_named_bills gives those
     named = {r['bill'] for r in D.rows('lobbying', 'reports_naming_bills', unit=unit, status='found') if r['year'] >= '2025'}
-    assert named <= {r['bill'] for r in out}, (unit, named)
+    out = [r for r in D.rows('lobbying', 'bills', unit=unit, kind='bill_role') if r['bill'] in named]
+    assert {r['bill'] for r in out} == named, (unit, named)
+    # the old rule's bills named in 2025-26 are all kept; the rule adds only bills the groups' reports alone name
+    _early = {b['bill'] for b, _ in earlier_named_bills(unit)}
+    assert {b['bill'] for b in M.chip_bills(unit)} - _early <= {r['bill'] for r in out}, unit
+    # every bill a report names, of any year, is either in the rule or among the earlier bills (none is lost between the two)
+    anyyear = [r for r in D.rows('lobbying', 'bills', unit=unit, kind='bill_role')
+               if D.num(r['reports_anthropic']) or D.num(r['reports_nvidia']) or D.num(r['reports_network'])]
+    assert {r['bill'] for r in anyyear} == named | {b['bill'] for b, _ in earlier_named_bills(unit)}, unit
     return out
+
+
+def earlier_named_bills(unit):
+    """Number reader 26 #3, #4 (round 27; one rule for the three bills cards): bills of his that only reports before 2025 name, each with
+    those reports. Cards 8, 11 and 16 each say them (or nothing, when there are none) in the same words."""
+    old = [r for r in D.rows('lobbying', 'reports_naming_bills', unit=unit, status='found') if r['year'] < '2025']
+    new = {r['bill'] for r in D.rows('lobbying', 'reports_naming_bills', unit=unit, status='found') if r['year'] >= '2025'}
+    out = []
+    for b in sorted({r['bill'] for r in old} - new):
+        bl = [r for r in D.rows('lobbying', 'bills', unit=unit, kind='bill_role') if r['bill'] == b]
+        assert len(bl) == 1 and bl[0]['role_date'][:4] < '2025', (unit, b)
+        out.append((bl[0], [r for r in old if r['bill'] == b]))
+    return out
+
+
+def earlier_bills_sentence(unit):
+    """The one sentence the three bills cards give for earlier_named_bills (empty when there are none)."""
+    out = []
+    for b, rs in earlier_named_bills(unit):
+        sides = sorted({r['side'] for r in rs})
+        who = {'anthropic': 'Anthropic', 'nvidia': 'Nvidia', 'network': 'action-fund'}
+        n = len({r['uuid'] for r in rs})
+        yrs = sorted({r['year'] for r in rs})
+        role = {'sponsor': 'he sponsored', 'original cosponsor': 'he was an original cosponsor of', 'cosponsor': 'he cosponsored'}[b['role']]
+        out.append('In %s %s %s, the %s; %s %s report%s of %s name%s it.' % (
+            b['role_date'][:4], role, b['bill'].replace(' ', '\u00a0'), b['title'], _word(n), ' and '.join(who[x] for x in sides),
+            '' if n == 1 else 's', ' and '.join(yrs), 's' if n == 1 else ''))
+    return ' '.join(out)
+
+
+def _word(n):
+    return ['no', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten'][n] if n <= 10 else str(n)
 
 
 def bill_events(unit):

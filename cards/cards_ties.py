@@ -367,8 +367,8 @@ def _circle_matrix(extra=False, title='WHERE EACH MEETS IT', people_card=None):
                 assert 'paid intern of the committee (2024-01-09 to 2024-05-07, marked minority)' in _w and 'POLICY ASSISTANT from 2024-06-03' in _w
                 assert 'marked' not in _w.split('POLICY ASSISTANT', 1)[1].split('. The Speaker', 1)[0], _w
                 assert pp['moolenaar'][2].endswith('2 ex-staff'), pp['moolenaar']
-                pp['moolenaar'] = (pp['moolenaar'][0], pp['moolenaar'][1], pp['moolenaar'][2] + ' (one first a minority intern; card %d)'
-                                   % (people_card or 13))
+                # story reader 26 #16 (round 27): the cell wrapped to seven lines; a mark in the cell, the note under the table (meets())
+                pp['moolenaar'] = (pp['moolenaar'][0], pp['moolenaar'][1], pp['moolenaar'][2] + '*')
                 # reader 16 #5 (round 17): worded as card 13 words it; round 20: "at or for", since Mast's ex-aide lobbies for an action fund
                 # through a firm (card 9) and holds no post at it
                 new['People who have worked both on his committee or staff and at or for these groups'] = pp
@@ -589,7 +589,8 @@ def circle(u, ctx):
     # round 14 (reader 13 #5): the groups list moved to the closing card; here a pointer
     # reader 14 #8 (round 15): the list decides counts on cards 9, 12, 15 and 18, so it is given here, where the groups are introduced
     # (FAI and Horizon spelled out at their first use); card 20 keeps it as the scope of every "none"
-    leg += '<div class="cap" style="margin:5px 4px 0;font-size:10.6px">%s</div>' % e(FOLLOWED)
+    # story readers 25 #13 and 26 #10 (round 27, rule 4): later cards point back to this list; it was in the smallest grey type: body type
+    leg += '<div class="note" style="margin:6px 4px 0;font-size:11.4px;color:#141413">%s</div>' % e(FOLLOWED)
 
     npeople = sum(len(v) for v in rungs.values())
     # reader 3 (Nov 30): the term later cards rest on is defined here at body size, not in small type at the foot
@@ -1064,8 +1065,9 @@ def people(u, ctx):
         # reader 9 #7 (Nov 30): one of the four groups (Horizon) was paid by Good Ventures, not by Open Philanthropy (hz0 is a 'none' row)
         # reader 16 #5 (round 17): "link" read as a channel; the record is posts held at both
         assert dor['words'].count('marked ') == 1 and 'as POLICY ASSISTANT from' in dor['words']
-        hl = ('%s people have held posts both at Moolenaar’s committee and at groups funded by Open Philanthropy or its related foundation, '
-              'Good Ventures' % _nw(len(rows), True))
+        # story readers 25 #12 and 26 #21 (round 27, rule 4): the longest headline of the post, shorter; card 6 says what Good Ventures is
+        assert 'Good Ventures' in FOLLOWED
+        hl = ('%s people have held posts both at Moolenaar’s committee and at groups Open Philanthropy or Good Ventures funds' % _nw(len(rows), True))
         # story reader 17 #14 (round 18): "moved" read as a direct step; Dorshow's start at ARI is not dated
         # story reader 18 #14 (round 19): "later held posts" overstated for Dorshow (only listed at ARI when its page was read): each named
         # with what the record shows (Harris's release dated after his committee post ended; asserted)
@@ -1350,6 +1352,12 @@ def _said_all(ctx):
     # round 23 (number reader 22): each letter's subject from its row, worded from the letter itself
     subj = [C.letter_subject(r) for r in letters]
     assert 'DeepSeek' in subj[0] and 'H20' in subj[1] and 'technical support to DeepSeek' in subj[2], subj
+    # story readers 25 #16a and 26 #19 (round 27, rule 4): the H20 said in the letter's own words (it names "the H20 graphics processing unit
+    # (GPU)" and "Nvidia's H20 chips"); DeepSeek is glossed at its first use, card 2
+    _l2 = D.saved_text('committees', 'letters/2025-07-18_letter-to-commerce-h20-chip.txt')
+    assert 'resume sales of the H20 graphics processing unit (GPU) to China' in _l2 and 'Nvidia’s H20 chips' in _l2
+    assert subj[1] == 'Nvidia’s plan to resume H20 sales to China', subj[1]
+    subj[1] = 'Nvidia’s plan to resume sales of its H20 chips to China'
     hear = sorted([_cone('statements', row_id='ST-moolenaar-anthropic-opening-20260416'), _cone('statements', row_id='ST-moolenaar-anthropic-hearing-20260625')], key=lambda r: r['date'])
     assert 'distillation' in hear[0]['words'] and 'distillation' in hear[1]['quote']
     # reader 3 (Nov 30): June 25, 2026 was read as the 2025 Clark hearing; say which hearings
@@ -1593,21 +1601,25 @@ def meets(u, ctx):
     assert [bc[k][0] for k in U] == ['anth', 'anth', 'anth_self'], [bc[k][0] for k in U]
     # story readers 24 #19 and 25 #10 (round 26, rule 4): the headline listed what cards 9, 12 and 14 had given; it states what the table
     # shows, counted from its cells (rows that hold for all three; rows that hold for Mast and Moolenaar only); the three people go to the deck
-    hl = ('Of the ties checked alike for each chairman, %s involve all three and %s more only Mast and Moolenaar'
-          % (C.word_n(len(allk)), C.word_n(len([lab for lab, ks in has.items() if ks == ['mast', 'moolenaar']]))))
+    # story readers 25 #10 and 26 #4 (round 27, rule 4): round 26's headline counted rows; it says in words what the table shows, each
+    # kind of tie named from the table's own rows (no "reach", reader 8 #11; the three people at their own strength stay in the deck,
+    # story reader 18 #3); the Mast-and-Moolenaar rows first, the all-three rows after (lobbying reports, ARI's PAC)
+    hl = ('The ads, ARI’s letter and people tied to the groups involve only Mast and Moolenaar, while lobbying reports and ARI’s PAC involve all three')
     assert len(allk) == 3 and len([lab for lab, ks in has.items() if ks == ['mast', 'moolenaar']]) == 3, (allk, has)
     assert len([lab for lab in allk if not lab.startswith('Lobbying reports')]) == 2, allk   # the lobbying row is "beyond" by the headline
     two = [lab for lab, ks in has.items() if ks == ['mast', 'moolenaar']]
     assert any(l.startswith('ARI’s president wrote') for l in two) and any(l.startswith('Named in a Public First Action ad') for l in two)
     assert has['People who have worked both on his committee or staff and at or for these groups'] == ['mast', 'moolenaar']
+    # round 27: the headline's two lists are the table's rows (the Mast-and-Moolenaar three, exactly; two of the three all-three rows)
+    assert len(two) == 3 and any(l.startswith('People who have worked both') for l in two), two
+    assert any(l.startswith('Lobbying reports') for l in allk) and any(l.startswith('ARI’s PAC gave') for l in allk), allk
     # reader 8 #11 (Nov 30): the deck no longer repeats the headline, and no "reach"
     _bb = _cone('testimony', row_id='TS-crawford-buchanan')
     assert 'an outside advisor to AI and cybersecurity companies, such as Anthropic' in _bb['words']   # round 15: his words, whole
     # round 26: the three people, each at his own strength (story reader 18 #3), move here from the headline
     deck = ('All three: lobbying reports naming their bills, ARI’s PAC, and someone tied to Anthropic at their committees: its chief executive '
             'met Mast’s, a co-founder, Jack Clark, testified at Moolenaar’s, and Ben Buchanan testified at Crawford’s; he calls himself “an outside '
-            'advisor to AI and cybersecurity companies, such as Anthropic” (card %d), and no witness listing there came from Anthropic (card %d). '
-            'ARI’s letter, the ads and people tied to the groups involve Mast and Moolenaar, not Crawford.'   # story reader 17 #22 (round 18): the dash and "?" are keyed once, under the table
+            'advisor to AI and cybersecurity companies, such as Anthropic” (card %d), and no witness listing there came from Anthropic (card %d).'   # story reader 17 #22 (round 18): the dash and "?" are keyed once, under the table
             % (ctx.get('where', {}).get(('in_order', 'crawford'), 14), ctx.get('where', {}).get(('bill_lobbying', 'crawford'), 15)))
     # reader 7 #12 (Nov 30): the lobbying row's counts overlap; do not let a reader add them
     S = {}
@@ -1632,9 +1644,13 @@ def meets(u, ctx):
     pc = M2._three_cells()['people'][2]
     assert pc['mast'][2] == 'fellow, ex-aide' and pc['moolenaar'][2] == 'fellow, adviser, 2 ex-staff', pc
     # reader 12 #21 (Nov 30): the values' colours had no key on this card (the colours _circle_matrix gives each kind)
-    key18 = ('<div class="cap" style="margin-top:5px">Orange: Anthropic or the group it funds; lighter orange: a tie only in the person’s own '
+    # story reader 25 #11 (round 26) kept, story reader 26 #16 (round 27): the qualification is the starred note, on the card, from the row
+    _dor = _cone('people', row_id='PP-moolenaar-dorshow')
+    assert 'marked minority' in _dor['words']
+    key18 = ('<div class="cap" style="margin-top:5px">*One of Moolenaar’s two ex-staff began as an intern of the minority staff; the pay records do '
+             'not mark which side his later post served (card %d). Orange: Anthropic or the group it funds; lighter orange: a tie only in the person’s own '
              'description; purple: Open Philanthropy and the groups it funds; dark grey: Nvidia. A pale “–”: checked, none found; “?”: the '
-             'record cannot tell.</div>')
+             'record cannot tell.</div>' % ctx.get('where', {}).get(('people', 'moolenaar'), 13))
     body = ('<div class="box" style="padding:9px 12px 7px">%s%s</div>' % (svg, key18) + '<div class="note">%s</div>' % e(notes))
     src = ('Sources: FEC reports to Oct. 14, 2026; House witness lists, transcripts and the Majority Leader’s recap; Fortune; ARI’s letter of Aug. 7, '
            '2025; Google’s ads report and the stations’ files; House pay records; lobbying reports.')

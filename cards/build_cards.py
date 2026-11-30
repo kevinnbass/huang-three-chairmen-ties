@@ -264,6 +264,23 @@ def bill_rule_hold():
         E.timeline_bills = orig
 
 
+def earlier_bills_hold(texts):
+    """Number reader 26 #3, #4 (round 27): one rule for the three bills cards and the three gift cards. Each bills card says, in the words of
+    events.earlier_bills_sentence, every bill of its chairman that only reports before 2025 name (Mast's and Moolenaar's H.R. 8315; Crawford
+    none); each gift card states its bill rule with its period, "of 2025-26". Controls: card 11 without its sentence, and a gift-card note
+    without the period, must be refused."""
+    import re, events as E, data as D
+    texts = {k: re.sub(r'\s+', ' ', v) for k, v in texts.items()}
+    for u in D.UNITS:
+        sent = E.earlier_bills_sentence(u)
+        bills = [t for tag, t in texts.items() if tag.startswith(tuple('%02d-bill_lobbying-%s' % (i, u) for i in range(1, 21)))]
+        assert len(bills) == 1, (u, list(texts)[:3])
+        if sent:
+            assert re.sub(r'\s+', ' ', sent) in bills[0], '%s: the bills card leaves out its earlier bill: "%s"' % (u, sent)
+        gifts = [t for tag, t in texts.items() if tag.startswith(tuple('%02d-in_order-%s' % (i, u) for i in range(1, 21)))]
+        assert len(gifts) == 1 and 'every bill of his that a lobbying report of 2025–26 names' in gifts[0], '%s: the gift card states its bill rule without its period' % u
+
+
 def one_meaning_hold(texts, amt):
     """Story readers 19 #14 and 20 #6 (round 21): the joint-committee money summed to the same amount as card 7's window, and readers merged
     the two. The joint-committee money is printed by its parts only; its sum may appear only on Mast's gift card, as that window's sum."""
@@ -331,6 +348,16 @@ def check_rules(made):
     own_bill_count_hold({'control-by-number': 'No report for Anthropic or Nvidia named Crawford’s own bill by its number; one Anthropic report named its Senate counterpart.'}, cnt)
     own_bill_count_hold({os.path.basename(f)[:-5]: visible_text(f) for f in made}, cnt)
     bill_rule_hold()
+    _tx = {os.path.basename(f)[:-5]: visible_text(f) for f in made}
+    if len([t for t in _tx if '-bill_lobbying-' in t or '-in_order-' in t]) == 6:
+        earlier_bills_hold(_tx)
+        for name, bad in (('card 11 without its 2024 bill', {k: (v.replace('In 2024 he was an original cosponsor', 'In 2024 he') if '-bill_lobbying-moolenaar' in k else v) for k, v in _tx.items()}),
+                          ('a gift card without the period', {k: (v.replace(' of 2025–26 names', ' names') if '-in_order-mast' in k else v) for k, v in _tx.items()})):
+            try:
+                earlier_bills_hold(bad)
+            except AssertionError:
+                continue
+            sys.exit('check_rules: the control "earlier bills" (%s) was not refused' % name)
     import money_cards as M
     jg = usd(sum(v[0] for v in M.jfc_not_on_own().values()))
     try:
