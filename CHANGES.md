@@ -550,7 +550,19 @@ release of Dec 19, 2025 already listed ARI as a supporter of Mast's bill.
   - The Moolenaar bills card quotes ARI's reposted post in its own words (national security experts "are calling on Congress");
     the closing card counts the four records read from news relays as news reports (34); the who-is-who card prints "the nine
     policy groups" and names both circles instead of "both sides"; smaller fixes on ten other cards.
-- **Eighteenth readings** of the cards as changed are owed and follow this version.
+- **Eighteenth readings** (a story reader and a number reader, both on all 20 cards; each found both faults planted in its
+  copy). The number reader found no other fault; the story reader no other major. A nineteenth round:
+  - Fairness: the lead card and the side-by-side money card now say how much of each side's money from lobbyists at hired firms
+    came from lobbyists the firm named for that company: $3,500 of Anthropic's $6,000 and $4,125 of Nvidia's $17,500. A build
+    check refuses one side's share printed without the other's.
+  - Crawford's bills card now leads with what its table draws (12 reports each, the same 12 as for Moolenaar) and lists his own
+    bill, H.R. 9624, which no report names by its own number; the Senate counterpart is explained once, in a footnote.
+  - The side-by-side card names each tie at its own strength: Anthropic's chief executive met Mast's committee, a co-founder
+    testified at Moolenaar's, and a self-described outside adviser testified at Crawford's (drawn in a lighter tint), and it says
+    no witness listing at Crawford's committee came from Anthropic.
+  - Smaller fixes on seven other cards (a person's later post no longer dated where the record gives no start; card references
+    pointing where the subject is printed; the timelines' labels no longer crossed by event lines).
+- **Nineteenth readings** of the cards as changed are owed and follow this version.
 
 ## Second correction of Nov 24, 2026: the Carnegie Endowment's awards, read again from the funder's grants index
 

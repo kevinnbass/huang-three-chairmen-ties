@@ -180,7 +180,8 @@ def in_order(u, ctx):
     # reader 10 #9/#11 (Nov 30): card 7's headline carried a second sum; the route goes into the deck (DESIGN_NOTE round 10 still met)
     route_deck = ''
     if 0.005 < jw < s - 0.005:
-        route_deck = ' %s of the %s went through his joint fundraising committee (note below).' % (usd(jw), usd(s))
+        # story reader 18 #10 (round 19): the amount was told twice (deck and "The money"); the deck names the route, the note the amount
+        route_deck = ' Part of the %s went through his joint fundraising committee (note below).' % usd(s)
     assert jw < 0.005 or 'joint fundraising committee' in hl or route_deck
     npeople = len({x[2] for x in g})
     if people_w == 1:
@@ -224,8 +225,9 @@ def in_order(u, ctx):
                 across = ' Of all %d, %s%s (card %d).' % (npeople, body_, tail, gv)
     if across:
         # reader 12 #7, DESIGN_NOTE round 13: the givers' overlap is told on card 4 (and the lead); here only a pointer
-        across = ('. Who else they gave to: card %d.' % gv if people_w == npeople else
-                  ' Who else %s gave to: card %d.' % ('that person' if people_w == 1 else 'they', gv))
+        # story reader 18 #9 (round 19): a sentence, not a fragment
+        across = ('. Card %d shows who else they gave to.' % gv if people_w == npeople else
+                  ' Card %d shows who else %s gave to.' % (gv, 'that person' if people_w == 1 else 'they'))
     held_r = [r for r in D.rows('money', 'where_it_went', unit=u, kind='jfc_reach') if r['status'].startswith('not_public')]
     route_in_deck = people_w == 1 and held_r and abs(sum(D.num(r['usd']) for r in held_r) - s) < 0.005
     if route_in_deck:

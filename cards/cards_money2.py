@@ -444,6 +444,29 @@ def side_totals():
     return tot('anthropic'), tot('nvidia')
 
 
+def named_lobby():
+    """Story reader 18 #5 (round 19): "lobbyists at firms it hired" counts colleagues the firm did not name on its filings for that client.
+    Per side, summed over the three chairmen from the rows card 19 draws (_side_rows): (all lobbyists' money, the part from lobbyists the
+    firm named for that client: usd_rule_listed). Cards 1 and 19 print both sides' named parts in one sentence (build check)."""
+    out = {}
+    for side in ('anthropic', 'nvidia'):
+        tot = named = 0.0
+        for k in UNITS:
+            r = [x for x in _side_rows(k)[0] if x[0] == side and x[1] == 'Lobbyists at its firms']
+            assert len(r) == 1 and r[0][4] is not None, (k, side)
+            tot += r[0][3]; named += r[0][4]
+        out[side] = (tot, named)
+    assert out['anthropic'][0] > out['anthropic'][1] > 0 and out['nvidia'][0] > out['nvidia'][1] > 0, out
+    return out
+
+
+def named_sentence():
+    """Story reader 18 #5 (round 19): one sentence, both sides in the same form (cards 1 and 19 print it word for word)."""
+    nl = named_lobby()
+    return ('Lobbyists the firms named on their filings for each company gave %s of Anthropic’s %s from lobbyists and %s of Nvidia’s %s.'
+            % (usd(nl['anthropic'][1]), usd(nl['anthropic'][0]), usd(nl['nvidia'][1]), usd(nl['nvidia'][0])))
+
+
 def side_for(u):
     """DESIGN_NOTE round 16 (reader 15 #7): one chairman's sides, counted as card 19 counts them (the rows of _side_rows): Anthropic's
     side (employees, AnthroPAC, lobbyists at its firms) and Nvidia's side (lobbyists at its firms, trade groups' PACs), with Nvidia's parts."""
@@ -706,8 +729,9 @@ def every_side_three(u, ctx):
             % (usd(emp), usd(jg_t), jparts, usd(jn_t), 's' if len(jn_who) > 1 else '', jn_ref.replace(', ', ' and '),
                ' and '.join(FULLG[g] for g in nv_only_g), C.word_n(len(nv_only_g)), usd(ari_t + net_l), usd(ari_t), usd(net_l)))
     # round 16 look: the footnote already says that TechNet, which lists both, gave nothing (asserted above); told once
+    # story reader 18 #5 (round 19): the named parts summed for both sides, in the one sentence card 1 also carries (named_sentence)
     key18 = ('<div class="cap" style="margin:0 0 6px">Bars compare the three in each row. Darker part of a bar, and (amount): only lobbyists '
-             'the firm named for that client.</div>')
+             'the firm named for that client. %s</div>' % named_sentence())
     ld = D.rows('money', 'lobbyist_gifts', kind='lobbyist_total', side='other')
     pub = {r['status'] for r in ld}
     assert len(pub) == 1

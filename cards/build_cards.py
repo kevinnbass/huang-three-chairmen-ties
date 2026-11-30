@@ -138,7 +138,17 @@ def _sentences(text):
     return re.split(r'(?<=[.!?])\s+(?=[A-Z“])', text)
 
 
-def rules_hold(texts, ant, nvt, per=None):
+def named_hold(s, nl):
+    """Story reader 18 #5 (round 19): the part of one side's lobbyists' money from lobbyists named for that company is printed only beside
+    the other side's (each as "<named> of <total>", the total within 40 characters)."""
+    import re
+    from kit import usd
+    pat = lambda side: re.escape(usd(nl[side][1])) + r'\b[^.;]{0,40}?' + re.escape(usd(nl[side][0])) + r'\b'
+    a, n = re.search(pat('anthropic'), s), re.search(pat('nvidia'), s)
+    assert bool(a) == bool(n), 'named part of one side without the other in one sentence: "%s"' % s[:160]
+
+
+def rules_hold(texts, ant, nvt, per=None, nl=None):
     """texts: {card tag: visible text}; per: {chairman: (Anthropic's side, Nvidia's side)} (DESIGN_NOTE round 16), checked on that
     chairman's own cards (tag ending -<chairman>; card 19's table prints both sides in every row). Raises AssertionError on the
     first broken rule."""
@@ -149,6 +159,8 @@ def rules_hold(texts, ant, nvt, per=None):
             m = re.search(pat, txt)
             assert not m, '%s: "%s" (%s)' % (tag, m.group(0), why)
         for s in _sentences(txt):
+            if nl:
+                named_hold(s, nl)
             # like for like: Nvidia's side counted the same way is never printed without Anthropic's side counted the same way
             assert usd(nvt) not in s or usd(ant) in s, '%s: %s printed without %s in the same sentence: "%s"' % (tag, usd(nvt), usd(ant), s[:160])
             # the same for one chairman's figures, on his own cards, in a sentence that names Nvidia's side (small sums recur elsewhere)
@@ -207,7 +219,15 @@ def check_rules(made):
         sys.exit('check_rules: the control "%s" was not refused' % name)
     rules_hold({'control clean': 'With AnthroPAC: %s; Nvidia’s side, counted the same way: %s (card 19).' % (usd(ant), usd(nvt))}, ant, nvt, per)
     rules_hold({'control clean one-mast': 'Anthropic’s side comes to %s for him; Nvidia’s side, to %s.' % (usd(per['mast'][0]), usd(per['mast'][1]))}, ant, nvt, per)
-    rules_hold({os.path.basename(f)[:-5]: visible_text(f) for f in made}, ant, nvt, per)
+    nl = M2.named_lobby()
+    try:
+        rules_hold({'control named': 'Lobbyists named for Anthropic gave %s of its %s.' % (usd(nl['anthropic'][1]), usd(nl['anthropic'][0]))}, ant, nvt, per, nl)
+    except AssertionError:
+        pass
+    else:
+        sys.exit('check_rules: the control "named" was not refused')
+    rules_hold({'control clean named': M2.named_sentence()}, ant, nvt, per, nl)
+    rules_hold({os.path.basename(f)[:-5]: visible_text(f) for f in made}, ant, nvt, per, nl)
     ok = own_bill_units()
     assert ok == {'mast', 'moolenaar'}, ok
     try:

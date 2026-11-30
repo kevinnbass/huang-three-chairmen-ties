@@ -321,7 +321,9 @@ def dot_timeline(lanes, a, b, width=372, label_months=True, window=None, events_
             tx = min(tw, width)
         bx = tx if anchor == 'start' else tx - tw
         rx0, rx1 = max(bx - 3, 0), min(bx + tw + 3, width)       # the paper box stays inside the chart
-        parts.append('<rect x="%.1f" y="%.1f" width="%.1f" height="%d" fill="#FFFFFF"/>' % (rx0, ty - 10, rx1 - rx0, 13 + 14 * (len(ls) - 1)))
+        # story reader 18 #11 (round 19): boxes 13 px high on a 14 px pitch left 1 px gaps where the dashed leaders of the labels above
+        # showed against this label's text; the boxes now meet, so a leader passes behind every label below its own
+        parts.append('<rect x="%.1f" y="%.1f" width="%.1f" height="%d" fill="#FFFFFF"/>' % (rx0, ty - 10.5, rx1 - rx0, 14 * len(ls)))
         for j, l in enumerate(ls):
             parts.append(T(tx, ty + 14 * j, l, fs, 600, col, anchor, halo=True))
         ev_lines.append((x, ty + 14 * (len(ls) - 1) + 3, col, i + 1))
@@ -478,7 +480,7 @@ def img_data(path):
     return 'data:%s;base64,%s' % (mime, base64.b64encode(b).decode())
 
 
-def rank_strip(values, highlight, width=372, height=120, label_fmt=None, colour=ANTH, chamber='House', left_label=None):
+def rank_strip(values, highlight, width=372, height=120, label_fmt=None, colour=ANTH, chamber='House', left_label=None, label_top=11, label_step=13):
     """values: list of (key, amount) for EVERY member of the chamber (zeros included), any order.
     highlight: {key: label}. Bars sorted high to low; zero members drawn as a flat grey baseline run."""
     vs = sorted(values, key=lambda kv: -kv[1])
@@ -509,9 +511,11 @@ def rank_strip(values, highlight, width=372, height=120, label_fmt=None, colour=
         if k in highlight:
             x = x0 + i * bw + bw / 2
             h = max((base - 16) * math.sqrt(v / mx), 1.2)
-            ly = 11 + 13 * j
+            ly = label_top + label_step * j
             j += 1
-            parts.append('<line x1="%.1f" y1="%.1f" x2="%.1f" y2="%.1f" stroke="%s" stroke-width="0.9"/>' % (x, base - h - 2, x, ly + 2, ANTH_D))
+            # story reader 18 #17 (round 19): the leader in the bar's own colour; in the darker ink a short bar's marker (Moolenaar's) read
+            # as a different colour from the tall ones
+            parts.append('<line x1="%.1f" y1="%.1f" x2="%.1f" y2="%.1f" stroke="%s" stroke-width="0.9"/>' % (x, base - h - 2, x, ly + 2, colour))
             parts.append(T(x + 4, ly, highlight[k], 9.2, 700, ANTH_D, 'start', halo=True))
     return '<svg width="%d" height="%d" viewBox="0 0 %d %d">%s</svg>' % (width, height, width, height, ''.join(parts))
 
