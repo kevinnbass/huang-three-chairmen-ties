@@ -38,3 +38,9 @@ market mapping not from a record; 5 stations hold orders but no invoices; "Insti
 IFP; 13 of 20 Google entries rest on the congress pack's reading (none aimed at FL, MI or AR).
 ## For the session
 Register: new saved-page prefix nv13v4-ak- (19 pages) and this folder need register lines (session does it).
+
+## Round 10 of the cards (2026-11-30): one row added
+- `AK-EV-2026-11-11-reason` (shared_events.tsv, status none): Nvidia's 8-K of Nov 12, 2026 gives no reason for Huang's
+  resignation; the builder searches the whole filing for reason, because, due to, in light of, following an/the, and as a
+  control finds "because" in the 10-Q saved beside it. The cards' "Nvidia's filing gives no reason" (card 2) rests on this row
+  (number reader 9). No other row changed; `--check` exit 0, 138 rows.

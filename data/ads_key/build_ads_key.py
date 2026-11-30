@@ -815,6 +815,15 @@ def events():
     out.append(row('AK-EV-2026-11-22', 'all', 'event', 'nvidia', '2026-11-22', '', '', 'found',
                    "Nvidia's board reinstates Huang (its 8-K of Nov 23, 2026).", 'raw/sec/nvda-20261122-8k.htm',
                    'passage: reinstated Jen-Hsun Huang'))
+    # number reader 9 (Nov 30): the cards say the 8-K gives no reason for the resignation; that negative is a row, with its control
+    why = re.compile(r'\b(reason|because|due to|in light of|following (?:an|the) )', re.I)
+    ctl = why.search(html_text('sec/nvda-20260726-10q.htm'))
+    need(not why.search(k1) and ctl, '8-K reason search and its control')
+    out.append(row('AK-EV-2026-11-11-reason', 'all', 'event_reason', 'nvidia', '2026-11-11', '', '', 'none',
+                   "Nvidia's 8-K of Nov 12, 2026 gives no reason for Huang's resignation: read whole, it has none of the words reason, "
+                   "because, due to, in light of, following an or following the. Control: the same search finds \"%s\" in Nvidia's "
+                   "10-Q for the quarter to Jul 26, 2026." % ctl.group(0).strip(), 'raw/sec/nvda-20261111-8k.htm',
+                   'search: reason|because|due to|in light of|following an|following the (whole filing)'))
     return out
 
 

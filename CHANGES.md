@@ -395,7 +395,19 @@ release of Dec 19, 2025 already listed ARI as a supporter of Mast's bill.
   - Also: Crawford's bills card shows only what differs from Moolenaar's (the same 12 and 12 reports, and the one report
     on his own bill); the resignation of Nov 11 is said to come without a reason in Nvidia's filing; the MATCH Act and Ben
     Buchanan are introduced where they first appear; the joint fundraising committee is defined once.
-- **Ninth readings** of the cards as changed are owed and follow this version.
+- **Ninth readings** (a story reader and a number reader, both on all 20 cards; each found both faults planted in its
+  copy). The number reader found every number right; the story reader found every teaser, card reference, total and day
+  count consistent, and no structural fault. A tenth round worked in the wording it asked for:
+  - The lead says the board reinstated Huang on Nov 22; headline totals that include money given through joint
+    fundraising committees say so (the lead: to the three chairmen and their joint fundraising committees; Crawford's
+    gift card: all $35,000 to his joint committee); the money card's headline keeps the employees' own $134,250 apart.
+  - Each term (ARI, CRI, the action funds, why the chip bills' votes are in Foreign Affairs, the joint fundraising
+    committee) is spelled out once, on the card where it first appears, and the build checks it; references to another
+    card point at the card that prints what they cite.
+  - The summons card says Nvidia's 8-K of Nov 12 gives no reason for the resignation of Nov 11 (a new row, AK-EV-2026-11-11-reason,
+    in `data/ads_key/`) and that no record here says whether Alice and Jensen Huang are related; Moolenaar's people card
+    names Good Ventures where a group was paid by it, not Open Philanthropy.
+- **Tenth readings** of the cards as changed are owed and follow this version.
 
 ## Second correction of Nov 24, 2026: the Carnegie Endowment's awards, read again from the funder's grants index
 

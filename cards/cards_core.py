@@ -109,13 +109,19 @@ def in_order(u, ctx):
     if 'adrun' in kinds:
         items.append(('<svg width="14" height="8"><rect width="14" height="8" rx="2" fill="%s"/></svg>' % ANTH, 'the group’s online ad runs'))
     if 'tvrun' in kinds:
-        items.append(('<svg width="14" height="8"><rect width="14" height="8" rx="2" fill="%s"/></svg>' % ANTH_D, 'its TV spots are scheduled'))
+        items.append(('<svg width="14" height="8"><rect width="14" height="8" rx="2" fill="%s"/></svg>' % ANTH_D, 'its TV spots ordered'))   # reader 9 #20: the ads card's term
     leg = legend(items)
     share = 100 * s / tot
+    # DESIGN_NOTE round 10 (readers 6, 8, 9): a headline total that includes joint-committee money names the route
+    jw = sum(v for d, v, p, c, k in g if a <= d <= b and 'joint' in k)
     if a == b:
-        hl = '%s of his %s came on a single day, %s' % (usd(s), usd(tot), dfmt(a))
+        hl = ('%s of his %s went to his joint fundraising committee on a single day, %s' if abs(jw - s) < 0.005 else
+              '%s of his %s came on a single day, %s') % (usd(s), usd(tot), dfmt(a))
     else:
         hl = "%s of his %s came in %d days, %s" % (usd(s), usd(tot), M.days_between(a, b), M.span_text(a, b))
+    if 0.005 < jw < s - 0.005:
+        hl += ', %s of it through his joint fundraising committee' % usd(jw)
+    assert jw < 0.005 or 'joint fundraising committee' in hl
     npeople = len({x[2] for x in g})
     if people_w == 1:
         who = 'The %s came from one person.' % usd(s)
@@ -163,12 +169,18 @@ def in_order(u, ctx):
         nl = len([x for x in g if a <= x[0] <= b])
         jn = sorted({re.search(r'given to ([A-Z][A-Z ]+?) by ', r['words']).group(1).title() for r in held_r if r['usd']})
         assert len(jn) == 1
-        who = ('The %s came from one person, in %s %s, to his joint fundraising committee, %s, which still held it on Oct. 14 (its next '
-               'report is public from %s).' % (usd(s), word_n(nl), 'gift' if nl == 1 else 'gifts', jn[0], dfmt(held_r[0]['status'].split(':', 1)[1])))
+        # round 10: the headline now names the committee as the route; the deck says who gave and that it was still held
+        who = ('The %s came from one person, in %s %s; %s still held it on Oct. 14 (its next report is public from %s).'
+               % (usd(s), word_n(nl), 'gift' if nl == 1 else 'gifts', jn[0], dfmt(held_r[0]['status'].split(':', 1)[1])))
     elif people_w == 1:
         who = 'The %s came from one person.' % usd(s)
     elif people_w == npeople:
         who = 'All %d people who listed Anthropic as employer gave in that window' % npeople
+        # reader 9 #15 (Nov 30): a gift outside the window sits on the chart beside "all ... gave in that window": say it
+        outg = sorted((d, v) for d, v, *_ in g if not (a <= d <= b))
+        if outg:
+            who += (' (%s, %s, fell outside it)' % ('one gift' if len(outg) == 1 else '%s gifts' % word_n(len(outg)),
+                                                    ' and '.join('%s on %s' % (usd(v), dfmt(d)) for d, v in outg)))
     else:
         who = '%d of the %d people who listed Anthropic as employer gave in that window.' % (people_w, npeople)
     deck = who + (across if across else ('.' if not who.endswith('.') else ''))
@@ -213,8 +225,11 @@ def _clause(e, u=None, where=None):
             card_n = (where or {}).get(('bill_lobbying', u))
             pw = br[0]['plain_words']
             what = ('to restrict exports of ' + pw[len('export restrictions on '):]) if pw.startswith('export restrictions on ') else 'on ' + pw
-            return ('Foreign Affairs, where the chip bills sit, approved %s, a bill he %s %s (%s%s)' % (
-                m.group(1), role, what, when, '; card %d' % card_n if card_n else ''))
+            # reader 9 #10 (Nov 30), DESIGN_NOTE round 10: why a Foreign Affairs vote counts for him, from the bills' referrals, once
+            fa = fa_chip_gloss() + ',' if ('in_order', u) == GLOSS_FIRST['fa_chip'] else 'Foreign Affairs (Mast’s committee; card %d)' % (
+                (where or {}).get(GLOSS_FIRST['fa_chip'], 0))
+            return ('%s approved %s, a bill he %s %s (%s%s)' % (
+                fa, m.group(1), role, what, when, '; card %d' % card_n if card_n else ''))
         return 'Foreign Affairs approved %s (%s)' % (m.group(1), when)
     if e['tag'] == 'adrun':
         assert lab.startswith('Ad naming him runs'), lab
@@ -259,8 +274,44 @@ def _near(evs, a, b, u=None, where=None):
         parts.append('%s%d days before %s' % ('' if one else 'ended ', M.days_between(b, aft['date']) - 1, _clause(aft, u, where)))
     # number reader 8 (Nov 30): other things happened in the window (an unrelated bill of Mast's, say); the claim is about what is drawn
     # reader 8 #18 (Nov 30): "it began" could be read as the timeline; the clause says the window (or the day)
-    return (('None of the events drawn on this timeline falls on that day, which %s.' if one else
-             'None of the events drawn on this timeline falls in the window, which %s.') % ' and '.join(parts), [x for x in (bef, aft) if x])
+    # reader 9 #15 (Nov 30): one long chain with two dates; split it in two sentences
+    return (('None of the events drawn on this timeline falls on that day. It %s.' if one else
+             'None of the events drawn on this timeline falls in the window. It %s.') % ' and '.join(parts), [x for x in (bef, aft) if x])
+
+
+# DESIGN_NOTE round 10: one gloss table. Each term is spelled out and explained once, on the card named in GLOSS_FIRST; every other
+# card uses the short form. build_cards.check_glosses() refuses a post where the long form is on another card, or where a card
+# before the first one uses the term.
+ACTION_FUND_CLIENTS = ('OPEN PHILANTHROPY ACTION FUND', 'CENTER FOR AI SAFETY ACTION FUND, INC.')
+
+
+def action_funds_gloss():
+    """The two action funds whose lobbying reports name the chairmen's bills, and each one's tie to Open Philanthropy, from the rows."""
+    rel = D.one('ads', 'key_links', row_id='AK-KEY-op-related')['words']
+    assert 'Open Philanthropy Action Fund' in rel and 'Cari Tuna is president of it and of the Action Fund' in rel
+    cais = D.one('ads', 'grants', row_id='AK-GR-cais-total')
+    n_cais = int(re.search(r'in (\d+) awards', cais['words']).group(1))
+    return ('the Open Philanthropy Action Fund, a related organization with the same president, and the Center for AI Safety Action '
+            'Fund (Open Philanthropy’s $%.1fM in %d awards, %s–%s, went to the Center for AI Safety itself)'
+            % (D.num(cais['usd']) / 1e6, n_cais, cais['date'][:4], cais['end_date'][2:4]))
+
+
+def fa_chip_gloss():
+    """Why the chip bills are voted in Foreign Affairs: every chip-export bill of the three that a report names was referred there."""
+    chip = [b for k in D.UNITS for b in M.chip_bills(k)]
+    rows = {r['bill']: r for k in D.UNITS for r in D.rows('lobbying', 'bills', unit=k)}
+    other = {'H.R. 9340', 'H.R. 9624'}     # the Ratepayer Protection Act and the Intelligence Authorization Act: not chip-export bills
+    assert all('Foreign Affairs Committee' in rows[b['bill']]['committees'] for b in chip if b['bill'] not in other)
+    assert all('Foreign Affairs' not in rows[b]['committees'] for b in other if b in rows)
+    return 'Foreign Affairs, Mast’s committee, to which the House referred every chip-export bill here'
+
+
+GLOSS_LONG = {'fa_chip': 'to which the House referred every chip-export bill here',
+              'funds': 'the Open Philanthropy Action Fund, a related organization with the same president',
+              'ari': 'Americans for Responsible Innovation (ARI)',
+              'cri': 'the Center for Responsible Innovation (CRI)'}
+GLOSS_TERM = {'fa_chip': r'chip bills sit|chip-export bill here', 'funds': r'[Aa]ction [Ff]und', 'ari': r'\bARI\b', 'cri': r'\bCRI\b'}
+GLOSS_FIRST = {'fa_chip': ('in_order', 'moolenaar'), 'funds': ('circle', 'all'), 'ari': ('circle', 'all'), 'cri': ('circle', 'all')}
 
 
 def word_n(n):
@@ -275,11 +326,10 @@ def went(u, named=None, jfc_card=None):
     jfc_in = sum(D.num(r['usd']) for r in rows)
     names = sorted({re.search(r'given to ([A-Z][A-Z ]+?) by ', r['words']).group(1).title() for r in rows if r['usd']})
     assert len(names) <= 1, names
-    jfc = 'his joint fundraising committee' + (', %s' % names[0] if names else '')
     # reader 8 #19 (Nov 30): the term is explained once, on the givers card; here a pointer to it (or the old gloss where no card holds it)
+    # number reader 9 (Nov 30): the pointer sits on the term, not on the committee's name (card 4 does not print the name or the amount)
+    jfc = 'his joint fundraising committee' + (' (defined on card %d)' % jfc_card if jfc_card else '') + (', %s' % names[0] if names else '')
     gloss = '' if jfc_card else 'A joint fundraising committee raises money and splits it among the committees it serves.'
-    if jfc_card:
-        jfc += ' (card %d)' % jfc_card
     held = [r for r in rows if r['status'].startswith('not_public')]
     if held:
         h = sum(D.num(r['usd']) for r in held)

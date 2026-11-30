@@ -86,6 +86,7 @@ b{font-weight:700}
 .feed li.net:before{background:#7A5BA6;border-color:#7A5BA6}
 .feed li.pfa:before{border-color:#9A3E20;background:#F8ECE6;border-radius:2px}
 .feed li.nv:before{border-color:#77736A;background:#EEEBE2}
+.feed li.unk:before{background:#FFFFFF;border:1.8px dashed #8A857A}
 .feed .d{font-size:10.2px;font-weight:700;color:#4A4843;line-height:1.4}
 .feed .x{font-size:11.4px;line-height:1.38}
 .feed .v{font-size:11.4px;font-weight:700;white-space:nowrap;text-align:right;color:#9A3E20}

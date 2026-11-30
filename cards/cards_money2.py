@@ -566,8 +566,13 @@ def every_side_three(u, ctx):
     assert an_parts == ['Its employees', 'AnthroPAC, its own PAC', 'Lobbyists at its firms'], an_parts
     assert nv_parts == ['Lobbyists at its firms', 'Trade groups’ PACs'], nv_parts
     # round 9 look: five lines; the deck says what Nvidia's side is (lobbyists at its firms and two trade groups' PACs)
-    hl = ('By the same count, Anthropic’s employees, its PAC and lobbyists at its firms gave the three %s; Nvidia’s side, %s'
-          % (usd(ant), usd(nvt)))
+    # DESIGN_NOTE round 10 (reader 9 #5): the headline keeps the employees' own money apart, and names the joint-committee route
+    emp_i = [i for i in an_rows if rows0[i][1] == 'Its employees']
+    assert len(emp_i) == 1
+    emp = sum(per[k][emp_i[0]][3] for k in UNITS)
+    assert abs(emp - D.num(D.one('money', 'employee_totals', kind='employee_total_three')['usd'])) < 0.005
+    hl = ('Counted the same way, Anthropic’s side gave %s to the three and their fundraising committees, %s of it employees’ own '
+          'money; Nvidia’s side, %s' % (usd(ant), usd(emp), usd(nvt)))
     jn = M.jfc_not_on_own()
     jn_t = sum(v[1] for v in jn.values())
     jn_who = [k for k in UNITS if jn[k][1] > 0.005]
@@ -640,10 +645,12 @@ def every_side_three(u, ctx):
     jg_t = sum(v[0] for v in jn.values())
     jg_who = [k for k in UNITS if jn[k][0] > 0.005]
     assert jg_who == jn_who, (jg_who, jn_who)
-    deck = ('%s of the %s is the employees’ own money; %s of that went through joint fundraising committees, and %s of it was on none of '
+    # round 10 look: the headline now carries the employees' share; the deck does not repeat it
+    assert abs(D.num(three['usd']) - emp) < 0.005
+    deck = ('Of the employees’ money, %s went through joint fundraising committees, and %s of it was on none of '
             'the chairmen’s own reports by Oct. 14 (card%s %s). Nvidia’s side is lobbyists at its firms and two trade groups’ PACs, none of it from its employees or PAC. The groups’ %s '
             '(ARI’s PAC %s, lobbyists at their firms %s) is counted apart.'
-            % (usd(three['usd']), usd(ant), usd(jg_t), usd(jn_t), 's' if len(jn_who) > 1 else '', jn_ref.replace(', ', ' and '), usd(ari_t + net_l),
+            % (usd(jg_t), usd(jn_t), 's' if len(jn_who) > 1 else '', jn_ref.replace(', ', ' and '), usd(ari_t + net_l),
                usd(ari_t), usd(net_l)))
     key18 = ('<div class="cap" style="margin:0 0 6px">Bars compare the three in each row. Darker part of a bar, and (amount): only lobbyists '
              'the firm named for that client.</div>')
@@ -997,8 +1004,11 @@ def _next_dates(u):
     if held:
         jfcs = sorted({re.search(r'given to ([A-Z][A-Z ]+?) by ', w['words']).group(1) for w in held})
         who = 'the joint committee’s' if u != 'all' else '%s’s' % ' and '.join(cname(j) for j in jfcs)
-        what = 'where %s %s went; every committee, %s to %s' % (who, usd(sum(D.num(w['usd']) for w in held)), dfmt(fec['date'], False), dfmt(fec['end_date'], False))
-    out.append((fec['status'].split(':', 1)[1], 'FEC reports for the weeks after the general election', what, [fec['row_id']] + [w['row_id'] for w in held], None))   # reader 8 #29
+        what = 'from every committee; they will show where %s %s went' % (who, usd(sum(D.num(w['usd']) for w in held)))
+    # reader 9 #16 (Nov 30): "the weeks after the general election" read wrongly, and the period also covers weeks before it: the period
+    # as the row gives it, in the label
+    out.append((fec['status'].split(':', 1)[1], 'FEC reports for %s to %s' % (dfmt(fec['date'], False).replace(' ', '\u00a0'), dfmt(fec['end_date'], False).replace(' ', '\u00a0')), what,
+                [fec['row_id']] + [w['row_id'] for w in held], None))
     lb = D.rows('lobbying', 'none', kind='not_yet_public')
     st = {r['status'] for r in lb}
     assert len(st) == 1
@@ -1218,7 +1228,7 @@ def closing(u, ctx):
             '<div class="box" style="padding:8px 12px 2px"><div class="sec" style="margin-bottom:0">Not shown by any record</div><ul class="m2ns" style="font-size:10.2px">%s</ul></div>' % lis +
             '<div class="box" style="padding:8px 10px 6px"><div class="sec" style="margin-left:2px">Not yet public when the records were read, %s</div>' % dfmt(read) +
             timeline_svg(items, read) + '</div>' +
-            ('<div class="box" style="padding:8px 10px 9px"><div class="sec" style="margin-bottom:5px">Sources, and how many of the %s records behind these cards (gifts, filings, posts, listings) rest on each</div><div class="cap" style="margin:-2px 0 5px">A row can rest on several; %s rest on other rows or on records outside these %s groups (deadlines, saved readings, other pages).</div><div class="m2ch">%s</div>'
+            ('<div class="box" style="padding:8px 10px 9px"><div class="sec" style="margin-bottom:5px">Sources, and how many of the %s records behind these cards (gifts, filings, posts, listings) rest on each</div><div class="cap" style="margin:-2px 0 5px">A record can rest on several; %s rest on other records or on sources outside these %s groups (deadlines, saved readings, other pages).</div><div class="m2ch">%s</div>'
              '<div class="m2repo" style="margin-top:8px;padding:7px 11px 8px"><div class="k" style="font-size:8px">Data, code and the one command that rebuilds it all</div>'
              '<div class="u" style="margin-top:3px;font-size:11.2px">github.com/kevinnbass/huang-three-chairmen-ties</div>'
              '<code style="margin-top:5px;font-size:10.6px;padding:4px 8px">python3 scripts/build_all.py</code></div></div>') % ('{:,}'.format(len(allr)), '{:,}'.format(n_other), C.word_n(len(SOURCES)), ''.join(chips)))

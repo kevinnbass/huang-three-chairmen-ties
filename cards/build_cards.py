@@ -93,7 +93,31 @@ def build(only, out, final):
     if not only:
         with open(os.path.join(out, 'story_post.tsv'), 'w') as fh:
             fh.write('\n'.join(lines) + '\n')
+        check_glosses(made)
     return made
+
+
+def visible_text(path):
+    import html as H, re
+    s = open(path, encoding='utf-8').read()
+    s = re.sub(r'data:image/[^"]+', '', s)
+    s = re.sub(r'<style.*?</style>', '', s, flags=re.S)
+    return re.sub(r'\s+', ' ', H.unescape(re.sub(r'<[^>]+>', ' ', s)))
+
+
+def check_glosses(made):
+    """DESIGN_NOTE round 10: each term is spelled out once, on its first card (cards_core.GLOSS_FIRST), and no earlier card uses it."""
+    import re
+    import cards_core as C
+    order = {(nm, un): j for j, (nm, un, _) in enumerate(POST)}
+    by_tag = {os.path.basename(f)[:-5]: visible_text(f) for f in made}
+    texts = [(j, by_tag['%02d-%s-%s' % (j + 1, nm, un)]) for (nm, un), j in sorted(order.items(), key=lambda kv: kv[1])]
+    for term, first in C.GLOSS_FIRST.items():
+        jf = order[first]
+        longs = [j for j, t in texts if C.GLOSS_LONG[term].replace('’', "'") in t.replace('’', "'")]
+        assert longs == [jf], 'gloss %s: its long form is on cards %s, not only on card %d' % (term, [j + 1 for j in longs], jf + 1)
+        early = [j for j, t in texts if j < jf and re.search(C.GLOSS_TERM[term], t)]
+        assert not early, 'gloss %s: cards %s use the term before card %d explains it' % (term, [j + 1 for j in early], jf + 1)
 
 
 def main():

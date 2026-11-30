@@ -233,7 +233,7 @@ assert set(re.findall(r"'([^']+)':", _kg)) == _KEY_EXPECTED, 'the key changed: u
 # reader 8 #8 (Nov 30): the list shorter (the action funds are named where they appear, on the bill cards)
 FOLLOWED = ('Groups followed (Open Philanthropy or its related foundation, Good Ventures, funded each): the Center for a New American Security '
             '(CNAS), the Carnegie Endowment for International Peace, the Foundation for American Innovation (FAI), Americans for Responsible '
-            'Innovation (ARI) and its sister group (CRI), the Horizon Institute, the Institute for Progress, the Center for AI Safety and the '
+            'Innovation and its sister group (CRI), the Horizon Institute, the Institute for Progress, the Center for AI Safety and the '
             'Future of Life Institute.')
 # reader 5 #8, #9 (Nov 30): the deck says the set in one sentence; card 4 carries the full list as a small line; Public First Action is
 # on Anthropic's side, not among the groups
@@ -404,7 +404,8 @@ def circle(u, ctx):
     f_found, f_pres = F('AK-FU-09'), F('AK-FU-10')
     assert 'director' in k_m1['words'] and 'Series A' in k_m2['words'] and 'still lists Holden Karnofsky as a director' in k_h3['words']
     assert 'co-CEO until 2023' in k_h1['words'] and 'husband' in k_h2['words'] and 'AI governance' in k_l2['words'] and 'step down' in k_l1['locator']
-    assert 'majority' in k_t['words'] and 'BRAD CARSON, PRESIDENT' in f_pres['words'] and 'lists him as its president' in f_pres['words']
+    assert 'majority' in k_t['words'] and 'BRAD CARSON, PRESIDENT' in f_pres['words'] and "Public First Action's own FEC filing lists him as its president" in f_pres['words']
+    assert "husband of Anthropic's president Daniela Amodei" in k_h2['words']
     assert 'Chris Stewart' in f_found['words'] and 'sister group' in k_c['words']
     trustee_since = _re(r'served as a trustee since (\w+ \d{4})', k_f['words'])
     karn_join = k_h2['date'] + ('-01' if len(k_h2['date']) == 7 else '')
@@ -413,7 +414,8 @@ def circle(u, ctx):
     L = dict(op=([('Open Philanthropy', '', 'a grant-maker, renamed Coefficient Giving in %s (this post uses its former name)%s' % (
                       _my(op['date']), '; president: %s' % tuna if tuna else ''))], 'net'),
              cnas=([('CNAS', e_cnas, '')], 'net'),
-             ari=([('ARI and its sister group, CRI', 'received:\n%s\n%s' % (e_ari, e_cri), 'ARI’s PAC gave to all three chairmen')], 'net'))
+             # reader 9 #6 (Nov 30), DESIGN_NOTE round 10: CRI spelled out once, here (ARI is spelled out in the deck, read first)
+             ari=([('ARI and its sister group, %s' % C.GLOSS_LONG['cri'], 'received:\n%s\n%s' % (e_ari, e_cri), 'ARI’s PAC gave to all three chairmen')], 'net'))
     # reader 8 #8 (Nov 30): the chief executive, who comes back on later cards, from the committee's recap row
     _amo = _cone('testimony', row_id='TS-mast-amodei-roundtable')
     assert 'Anthropic CEO and Co-Founder Dario Amodei' in _amo['quote']
@@ -423,10 +425,11 @@ def circle(u, ctx):
     rungs = dict(
         # reader 8 #8 (Nov 30): each caption names its organisation (the two captions of a person had both said "its")
         top=[('Dustin Moskovitz', 'Open Philanthropy director', 'invested in Anthropic’s first round, %s' % k_m2['date'][:4]),
-             ('Holden Karnofsky', 'Open Philanthropy director on its 2024 return', 'joined Anthropic %s; husband of its president' % _my(karn_join)),
+             # reader 9 #6 (Nov 30): whose president: Anthropic's (the Fortune row)
+             ('Holden Karnofsky', 'Open Philanthropy director on its 2024 return', 'joined Anthropic %s; husband of Anthropic’s president, Daniela Amodei' % _my(karn_join)),
              ('Luke Muehlhauser', 'leads Open Philanthropy’s grants on AI governance', 'left Anthropic’s board %s' % _my(k_l1['date']))],
         mid=[('Richard Fontaine', 'CNAS’s chief executive', 'a trustee of the trust since %s' % trustee_since)],
-        low=[('Brad Carson', 'president of ARI and of CRI', 'co-founded Public First Action with former Rep. Chris Stewart; its president')])
+        low=[('Brad Carson', 'president of ARI and of CRI', 'co-founded Public First Action with former Rep. Chris Stewart and is the group’s president')])
 
     Wd = CHARTW
     LX0, LX1, RX0, RX1, SPL, SPR = 11, 117, 255, 361, 4, 368   # reader 7 #6: boxes a little wider, so an award's date stays on its line
@@ -529,19 +532,26 @@ def circle(u, ctx):
     hl = '%s people tie Anthropic to Open Philanthropy and the groups it funds' % _nw(npeople, True)
     rel = K('AK-KEY-op-related')['words']
     assert 'Open Philanthropy Action Fund' in rel and 'Cari Tuna is president of it and of the Action Fund' in rel
-    deck = FOLLOWED_SHORT     # it opens with the line on what a line means (round 7: the sentence had been given twice)
-    # reader 7 #5 (Nov 30): why these groups belong in the story: where they come back, by computed card numbers
+    # reader 9 #6 (Nov 30): the deck opens with why Open Philanthropy belongs here (where its groups come back, computed); ARI is
+    # spelled out at its first use, here (DESIGN_NOTE round 10, C.GLOSS_FIRST)
     wh = ctx.get('where', {})
     bl = [wh[('bill_lobbying', k)] for k in D.UNITS if ('bill_lobbying', k) in wh]
     cm = sorted([wh[(c, k)] for (c, k) in wh if c in ('committee', 'people', 'lobby_committee')])
+    deck = ''
     if bl and cm and ('meets', 'all') in wh:
-        deck += (' They come back in the lobbying on the chairmen’s bills (cards %s), around their committees (%s) and in ARI’s PAC’s '
-                 'gifts to all three (%d).' % (', '.join(map(str, bl)), ', '.join(map(str, cm)), wh[('meets', 'all')]))
+        deck = ('Why these belong here: %s people hold roles on both sides, and the policy groups Open Philanthropy funds come back in '
+                'the lobbying on the chairmen’s bills (cards %s), around their committees (%s) and in gifts to all three (card %d) from the '
+                'PAC of %s. ' % (_nw(npeople), ', '.join(map(str, bl)), ', '.join(map(str, cm)), wh[('meets', 'all')], C.GLOSS_LONG['ari']))
+    deck += FOLLOWED_SHORT
+    if bl and ('committee', 'mast') in wh:
         # reader 8 #8 (Nov 30): which of the five comes back: Carson, with ARI's letter (the Mast committee card names him)
-        if ('committee', 'mast') in wh:
-            deck += ' Of the five, Brad Carson comes back, with ARI’s letter of %s (card %d).' % (
-                dfmt(_cone('statements', row_id='ST-network-ari-letter-20250807')['date']), wh[('committee', 'mast')])
-    src = ('Sources: the funder’s grants index; 2024 tax returns; Anthropic’s releases and prospectus; Public First Action’s filings; '
+        deck += ' Of the five, Brad Carson comes back, with ARI’s letter of %s (card %d).' % (
+            dfmt(_cone('statements', row_id='ST-network-ari-letter-20250807')['date']), wh[('committee', 'mast')])
+    # reader 9 #11 (Nov 30): the two action funds whose reports the bill cards count are introduced here, once
+    if bl:
+        leg += ('<div class="cap" style="margin:5px 4px 0;font-size:10px">Two action funds lobby on the chairmen’s bills (cards %s): %s.</div>'
+                % (', '.join(map(str, bl)), C.action_funds_gloss()))
+    src = ('Sources: Open Philanthropy’s grants index; 2024 tax returns; Anthropic’s releases and prospectus; Public First Action’s filings; '
            'Fortune.')
     if u == 'all':
         body = '<div class="box chart">' + svg + leg + '</div>'
@@ -643,7 +653,7 @@ def _witness_block(u, special=None, compact=False):
         # reader 6 #9 (Nov 30): these drew in the funder's colour and read as tied; grey outlines, apart from the rest, counts unchanged
         keys.append((_sw('#FFFFFF', IDX_S), ('<b>%d</b> from other organizations Open Philanthropy has given to, mostly for unrelated work' if compact else
                                         '<b>%d</b>%s from other organizations Open Philanthropy has given to, mostly for unrelated work') % ((len(idx),) if compact else (len(idx), ' more' if sp else ''))))
-    keys.append((_sw(GRY), '<b>%d</b> %s' % (rest, 'others' if compact else 'from everyone else')))
+    keys.append((_sw(GRY), '<b>%d</b> %s' % (rest, 'others')))   # reader 9 #27: one name for the leftover class on every grid
     nv = _cone('testimony', row_id='TS-%s-nvidia-witness' % u)
     assert nv['status'] == 'none'
     zero.insert(len(zero) - (1 if 'policy groups Open Philanthropy funds' in zero else 0), 'Nvidia')
@@ -796,12 +806,12 @@ def _crawford_committee(u='crawford'):
         # reader 7 #8, number reader 7 (Nov 30): the affiliation the witness list gives him, from the row
         listed = _re(r'listed as "([^"]+)"', b['words'])
         assert 'Johns Hopkins' in listed
-        li = ('<li class="nv"><span class="d">%s</span><span class="x"><span class="tg">briefing</span>A briefing “with industry experts” '
+        li = ('<li class="unk"><span class="d">%s</span><span class="x"><span class="tg">briefing</span>A briefing “with industry experts” '
               'on the AI race with China. The release names no company or person: who took part cannot be told.</span><span></span></li>'
               '<li class="anthring"><span class="d">%s</span><span class="x"><span class="tg anth">hearing</span>Ben Buchanan testifies, listed as “%s”; '
               'his written statement calls him “%s”</span><span></span></li>'
               '<li><span class="d">%s</span><span class="x"><span class="tg">roundtable</span>An open roundtable on AI datacenters with %s briefers from '
-              'the Center for Strategic and International Studies (CSIS), which the funder’s grants index lists with %s award, in %s.</span><span></span></li>') % (
+              'the Center for Strategic and International Studies (CSIS), which Open Philanthropy’s grants index lists with %s award, in %s.</span><span></span></li>') % (
             dfmt(ib['date']), dfmt(b['date']), e(listed), e(b['quote']), dfmt(rt['date']), _nw(ncsis), csis_n, csis_y)
         return li, block, n
 
@@ -912,10 +922,11 @@ def people(u, ctx):
         leg = legend([(_sw(INK), 'paid by the committee (House pay records)'), ('<svg width="10" height="10" style="display:inline-block;vertical-align:-1.5px"><rect x="0.6" y="0.6" width="8.8" height="8.8" rx="1.5" fill="%s" fill-opacity="0.3" stroke="%s" stroke-width="0.9"/></svg>' % (INK, INK), 'as a paid intern'),
                       (legend_icon('tick', NET), 'dated role at a funded group'),
                       (_sw(NET, kind='hatch'), 'Horizon fellow (years only)'), (_sw('#FFFFFF', NET, dash=True), 'at the group later, start not dated')])
-        hl = '%s people link Moolenaar’s committee to policy groups Open Philanthropy funds' % _nw(len(rows), True)   # reader 5 #8, #26
+        # reader 9 #7 (Nov 30): one of the four groups (Horizon) was paid by Good Ventures, not by Open Philanthropy (hz0 is a 'none' row)
+        hl = '%s people link Moolenaar’s committee to groups funded by Open Philanthropy or its related foundation, Good Ventures' % _nw(len(rows), True)
         deck = 'Two held both roles at once; two moved from the committee to such groups. A job on record is not a record of what anyone did in it.'
         body = '<div class="box chart">%s%s</div><div class="note">%s</div>' % (svg, leg, e(fund))
-        src = 'Sources: the House’s statements of disbursements; an event page (CSET), ARI’s team page, the Center for AI Safety’s release, Horizon’s fellows page; the funder’s grants index; Good Ventures’ tax return.'
+        src = 'Sources: the House’s statements of disbursements; an event page (CSET), ARI’s team page, the Center for AI Safety’s release, Horizon’s fellows page; Open Philanthropy’s grants index; Good Ventures’ tax return.'
     elif u == 'mast':
         aide = _cone('people', row_id='PP-mast-former-aide-lobbyist')
         gom = _cone('people', row_id='PP-mast-horizon-gomez')
@@ -1225,6 +1236,9 @@ def _said_all(ctx):
              (q_rows[0]['date'], 'bullet', 'One of Mast’s posts of %s to %s: “%s”.' % (
                   dfmt(min(r['date'] for r in burst), False), dfmt(max(r['date'] for r in burst), False), q_bill))]
     assert min(r['date'] for r in burst) == sk['date']
+    # reader 9 #28 (Nov 30): the panel in date order: the letters (from 2025), Mast's post (Jan. 2026), then Moolenaar's 2026 hearings
+    assert letters[0]['date'] < q_rows[0]['date'] < hear[0]['date']
+    items = [items[0], items[2], items[1]]
     fl = [_cone('statements', row_id='CR-%s-%s-none' % (k, s)) for k in U for s in ('anthropic', 'nvidia')]
     assert all(r['status'] == 'none' for r in fl)
     nsec = _re(r'In the (\d+) Congressional Record sections', fl[0]['words'])
@@ -1361,8 +1375,11 @@ def meets(u, ctx):
     # reader 7 #27 (Nov 30): one finding, shorter; the deck names the three people (reader 6 #12)
     # reader 8 #11 (Nov 30): name the people, and no "reach" (it suggests influence)
     # round 9 look: five lines, "co-founder" broken; shorter
-    hl = ('ARI’s PAC gave to all three; Anthropic’s chief, its co\u2011founder and a self-described adviser each came before one of their '
-          'committees')   # a non-breaking hyphen: the browser broke "co-founder" across lines
+    # reader 9 #13 (Nov 30): the card's point is the split; one finding: which kinds of tie involve all three (the deck names the people
+    # and the ties that involve only Mast and Moolenaar); the gift cards' legend wording for the appearance
+    hl = ('Beyond the gifts and lobbying, two ties involve all three chairmen: ARI’s PAC, and someone tied to Anthropic before his '
+          'committee')   # round 10 look: five lines; shorter
+    assert len([lab for lab in allk if not lab.startswith('Lobbying reports')]) == 2, allk   # the lobbying row is "beyond" by the headline
     two = [lab for lab, ks in has.items() if ks == ['mast', 'moolenaar']]
     assert any(l.startswith('ARI’s president wrote') for l in two) and any(l.startswith('Named in a Public First Action ad') for l in two)
     assert has['People tied to these groups who have worked on his committee or staff'] == ['mast', 'moolenaar']
