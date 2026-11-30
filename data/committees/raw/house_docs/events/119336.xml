@@ -1,0 +1,51 @@
+<?xml-stylesheet type='text/xsl' href='/xslt/cr-public.xslt'?>
+<committee-meeting congress-num="119" session-num="2" meeting-id="HHRG119336" meeting-type="HHRG" create-date="2026-05-26T14:06:04.860" orig-publish-date="2026-05-27T10:45:01.377" update-date="2026-06-03T14:47:06.463">
+  <current-status>S</current-status>
+  <language>en-us</language>
+  <copyright>Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain.</copyright>
+  <publish-dates>
+    <publish-date date="2026-05-27T10:45:01.377" />
+    <publish-date date="2026-06-02T14:52:46.767" />
+    <publish-date date="2026-06-02T15:09:03.483" />
+    <publish-date date="2026-06-03T14:47:06.463" />
+  </publish-dates>
+  <meeting-details>
+    <committees>
+      <committee-name id="FA00">Committee on Foreign Affairs</committee-name>
+    </committees>
+    <meeting-date>
+      <calendar-date>2026-06-03</calendar-date>
+      <start-time>10:00:00</start-time>
+    </meeting-date>
+    <meeting-location>
+      <capitol-complex>
+        <room>2172</room>
+        <building>RHOB</building>
+      </capitol-complex>
+    </meeting-location>
+    <meeting-title>Department of State FY 2027 Budget Request: A Commitment to America First Foreign Policy</meeting-title>
+  </meeting-details>
+  <meeting-documents>
+    <meeting-document type="SD" add-date="2026-05-26T14:07:48.747" remove-date="" publish-date="2026-05-27T10:45:01.377">
+      <description>Hearing Notice</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>SD</doc-type>
+        <version-num>1</version-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260603/119336/HHRG-119-FA00-20260603-SD001.pdf" doc-type="PDF" add-date="2026-05-26T14:07:48.783" publish-date="2026-05-27T10:45:01.377" />
+      </files>
+    </meeting-document>
+    <meeting-document type="HM" add-date="2026-06-03T14:46:57.447" remove-date="" publish-date="2026-06-03T14:47:06.463">
+      <description>Member Attendance</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>HM</doc-type>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260603/119336/HHRG-119-FA00-20260603-MbrRoster.pdf" doc-type="PDF" add-date="2026-06-03T14:46:57.490" publish-date="2026-06-03T14:47:06.463" />
+      </files>
+    </meeting-document>
+  </meeting-documents>
+</committee-meeting>

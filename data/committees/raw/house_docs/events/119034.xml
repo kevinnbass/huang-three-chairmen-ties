@@ -1,0 +1,99 @@
+<?xml-stylesheet type='text/xsl' href='/xslt/cr-public.xslt'?>
+<committee-meeting congress-num="119" session-num="2" meeting-id="HMTG119034" meeting-type="HMTG" create-date="2026-03-06T14:30:52.417" orig-publish-date="2026-03-06T16:46:42.723" update-date="2026-11-09T11:08:36.777">
+  <current-status>S</current-status>
+  <language>en-us</language>
+  <copyright>Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain.</copyright>
+  <publish-dates>
+    <publish-date date="2026-03-06T16:46:42.723" />
+    <publish-date date="2026-03-06T16:48:03.440" />
+    <publish-date date="2026-03-06T16:48:49.420" />
+    <publish-date date="2026-03-20T17:01:53.457" />
+    <publish-date date="2026-03-25T11:31:32.950" />
+    <publish-date date="2026-11-09T11:08:36.777" />
+  </publish-dates>
+  <meeting-details>
+    <updates>
+      <update-date date="2026-03-06T14:31:45.397" publish-date="2026-03-06T16:46:42.723">
+        <explanatory-notes doc-modified="False" />
+      </update-date>
+      <update-date date="2026-03-06T16:47:53.510" publish-date="2026-03-06T16:48:03.440">
+        <explanatory-notes doc-modified="False" />
+      </update-date>
+      <update-date date="2026-03-06T16:48:37.117" publish-date="2026-03-06T16:48:49.420">
+        <explanatory-notes doc-modified="False" />
+      </update-date>
+      <update-date date="2026-03-20T17:00:52.673" publish-date="2026-03-20T17:01:53.457">
+        <explanatory-notes doc-modified="False" />
+      </update-date>
+    </updates>
+    <committees>
+      <committee-name id="IG00">Permanent Select Committee on Intelligence</committee-name>
+    </committees>
+    <meeting-date>
+      <calendar-date>2026-03-24</calendar-date>
+      <start-time>17:15:00</start-time>
+    </meeting-date>
+    <rescheduled-dates>
+      <meeting-dates>
+        <calendar-date>2026-03-19</calendar-date>
+        <start-time>09:30:00</start-time>
+        <end-time>00:00:00</end-time>
+      </meeting-dates>
+    </rescheduled-dates>
+    <meeting-location>
+      <capitol-complex>
+        <room>HVC-304</room>
+        <building>CAPITOL</building>
+      </capitol-complex>
+    </meeting-location>
+    <meeting-title>Committee Business to Consider:
+1) Amendment to Committee Rules;
+2) Release of Committee Transcripts.</meeting-title>
+  </meeting-details>
+  <meeting-documents>
+    <meeting-document type="CV" add-date="2026-03-25T11:27:06.807" remove-date="" publish-date="2026-03-25T11:31:32.950">
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>1</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/IG/IG00/20260324/119034/CRPT-119-IG00-Vote001-20260324.pdf" doc-type="PDF" add-date="2026-03-25T11:27:06.823" publish-date="2026-03-25T11:31:32.950" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2026-03-25T11:27:23.620" remove-date="" publish-date="2026-03-25T11:31:32.950">
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>2</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/IG/IG00/20260324/119034/CRPT-119-IG00-Vote002-20260324.pdf" doc-type="PDF" add-date="2026-03-25T11:27:23.637" publish-date="2026-03-25T11:31:32.950" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2026-03-25T11:27:41.800" remove-date="" publish-date="2026-03-25T11:31:32.950">
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>3</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/IG/IG00/20260324/119034/CRPT-119-IG00-Vote003-20260324.pdf" doc-type="PDF" add-date="2026-03-25T11:27:41.830" publish-date="2026-03-25T11:31:32.950" />
+      </files>
+    </meeting-document>
+    <meeting-document type="SD" add-date="2026-11-09T11:08:22.060" remove-date="" publish-date="2026-11-09T11:08:36.777">
+      <description>Amendment to HPSCI Committee Rule #14</description>
+      <legis-num>1</legis-num>
+      <filename-metadata>
+        <legis-num>1</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>SD</doc-type>
+        <amdt-num>1</amdt-num>
+        <version-num>1</version-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/IG/IG00/20260324/119034/HMTG-119-IG00-20260324-SD001.pdf" doc-type="PDF" add-date="2026-11-09T11:08:22.110" publish-date="2026-11-09T11:08:36.777" />
+      </files>
+    </meeting-document>
+  </meeting-documents>
+</committee-meeting>

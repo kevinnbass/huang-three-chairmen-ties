@@ -1,0 +1,214 @@
+"""Card functions. Each takes (unit, ctx) and returns dict(kicker, headline, body, rows, nxt). ctx carries n, N, series line, sources."""
+import math, collections, re
+import data as D
+import money_cards as M
+import events as E
+from kit import *
+
+SERIES = 'The chairmen who summoned Huang'
+SRC_MONEY = 'Sources: the committees’ own FEC reports through Oct. 14, 2026; Senate lobbying filings through the third quarter of 2026.'
+FAIR = '<b>A person’s gift is that person’s own money. A record shows a date, not a motive.</b>'
+
+
+def card(ctx, kicker, headline, body, deck='', kcls='', nxt=None, cls='card', src=None, fair=True):
+    u = ctx['unit']
+    top = mast(SERIES if u == 'all' else '%s · %s' % (D.WHO[u]['short'], SERIES), ctx['n'], ctx['N'])
+    fair = fair and ctx.get('fair', True)
+    foot_txt = (FAIR + ' ' if fair else '') + (src or ctx.get('src', SRC_MONEY))
+    return dict(kicker=kicker, headline=headline, html=page(top + head(kicker, headline, deck, kcls) + body + foot(foot_txt, nxt), cls))
+
+
+# ------------------------------------------------------------------ the dot timeline ("In order")
+def in_order(u, ctx):
+    W = D.WHO[u]
+    g = D.gifts(u)
+    tot = sum(v for _, v, *_ in g)
+    a, b, s, n = M.densest_window(g)
+    people_w = len({p for d, v, p, *_ in g if a <= d <= b})
+    evs = E.all_events(u)
+    money = [(d, v, 'jfc' if 'joint' in k else 'emp') for d, v, p, c, k in g]
+    for r in D.rows('money', 'anthropac', unit=u, kind='anthropac_gift', status='found'):
+        money.append((r['date'], D.num(r['usd']), 'pac'))
+    for r in D.rows('money', 'lobbyist_gifts', unit=u, kind='lobbyist_gift', side='anthropic', status='found'):
+        money.append((r['date'], D.num(r['usd']), 'lob'))
+    first = min([d for d, *_ in money] + [e['date'] for e in evs if e['lane'] == 'him' and e['date'] >= '2025-01-01'])
+    evs = [e for e in evs if e['date'] >= first[:8] + '01']
+    t0 = '%s-%02d-01' % (first[:4], int(first[5:7]))
+    lanes_him = [(e['date'], e['shape'], e['fill'], None, e['end'] or None) for e in evs if e['lane'] == 'him']
+    lanes_anth = [(e['date'], e['shape'], e['fill'], None, e['end'] or None) for e in evs if e['lane'] == 'anth']
+    cand = []
+    for e in evs:
+        if e['tag'] == 'hearing':
+            cand.append((0, e['date'], '%s: %s' % (dfmt(e['date'], False), (e['label'][0].lower() + e['label'][1:]) if e['label'].startswith('An ') else e['label']), INK))
+        elif e['tag'] == 'bill' and e['label'].startswith('Introduces'):
+            cand.append((1, e['date'], '%s: he introduces %s' % (dfmt(e['date'], False), e['label'].split(' ', 1)[1]), INK))
+        elif e['tag'] == 'vote' and u == 'mast' and '6875' in e['label']:
+            cand.append((2, e['date'], '%s: %s' % (dfmt(e['date'], False), e['label']), INK))
+    ads = [e for e in evs if e['tag'] == 'adrun']
+    if ads:
+        cand.append((3, ads[0]['date'], '%s: an ad praising him runs' % dfmt(ads[0]['date'], False), ANTH_D))
+    letters = [e for e in evs if e['shape'] == 'letter']
+    if letters:
+        cand.append((4, letters[-1]['date'], 'Nov. 5 and 12: the letters to Huang', INK))
+    top = [(d, txt, c) for _, d, txt, c in sorted(cand)[:5]]
+    top.append((a, '%s: %s from %d %s' % (M.span_text(a, b) if a != b else dfmt(a, False), usd(s), people_w, 'person' if people_w == 1 else 'people'), ANTH_D))
+    top.sort()
+    svg = dot_timeline([('%s and his committee' % W['short'], lanes_him), ('Anthropic, and the group it funds', lanes_anth)],
+                       t0, '2026-12-01', money_lane={'title': '', 'gifts': money, 'running': True,
+                                                     'run_label': 'Running total of Anthropic employees’ gifts', 'run_end': '2026-11-20'},
+                       events_top=top, window=(a, b, ''))
+    kinds = {k for _, _, k in money} | {e['shape'] for e in evs if e['lane'] in ('him', 'anth')} | {e['tag'] for e in evs}
+    items = [('<svg width="10" height="10"><circle cx="5" cy="5" r="4" fill="%s"/></svg>' % ANTH, 'employee’s gift, sized by amount')]
+    if 'jfc' in kinds:
+        items.append(('<svg width="12" height="12"><circle cx="6" cy="6" r="5.2" fill="%s"/><circle cx="6" cy="6" r="2.4" fill="none" stroke="#FFFFFF"/></svg>' % ANTH, 'to a joint fundraising committee'))
+    if 'pac' in kinds:
+        items.append((legend_icon('square', INKT), 'AnthroPAC, Anthropic’s own PAC'))
+    if 'lob' in kinds:
+        items.append((legend_icon('diamond', ANTH_D), 'lobbyist at a firm Anthropic hired'))
+    if 'up' in kinds:
+        items.append((legend_icon('up'), 'his bill' if u == 'mast' else 'a bill he backs'))
+    if 'down' in kinds:
+        items.append((legend_icon('down'), 'committee vote on it'))
+    if 'cross' in kinds:
+        items.append((legend_icon('cross'), {'mast': 'roundtable with Anthropic’s chief', 'moolenaar': 'Anthropic testimony', 'crawford': 'testimony by an Anthropic adviser'}[u]))
+    if 'letter' in kinds:
+        items.append((legend_icon('letter'), 'letter to Huang'))
+    if 'doc' in kinds:
+        items.append((legend_icon('doc', ANTH), 'Anthropic lobbying reports naming it'))
+    if 'star' in kinds:
+        items.append((legend_icon('star', ANTH), 'Anthropic’s gift to the group'))
+    if 'adrun' in kinds or 'tvrun' in kinds:
+        items.append(('<svg width="14" height="8"><rect width="14" height="8" rx="2" fill="%s"/></svg>' % ANTH, 'the group’s ad runs'))
+    leg = legend(items)
+    share = 100 * s / tot
+    if a == b:
+        hl = '%s of his %s came on a single day, %s' % (usd(s), usd(tot), dfmt(a))
+    else:
+        hl = "%s of his %s came in %d days, %s" % (usd(s), usd(tot), M.days_between(a, b), M.span_text(a, b))
+    npeople = len({x[2] for x in g})
+    if people_w == 1:
+        who = 'The %s came from one person.' % usd(s)
+    else:
+        who = '%s gave in that window.' % ('All %d people' % npeople if people_w == npeople else '%d of the %d people' % (people_w, npeople))
+    deck = 'Every gift from people who listed Anthropic as employer, beside what he and Anthropic did. ' + who + ' ' + went(u)
+    body = '<div class="box chart">' + svg + leg + '</div>'
+    return card(ctx, '%s: the gifts in order' % W['short'], hl, body, deck, nxt=ctx.get('nxt'))
+
+
+def went(u):
+    """Where the gifts went, from where_it_went.tsv and employee_totals.tsv (reader 1: say what a joint fundraising committee is)."""
+    t = D.total(u)
+    rows = [r for r in D.rows('money', 'where_it_went', unit=u, kind='jfc_reach')]
+    jfc_in = sum(D.num(r['usd']) for r in rows)
+    names = sorted({re.search(r'given to ([A-Z][A-Z ]+?) by ', r['words']).group(1).title() for r in rows if r['usd']})
+    assert len(names) <= 1, names
+    gloss = 'his joint fundraising committee%s (it raises money jointly and splits it among the committees it serves)' % (
+        ', %s,' % names[0] if names else '')
+    held = [r for r in rows if r['status'].startswith('not_public')]
+    if held:
+        return ('The %s went to %s, which still held it on Oct. 14; where it goes is public on Dec. 4.'
+                % (usd(sum(D.num(r['usd']) for r in held)), gloss))
+    found = [r for r in rows if r['status'] == 'found']
+    if found:
+        reached = D.num(t['jfc_reached_own_committees_usd'])
+        return ('%s went through %s; %s of that reached his campaign and his PAC by Oct. 14.' % (usd(jfc_in), gloss, usd(reached)))
+    return 'All of it went straight to his campaign.'
+
+
+# ------------------------------------------------------------------ the list card
+def the_list(u, ctx):
+    """The text version of the timeline: gifts grouped in bursts (gaps of at most 7 days), his own bill and its votes, the
+    hearing, the lobbying reports by quarter, the group's money and ads, the letters."""
+    g = sorted(D.gifts(u))
+    evs = E.all_events(u)
+    starts = [g[0][0]] + [e['date'] for e in evs if e['tag'] == 'hearing']
+    t0 = min(starts)[:8] + '01'
+    items, run = [], 0.0
+    bursts = []
+    for d, v, p, c, k in g:
+        if bursts and (M.D2(d) - M.D2(bursts[-1][-1][0])).days <= 7:
+            bursts[-1].append((d, v, p, c, k))
+        else:
+            bursts.append([(d, v, p, c, k)])
+    for b in bursts:
+        run += sum(x[1] for x in b)
+        ppl = len({x[2] for x in b})
+        cs = sorted({x[3].title().replace('For ', 'for ') for x in b})
+        jfc = any('joint' in x[4] for x in b)
+        if len(b) == 1:
+            txt = 'A gift to %s' % cs[0]
+        else:
+            txt = '%d gifts from %d %s, to %s' % (len(b), ppl, 'person' if ppl == 1 else 'people', ' and '.join(cs))
+        items.append(dict(date=b[0][0], date2=b[-1][0], cls='anthring' if jfc else 'anth', tag=('gift', 'anth'), text=txt,
+                          val=usd(sum(x[1] for x in b)), sub='total %s' % usd(run)))
+    ads = [e for e in evs if e['tag'] in ('adrun', 'tvrun')]
+    for e in evs:
+        if e['date'] < t0 or e['tag'] in ('adrun', 'tvrun') or (e['lane'] == 'nv' and e['tag'] != 'summons'):
+            continue
+        if e['tag'] == 'bill' and not e['label'].startswith('Introduces'):
+            continue
+        items.append(dict(date=e['date'], cls='' if e['lane'] == 'him' else ('nv' if e['lane'] == 'nv' else 'pfa'),
+                          tag=({'summons': 'letters', 'hearing': 'hearing', 'lobbying': 'lobbying', 'event': 'group'}.get(e['tag'], e['tag']),
+                               'anth' if e['lane'] == 'anth' else ('nv' if e['lane'] == 'nv' else '')),
+                          text=e['text'].replace("'", '’'), val='', sub=''))
+    if ads:
+        on = [e for e in ads if e['tag'] == 'adrun']
+        tv = [e for e in ads if e['tag'] == 'tvrun']
+        txt = 'Public First Action’s ad naming him runs online%s%s.' % (' to %s' % dfmt(on[0]['end'], False) if on else '',
+                                                                       ', with TV spots scheduled to %s' % dfmt(tv[0]['end'], False) if tv else '')
+        items.append(dict(date=min(e['date'] for e in ads), cls='pfa', tag=('ad', 'anth'), text=txt, val='', sub=''))
+    for r in D.rows('money', 'anthropac', unit=u, kind='anthropac_gift', status='found'):
+        items.append(dict(date=r['date'], cls='anth', tag=('PAC', 'anth'), text='AnthroPAC, Anthropic’s own political committee', val=usd(r['usd']), sub=''))
+    for r in D.rows('money', 'lobbyist_gifts', unit=u, kind='lobbyist_gift', side='anthropic', status='found'):
+        items.append(dict(date=r['date'], cls='anth', tag=('lobbyist', 'anth'), text='A lobbyist at a firm Anthropic hired', val=usd(r['usd']), sub=''))
+    items.sort(key=lambda x: x['date'])
+    li = []
+    for it in items:
+        d2_ = it.get('date2')
+        if d2_ and d2_ != it['date']:
+            ds = M.span_text(it['date'], d2_)
+        else:
+            ds = dfmt(it['date'])
+        tg = '<span class="tg %s">%s</span>' % (it['tag'][1], e_(it['tag'][0]))
+        v = '<span class="v">%s<small>%s</small></span>' % (it['val'], it['sub']) if it['val'] else '<span></span>'
+        li.append('<li class="%s"><span class="d">%s</span><span class="x">%s%s</span>%s</li>' % (it['cls'], ds, tg, e_(it['text']), v))
+    body = '<div class="box"><ul class="feed">%s</ul></div>' % ''.join(li)
+    return card(ctx, 'The record, in order', 'Every gift and every dated step, one row each', body,
+                'The timeline before this, as text. Gifts days apart are grouped; the running total is in grey.', nxt=ctx.get('nxt'))
+
+
+def e_(s):
+    return e(s)
+
+
+# ------------------------------------------------------------------ how common
+def how_common(u, ctx):
+    W = D.WHO[u]
+    tot = M.house_totals()
+    me = tot[W['bioguide']]
+    rank = 1 + sum(1 for v in tot.values() if v > me)
+    zero = sum(1 for v in tot.values() if v == 0)
+    hl = {}
+    for k in D.UNITS:
+        b = D.WHO[k]['bioguide']
+        r = 1 + sum(1 for v in tot.values() if v > tot[b])
+        hl[b] = '%s · #%d · %s' % (D.WHO[k]['short'], r, usd(tot[b]))
+    svg = rank_strip(list(tot.items()), hl)
+    nb = D.rows('money', 'rank_neighbours', unit=u)
+    above = [r for r in nb if D.num(r['difference_usd']) > 0]
+    below = [r for r in nb if D.num(r['difference_usd']) < 0]
+    deck = ('Every member of the House, ranked by gifts from people who listed Anthropic as employer. %d received nothing. '
+            '%d members sit within $5,000 above him and %d within $5,000 below.' % (zero, len(above), len(below)))
+    hl_txt = 'Of 433 House members, %d received more from Anthropic employees than %s' % (rank - 1, W['short'])
+    import re
+    br = D.one('money', 'base_rates', kind='anthropac_base_rate')['words']
+    m1 = re.search(r'committees of (\d+) of the (\d+) serving members, \$([\d,]+)', br)
+    ari = D.one('money', 'base_rates', kind='ari_pac_base_rate')['words']
+    m2 = re.search(r'campaign committees of (\d+) candidates, \$([\d,]+), (\d{4}-\d\d-\d\d) to (\d{4}-\d\d-\d\d)', ari)
+    assert m1 and m2, 'base-rate rows changed shape'
+    tiles = ('<div class="two" style="margin-top:9px"><div class="tile"><div class="tn anth">%s of %s</div><div class="tl">members of Congress paid by '
+             'AnthroPAC, Anthropic’s own PAC ($%s)</div></div><div class="tile"><div class="tn net">%s</div><div class="tl">candidates paid by the PACs of '
+             'ARI, a group Open Philanthropy funds ($%s, %s–%s)</div></div></div>') % (
+        m1.group(1), m1.group(2), m1.group(3), m2.group(1), m2.group(2), dfmt(m2.group(3)), dfmt(m2.group(4)))
+    body = '<div class="box chart">' + svg + '</div>' + tiles
+    return card(ctx, 'How common', hl_txt, body, deck, nxt=ctx.get('nxt'))

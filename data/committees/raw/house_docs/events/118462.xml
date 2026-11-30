@@ -1,0 +1,79 @@
+<?xml-stylesheet type='text/xsl' href='/xslt/cr-public.xslt'?>
+<committee-meeting congress-num="119" session-num="1" meeting-id="HHRG118462" meeting-type="HHRG" create-date="2025-07-01T14:09:23.870" orig-publish-date="2025-07-01T14:30:46.677" update-date="2025-07-15T12:14:18.107">
+  <current-status>R</current-status>
+  <language>en-us</language>
+  <copyright>Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain.</copyright>
+  <publish-dates>
+    <publish-date date="2025-07-01T14:30:46.677" />
+    <publish-date date="2025-07-03T14:32:42.063" />
+    <publish-date date="2025-07-03T15:49:50.557" />
+    <publish-date date="2025-07-08T16:00:41.793" />
+    <publish-date date="2025-07-11T14:18:01.020" />
+    <publish-date date="2025-07-13T13:18:48.563" />
+    <publish-date date="2025-07-14T10:37:47.880" />
+    <publish-date date="2025-07-14T11:40:12.060" />
+    <publish-date date="2025-07-14T13:57:58.273" />
+    <publish-date date="2025-07-14T19:40:45.550" />
+    <publish-date date="2025-07-15T12:14:18.107" />
+  </publish-dates>
+  <meeting-details>
+    <updates>
+      <update-date date="2025-07-03T15:49:37.677" publish-date="2025-07-03T15:49:50.557">
+        <explanatory-notes doc-modified="False" />
+      </update-date>
+      <update-date date="2025-07-08T15:59:19.957" publish-date="2025-07-08T16:00:41.793">
+        <explanatory-notes doc-modified="False" />
+      </update-date>
+    </updates>
+    <subcommittees>
+      <committee-name id="FA05" parent-id="FA00" parent-name="Committee on Foreign Affairs">East Asia and Pacific Subcommittee</committee-name>
+    </subcommittees>
+    <meeting-date>
+      <calendar-date>2025-07-15</calendar-date>
+      <start-time>10:00:00</start-time>
+    </meeting-date>
+    <rescheduled-dates>
+      <meeting-dates>
+        <calendar-date>2025-07-08</calendar-date>
+        <start-time>14:00:00</start-time>
+        <end-time>00:00:00</end-time>
+      </meeting-dates>
+    </rescheduled-dates>
+    <meeting-location>
+      <capitol-complex>
+        <room>2172</room>
+        <building>RHOB</building>
+      </capitol-complex>
+    </meeting-location>
+    <meeting-title>Breaking China's Chokehold on Critical Mineral Supply Chains</meeting-title>
+  </meeting-details>
+  <meeting-documents>
+    <meeting-document type="SD" add-date="2025-07-01T14:15:11.147" remove-date="" publish-date="2025-07-01T14:30:46.677">
+      <description>Hearing Notice</description>
+      <updates>
+        <update-date date="2025-07-08T15:59:43.953" publish-date="2025-07-08T16:00:41.793">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>SD</doc-type>
+        <version-num>1</version-num>
+        <update-num>2</update-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA05/20250715/118462/HHRG-119-FA05-20250715-SD001-U1.pdf" doc-type="PDF" add-date="2025-07-08T15:59:43.970" publish-date="2025-07-01T14:30:46.677" />
+      </files>
+    </meeting-document>
+    <meeting-document type="HM" add-date="2025-07-15T12:14:08.877" remove-date="" publish-date="2025-07-15T12:14:18.107">
+      <description>Member Attendance</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>HM</doc-type>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA05/20250715/118462/HHRG-119-FA05-20250715-MbrRoster.pdf" doc-type="PDF" add-date="2025-07-15T12:14:08.893" publish-date="2025-07-15T12:14:18.107" />
+      </files>
+    </meeting-document>
+  </meeting-documents>
+</committee-meeting>

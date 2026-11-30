@@ -1,0 +1,98 @@
+{
+ "data": [
+  {
+   "author_id": "111627089",
+   "conversation_id": "2124299523094954480",
+   "created_at": "2026-11-22T00:30:48.000Z",
+   "edit_history_tweet_ids": [
+    "2124299523094954480"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 30,
+      "id": "4398626122",
+      "start": 23,
+      "username": "OpenAI"
+     }
+    ],
+    "urls": [
+     {
+      "description": "Illicit distillation allows model developers to copy frontier AI capabilities without creating proportionally robust safeguards. Here, we describe how we’ve reduced the rate of distillation by more than 90%.",
+      "display_url": "anthropic.com/news/distillat…",
+      "end": 242,
+      "expanded_url": "https://anthropic.com/news/distillation-defenses",
+      "images": [
+       {
+        "height": 630,
+        "url": "https://pbs.twimg.com/news_img/2126483175144857600/BWWwb-qY?format=jpg&name=orig",
+        "width": 1200
+       },
+       {
+        "height": 150,
+        "url": "https://pbs.twimg.com/news_img/2126483175144857600/BWWwb-qY?format=jpg&name=150x150",
+        "width": 150
+       }
+      ],
+      "start": 219,
+      "status": 200,
+      "title": "Strengthening our defenses against distillation attacks",
+      "unwound_url": "https://www.anthropic.com/news/distillation-defenses",
+      "url": "https://t.co/0leQt9gGsv"
+     },
+     {
+      "display_url": "x.com/openai/status/…",
+      "end": 304,
+      "expanded_url": "https://twitter.com/openai/status/2123862344422088794",
+      "start": 281,
+      "url": "https://t.co/zs2IT64F1q"
+     }
+    ]
+   },
+   "id": "2124299523094954480",
+   "lang": "en",
+   "note_tweet": {
+    "entities": {
+     "mentions": [
+      {
+       "end": 30,
+       "id": "4398626122",
+       "start": 23,
+       "username": "OpenAI"
+      }
+     ],
+     "urls": [
+      {
+       "display_url": "anthropic.com/news/distillat…",
+       "end": 242,
+       "expanded_url": "http://anthropic.com/news/distillation-defenses",
+       "start": 219,
+       "url": "https://t.co/Y3qeiOPwuq"
+      }
+     ]
+    },
+    "text": "Great to see this from @OpenAI. Every American lab is a target for illicit distillers, and it’s important that we all take these steps. We’ve invested heavily in our own defenses, and the early results are encouraging. https://t.co/Y3qeiOPwuq\n\nStopping illicit distillation is one part of protecting America’s AI lead and protecting our national security. The other is limiting China’s access to the most advanced chips. We’ve long championed the AI OVERWATCH Act, the MATCH Act, and the Chip Security Act, and we urge Congress to swiftly pass them."
+   },
+   "public_metrics": {
+    "bookmark_count": 29,
+    "impression_count": 16233,
+    "like_count": 99,
+    "quote_count": 7,
+    "reply_count": 41,
+    "retweet_count": 3
+   },
+   "referenced_tweets": [
+    {
+     "id": "2123862344422088794",
+     "type": "quoted"
+    }
+   ],
+   "text": "Great to see this from @OpenAI. Every American lab is a target for illicit distillers, and it’s important that we all take these steps. We’ve invested heavily in our own defenses, and the early results are encouraging. https://t.co/0leQt9gGsv\n\nStopping illicit distillation is one https://t.co/zs2IT64F1q"
+  }
+ ],
+ "meta": {
+  "ids_asked": 1,
+  "result_count": 1,
+  "not_returned": []
+ }
+}

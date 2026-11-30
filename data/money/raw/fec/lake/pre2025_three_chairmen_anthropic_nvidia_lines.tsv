@@ -1,0 +1,2 @@
+lake_table	cyc	cmte_id	amndt_ind	rpt_tp	transaction_pgi	image_num	transaction_tp	entity_tp	name	city	state	zip_code	employer	occupation	transaction_dt	transaction_amt	other_id	tran_id	file_num	memo_cd	memo_text	sub_id	_source_url
+fec_individual_contributions_2022	2022	C00462374	N	Q3	G2022	202210159532621295	15	IND	WALTON, LUKAS T. MR.	BENTONVILLE	AR	727121680	SELF EMPLOYED	PHILANTHROPIST	09302022	1500		SA11A.14567	1640852			4101820221588548043	https://www.fec.gov/files/bulk-downloads/2022/indiv22.zip

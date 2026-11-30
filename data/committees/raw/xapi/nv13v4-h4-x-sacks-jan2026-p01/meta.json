@@ -1,0 +1,15 @@
+{
+ "id": "nv13v4-h4-x-sacks-jan2026-p01",
+ "url": "https://api.twitter.com/2/tweets/search/all",
+ "route": "X's own API, v2, app token",
+ "query": "from:DavidSacks",
+ "start_time": "2026-01-14T00:00:00Z",
+ "end_time": "2026-01-24T00:00:00Z",
+ "sort_order": "recency",
+ "fetched_utc": "2026-11-30T02:15:36Z",
+ "status": 200,
+ "posts": 43,
+ "held_owner": 0,
+ "body": "body.json",
+ "sha256": "3e87f24a51394356a43ad3f21c27638ad12a2d3f8396268fd2051e8d6b744e00"
+}

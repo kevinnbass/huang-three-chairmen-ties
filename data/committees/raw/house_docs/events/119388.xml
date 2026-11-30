@@ -1,0 +1,47 @@
+<?xml-stylesheet type='text/xsl' href='/xslt/cr-public.xslt'?>
+<committee-meeting congress-num="119" session-num="2" meeting-id="HHRG119388" meeting-type="HHRG" create-date="2026-06-12T10:10:09.710" orig-publish-date="2026-06-12T13:38:55.967" update-date="2026-06-24T17:10:12.883">
+  <current-status>S</current-status>
+  <language>en-us</language>
+  <copyright>Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain.</copyright>
+  <publish-dates>
+    <publish-date date="2026-06-12T13:38:55.967" />
+    <publish-date date="2026-06-22T16:07:52.590" />
+    <publish-date date="2026-06-24T17:10:12.883" />
+  </publish-dates>
+  <meeting-details>
+    <updates>
+      <update-date date="2026-06-12T10:16:05.080" publish-date="2026-06-12T13:38:55.967">
+        <explanatory-notes doc-modified="False" />
+      </update-date>
+      <update-date date="2026-06-12T13:38:45.020" publish-date="2026-06-12T13:38:55.967">
+        <explanatory-notes doc-modified="False" />
+      </update-date>
+    </updates>
+    <committees>
+      <committee-name id="IG00">Permanent Select Committee on Intelligence</committee-name>
+    </committees>
+    <meeting-date>
+      <calendar-date>2026-06-24</calendar-date>
+      <start-time>14:00:00</start-time>
+    </meeting-date>
+    <meeting-location>
+      <capitol-complex>
+        <building>CAPITOL</building>
+      </capitol-complex>
+    </meeting-location>
+    <meeting-title>Effectiveness of the Intelligence Community's Inspector General (CLOSED)</meeting-title>
+  </meeting-details>
+  <meeting-documents>
+    <meeting-document type="SD" add-date="2026-06-24T17:07:29.630" remove-date="" publish-date="2026-06-24T17:10:12.883">
+      <description>Statement for the Record of ICIG Fox in advance of Hearing.</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>SD</doc-type>
+        <version-num>1</version-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/IG/IG00/20260624/119388/HHRG-119-IG00-20260624-SD001.pdf" doc-type="PDF" add-date="2026-06-24T17:07:29.657" publish-date="2026-06-24T17:10:12.883" />
+      </files>
+    </meeting-document>
+  </meeting-documents>
+</committee-meeting>

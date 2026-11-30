@@ -1,0 +1,3956 @@
+{
+ "data": [
+  {
+   "author_id": "814103950404239360",
+   "conversation_id": "2124871506182197620",
+   "created_at": "2026-11-23T14:23:39.000Z",
+   "edit_history_tweet_ids": [
+    "2124871506182197620"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 35,
+      "id": "75367781",
+      "start": 19,
+      "username": "HouseForeignGOP"
+     }
+    ],
+    "urls": [
+     {
+      "display_url": "pic.x.com/QnAQzIetO6",
+      "end": 300,
+      "expanded_url": "https://x.com/RepBrianMast/status/2124871506182197620/video/1",
+      "media_key": "13_2124870958804525056",
+      "start": 277,
+      "url": "https://t.co/QnAQzIetO6"
+     }
+    ]
+   },
+   "id": "2124871506182197620",
+   "lang": "en",
+   "note_tweet": {
+    "entities": {
+     "mentions": [
+      {
+       "end": 35,
+       "id": "75367781",
+       "start": 19,
+       "username": "HouseForeignGOP"
+      }
+     ]
+    },
+    "text": "As Chairman of the @HouseForeignGOP, export controls on our most advanced AI chips has been a top priority. The reports of Jensen Huang’s alleged affair with a Chinese intelligence asset and the smuggling of our most advanced technology to China is extremely concerning. \n\nThe American people deserve answers."
+   },
+   "public_metrics": {
+    "bookmark_count": 52,
+    "impression_count": 35286,
+    "like_count": 383,
+    "quote_count": 11,
+    "reply_count": 167,
+    "retweet_count": 93
+   },
+   "text": "As Chairman of the @HouseForeignGOP, export controls on our most advanced AI chips has been a top priority. The reports of Jensen Huang’s alleged affair with a Chinese intelligence asset and the smuggling of our most advanced technology to China is extremely concerning. \n\nThe https://t.co/QnAQzIetO6"
+  },
+  {
+   "author_id": "814103950404239360",
+   "conversation_id": "2124193520919478574",
+   "created_at": "2026-11-21T17:29:35.000Z",
+   "edit_history_tweet_ids": [
+    "2124193520919478574"
+   ],
+   "id": "2124193520919478574",
+   "lang": "en",
+   "note_tweet": {
+    "entities": {
+     "hashtags": [
+      {
+       "end": 309,
+       "start": 296,
+       "tag": "WeekInReview"
+      }
+     ],
+     "urls": [
+      {
+       "display_url": "youtu.be/LTiXaXEdtw8?si…",
+       "end": 334,
+       "expanded_url": "https://youtu.be/LTiXaXEdtw8?si=J8Kt2gQ-CZKg8z3u",
+       "start": 311,
+       "url": "https://t.co/iKA9JJiK8K"
+      }
+     ]
+    },
+    "text": "A busy week in Washington! From Jensen Huang’s relationship with a potential Chinese intelligence asset and NVIDIA's role in allowing Chinese actors to access these chips to introducing legislation to honor fallen Navy SEAL Special Operations Chief Petty Officer Aaron Carson Vaughn. \n\nWatch the #WeekInReview:\nhttps://t.co/iKA9JJiK8K"
+   },
+   "public_metrics": {
+    "bookmark_count": 2,
+    "impression_count": 2373,
+    "like_count": 13,
+    "quote_count": 0,
+    "reply_count": 6,
+    "retweet_count": 6
+   },
+   "text": "A busy week in Washington! From Jensen Huang’s relationship with a potential Chinese intelligence asset and NVIDIA's role in allowing Chinese actors to access these chips to introducing legislation to honor fallen Navy SEAL Special Operations Chief Petty Officer Aaron Carson"
+  },
+  {
+   "author_id": "233693291",
+   "conversation_id": "2122351596738654716",
+   "created_at": "2026-11-16T15:30:26.000Z",
+   "edit_history_tweet_ids": [
+    "2122351596738654716"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "pic.x.com/GCN6vzKDxI",
+      "end": 302,
+      "expanded_url": "https://x.com/RepRickCrawford/status/2122351596738654716/video/1",
+      "media_key": "13_2122348961226801152",
+      "start": 279,
+      "url": "https://t.co/GCN6vzKDxI"
+     }
+    ]
+   },
+   "id": "2122351596738654716",
+   "lang": "en",
+   "note_tweet": {
+    "text": "The United States cannot afford to have its advanced AI technology fall into the hands of our adversaries. The potential security breach with Nvidia has been a glaring example of why we must take a careful look at China’s access to American compute and consider opportunities to eliminate China’s illicit access to this technology."
+   },
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 1522,
+    "like_count": 9,
+    "quote_count": 1,
+    "reply_count": 0,
+    "retweet_count": 4
+   },
+   "text": "The United States cannot afford to have its advanced AI technology fall into the hands of our adversaries. The potential security breach with Nvidia has been a glaring example of why we must take a careful look at China’s access to American compute and consider opportunities to https://t.co/GCN6vzKDxI"
+  },
+  {
+   "author_id": "814103950404239360",
+   "conversation_id": "2120941677376688432",
+   "created_at": "2026-11-12T18:07:55.000Z",
+   "edit_history_tweet_ids": [
+    "2120941677376688432"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "description": "After a week of standing water, residents in Jensen Beach are starting to clean up their homes as floodwaters slowly recede, revealing extensive damage.",
+      "display_url": "wpbf.com/article/florid…",
+      "end": 171,
+      "expanded_url": "https://www.wpbf.com/article/florida-jensen-beach-flooding-recovery/74404693",
+      "images": [
+       {
+        "height": 359,
+        "url": "https://pbs.twimg.com/news_img/2120941679280799744/av0IXxSi?format=jpg&name=orig",
+        "width": 640
+       },
+       {
+        "height": 150,
+        "url": "https://pbs.twimg.com/news_img/2120941679280799744/av0IXxSi?format=jpg&name=150x150",
+        "width": 150
+       }
+      ],
+      "start": 148,
+      "status": 200,
+      "title": "Community gathers to begin cleanup as Jensen Beach flooding slowly recedes",
+      "unwound_url": "https://www.wpbf.com/article/florida-jensen-beach-flooding-recovery/74404693",
+      "url": "https://t.co/HPIOnasvq8"
+     }
+    ]
+   },
+   "id": "2120941677376688432",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 2832,
+    "like_count": 10,
+    "quote_count": 0,
+    "reply_count": 5,
+    "retweet_count": 3
+   },
+   "text": "For those impacted by the flooding, Martin County officials have opened a Multi-Agency Resource Center at the Hoke Library in Jensen Beach to help.\nhttps://t.co/HPIOnasvq8"
+  },
+  {
+   "author_id": "814103950404239360",
+   "conversation_id": "2113731028569469135",
+   "created_at": "2026-10-23T20:35:23.000Z",
+   "edit_history_tweet_ids": [
+    "2113731028569469135",
+    "2113736288125800777"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "pic.x.com/d6LrmkQHXR",
+      "end": 290,
+      "expanded_url": "https://x.com/RepBrianMast/status/2113731028569469135/photo/1",
+      "media_key": "3_2113730998210822146",
+      "start": 267,
+      "url": "https://t.co/d6LrmkQHXR"
+     },
+     {
+      "display_url": "pic.x.com/d6LrmkQHXR",
+      "end": 290,
+      "expanded_url": "https://x.com/RepBrianMast/status/2113731028569469135/photo/2",
+      "media_key": "3_2113730998235996160",
+      "start": 267,
+      "url": "https://t.co/d6LrmkQHXR"
+     },
+     {
+      "display_url": "pic.x.com/d6LrmkQHXR",
+      "end": 290,
+      "expanded_url": "https://x.com/RepBrianMast/status/2113731028569469135/photo/3",
+      "media_key": "3_2113730998219177984",
+      "start": 267,
+      "url": "https://t.co/d6LrmkQHXR"
+     },
+     {
+      "display_url": "pic.x.com/d6LrmkQHXR",
+      "end": 290,
+      "expanded_url": "https://x.com/RepBrianMast/status/2113731028569469135/photo/4",
+      "media_key": "3_2113730998210822144",
+      "start": 267,
+      "url": "https://t.co/d6LrmkQHXR"
+     }
+    ]
+   },
+   "id": "2113731028569469135",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 776,
+    "like_count": 2,
+    "quote_count": 0,
+    "reply_count": 1,
+    "retweet_count": 1
+   },
+   "text": "A local business making a global impact. \n\nI had the opportunity to visit STS Aviation Solutions in Jensen Beach and see firsthand the work they’re doing right here on the Treasure Coast. Their work helps keep aircrafts in service and flying safely around the world. https://t.co/d6LrmkQHXR"
+  },
+  {
+   "author_id": "3170031728",
+   "conversation_id": "2071941829684298231",
+   "created_at": "2026-06-30T13:00:01.000Z",
+   "edit_history_tweet_ids": [
+    "2071941829684298231"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "description": "Power This Campaign >>",
+      "display_url": "secure.winred.com/mast-for-congr…",
+      "end": 233,
+      "expanded_url": "https://secure.winred.com/mast-for-congress/eom-today-june26-s?recurring=true",
+      "images": [
+       {
+        "height": 315,
+        "url": "https://pbs.twimg.com/news_img/2071941834197381120/4295efjy?format=png&name=orig",
+        "width": 600
+       },
+       {
+        "height": 150,
+        "url": "https://pbs.twimg.com/news_img/2071941834197381120/4295efjy?format=png&name=150x150",
+        "width": 150
+       }
+      ],
+      "start": 210,
+      "status": 200,
+      "title": "HELP US FINISH THE QUARTER STRONG!",
+      "unwound_url": "https://secure.winred.com/mast-for-congress/eom-today-june26-s?recurring=true",
+      "url": "https://t.co/9YGXZfCovP"
+     }
+    ]
+   },
+   "id": "2071941829684298231",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 1082,
+    "like_count": 8,
+    "quote_count": 0,
+    "reply_count": 40,
+    "retweet_count": 1
+   },
+   "text": "Tonight is the end-of-quarter deadline.\n\nHelp us reach voters, defend this seat, and keep fighting for clean water, veterans, public safety, lower taxes, and America First leadership.\n\nChip in before midnight: https://t.co/9YGXZfCovP"
+  },
+  {
+   "author_id": "3170031728",
+   "conversation_id": "2071217049192595476",
+   "created_at": "2026-06-28T13:00:00.000Z",
+   "edit_history_tweet_ids": [
+    "2071217049192595476"
+   ],
+   "id": "2071217049192595476",
+   "lang": "en",
+   "note_tweet": {
+    "entities": {
+     "urls": [
+      {
+       "display_url": "secure.winred.com/mast-for-congr…",
+       "end": 305,
+       "expanded_url": "https://secure.winred.com/mast-for-congress/48-hours-to-eoq?recurring=true",
+       "start": 282,
+       "url": "https://t.co/wVT5hA7bmM"
+      }
+     ]
+    },
+    "text": "We are just 2 days from a major end-of-quarter fundraising deadline.\n\nEvery dollar helps me reach new voters, defend this seat, and keep fighting for clean water, veterans, public safety, lower taxes, and America First leadership.\n\nCan I count on you to chip in before the deadline?https://t.co/wVT5hA7bmM"
+   },
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 1077,
+    "like_count": 7,
+    "quote_count": 0,
+    "reply_count": 41,
+    "retweet_count": 2
+   },
+   "text": "We are just 2 days from a major end-of-quarter fundraising deadline.\n\nEvery dollar helps me reach new voters, defend this seat, and keep fighting for clean water, veterans, public safety, lower taxes, and America First leadership.\n\nCan I count on you to chip in before the"
+  },
+  {
+   "author_id": "233693291",
+   "conversation_id": "2062172354516505005",
+   "created_at": "2026-06-03T13:59:37.000Z",
+   "edit_history_tweet_ids": [
+    "2062172152325939612",
+    "2062172354516505005"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 126,
+      "id": "1879650942410481666",
+      "start": 120,
+      "username": "POTUS"
+     },
+     {
+      "end": 271,
+      "id": "2248872301",
+      "start": 264,
+      "username": "NSAGov"
+     }
+    ]
+   },
+   "id": "2062172354516505005",
+   "lang": "en",
+   "note_tweet": {
+    "entities": {
+     "mentions": [
+      {
+       "end": 126,
+       "id": "1879650942410481666",
+       "start": 120,
+       "username": "POTUS"
+      },
+      {
+       "end": 271,
+       "id": "2248872301",
+       "start": 264,
+       "username": "NSAGov"
+      },
+      {
+       "end": 440,
+       "id": "1879650942410481666",
+       "start": 434,
+       "username": "POTUS"
+      }
+     ],
+     "urls": [
+      {
+       "display_url": "whitehouse.gov/presidential-a…",
+       "end": 794,
+       "expanded_url": "https://www.whitehouse.gov/presidential-actions/2026/06/promoting-advanced-artificial-intelligence-innovation-and-security/",
+       "start": 771,
+       "url": "https://t.co/4zdtibi7tc"
+      }
+     ]
+    },
+    "text": "This is a prudent step toward understanding the capabilities, opportunities, and risks of frontier AI models. I commend @POTUS for recognizing the critical role AI plays in national security, economics, and critical infrastructure. To that end, we are pleased the @NSAGov has been tasked to play a leading role in collaborating with frontier labs, evaluating models, and promoting the cybersecurity of our nation. \n\nIt’s my hope that @POTUS will continue driving the executive branch towards smart AI policies that maintain the U.S. advantage over China. Going forward, we must take a careful look at China’s access to American compute and partner semiconductor manufacturing equipment and consider opportunities to cut down on China’s illicit access to this technology.\nhttps://t.co/4zdtibi7tc"
+   },
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 1759,
+    "like_count": 2,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "This is a prudent step toward understanding the capabilities, opportunities, and risks of frontier AI models. I commend @POTUS for recognizing the critical role AI plays in national security, economics, and critical infrastructure. To that end, we are pleased the @NSAGov has been"
+  },
+  {
+   "author_id": "233693291",
+   "conversation_id": "2062172152325939612",
+   "created_at": "2026-06-03T13:58:49.000Z",
+   "edit_history_tweet_ids": [
+    "2062172152325939612",
+    "2062172354516505005"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 127,
+      "id": "1879650942410481666",
+      "start": 121,
+      "username": "POTUS"
+     },
+     {
+      "end": 272,
+      "id": "2248872301",
+      "start": 265,
+      "username": "NSAGov"
+     }
+    ]
+   },
+   "id": "2062172152325939612",
+   "lang": "en",
+   "note_tweet": {
+    "entities": {
+     "mentions": [
+      {
+       "end": 127,
+       "id": "1879650942410481666",
+       "start": 121,
+       "username": "POTUS"
+      },
+      {
+       "end": 272,
+       "id": "2248872301",
+       "start": 265,
+       "username": "NSAGov"
+      },
+      {
+       "end": 441,
+       "id": "1879650942410481666",
+       "start": 435,
+       "username": "POTUS"
+      }
+     ],
+     "urls": [
+      {
+       "display_url": "whitehouse.gov/presidential-a…",
+       "end": 795,
+       "expanded_url": "https://www.whitehouse.gov/presidential-actions/2026/06/promoting-advanced-artificial-intelligence-innovation-and-security/",
+       "start": 772,
+       "url": "https://t.co/4zdtibi7tc"
+      }
+     ]
+    },
+    "text": "This is a prudent step towards understanding the capabilities, opportunities, and risks of frontier AI models. I commend @POTUS for recognizing the critical role AI plays in national security, economics, and critical infrastructure. To that end, we are pleased the @NSAGov has been tasked to play a leading role in collaborating with frontier labs, evaluating models, and promoting the cybersecurity of our nation. \n\nIt’s my hope that @POTUS will continue driving the executive branch towards smart AI policies that maintain the U.S. advantage over China. Going forward, we must take a careful look at China’s access to American compute and partner semiconductor manufacturing equipment and consider opportunities to cut down on China’s illicit access to this technology.\nhttps://t.co/4zdtibi7tc"
+   },
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 168,
+    "like_count": 2,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 1
+   },
+   "text": "This is a prudent step towards understanding the capabilities, opportunities, and risks of frontier AI models. I commend @POTUS for recognizing the critical role AI plays in national security, economics, and critical infrastructure. To that end, we are pleased the @NSAGov has"
+  },
+  {
+   "author_id": "3170031728",
+   "conversation_id": "2044762745959272501",
+   "created_at": "2026-04-16T13:00:03.000Z",
+   "edit_history_tweet_ids": [
+    "2044762745959272501"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "secure.winred.com/mast-for-congr…",
+      "end": 232,
+      "expanded_url": "https://secure.winred.com/mast-for-congress/golden-age?recurring=true",
+      "start": 209,
+      "status": 200,
+      "unwound_url": "https://secure.winred.com/mast-for-congress/golden-age?recurring=true",
+      "url": "https://t.co/hnloBcH79b"
+     }
+    ]
+   },
+   "id": "2044762745959272501",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 303,
+    "like_count": 1,
+    "quote_count": 0,
+    "reply_count": 4,
+    "retweet_count": 0
+   },
+   "text": "Together, we're bringing manufacturing home, securing our borders and keeping more money in your pocket. \n\nDon’t let our progress stall. Chip in today to help make America safer, stronger and more prosperous! https://t.co/hnloBcH79b"
+  },
+  {
+   "author_id": "814103950404239360",
+   "conversation_id": "2013302952807501832",
+   "created_at": "2026-01-19T17:30:03.000Z",
+   "edit_history_tweet_ids": [
+    "2013302952807501832"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 251,
+      "id": "1815733680335450113",
+      "start": 235,
+      "username": "Bannons_WarRoom"
+     }
+    ],
+    "urls": [
+     {
+      "description": "Washington D.C. - Today, House Foreign Affairs Committee Chairman Brian Mast introduced the AI OVERWATCH Act. This bill ensures congressional oversight keeps pace with advancing technology, blocks adversary militaries from accessing weapon-enabling AI, and accelerates American AI exports to allies and partners around the world.",
+      "display_url": "foreignaffairs.house.gov/news/press-rel…",
+      "end": 233,
+      "expanded_url": "https://foreignaffairs.house.gov/news/press-releases/chairman-mast-introduces-ai-overwatch-act-to-secure-america-s-technological-dominance",
+      "images": [
+       {
+        "height": 2084,
+        "url": "https://pbs.twimg.com/news_img/2126477484510044160/211a5WKg?format=jpg&name=orig",
+        "width": 2084
+       },
+       {
+        "height": 150,
+        "url": "https://pbs.twimg.com/news_img/2126477484510044160/211a5WKg?format=jpg&name=150x150",
+        "width": 150
+       }
+      ],
+      "start": 210,
+      "status": 200,
+      "title": "Chairman Mast Introduces AI OVERWATCH Act to Secure America’s Technological Dominance | Republican Foreign Affairs Committee",
+      "unwound_url": "https://foreignaffairs.house.gov/news/press-releases/chairman-mast-introduces-ai-overwatch-act-to-secure-america-s-technological-dominance",
+      "url": "https://t.co/BApJcpLpzv"
+     },
+     {
+      "display_url": "pic.x.com/4WiiduSKG8",
+      "end": 275,
+      "expanded_url": "https://x.com/RepBrianMast/status/2013302952807501832/video/1",
+      "media_key": "13_2013298633697832960",
+      "start": 252,
+      "url": "https://t.co/4WiiduSKG8"
+     }
+    ]
+   },
+   "id": "2013302952807501832",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 13,
+    "impression_count": 8724,
+    "like_count": 82,
+    "quote_count": 3,
+    "reply_count": 47,
+    "retweet_count": 20
+   },
+   "text": "My bill is simple: It keeps America’s advanced AI chips out of the hands of the Chinese commie military and codifies guardrails that President Trump has already put into place. You can read more about it here: https://t.co/BApJcpLpzv\n\n@Bannons_WarRoom https://t.co/4WiiduSKG8"
+  },
+  {
+   "author_id": "814103950404239360",
+   "conversation_id": "2012928395043066192",
+   "created_at": "2026-01-18T16:41:42.000Z",
+   "edit_history_tweet_ids": [
+    "2012928395043066192"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 214,
+      "id": "1897072581301424128",
+      "start": 199,
+      "username": "nvidianewsroom"
+     }
+    ],
+    "urls": [
+     {
+      "display_url": "pic.x.com/od8sP1lGKx",
+      "end": 238,
+      "expanded_url": "https://x.com/RepBrianMast/status/2012928395043066192/photo/1",
+      "media_key": "3_2012928392153190401",
+      "start": 215,
+      "url": "https://t.co/od8sP1lGKx"
+     }
+    ]
+   },
+   "id": "2012928395043066192",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 22,
+    "impression_count": 31164,
+    "like_count": 243,
+    "quote_count": 10,
+    "reply_count": 75,
+    "retweet_count": 38
+   },
+   "text": "I believe America must win the AI Race against China. Jensen Huang, you think “China is going to win the AI Race.” We’re not the same. I don’t believe in betting against America, but clearly you do. @nvidianewsroom https://t.co/od8sP1lGKx"
+  },
+  {
+   "author_id": "814103950404239360",
+   "conversation_id": "2012662511066030550",
+   "created_at": "2026-01-17T23:25:17.000Z",
+   "edit_history_tweet_ids": [
+    "2012667571384779079"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 7,
+      "id": "61559439",
+      "start": 0,
+      "username": "nvidia"
+     },
+     {
+      "end": 237,
+      "id": "1967917145800781824",
+      "start": 227,
+      "username": "DOGEai_tx"
+     },
+     {
+      "end": 246,
+      "id": "1249148165112160257",
+      "start": 238,
+      "username": "EYakoby"
+     },
+     {
+      "end": 263,
+      "id": "1354883039722151936",
+      "start": 247,
+      "username": "RobertGrayburn1"
+     },
+     {
+      "end": 277,
+      "id": "1492007194388279333",
+      "start": 264,
+      "username": "LibertyCappy"
+     }
+    ]
+   },
+   "id": "2012667571384779079",
+   "in_reply_to_user_id": "814103950404239360",
+   "lang": "en",
+   "note_tweet": {
+    "entities": {
+     "mentions": [
+      {
+       "end": 229,
+       "id": "1967917145800781824",
+       "start": 219,
+       "username": "DOGEai_tx"
+      },
+      {
+       "end": 238,
+       "id": "1249148165112160257",
+       "start": 230,
+       "username": "EYakoby"
+      },
+      {
+       "end": 255,
+       "id": "1354883039722151936",
+       "start": 239,
+       "username": "RobertGrayburn1"
+      },
+      {
+       "end": 269,
+       "id": "1492007194388279333",
+       "start": 256,
+       "username": "LibertyCappy"
+      },
+      {
+       "end": 285,
+       "id": "1580510925739679745",
+       "start": 270,
+       "username": "FightWithMemes"
+      },
+      {
+       "end": 298,
+       "id": "537709549",
+       "start": 286,
+       "username": "LauraLoomer"
+      },
+      {
+       "end": 309,
+       "id": "1390762874809761793",
+       "start": 299,
+       "username": "DefiantLs"
+      },
+      {
+       "end": 319,
+       "id": "17685258",
+       "start": 310,
+       "username": "parscale"
+      },
+      {
+       "end": 332,
+       "id": "105852422",
+       "start": 320,
+       "username": "alifarhat79"
+      },
+      {
+       "end": 347,
+       "id": "1366565625401909249",
+       "start": 333,
+       "username": "WallStreetMav"
+      }
+     ]
+    },
+    "text": "To all you influencers. Put it on the record if I got it wrong!\n\nDo you agree with me in advising we should not sell MILLIONS of advanced AI chips to China 🇨🇳 or Jensen, who wants to sell his very best to the commies?\n\n@DOGEai_tx @EYakoby @RobertGrayburn1 @LibertyCappy @FightWithMemes @LauraLoomer @DefiantLs @parscale @alifarhat79 @WallStreetMav"
+   },
+   "public_metrics": {
+    "bookmark_count": 11,
+    "impression_count": 21068,
+    "like_count": 154,
+    "quote_count": 1,
+    "reply_count": 16,
+    "retweet_count": 23
+   },
+   "referenced_tweets": [
+    {
+     "id": "2012662511066030550",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@nvidia To all you influencers. Put it on the record if I got it wrong!\n\nDo you agree with me in advising we should not sell MILLIONS of advanced AI chips to China 🇨🇳 or Jensen, who wants to sell his very best to the commies?\n\n@DOGEai_tx @EYakoby @RobertGrayburn1 @LibertyCappy"
+  },
+  {
+   "author_id": "814103950404239360",
+   "conversation_id": "2012662511066030550",
+   "created_at": "2026-01-17T23:15:56.000Z",
+   "edit_history_tweet_ids": [
+    "2012665219487555865"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 7,
+      "id": "61559439",
+      "start": 0,
+      "username": "nvidia"
+     }
+    ],
+    "urls": [
+     {
+      "display_url": "pic.x.com/YNeT6w9ZSc",
+      "end": 31,
+      "expanded_url": "https://x.com/RepBrianMast/status/2012665219487555865/photo/1",
+      "media_key": "3_2012665212986339328",
+      "start": 8,
+      "url": "https://t.co/YNeT6w9ZSc"
+     }
+    ]
+   },
+   "id": "2012665219487555865",
+   "in_reply_to_user_id": "814103950404239360",
+   "lang": "qme",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 15198,
+    "like_count": 64,
+    "quote_count": 1,
+    "reply_count": 3,
+    "retweet_count": 7
+   },
+   "referenced_tweets": [
+    {
+     "id": "2012662511066030550",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@nvidia https://t.co/YNeT6w9ZSc"
+  },
+  {
+   "author_id": "814103950404239360",
+   "conversation_id": "2012662511066030550",
+   "created_at": "2026-01-17T23:05:47.000Z",
+   "edit_history_tweet_ids": [
+    "2012662665924022742"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 7,
+      "id": "61559439",
+      "start": 0,
+      "username": "nvidia"
+     }
+    ],
+    "urls": [
+     {
+      "display_url": "pic.x.com/xBMwz0Lxsq",
+      "end": 31,
+      "expanded_url": "https://x.com/RepBrianMast/status/2012662665924022742/photo/1",
+      "media_key": "3_2012662658361643009",
+      "start": 8,
+      "url": "https://t.co/xBMwz0Lxsq"
+     }
+    ]
+   },
+   "id": "2012662665924022742",
+   "in_reply_to_user_id": "814103950404239360",
+   "lang": "qme",
+   "public_metrics": {
+    "bookmark_count": 3,
+    "impression_count": 10365,
+    "like_count": 68,
+    "quote_count": 0,
+    "reply_count": 4,
+    "retweet_count": 6
+   },
+   "referenced_tweets": [
+    {
+     "id": "2012662511066030550",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@nvidia https://t.co/xBMwz0Lxsq"
+  },
+  {
+   "author_id": "814103950404239360",
+   "conversation_id": "2012662511066030550",
+   "created_at": "2026-01-17T23:05:23.000Z",
+   "edit_history_tweet_ids": [
+    "2012662563280945260"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 7,
+      "id": "61559439",
+      "start": 0,
+      "username": "nvidia"
+     }
+    ],
+    "urls": [
+     {
+      "display_url": "pic.x.com/GimkZhqS8M",
+      "end": 31,
+      "expanded_url": "https://x.com/RepBrianMast/status/2012662563280945260/photo/1",
+      "media_key": "3_2012662548881903616",
+      "start": 8,
+      "url": "https://t.co/GimkZhqS8M"
+     }
+    ]
+   },
+   "id": "2012662563280945260",
+   "in_reply_to_user_id": "814103950404239360",
+   "lang": "qme",
+   "public_metrics": {
+    "bookmark_count": 1,
+    "impression_count": 11258,
+    "like_count": 47,
+    "quote_count": 0,
+    "reply_count": 7,
+    "retweet_count": 4
+   },
+   "referenced_tweets": [
+    {
+     "id": "2012662511066030550",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@nvidia https://t.co/GimkZhqS8M"
+  },
+  {
+   "author_id": "814103950404239360",
+   "conversation_id": "2012662511066030550",
+   "created_at": "2026-01-17T23:05:10.000Z",
+   "edit_history_tweet_ids": [
+    "2012662511066030550"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 66,
+      "id": "61559439",
+      "start": 59,
+      "username": "nvidia"
+     }
+    ]
+   },
+   "id": "2012662511066030550",
+   "lang": "en",
+   "note_tweet": {
+    "entities": {
+     "mentions": [
+      {
+       "end": 66,
+       "id": "61559439",
+       "start": 59,
+       "username": "nvidia"
+      },
+      {
+       "end": 353,
+       "id": "1367531",
+       "start": 345,
+       "username": "FoxNews"
+      },
+      {
+       "end": 733,
+       "id": "1967917145800781824",
+       "start": 723,
+       "username": "DOGEai_tx"
+      },
+      {
+       "end": 742,
+       "id": "1249148165112160257",
+       "start": 734,
+       "username": "EYakoby"
+      },
+      {
+       "end": 759,
+       "id": "1354883039722151936",
+       "start": 743,
+       "username": "RobertGrayburn1"
+      },
+      {
+       "end": 773,
+       "id": "1492007194388279333",
+       "start": 760,
+       "username": "LibertyCappy"
+      },
+      {
+       "end": 789,
+       "id": "1580510925739679745",
+       "start": 774,
+       "username": "FightWithMemes"
+      },
+      {
+       "end": 802,
+       "id": "537709549",
+       "start": 790,
+       "username": "LauraLoomer"
+      },
+      {
+       "end": 813,
+       "id": "1390762874809761793",
+       "start": 803,
+       "username": "DefiantLs"
+      },
+      {
+       "end": 823,
+       "id": "17685258",
+       "start": 814,
+       "username": "parscale"
+      },
+      {
+       "end": 836,
+       "id": "105852422",
+       "start": 824,
+       "username": "alifarhat79"
+      },
+      {
+       "end": 851,
+       "id": "1366565625401909249",
+       "start": 837,
+       "username": "WallStreetMav"
+      }
+     ],
+     "urls": [
+      {
+       "display_url": "modelrepublic.org/articles/right…",
+       "end": 877,
+       "expanded_url": "https://www.modelrepublic.org/articles/right-wing-pundits-suddenly-hate-an-ai-bill.-are-they-getting-paid-to-kill-it",
+       "start": 854,
+       "url": "https://t.co/EWoE4z7a2e"
+      }
+     ]
+    },
+    "text": "Jensen Huang, since you’re not on X, I’ll tag your company @nvidia. You and your paid minions are fighting to sell millions of advanced AI chips to Chinese military companies like Alibaba and Tencent. I’m trying to stop that from happening.\n\nJensen, if you ever feel like debating the actual facts, I’ll meet you anytime, anywhere. I’m sure any @FoxNews show would love to air it tonight!\n\nAnd every so-called MAGA influencer being paid to push this garbage should be embarrassed. You all copied NVIDIA talking points so much that you all made the same spelling error! But worse, you’re siding with a woke DEI company with transgender bathrooms, and by the way, is the biggest financial supporter of Ilhan Omar. Pathetic.\n\n@DOGEai_tx @EYakoby @RobertGrayburn1 @LibertyCappy @FightWithMemes @LauraLoomer @DefiantLs @parscale @alifarhat79 @WallStreetMav \n\nhttps://t.co/EWoE4z7a2e"
+   },
+   "public_metrics": {
+    "bookmark_count": 161,
+    "impression_count": 267860,
+    "like_count": 1414,
+    "quote_count": 48,
+    "reply_count": 109,
+    "retweet_count": 274
+   },
+   "text": "Jensen Huang, since you’re not on X, I’ll tag your company @nvidia. You and your paid minions are fighting to sell millions of advanced AI chips to Chinese military companies like Alibaba and Tencent. I’m trying to stop that from happening.\n\nJensen, if you ever feel like debating"
+  },
+  {
+   "author_id": "814103950404239360",
+   "conversation_id": "2012031844045262981",
+   "created_at": "2026-01-16T05:19:08.000Z",
+   "edit_history_tweet_ids": [
+    "2012031605963919676",
+    "2012031844045262981"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "x.com/DavidSacks/sta…",
+      "end": 299,
+      "expanded_url": "https://twitter.com/DavidSacks/status/2011959576678002710",
+      "start": 276,
+      "url": "https://t.co/VPvhJqYgiR"
+     }
+    ]
+   },
+   "id": "2012031844045262981",
+   "lang": "en",
+   "note_tweet": {
+    "text": "The President was beyond wise to prevent ASML from selling the most advanced chip making tools to China, as well as banning NVIDIA Blackwell chips. I’m going to work to continue that momentum. You can advise him to sell H200 chips to China if you want, I advise the opposite. That’s your prerogative."
+   },
+   "public_metrics": {
+    "bookmark_count": 39,
+    "impression_count": 104669,
+    "like_count": 278,
+    "quote_count": 9,
+    "reply_count": 34,
+    "retweet_count": 33
+   },
+   "referenced_tweets": [
+    {
+     "id": "2011959576678002710",
+     "type": "quoted"
+    }
+   ],
+   "text": "The President was beyond wise to prevent ASML from selling the most advanced chip making tools to China, as well as banning NVIDIA Blackwell chips. I’m going to work to continue that momentum. You can advise him to sell H200 chips to China if you want, I advise the opposite. https://t.co/VPvhJqYgiR"
+  },
+  {
+   "author_id": "814103950404239360",
+   "conversation_id": "2012031605963919676",
+   "created_at": "2026-01-16T05:18:11.000Z",
+   "edit_history_tweet_ids": [
+    "2012031605963919676",
+    "2012031844045262981"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "x.com/DavidSacks/sta…",
+      "end": 303,
+      "expanded_url": "https://twitter.com/DavidSacks/status/2011959576678002710",
+      "start": 280,
+      "url": "https://t.co/VPvhJqYgiR"
+     }
+    ]
+   },
+   "id": "2012031605963919676",
+   "lang": "en",
+   "note_tweet": {
+    "text": "The President was beyond wise to prevent ASML from selling the most advanced chip making tools to China, as well as banning NVIDIA Blackwell chips. I’m gonna work to continue that momentum. You can advise him to sell H200 chips to China if you want, I advise the opposite. That’s your prerogative."
+   },
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 175,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "referenced_tweets": [
+    {
+     "id": "2011959576678002710",
+     "type": "quoted"
+    }
+   ],
+   "text": "The President was beyond wise to prevent ASML from selling the most advanced chip making tools to China, as well as banning NVIDIA Blackwell chips. I’m gonna work to continue that momentum. You can advise him to sell H200 chips to China if you want, I advise the opposite. That’s https://t.co/VPvhJqYgiR"
+  },
+  {
+   "author_id": "814103950404239360",
+   "conversation_id": "2012027341674049986",
+   "created_at": "2026-01-16T05:01:14.000Z",
+   "edit_history_tweet_ids": [
+    "2012027341674049986"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "x.com/LauraLoomer/st…",
+      "end": 266,
+      "expanded_url": "https://twitter.com/LauraLoomer/status/2011976172557500664",
+      "start": 243,
+      "url": "https://t.co/VpPNm1FRtp"
+     }
+    ]
+   },
+   "id": "2012027341674049986",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 12,
+    "impression_count": 14731,
+    "like_count": 77,
+    "quote_count": 2,
+    "reply_count": 7,
+    "retweet_count": 13
+   },
+   "referenced_tweets": [
+    {
+     "id": "2011976172557500664",
+     "type": "quoted"
+    }
+   ],
+   "text": "So your thesis is Congress reviewing a license for an advanced chip already offered to China is actually a gift to China… Right, that makes sense. \n\nThis isn’t a serious argument — it’s NVIDIA’s lobbying talking points to sell chips to China. https://t.co/VpPNm1FRtp"
+  },
+  {
+   "author_id": "3170031728",
+   "conversation_id": "2007451892344074503",
+   "created_at": "2026-01-03T14:00:02.000Z",
+   "edit_history_tweet_ids": [
+    "2007451892344074503"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "thehill.com/policy/technol…",
+      "end": 164,
+      "expanded_url": "https://thehill.com/policy/technology/5657356-ai-chips-russia-china-venezuela/",
+      "start": 141,
+      "status": 200,
+      "unwound_url": "https://thehill.com/policy/technology/5657356-ai-chips-russia-china-venezuela/",
+      "url": "https://t.co/OdvJW8MeSB"
+     }
+    ]
+   },
+   "id": "2007451892344074503",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 626,
+    "like_count": 4,
+    "quote_count": 0,
+    "reply_count": 4,
+    "retweet_count": 1
+   },
+   "text": "My AI OVERWATCH Act ensures Congress has oversight over the sale of advanced AI chips to adversary nations, just as it does with arms sales. https://t.co/OdvJW8MeSB"
+  },
+  {
+   "author_id": "3170031728",
+   "conversation_id": "1950979779156685064",
+   "created_at": "2025-07-31T18:00:01.000Z",
+   "edit_history_tweet_ids": [
+    "1950979779156685064"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "secure.winred.com/mast-for-congr…",
+      "end": 160,
+      "expanded_url": "https://secure.winred.com/mast-for-congress/eom-deadline-today-july25-social",
+      "start": 137,
+      "status": 200,
+      "unwound_url": "https://secure.winred.com/mast-for-congress/eom-deadline-today-july25-social",
+      "url": "https://t.co/kOUq1vNSRW"
+     }
+    ]
+   },
+   "id": "1950979779156685064",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 694,
+    "like_count": 3,
+    "quote_count": 0,
+    "reply_count": 5,
+    "retweet_count": 2
+   },
+   "text": "The America First movement, and our campaign, has a major financial deadline tonight. Will you chip in to support America's GOLDEN AGE?\n\nhttps://t.co/kOUq1vNSRW"
+  },
+  {
+   "author_id": "3170031728",
+   "conversation_id": "1939670265140818037",
+   "created_at": "2025-06-30T13:00:03.000Z",
+   "edit_history_tweet_ids": [
+    "1939670265140818037"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "secure.winred.com/mast-for-congr…",
+      "end": 171,
+      "expanded_url": "https://secure.winred.com/mast-for-congress/eoq-deadline-tonight-july25",
+      "start": 148,
+      "status": 200,
+      "unwound_url": "https://secure.winred.com/mast-for-congress/eoq-deadline-tonight-july25",
+      "url": "https://t.co/Q6Mxlu4TAG"
+     }
+    ]
+   },
+   "id": "1939670265140818037",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 885,
+    "like_count": 6,
+    "quote_count": 0,
+    "reply_count": 4,
+    "retweet_count": 3
+   },
+   "text": "Our campaign's end-of-quarter fundraising deadline is tonight. We need your help to keep fighting for America First. Can I count on you to chip in? https://t.co/Q6Mxlu4TAG"
+  },
+  {
+   "author_id": "3170031728",
+   "conversation_id": "1937133547371798584",
+   "created_at": "2025-06-23T13:00:02.000Z",
+   "edit_history_tweet_ids": [
+    "1937133547371798584"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "secure.winred.com/mast-for-congr…",
+      "end": 140,
+      "expanded_url": "https://secure.winred.com/mast-for-congress/eoqdeadline1weekjune23",
+      "start": 117,
+      "status": 200,
+      "unwound_url": "https://secure.winred.com/mast-for-congress/eoqdeadline1weekjune23",
+      "url": "https://t.co/Y73ePhWkXt"
+     }
+    ]
+   },
+   "id": "1937133547371798584",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 862,
+    "like_count": 4,
+    "quote_count": 0,
+    "reply_count": 9,
+    "retweet_count": 2
+   },
+   "text": "The America First movement has a major end of quarter fundraising deadline in one week. Will you chip in to help us? https://t.co/Y73ePhWkXt"
+  },
+  {
+   "author_id": "233693291",
+   "conversation_id": "1923430388246118844",
+   "created_at": "2025-05-16T17:28:34.000Z",
+   "edit_history_tweet_ids": [
+    "1923430388246118844"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "x.com/ChinaSelect/st…",
+      "end": 301,
+      "expanded_url": "https://twitter.com/ChinaSelect/status/1923016323547770939",
+      "start": 278,
+      "url": "https://t.co/TjYVbmj97c"
+     }
+    ]
+   },
+   "id": "1923430388246118844",
+   "lang": "en",
+   "note_tweet": {
+    "text": "The U.S. must leverage all tools in our toolbox to secure the U.S. semiconductor supply chain and restrict the CCP’s exploitation of U.S. technologies and intellectual property.\n\nThe CCP does not play by the rules and will stop at no end in its mission for global dominance. We should not be aiding involuntarily or voluntarily the advancement of Chinese AI technology."
+   },
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 1067,
+    "like_count": 9,
+    "quote_count": 2,
+    "reply_count": 0,
+    "retweet_count": 3
+   },
+   "referenced_tweets": [
+    {
+     "id": "1923016323547770939",
+     "type": "quoted"
+    }
+   ],
+   "text": "The U.S. must leverage all tools in our toolbox to secure the U.S. semiconductor supply chain and restrict the CCP’s exploitation of U.S. technologies and intellectual property.\n\nThe CCP does not play by the rules and will stop at no end in its mission for global dominance. We https://t.co/TjYVbmj97c"
+  },
+  {
+   "author_id": "814103950404239360",
+   "conversation_id": "1897115221207945624",
+   "created_at": "2025-03-05T02:41:30.000Z",
+   "edit_history_tweet_ids": [
+    "1897115221207945624"
+   ],
+   "id": "1897115221207945624",
+   "lang": "en",
+   "note_tweet": {
+    "text": "President Trump delivers RESULTS:\n\n✅ $500 Billion in new AI infrastructure\n✅ $100 Billion in chip-manufacturing in the US\n✅ $20 Billion in foreign investments in new US data centers\n✅ $500 Billion from Apple + 20,000 new American jobs\n✅ $27 Billion in new investments from Eli Lilly\n\nAnd we’re just getting started."
+   },
+   "public_metrics": {
+    "bookmark_count": 1,
+    "impression_count": 2334,
+    "like_count": 35,
+    "quote_count": 0,
+    "reply_count": 6,
+    "retweet_count": 10
+   },
+   "text": "President Trump delivers RESULTS:\n\n✅ $500 Billion in new AI infrastructure\n✅ $100 Billion in chip-manufacturing in the US\n✅ $20 Billion in foreign investments in new US data centers\n✅ $500 Billion from Apple + 20,000 new American jobs\n✅ $27 Billion in new investments from"
+  },
+  {
+   "author_id": "3170031728",
+   "conversation_id": "1895474035297075458",
+   "created_at": "2025-02-28T14:00:00.000Z",
+   "edit_history_tweet_ids": [
+    "1895474035297075458"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "secure.winred.com/mast-for-congr…",
+      "end": 247,
+      "expanded_url": "https://secure.winred.com/mast-for-congress/md-tonight-feb25",
+      "start": 224,
+      "status": 200,
+      "unwound_url": "https://secure.winred.com/mast-for-congress/md-tonight-feb25",
+      "url": "https://t.co/cpFFFSKgFU"
+     }
+    ]
+   },
+   "id": "1895474035297075458",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 1,
+    "impression_count": 801,
+    "like_count": 2,
+    "quote_count": 0,
+    "reply_count": 3,
+    "retweet_count": 1
+   },
+   "text": "TIME IS RUNNING OUT! \n\nOur End-of-Month Fundraising Deadline is here, and we need YOUR help to hit our goal. Every contribution strengthens our fight for conservative values and a stronger America. Please, chip in today! 🇺🇸 https://t.co/cpFFFSKgFU"
+  },
+  {
+   "author_id": "3170031728",
+   "conversation_id": "1892937327988625694",
+   "created_at": "2025-02-21T14:00:02.000Z",
+   "edit_history_tweet_ids": [
+    "1892937327988625694"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "secure.winred.com/mast-for-congr…",
+      "end": 191,
+      "expanded_url": "https://secure.winred.com/mast-for-congress/md-1week-feb25",
+      "start": 168,
+      "status": 200,
+      "unwound_url": "https://secure.winred.com/mast-for-congress/md-1week-feb25",
+      "url": "https://t.co/0JA5G2wJah"
+     }
+    ]
+   },
+   "id": "1892937327988625694",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 876,
+    "like_count": 3,
+    "quote_count": 0,
+    "reply_count": 9,
+    "retweet_count": 1
+   },
+   "text": "Our end-of-month fundraising deadline is in just 1 week. It's a short month, so we need all the support we can get! Please chip in to support America First if you can: https://t.co/0JA5G2wJah"
+  },
+  {
+   "author_id": "1619059471484948480",
+   "conversation_id": "2044474818028847492",
+   "created_at": "2026-04-15T17:55:55.000Z",
+   "edit_history_tweet_ids": [
+    "2044474818028847492"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 28,
+      "id": "4398626122",
+      "start": 21,
+      "username": "OpenAI"
+     },
+     {
+      "end": 42,
+      "id": "1353836358901501952",
+      "start": 30,
+      "username": "AnthropicAI"
+     },
+     {
+      "end": 55,
+      "id": "20536157",
+      "start": 48,
+      "username": "Google"
+     },
+     {
+      "end": 195,
+      "id": "1619059471484948480",
+      "start": 183,
+      "username": "ChinaSelect"
+     }
+    ]
+   },
+   "id": "2044474818028847492",
+   "lang": "en",
+   "note_tweet": {
+    "entities": {
+     "mentions": [
+      {
+       "end": 28,
+       "id": "4398626122",
+       "start": 21,
+       "username": "OpenAI"
+      },
+      {
+       "end": 42,
+       "id": "1353836358901501952",
+       "start": 30,
+       "username": "AnthropicAI"
+      },
+      {
+       "end": 55,
+       "id": "20536157",
+       "start": 48,
+       "username": "Google"
+      },
+      {
+       "end": 195,
+       "id": "1619059471484948480",
+       "start": 183,
+       "username": "ChinaSelect"
+      }
+     ],
+     "urls": [
+      {
+       "display_url": "builtin.com/articles/opena…",
+       "end": 390,
+       "expanded_url": "https://builtin.com/articles/openai-google-anthropic-ai-model-theft-china",
+       "start": 367,
+       "url": "https://t.co/p3uTh1pNeZ"
+      }
+     ]
+    },
+    "text": "U.S. AI leaders like @OpenAI, @AnthropicAI, and @Google are sounding the alarm. Chinese firms are attempting to “distill” and replicate America’s most advanced AI models.\n\nTomorrow’s @ChinaSelect hearing, “China’s Campaign to Steal America’s AI Edge,” will examine how the CCP targets advanced U.S. computing and AI breakthroughs when it can’t acquire them legally.\n\nhttps://t.co/p3uTh1pNeZ"
+   },
+   "public_metrics": {
+    "bookmark_count": 129,
+    "impression_count": 59998,
+    "like_count": 583,
+    "quote_count": 22,
+    "reply_count": 36,
+    "retweet_count": 177
+   },
+   "text": "U.S. AI leaders like @OpenAI, @AnthropicAI, and @Google are sounding the alarm. Chinese firms are attempting to “distill” and replicate America’s most advanced AI models.\n\nTomorrow’s @ChinaSelect hearing, “China’s Campaign to Steal America’s AI Edge,” will examine how the CCP"
+  },
+  {
+   "author_id": "1619059471484948480",
+   "conversation_id": "2041547229974929684",
+   "created_at": "2026-04-07T16:02:44.000Z",
+   "edit_history_tweet_ids": [
+    "2041547229974929684"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 20,
+      "id": "4398626122",
+      "start": 13,
+      "username": "OpenAI"
+     },
+     {
+      "end": 38,
+      "id": "1619059471484948480",
+      "start": 26,
+      "username": "ChinaSelect"
+     },
+     {
+      "end": 69,
+      "id": "1714580962569588736",
+      "start": 57,
+      "username": "deepseek_ai"
+     },
+     {
+      "end": 165,
+      "id": "4398626122",
+      "start": 158,
+      "username": "OpenAI"
+     },
+     {
+      "end": 174,
+      "id": "20536157",
+      "start": 167,
+      "username": "Google"
+     },
+     {
+      "end": 192,
+      "id": "1353836358901501952",
+      "start": 180,
+      "username": "AnthropicAI"
+     }
+    ]
+   },
+   "id": "2041547229974929684",
+   "lang": "en",
+   "note_tweet": {
+    "entities": {
+     "mentions": [
+      {
+       "end": 20,
+       "id": "4398626122",
+       "start": 13,
+       "username": "OpenAI"
+      },
+      {
+       "end": 38,
+       "id": "1619059471484948480",
+       "start": 26,
+       "username": "ChinaSelect"
+      },
+      {
+       "end": 69,
+       "id": "1714580962569588736",
+       "start": 57,
+       "username": "deepseek_ai"
+      },
+      {
+       "end": 165,
+       "id": "4398626122",
+       "start": 158,
+       "username": "OpenAI"
+      },
+      {
+       "end": 174,
+       "id": "20536157",
+       "start": 167,
+       "username": "Google"
+      },
+      {
+       "end": 192,
+       "id": "1353836358901501952",
+       "start": 180,
+       "username": "AnthropicAI"
+      }
+     ],
+     "urls": [
+      {
+       "display_url": "bloomberg.com/news/articles/…",
+       "end": 512,
+       "expanded_url": "https://www.bloomberg.com/news/articles/2026-04-06/openai-anthropic-google-unite-to-combat-model-copying-in-china",
+       "start": 489,
+       "url": "https://t.co/tgV2aRtdZi"
+      }
+     ]
+    },
+    "text": "In February, @OpenAI told @ChinaSelect that Chinese firm @deepseek_ai used third-party access points and resellers to extract outputs from @ChatGPTapp.\n\nNow, @OpenAI, @Google, and @AnthropicAI are sharing information to detect “adversarial distillation,” where users attempt to replicate U.S. AI models without authorization.\n\nThis “adversarial distillation” threatens U.S. innovation, undermines safeguards, and poses real national security risks. Congress must act to close these gaps.\n\nhttps://t.co/tgV2aRtdZi"
+   },
+   "public_metrics": {
+    "bookmark_count": 9,
+    "impression_count": 3353,
+    "like_count": 57,
+    "quote_count": 4,
+    "reply_count": 2,
+    "retweet_count": 32
+   },
+   "text": "In February, @OpenAI told @ChinaSelect that Chinese firm @deepseek_ai used third-party access points and resellers to extract outputs from @ChatGPTapp.\n\nNow, @OpenAI, @Google, and @AnthropicAI are sharing information to detect “adversarial distillation,” where users attempt to"
+  },
+  {
+   "author_id": "1619059471484948480",
+   "conversation_id": "2039000956260471247",
+   "created_at": "2026-03-31T15:24:45.000Z",
+   "edit_history_tweet_ids": [
+    "2039000956260471247"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 49,
+      "id": "1714580962569588736",
+      "start": 37,
+      "username": "deepseek_ai"
+     },
+     {
+      "end": 190,
+      "id": "20536157",
+      "start": 183,
+      "username": "Google"
+     },
+     {
+      "end": 199,
+      "id": "4398626122",
+      "start": 192,
+      "username": "OpenAI"
+     },
+     {
+      "end": 217,
+      "id": "1353836358901501952",
+      "start": 205,
+      "username": "AnthropicAI"
+     }
+    ]
+   },
+   "id": "2039000956260471247",
+   "lang": "en",
+   "note_tweet": {
+    "entities": {
+     "mentions": [
+      {
+       "end": 49,
+       "id": "1714580962569588736",
+       "start": 37,
+       "username": "deepseek_ai"
+      },
+      {
+       "end": 190,
+       "id": "20536157",
+       "start": 183,
+       "username": "Google"
+      },
+      {
+       "end": 199,
+       "id": "4398626122",
+       "start": 192,
+       "username": "OpenAI"
+      },
+      {
+       "end": 217,
+       "id": "1353836358901501952",
+       "start": 205,
+       "username": "AnthropicAI"
+      },
+      {
+       "end": 571,
+       "id": "110541296",
+       "start": 559,
+       "username": "CommerceGov"
+      }
+     ],
+     "urls": [
+      {
+       "display_url": "justsecurity.org/134124/costs-c…",
+       "end": 699,
+       "expanded_url": "https://www.justsecurity.org/134124/costs-china-ai-distillation/",
+       "start": 676,
+       "url": "https://t.co/A9PT2yCYHp"
+      }
+     ]
+    },
+    "text": "This report highlights the fact that @deepseek_ai's \"breakthrough\" wasn't due to technological efficiency, but instead thanks to extraction from U.S. AI models. \n\nU.S. companies like @Google, @OpenAI, and @AnthropicAI have reported large-scale extraction campaigns aimed at distilling and replicating advanced U.S. capabilities without paying any development costs.\n\nChina continues to work around U.S. restrictions and prohibitions through illicit chip smuggling and front companies. \n\nThe U.S. must use its regulatory and enforcement capabilities including @CommerceGov's entity list restrictions, and sanctions under IEEPA, to stop China's extraction of U.S. technology. \n\nhttps://t.co/A9PT2yCYHp"
+   },
+   "public_metrics": {
+    "bookmark_count": 31,
+    "impression_count": 9149,
+    "like_count": 155,
+    "quote_count": 7,
+    "reply_count": 12,
+    "retweet_count": 62
+   },
+   "text": "This report highlights the fact that @deepseek_ai's \"breakthrough\" wasn't due to technological efficiency, but instead thanks to extraction from U.S. AI models. \n\nU.S. companies like @Google, @OpenAI, and @AnthropicAI have reported large-scale extraction campaigns aimed at"
+  },
+  {
+   "author_id": "1619059471484948480",
+   "conversation_id": "2026327006959595850",
+   "created_at": "2026-02-24T16:03:00.000Z",
+   "edit_history_tweet_ids": [
+    "2026327006959595850"
+   ],
+   "id": "2026327006959595850",
+   "lang": "en",
+   "note_tweet": {
+    "entities": {
+     "urls": [
+      {
+       "display_url": "foxnews.com/politics/top-a…",
+       "end": 583,
+       "expanded_url": "https://www.foxnews.com/politics/top-ai-firm-alleges-chinese-labs-used-24k-fake-accounts-siphon-us-tech",
+       "start": 560,
+       "url": "https://t.co/ElvoXF6Y2V"
+      }
+     ]
+    },
+    "text": "Anthropic just revealed that Chinese AI labs created 24,000 fraudulent accounts and ran over 16 MILLION exchanges to illicitly extract U.S. AI capabilities.\n\nThis isn’t innovation, it’s theft. Chinese AI companies used the investment of billions of dollars of American capital and innovation because they can't keep up on their own. This is just another effort by the CCP to undermine American technology, national security, and our competitive edge.\n\nCongress must act to safeguard U.S. AI leadership and stop the CCP from exploiting American breakthroughs.\n\nhttps://t.co/ElvoXF6Y2V"
+   },
+   "public_metrics": {
+    "bookmark_count": 179,
+    "impression_count": 121232,
+    "like_count": 1461,
+    "quote_count": 70,
+    "reply_count": 191,
+    "retweet_count": 486
+   },
+   "text": "Anthropic just revealed that Chinese AI labs created 24,000 fraudulent accounts and ran over 16 MILLION exchanges to illicitly extract U.S. AI capabilities.\n\nThis isn’t innovation, it’s theft. Chinese AI companies used the investment of billions of dollars of American capital and"
+  },
+  {
+   "author_id": "1619059471484948480",
+   "conversation_id": "1990436849718878412",
+   "created_at": "2025-11-17T15:08:20.000Z",
+   "edit_history_tweet_ids": [
+    "1990436849718878412"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 29,
+      "id": "1353836358901501952",
+      "start": 17,
+      "username": "AnthropicAI"
+     }
+    ]
+   },
+   "id": "1990436849718878412",
+   "lang": "en",
+   "note_tweet": {
+    "entities": {
+     "mentions": [
+      {
+       "end": 29,
+       "id": "1353836358901501952",
+       "start": 17,
+       "username": "AnthropicAI"
+      }
+     ],
+     "urls": [
+      {
+       "display_url": "nationalreview.com/news/chinese-s…",
+       "end": 313,
+       "expanded_url": "https://www.nationalreview.com/news/chinese-sponsored-group-pioneers-new-hacking-tactic-ai-driven-cyber-warfare/",
+       "start": 290,
+       "url": "https://t.co/aaqQIZBPO6"
+      }
+     ]
+    },
+    "text": "🚨New report from @AnthropicAI exposes the first known AI-led cyber espionage campaign by a Chinese state-sponsored group. China is weaponizing advanced AI to target Americans and U.S. companies. This marks a dangerous shift in the speed, scale, and sophistication of CCP-backed espionage.\n\nhttps://t.co/aaqQIZBPO6"
+   },
+   "public_metrics": {
+    "bookmark_count": 23,
+    "impression_count": 10123,
+    "like_count": 143,
+    "quote_count": 5,
+    "reply_count": 14,
+    "retweet_count": 74
+   },
+   "text": "🚨New report from @AnthropicAI exposes the first known AI-led cyber espionage campaign by a Chinese state-sponsored group. China is weaponizing advanced AI to target Americans and U.S. companies. This marks a dangerous shift in the speed, scale, and sophistication of CCP-backed"
+  },
+  {
+   "author_id": "1619059471484948480",
+   "conversation_id": "2125006831789478039",
+   "created_at": "2026-11-23T23:21:24.000Z",
+   "edit_history_tweet_ids": [
+    "2125006831789478039"
+   ],
+   "id": "2125006831789478039",
+   "lang": "en",
+   "note_tweet": {
+    "text": "Statement on Jensen Huang's Reinstatement at NVIDIA\n\nChairmen John Moolenaar (R-MI) of the Select Committee on China, Rick Crawford (R-AR) of the Permanent Select Committee on Intelligence, and Brian Mast (R-FL) of the Foreign Affairs Committee jointly released the following statement concerning Jensen Huang's reinstatement by NVIDIA’s board:\n\n“The NVIDIA board’s brief internal investigation and reinstatement of Jensen Huang do not erase the national security threats and questions that must be addressed. Jensen Huang and Tim Teter have confirmed they will appear for their transcribed interviews on December 1 and December 2 as previously planned. We remain committed to getting answers on the mass smuggling of NVIDIA products, their diversion for Chinese military purposes, and their key role in advancing our foremost adversary’s AI capabilities.\""
+   },
+   "public_metrics": {
+    "bookmark_count": 456,
+    "impression_count": 419861,
+    "like_count": 2831,
+    "quote_count": 97,
+    "reply_count": 231,
+    "retweet_count": 694
+   },
+   "text": "Statement on Jensen Huang's Reinstatement at NVIDIA\n\nChairmen John Moolenaar (R-MI) of the Select Committee on China, Rick Crawford (R-AR) of the Permanent Select Committee on Intelligence, and Brian Mast (R-FL) of the Foreign Affairs Committee jointly released the following"
+  },
+  {
+   "author_id": "75367781",
+   "conversation_id": "2125004925679571370",
+   "created_at": "2026-11-23T23:13:49.000Z",
+   "edit_history_tweet_ids": [
+    "2125004925679571370"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 22,
+      "id": "814103950404239360",
+      "start": 9,
+      "username": "RepBrianMast"
+     },
+     {
+      "end": 37,
+      "id": "2696643955",
+      "start": 24,
+      "username": "RepMoolenaar"
+     },
+     {
+      "end": 59,
+      "id": "233693291",
+      "start": 43,
+      "username": "RepRickCrawford"
+     }
+    ],
+    "urls": [
+     {
+      "description": "WASHINGTON, D.C. – Chairmen Mast, Moolenaar, and Crawford released the following statement:",
+      "display_url": "foreignaffairs.house.gov/news/press-rel…",
+      "end": 134,
+      "expanded_url": "https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-moolenaar-and-crawford-release-statement-on-jensen-huang-s-reinstatement",
+      "images": [
+       {
+        "height": 2084,
+        "url": "https://pbs.twimg.com/news_img/2125004933757878272/AMZJ6V4e?format=jpg&name=orig",
+        "width": 2084
+       },
+       {
+        "height": 150,
+        "url": "https://pbs.twimg.com/news_img/2125004933757878272/AMZJ6V4e?format=jpg&name=150x150",
+        "width": 150
+       }
+      ],
+      "start": 111,
+      "status": 200,
+      "title": "Chairmen Mast, Moolenaar, and Crawford Release Statement on Jensen Huang's Reinstatement | Republican Foreign Affairs Committee",
+      "unwound_url": "https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-moolenaar-and-crawford-release-statement-on-jensen-huang-s-reinstatement",
+      "url": "https://t.co/mUmdoMOC3R"
+     }
+    ]
+   },
+   "id": "2125004925679571370",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 21,
+    "impression_count": 37374,
+    "like_count": 83,
+    "quote_count": 6,
+    "reply_count": 12,
+    "retweet_count": 29
+   },
+   "text": "Chairmen @RepBrianMast, @RepMoolenaar, and @RepRickCrawford Release Statement On Jensen Huang's Reinstatement.\nhttps://t.co/mUmdoMOC3R"
+  },
+  {
+   "author_id": "1619059471484948480",
+   "conversation_id": "2122714105727643985",
+   "created_at": "2026-11-17T15:30:55.000Z",
+   "edit_history_tweet_ids": [
+    "2122714105727643985"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 32,
+      "id": "2070631956824698880",
+      "start": 20,
+      "username": "JensenHuang"
+     },
+     {
+      "end": 50,
+      "id": "75367781",
+      "start": 34,
+      "username": "HouseForeignGOP"
+     },
+     {
+      "end": 62,
+      "id": "1501588745103060993",
+      "start": 51,
+      "username": "HouseIntel"
+     }
+    ],
+    "urls": [
+     {
+      "display_url": "pic.x.com/PwX3XTToDs",
+      "end": 86,
+      "expanded_url": "https://x.com/ChinaSelect/status/2122714105727643985/photo/1",
+      "media_key": "3_2122713978509918208",
+      "start": 63,
+      "url": "https://t.co/PwX3XTToDs"
+     }
+    ]
+   },
+   "id": "2122714105727643985",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 111,
+    "impression_count": 88526,
+    "like_count": 705,
+    "quote_count": 28,
+    "reply_count": 84,
+    "retweet_count": 151
+   },
+   "text": "See you December 1, @JensenHuang.\n@HouseForeignGOP @HouseIntel https://t.co/PwX3XTToDs"
+  },
+  {
+   "author_id": "1501588745103060993",
+   "conversation_id": "2122710141724172538",
+   "created_at": "2026-11-17T15:15:10.000Z",
+   "edit_history_tweet_ids": [
+    "2122710141724172538"
+   ],
+   "id": "2122710141724172538",
+   "lang": "en",
+   "note_tweet": {
+    "entities": {
+     "mentions": [
+      {
+       "end": 348,
+       "id": "814103950404239360",
+       "start": 335,
+       "username": "RepBrianMast"
+      },
+      {
+       "end": 365,
+       "id": "233693291",
+       "start": 349,
+       "username": "RepRickCrawford"
+      },
+      {
+       "end": 379,
+       "id": "2696643955",
+       "start": 366,
+       "username": "RepMoolenaar"
+      }
+     ],
+     "urls": [
+      {
+       "display_url": "intelligence.house.gov/2026/11/17/jen…",
+       "end": 405,
+       "expanded_url": "https://intelligence.house.gov/2026/11/17/jensen-huang-and-nvidia-agree-to-appear-before-congress/",
+       "start": 382,
+       "url": "https://t.co/LcG0HQQRsh"
+      }
+     ]
+    },
+    "text": "“We look forward to hearing from Jensen Huang and Tim Teter on their roles in a potential breach of our national security. The American people need answers on Mr. Huang and Nvidia’s role in allowing dangerous PRC actors to access our most advanced chips, as well as the role of a potential Chinese intelligence asset in this scandal.”\n@RepBrianMast\n@RepRickCrawford\n@RepMoolenaar \n\nhttps://t.co/LcG0HQQRsh"
+   },
+   "public_metrics": {
+    "bookmark_count": 1,
+    "impression_count": 1637,
+    "like_count": 5,
+    "quote_count": 2,
+    "reply_count": 5,
+    "retweet_count": 2
+   },
+   "text": "“We look forward to hearing from Jensen Huang and Tim Teter on their roles in a potential breach of our national security. The American people need answers on Mr. Huang and Nvidia’s role in allowing dangerous PRC actors to access our most advanced chips, as well as the role of a"
+  },
+  {
+   "author_id": "75367781",
+   "conversation_id": "2122708274982142152",
+   "created_at": "2026-11-17T15:07:45.000Z",
+   "edit_history_tweet_ids": [
+    "2122708274982142152"
+   ],
+   "id": "2122708274982142152",
+   "lang": "en",
+   "note_tweet": {
+    "entities": {
+     "mentions": [
+      {
+       "end": 348,
+       "id": "814103950404239360",
+       "start": 335,
+       "username": "RepBrianMast"
+      },
+      {
+       "end": 365,
+       "id": "233693291",
+       "start": 349,
+       "username": "RepRickCrawford"
+      },
+      {
+       "end": 379,
+       "id": "2696643955",
+       "start": 366,
+       "username": "RepMoolenaar"
+      }
+     ],
+     "urls": [
+      {
+       "display_url": "foreignaffairs.house.gov/news/press-rel…",
+       "end": 404,
+       "expanded_url": "https://foreignaffairs.house.gov/news/press-releases/jensen-huang-and-nvidia-agree-to-appear-before-congress",
+       "start": 381,
+       "url": "https://t.co/QOGxWzEXFA"
+      }
+     ]
+    },
+    "text": "“We look forward to hearing from Jensen Huang and Tim Teter on their roles in a potential breach of our national security. The American people need answers on Mr. Huang and Nvidia’s role in allowing dangerous PRC actors to access our most advanced chips, as well as the role of a potential Chinese intelligence asset in this scandal.” @RepBrianMast @RepRickCrawford @RepMoolenaar\n\nhttps://t.co/QOGxWzEXFA"
+   },
+   "public_metrics": {
+    "bookmark_count": 12,
+    "impression_count": 10628,
+    "like_count": 62,
+    "quote_count": 6,
+    "reply_count": 22,
+    "retweet_count": 23
+   },
+   "text": "“We look forward to hearing from Jensen Huang and Tim Teter on their roles in a potential breach of our national security. The American people need answers on Mr. Huang and Nvidia’s role in allowing dangerous PRC actors to access our most advanced chips, as well as the role of a"
+  },
+  {
+   "author_id": "1619059471484948480",
+   "conversation_id": "2122705311865938137",
+   "created_at": "2026-11-17T14:55:58.000Z",
+   "edit_history_tweet_ids": [
+    "2122705311865938137"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 64,
+      "id": "110541296",
+      "start": 52,
+      "username": "CommerceGov"
+     },
+     {
+      "end": 120,
+      "id": "2696643955",
+      "start": 107,
+      "username": "RepMoolenaar"
+     }
+    ],
+    "urls": [
+     {
+      "display_url": "pic.x.com/iJpjqq78hP",
+      "end": 233,
+      "expanded_url": "https://x.com/ChinaSelect/status/2122705311865938137/video/1",
+      "media_key": "13_2122705182521733120",
+      "start": 210,
+      "url": "https://t.co/iJpjqq78hP"
+     }
+    ]
+   },
+   "id": "2122705311865938137",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 15,
+    "impression_count": 9308,
+    "like_count": 143,
+    "quote_count": 5,
+    "reply_count": 22,
+    "retweet_count": 56
+   },
+   "text": "If the U.S. wants to win the AI race against China, @CommerceGov needs to update its entity list. Chairman @RepMoolenaar sounds the alarm on the national security concerns raised by the ongoing NVIDIA scandal. https://t.co/iJpjqq78hP"
+  },
+  {
+   "author_id": "75367781",
+   "conversation_id": "2122163309764087818",
+   "created_at": "2026-11-16T03:02:15.000Z",
+   "edit_history_tweet_ids": [
+    "2122163228243275841",
+    "2122163309764087818"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 14,
+      "id": "814103950404239360",
+      "start": 1,
+      "username": "RepBrianMast"
+     }
+    ],
+    "urls": [
+     {
+      "display_url": "pic.x.com/BsUp4BpOQ7",
+      "end": 266,
+      "expanded_url": "https://x.com/HouseForeignGOP/status/2122163309764087818/video/1",
+      "media_key": "13_2122162655418888192",
+      "start": 243,
+      "url": "https://t.co/BsUp4BpOQ7"
+     }
+    ]
+   },
+   "id": "2122163309764087818",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 47,
+    "impression_count": 46709,
+    "like_count": 518,
+    "quote_count": 20,
+    "reply_count": 181,
+    "retweet_count": 145
+   },
+   "text": ".@RepBrianMast: I swore an oath to the United States of America, not the United States of NVIDIA. \n\nOur most advanced chips should never end up in the hands of China. Americans deserve to know how this happened and we will be getting answers. https://t.co/BsUp4BpOQ7"
+  },
+  {
+   "author_id": "75367781",
+   "conversation_id": "2122163228243275841",
+   "created_at": "2026-11-16T03:01:56.000Z",
+   "edit_history_tweet_ids": [
+    "2122163228243275841",
+    "2122163309764087818"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 13,
+      "id": "814103950404239360",
+      "start": 0,
+      "username": "RepBrianMast"
+     }
+    ],
+    "urls": [
+     {
+      "display_url": "pic.x.com/zuxwC4L34U",
+      "end": 265,
+      "expanded_url": "https://x.com/HouseForeignGOP/status/2122163228243275841/video/1",
+      "media_key": "13_2122162655418888192",
+      "start": 242,
+      "url": "https://t.co/zuxwC4L34U"
+     }
+    ]
+   },
+   "id": "2122163228243275841",
+   "in_reply_to_user_id": "814103950404239360",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 897,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "@RepBrianMast: I swore an oath to the United States of America, not the United States of NVIDIA. \n\nOur most advanced chips should never end up in the hands of China. Americans deserve to know how this happened and we will be getting answers. https://t.co/zuxwC4L34U"
+  },
+  {
+   "author_id": "1619059471484948480",
+   "conversation_id": "2122072752924565959",
+   "created_at": "2026-11-15T21:02:25.000Z",
+   "edit_history_tweet_ids": [
+    "2122064579308158989",
+    "2122072698972975554",
+    "2122072752924565959"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 121,
+      "id": "2696643955",
+      "start": 108,
+      "username": "RepMoolenaar"
+     },
+     {
+      "end": 142,
+      "id": "205392468",
+      "start": 128,
+      "username": "FaceTheNation"
+     }
+    ],
+    "urls": [
+     {
+      "display_url": "pic.x.com/RbxmXIIF8M",
+      "end": 296,
+      "expanded_url": "https://x.com/ChinaSelect/status/2122072752924565959/video/1",
+      "media_key": "13_2122064551747219456",
+      "start": 273,
+      "url": "https://t.co/RbxmXIIF8M"
+     }
+    ]
+   },
+   "id": "2122072752924565959",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 20,
+    "impression_count": 12226,
+    "like_count": 155,
+    "quote_count": 8,
+    "reply_count": 48,
+    "retweet_count": 66
+   },
+   "text": "Recent developments in the ongoing NVIDIA scandal have raised alarming national security concerns. Chairman @RepMoolenaar joins @FacetheNation to lay out why Congress must safeguard Americas AI dominance by codifying crucial export control legislation in the coming weeks. https://t.co/RbxmXIIF8M"
+  },
+  {
+   "author_id": "1619059471484948480",
+   "conversation_id": "2121064505367240850",
+   "created_at": "2026-11-13T02:16:00.000Z",
+   "edit_history_tweet_ids": [
+    "2121064505367240850"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 134,
+      "id": "75367781",
+      "start": 118,
+      "username": "HouseForeignGOP"
+     },
+     {
+      "end": 146,
+      "id": "1501588745103060993",
+      "start": 135,
+      "username": "HouseIntel"
+     }
+    ],
+    "urls": [
+     {
+      "display_url": "pic.x.com/zfqqVLmqqa",
+      "end": 170,
+      "expanded_url": "https://x.com/ChinaSelect/status/2121064505367240850/photo/1",
+      "media_key": "3_2121049027307311104",
+      "start": 147,
+      "url": "https://t.co/zfqqVLmqqa"
+     }
+    ]
+   },
+   "id": "2121064505367240850",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 2482,
+    "impression_count": 2423569,
+    "like_count": 8579,
+    "quote_count": 525,
+    "reply_count": 959,
+    "retweet_count": 1557
+   },
+   "text": "Jensen Huang has until 8 PM ET tomorrow night to accept the request of our three committees or he will be subpoenaed. @HouseForeignGOP @HouseIntel https://t.co/zfqqVLmqqa"
+  },
+  {
+   "author_id": "75367781",
+   "conversation_id": "2121047769825595558",
+   "created_at": "2026-11-13T01:09:30.000Z",
+   "edit_history_tweet_ids": [
+    "2121047769825595558"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 22,
+      "id": "814103950404239360",
+      "start": 9,
+      "username": "RepBrianMast"
+     },
+     {
+      "end": 37,
+      "id": "2696643955",
+      "start": 24,
+      "username": "RepMoolenaar"
+     },
+     {
+      "end": 60,
+      "id": "233693291",
+      "start": 44,
+      "username": "RepRickCrawford"
+     },
+     {
+      "end": 98,
+      "id": "2070631956824698880",
+      "start": 86,
+      "username": "JensenHuang"
+     },
+     {
+      "end": 110,
+      "id": "61559439",
+      "start": 103,
+      "username": "nvidia"
+     }
+    ]
+   },
+   "id": "2121047769825595558",
+   "lang": "en",
+   "note_tweet": {
+    "entities": {
+     "mentions": [
+      {
+       "end": 22,
+       "id": "814103950404239360",
+       "start": 9,
+       "username": "RepBrianMast"
+      },
+      {
+       "end": 37,
+       "id": "2696643955",
+       "start": 24,
+       "username": "RepMoolenaar"
+      },
+      {
+       "end": 56,
+       "id": "233693291",
+       "start": 40,
+       "username": "RepRickCrawford"
+      },
+      {
+       "end": 94,
+       "id": "2070631956824698880",
+       "start": 82,
+       "username": "JensenHuang"
+      },
+      {
+       "end": 106,
+       "id": "61559439",
+       "start": 99,
+       "username": "nvidia"
+      }
+     ],
+     "urls": [
+      {
+       "display_url": "foreignaffairs.house.gov/news/press-rel…",
+       "end": 282,
+       "expanded_url": "https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-moolenaar-and-crawford-send-second-request-to-jensen-huang-and-nvidia-to-brief-congress-on-the-chinese-intelligence-asset",
+       "start": 259,
+       "url": "https://t.co/j1VAEsN5MU"
+      }
+     ]
+    },
+    "text": "Chairmen @RepBrianMast, @RepMoolenaar & @RepRickCrawford sent a second request to @JensenHuang and @nvidia to appear before Congress on Huang's interactions with Megaspeed executive Alice Huang, and the risks to our national security.\n\nRead the release here: https://t.co/j1VAEsN5MU"
+   },
+   "public_metrics": {
+    "bookmark_count": 7,
+    "impression_count": 5391,
+    "like_count": 23,
+    "quote_count": 5,
+    "reply_count": 3,
+    "retweet_count": 13
+   },
+   "text": "Chairmen @RepBrianMast, @RepMoolenaar &amp; @RepRickCrawford sent a second request to @JensenHuang and @nvidia to appear before Congress on Huang's interactions with Megaspeed executive Alice Huang, and the risks to our national security.\n\nRead the release here:"
+  },
+  {
+   "author_id": "1619059471484948480",
+   "conversation_id": "2121037829421826087",
+   "created_at": "2026-11-13T00:30:00.000Z",
+   "edit_history_tweet_ids": [
+    "2121037829421826087"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 67,
+      "id": "2696643955",
+      "start": 54,
+      "username": "RepMoolenaar"
+     },
+     {
+      "end": 86,
+      "id": "1217198127591186437",
+      "start": 75,
+      "username": "NewsNation"
+     }
+    ],
+    "urls": [
+     {
+      "display_url": "pic.x.com/QPQpT4OPhU",
+      "end": 218,
+      "expanded_url": "https://x.com/ChinaSelect/status/2121037829421826087/video/1",
+      "media_key": "13_2120989460703641600",
+      "start": 195,
+      "url": "https://t.co/QPQpT4OPhU"
+     }
+    ]
+   },
+   "id": "2121037829421826087",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 17,
+    "impression_count": 13779,
+    "like_count": 121,
+    "quote_count": 7,
+    "reply_count": 16,
+    "retweet_count": 42
+   },
+   "text": "“NVIDIA has a serious credibility problem.”\n\nChairman @RepMoolenaar joined @NewsNation to reaffirm why the former NVIDIA CEO needs to address alarming national security concerns before Congress. https://t.co/QPQpT4OPhU"
+  },
+  {
+   "author_id": "1619059471484948480",
+   "conversation_id": "2120933783398715609",
+   "created_at": "2026-11-12T17:36:33.000Z",
+   "edit_history_tweet_ids": [
+    "2120933783398715609"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 33,
+      "id": "2696643955",
+      "start": 20,
+      "username": "RepMoolenaar"
+     },
+     {
+      "end": 53,
+      "id": "56413858",
+      "start": 41,
+      "username": "FoxBusiness"
+     },
+     {
+      "end": 82,
+      "id": "2070631956824698880",
+      "start": 70,
+      "username": "JensenHuang"
+     }
+    ],
+    "urls": [
+     {
+      "display_url": "pic.x.com/4z3pxl8fEs",
+      "end": 211,
+      "expanded_url": "https://x.com/ChinaSelect/status/2120933783398715609/video/1",
+      "media_key": "13_2120933725105983488",
+      "start": 188,
+      "url": "https://t.co/4z3pxl8fEs"
+     }
+    ]
+   },
+   "id": "2120933783398715609",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 10,
+    "impression_count": 7379,
+    "like_count": 111,
+    "quote_count": 6,
+    "reply_count": 14,
+    "retweet_count": 46
+   },
+   "text": "Yesterday, Chairman @RepMoolenaar joined @FoxBusiness and warned that @JensenHuang must testify before congress to address the national security concerns implicated in the NVIDIA scandal. https://t.co/4z3pxl8fEs"
+  },
+  {
+   "author_id": "1619059471484948480",
+   "conversation_id": "2120904763630060015",
+   "created_at": "2026-11-12T15:41:14.000Z",
+   "edit_history_tweet_ids": [
+    "2120904763630060015"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 22,
+      "id": "2696643955",
+      "start": 9,
+      "username": "RepMoolenaar"
+     },
+     {
+      "end": 110,
+      "id": "61559439",
+      "start": 103,
+      "username": "nvidia"
+     }
+    ],
+    "urls": [
+     {
+      "display_url": "pic.x.com/sCJIYnE7Wo",
+      "end": 135,
+      "expanded_url": "https://x.com/ChinaSelect/status/2120904763630060015/photo/1",
+      "media_key": "3_2120904748094152704",
+      "start": 112,
+      "url": "https://t.co/sCJIYnE7Wo"
+     }
+    ]
+   },
+   "id": "2120904763630060015",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 587,
+    "impression_count": 756399,
+    "like_count": 1501,
+    "quote_count": 205,
+    "reply_count": 252,
+    "retweet_count": 322
+   },
+   "text": "Chairman @RepMoolenaar released the following statement in the wake of Jensen Huang's resignation from @NVIDIA: https://t.co/sCJIYnE7Wo"
+  },
+  {
+   "author_id": "1619059471484948480",
+   "conversation_id": "2120649017759777187",
+   "created_at": "2026-11-11T22:45:00.000Z",
+   "edit_history_tweet_ids": [
+    "2120649017759777187"
+   ],
+   "id": "2120649017759777187",
+   "lang": "en",
+   "note_tweet": {
+    "entities": {
+     "urls": [
+      {
+       "display_url": "reuters.com/world/pla-link…",
+       "end": 405,
+       "expanded_url": "https://www.reuters.com/world/pla-linked-chinese-university-bought-nvidia-h200-chips-despite-us-blacklist-2026-11-11/?taid=6af3fb0922159d00010a0990&utm_campaign=trueAnthem:+Trending+Content&utm_medium=trueAnthem&utm_source=twitter",
+       "start": 382,
+       "url": "https://t.co/4t6VnOYks0"
+      }
+     ]
+    },
+    "text": "A Chinese university with deep ties to the Chinese military purchased NVIDIA’s advanced H200 AI chips last month despite being on the U.S. export blacklist, exposing gaps in efforts to prevent the CCP from accessing critical American technology.\n\nCongress must close these gaps and secure American AI dominance by advancing stronger bipartisan export controls in the year-end NDAA. https://t.co/4t6VnOYks0"
+   },
+   "public_metrics": {
+    "bookmark_count": 56,
+    "impression_count": 17556,
+    "like_count": 331,
+    "quote_count": 16,
+    "reply_count": 29,
+    "retweet_count": 141
+   },
+   "text": "A Chinese university with deep ties to the Chinese military purchased NVIDIA’s advanced H200 AI chips last month despite being on the U.S. export blacklist, exposing gaps in efforts to prevent the CCP from accessing critical American technology.\n\nCongress must close these gaps"
+  },
+  {
+   "author_id": "1619059471484948480",
+   "conversation_id": "2120269783031796062",
+   "created_at": "2026-11-10T21:38:03.000Z",
+   "edit_history_tweet_ids": [
+    "2120269783031796062"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "pic.x.com/3N0BuZX1pD",
+      "end": 270,
+      "expanded_url": "https://x.com/ChinaSelect/status/2120269783031796062/video/1",
+      "media_key": "13_2120269661413470208",
+      "start": 247,
+      "url": "https://t.co/3N0BuZX1pD"
+     }
+    ]
+   },
+   "id": "2120269783031796062",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 53,
+    "impression_count": 28240,
+    "like_count": 317,
+    "quote_count": 17,
+    "reply_count": 62,
+    "retweet_count": 127
+   },
+   "text": "Watch to learn how NVIDIA CEO Jensen Huang’s romantic relationship with a Chinese spy and former Megaspeed executive affects the AI race and America’s national security. Congress must pass bipartisan export control legislation to protect America. https://t.co/3N0BuZX1pD"
+  },
+  {
+   "author_id": "1619059471484948480",
+   "conversation_id": "2120253048551575591",
+   "created_at": "2026-11-10T20:31:33.000Z",
+   "edit_history_tweet_ids": [
+    "2120253048551575591"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 20,
+      "id": "2467791",
+      "start": 5,
+      "username": "washingtonpost"
+     }
+    ]
+   },
+   "id": "2120253048551575591",
+   "lang": "en",
+   "note_tweet": {
+    "entities": {
+     "mentions": [
+      {
+       "end": 20,
+       "id": "2467791",
+       "start": 5,
+       "username": "washingtonpost"
+      }
+     ],
+     "urls": [
+      {
+       "display_url": "washingtonpost.com/opinions/2026/…",
+       "end": 352,
+       "expanded_url": "https://www.washingtonpost.com/opinions/2026/11/10/jensen-huang-scandal-sends-message-chip-controls/",
+       "start": 329,
+       "url": "https://t.co/F9vUhlZj3B"
+      }
+     ]
+    },
+    "text": "This @washingtonpost op-ed is right. As shocking as the recent Nvidia news is, it’s likely only the tip of the iceberg. China is willing to do anything they can to obtain advanced chips, and these scandals will keep on happening unless Congress passes common-sense export control legislation supposed by both sides of the aisle. https://t.co/F9vUhlZj3B"
+   },
+   "public_metrics": {
+    "bookmark_count": 37,
+    "impression_count": 56193,
+    "like_count": 295,
+    "quote_count": 18,
+    "reply_count": 40,
+    "retweet_count": 114
+   },
+   "text": "This @washingtonpost op-ed is right. As shocking as the recent Nvidia news is, it’s likely only the tip of the iceberg. China is willing to do anything they can to obtain advanced chips, and these scandals will keep on happening unless Congress passes common-sense export control"
+  },
+  {
+   "author_id": "1619059471484948480",
+   "conversation_id": "2120230007381610775",
+   "created_at": "2026-11-10T19:00:00.000Z",
+   "edit_history_tweet_ids": [
+    "2120230007381610775"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 22,
+      "id": "2696643955",
+      "start": 9,
+      "username": "RepMoolenaar"
+     },
+     {
+      "end": 220,
+      "id": "814103950404239360",
+      "start": 207,
+      "username": "RepBrianMast"
+     },
+     {
+      "end": 251,
+      "id": "233693291",
+      "start": 235,
+      "username": "RepRickCrawford"
+     }
+    ]
+   },
+   "id": "2120230007381610775",
+   "lang": "en",
+   "note_tweet": {
+    "entities": {
+     "mentions": [
+      {
+       "end": 22,
+       "id": "2696643955",
+       "start": 9,
+       "username": "RepMoolenaar"
+      },
+      {
+       "end": 220,
+       "id": "814103950404239360",
+       "start": 207,
+       "username": "RepBrianMast"
+      },
+      {
+       "end": 251,
+       "id": "233693291",
+       "start": 235,
+       "username": "RepRickCrawford"
+      }
+     ],
+     "urls": [
+      {
+       "display_url": "cnbc.com/2026/11/10/moo…",
+       "end": 497,
+       "expanded_url": "https://www.cnbc.com/2026/11/10/moolenaar-nvidia-jensen-huang-affair-chinese-spy.html",
+       "start": 474,
+       "url": "https://t.co/Irqlw2JVYQ"
+      }
+     ]
+    },
+    "text": "Chairman @RepMoolenaar said it best: “We have basically a Cold War race with technology. We cannot allow the premier company at the forefront of this to, in some way, be irresponsible.”\n\nMoolenaar, Chairman @RepBrianMast, and Chairman @RepRickCrawford have sent a letter to NVIDIA CEO Jensen Huang requesting he appear before their three committees amid reports raising serious national security concerns about the PRC’s access to sensitive U.S. technology and information. https://t.co/Irqlw2JVYQ"
+   },
+   "public_metrics": {
+    "bookmark_count": 24,
+    "impression_count": 9759,
+    "like_count": 180,
+    "quote_count": 6,
+    "reply_count": 14,
+    "retweet_count": 66
+   },
+   "text": "Chairman @RepMoolenaar said it best: “We have basically a Cold War race with technology. We cannot allow the premier company at the forefront of this to, in some way, be irresponsible.”\n\nMoolenaar, Chairman @RepBrianMast, and Chairman @RepRickCrawford have sent a letter to NVIDIA"
+  },
+  {
+   "author_id": "1619059471484948480",
+   "conversation_id": "2120203582624461181",
+   "created_at": "2026-11-10T17:15:00.000Z",
+   "edit_history_tweet_ids": [
+    "2120203582624461181"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 79,
+      "id": "2696643955",
+      "start": 66,
+      "username": "RepMoolenaar"
+     },
+     {
+      "end": 95,
+      "id": "1367531",
+      "start": 87,
+      "username": "FoxNews"
+     },
+     {
+      "end": 117,
+      "id": "61559439",
+      "start": 110,
+      "username": "nvidia"
+     }
+    ],
+    "urls": [
+     {
+      "display_url": "pic.x.com/axL45Hg6tY",
+      "end": 263,
+      "expanded_url": "https://x.com/ChinaSelect/status/2120203582624461181/video/1",
+      "media_key": "13_2120196316210819072",
+      "start": 240,
+      "url": "https://t.co/axL45Hg6tY"
+     }
+    ]
+   },
+   "id": "2120203582624461181",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 38,
+    "impression_count": 13882,
+    "like_count": 413,
+    "quote_count": 14,
+    "reply_count": 50,
+    "retweet_count": 145
+   },
+   "text": "The CCP will do anything to win the AI race. Last night, Chairman @RepMoolenaar joined @FoxNews to talk about @Nvidia and why the U.S. must strengthen guardrails protecting American-made technology to maintain its dominance in the AI race. https://t.co/axL45Hg6tY"
+  },
+  {
+   "author_id": "75367781",
+   "conversation_id": "2119903474288627821",
+   "created_at": "2026-11-09T21:22:28.000Z",
+   "edit_history_tweet_ids": [
+    "2119901145019621734",
+    "2119903474288627821"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 22,
+      "id": "814103950404239360",
+      "start": 9,
+      "username": "RepBrianMast"
+     }
+    ],
+    "urls": [
+     {
+      "display_url": "pic.x.com/5e16JAPJn2",
+      "end": 302,
+      "expanded_url": "https://x.com/HouseForeignGOP/status/2119903474288627821/video/1",
+      "media_key": "13_2119900196230373376",
+      "start": 279,
+      "url": "https://t.co/5e16JAPJn2"
+     }
+    ]
+   },
+   "id": "2119903474288627821",
+   "lang": "en",
+   "note_tweet": {
+    "entities": {
+     "mentions": [
+      {
+       "end": 22,
+       "id": "814103950404239360",
+       "start": 9,
+       "username": "RepBrianMast"
+      }
+     ]
+    },
+    "text": "Chairman @RepBrianMast: China will lie, cheat, and steal to get ahold of our most advanced AI technology.\n\nThis situation with NVIDIA’s CEO is a massive concern for the national security of the United States. This is a great example of why we need AI export control bills making sure China can never get their hands on our most advanced technology."
+   },
+   "public_metrics": {
+    "bookmark_count": 27,
+    "impression_count": 14207,
+    "like_count": 188,
+    "quote_count": 15,
+    "reply_count": 61,
+    "retweet_count": 62
+   },
+   "text": "Chairman @RepBrianMast: China will lie, cheat, and steal to get ahold of our most advanced AI technology.\n\nThis situation with NVIDIA’s CEO is a massive concern for the national security of the United States. This is a great example of why we need AI export control bills making https://t.co/5e16JAPJn2"
+  },
+  {
+   "author_id": "75367781",
+   "conversation_id": "2119901145019621734",
+   "created_at": "2026-11-09T21:13:13.000Z",
+   "edit_history_tweet_ids": [
+    "2119901145019621734",
+    "2119903474288627821"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 22,
+      "id": "814103950404239360",
+      "start": 9,
+      "username": "RepBrianMast"
+     }
+    ],
+    "urls": [
+     {
+      "display_url": "pic.x.com/nIswurOc07",
+      "end": 303,
+      "expanded_url": "https://x.com/HouseForeignGOP/status/2119901145019621734/video/1",
+      "media_key": "13_2119900196230373376",
+      "start": 280,
+      "url": "https://t.co/nIswurOc07"
+     }
+    ]
+   },
+   "id": "2119901145019621734",
+   "lang": "en",
+   "note_tweet": {
+    "entities": {
+     "mentions": [
+      {
+       "end": 22,
+       "id": "814103950404239360",
+       "start": 9,
+       "username": "RepBrianMast"
+      }
+     ]
+    },
+    "text": "Chairman @RepBrianMast: China will lie, cheat, and steal to get ahold of our most advanced AI technology.\n\nThis situation with NVIDIA’s CEO is a massive concern for the national security of the United States. This is a great example of why we need AI export control bills, making sure China can never get their hands on our most advanced technology."
+   },
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 1059,
+    "like_count": 2,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 1
+   },
+   "text": "Chairman @RepBrianMast: China will lie, cheat, and steal to get ahold of our most advanced AI technology.\n\nThis situation with NVIDIA’s CEO is a massive concern for the national security of the United States. This is a great example of why we need AI export control bills, making https://t.co/nIswurOc07"
+  },
+  {
+   "author_id": "1619059471484948480",
+   "conversation_id": "2119806643219161142",
+   "created_at": "2026-11-09T14:57:42.000Z",
+   "edit_history_tweet_ids": [
+    "2119806643219161142"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 29,
+      "id": "2696643955",
+      "start": 16,
+      "username": "RepMoolenaar"
+     },
+     {
+      "end": 53,
+      "id": "814103950404239360",
+      "start": 40,
+      "username": "RepBrianMast"
+     },
+     {
+      "end": 84,
+      "id": "233693291",
+      "start": 68,
+      "username": "RepRickCrawford"
+     },
+     {
+      "end": 130,
+      "id": "2070631956824698880",
+      "start": 118,
+      "username": "JensenHuang"
+     }
+    ],
+    "urls": [
+     {
+      "display_url": "pic.x.com/eSZBnw3pkE",
+      "end": 296,
+      "expanded_url": "https://x.com/ChinaSelect/status/2119806643219161142/photo/1",
+      "media_key": "3_2119806458405511168",
+      "start": 273,
+      "url": "https://t.co/eSZBnw3pkE"
+     }
+    ]
+   },
+   "id": "2119806643219161142",
+   "lang": "en",
+   "note_tweet": {
+    "entities": {
+     "mentions": [
+      {
+       "end": 29,
+       "id": "2696643955",
+       "start": 16,
+       "username": "RepMoolenaar"
+      },
+      {
+       "end": 53,
+       "id": "814103950404239360",
+       "start": 40,
+       "username": "RepBrianMast"
+      },
+      {
+       "end": 84,
+       "id": "233693291",
+       "start": 68,
+       "username": "RepRickCrawford"
+      },
+      {
+       "end": 130,
+       "id": "2070631956824698880",
+       "start": 118,
+       "username": "JensenHuang"
+      }
+     ]
+    },
+    "text": "ICYMI: Chairman @RepMoolenaar, Chairman @RepBrianMast, and Chairman @RepRickCrawford have sent a letter to NVIDIA CEO @JensenHuang asking him to appear before their three committees this month. The letter expresses concerns over NVIDIA’s security protocols against foreign adversary espionage and Mr. Huang’s reported ties to a Chinese intelligence-linked executive of a Singapore-based data center company."
+   },
+   "public_metrics": {
+    "bookmark_count": 193,
+    "impression_count": 235332,
+    "like_count": 803,
+    "quote_count": 54,
+    "reply_count": 56,
+    "retweet_count": 323
+   },
+   "text": "ICYMI: Chairman @RepMoolenaar, Chairman @RepBrianMast, and Chairman @RepRickCrawford have sent a letter to NVIDIA CEO @JensenHuang asking him to appear before their three committees this month. The letter expresses concerns over NVIDIA’s security protocols against foreign https://t.co/eSZBnw3pkE"
+  },
+  {
+   "author_id": "1619059471484948480",
+   "conversation_id": "2118452107590189291",
+   "created_at": "2026-11-05T21:15:16.000Z",
+   "edit_history_tweet_ids": [
+    "2118452107590189291"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 22,
+      "id": "2696643955",
+      "start": 9,
+      "username": "RepMoolenaar"
+     },
+     {
+      "end": 46,
+      "id": "814103950404239360",
+      "start": 33,
+      "username": "RepBrianMast"
+     },
+     {
+      "end": 77,
+      "id": "233693291",
+      "start": 61,
+      "username": "RepRickCrawford"
+     }
+    ],
+    "urls": [
+     {
+      "display_url": "pic.x.com/0HO0qAFUEM",
+      "end": 299,
+      "expanded_url": "https://x.com/ChinaSelect/status/2118452107590189291/photo/1",
+      "media_key": "3_2118452104679317504",
+      "start": 276,
+      "url": "https://t.co/0HO0qAFUEM"
+     }
+    ]
+   },
+   "id": "2118452107590189291",
+   "lang": "en",
+   "note_tweet": {
+    "entities": {
+     "mentions": [
+      {
+       "end": 22,
+       "id": "2696643955",
+       "start": 9,
+       "username": "RepMoolenaar"
+      },
+      {
+       "end": 46,
+       "id": "814103950404239360",
+       "start": 33,
+       "username": "RepBrianMast"
+      },
+      {
+       "end": 77,
+       "id": "233693291",
+       "start": 61,
+       "username": "RepRickCrawford"
+      }
+     ]
+    },
+    "text": "Chairman @RepMoolenaar, Chairman @RepBrianMast, and Chairman @RepRickCrawford have sent a letter to NVIDIA CEO Jensen Huang asking him to appear before their three committees this month. The letter expresses concerns over NVIDIA’s security protocols against foreign adversary espionage and Mr. Huang’s reported ties to a Chinese intelligence-linked executive of a Singapore-based data center company."
+   },
+   "public_metrics": {
+    "bookmark_count": 89,
+    "impression_count": 52795,
+    "like_count": 438,
+    "quote_count": 27,
+    "reply_count": 42,
+    "retweet_count": 196
+   },
+   "text": "Chairman @RepMoolenaar, Chairman @RepBrianMast, and Chairman @RepRickCrawford have sent a letter to NVIDIA CEO Jensen Huang asking him to appear before their three committees this month. The letter expresses concerns over NVIDIA’s security protocols against foreign adversary https://t.co/0HO0qAFUEM"
+  },
+  {
+   "author_id": "75367781",
+   "conversation_id": "2118436484156195159",
+   "created_at": "2026-11-05T20:13:11.000Z",
+   "edit_history_tweet_ids": [
+    "2118436484156195159"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 22,
+      "id": "814103950404239360",
+      "start": 9,
+      "username": "RepBrianMast"
+     },
+     {
+      "end": 37,
+      "id": "2696643955",
+      "start": 24,
+      "username": "RepMoolenaar"
+     },
+     {
+      "end": 58,
+      "id": "233693291",
+      "start": 42,
+      "username": "RepRickCrawford"
+     },
+     {
+      "end": 99,
+      "id": "2070631956824698880",
+      "start": 87,
+      "username": "JensenHuang"
+     }
+    ]
+   },
+   "id": "2118436484156195159",
+   "lang": "en",
+   "note_tweet": {
+    "entities": {
+     "mentions": [
+      {
+       "end": 22,
+       "id": "814103950404239360",
+       "start": 9,
+       "username": "RepBrianMast"
+      },
+      {
+       "end": 37,
+       "id": "2696643955",
+       "start": 24,
+       "username": "RepMoolenaar"
+      },
+      {
+       "end": 58,
+       "id": "233693291",
+       "start": 42,
+       "username": "RepRickCrawford"
+      },
+      {
+       "end": 99,
+       "id": "2070631956824698880",
+       "start": 87,
+       "username": "JensenHuang"
+      }
+     ],
+     "urls": [
+      {
+       "display_url": "foreignaffairs.house.gov/news/press-rel…",
+       "end": 346,
+       "expanded_url": "https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-moolenaar-and-crawford-request-jensen-huang-brief-congress-on-link-to-chinese-intelligence-asset",
+       "start": 323,
+       "url": "https://t.co/8dazojSgB9"
+      }
+     ]
+    },
+    "text": "Chairmen @RepBrianMast, @RepMoolenaar and @RepRickCrawford sent a letter to NVIDIA CEO @JensenHuang requesting that he appear before a joint, closed-door briefing on Huang's interactions with Megaspeed executive Alice Huang, a publicly reported People's Republic of China (PRC) intelligence asset. \n\nRead the letter below: https://t.co/8dazojSgB9"
+   },
+   "public_metrics": {
+    "bookmark_count": 3,
+    "impression_count": 3621,
+    "like_count": 12,
+    "quote_count": 1,
+    "reply_count": 5,
+    "retweet_count": 5
+   },
+   "text": "Chairmen @RepBrianMast, @RepMoolenaar and @RepRickCrawford sent a letter to NVIDIA CEO @JensenHuang requesting that he appear before a joint, closed-door briefing on Huang's interactions with Megaspeed executive Alice Huang, a publicly reported People's Republic of China (PRC)"
+  },
+  {
+   "author_id": "1619059471484948480",
+   "conversation_id": "2061528826169987240",
+   "created_at": "2026-06-01T19:22:28.000Z",
+   "edit_history_tweet_ids": [
+    "2061528826169987240"
+   ],
+   "id": "2061528826169987240",
+   "lang": "en",
+   "note_tweet": {
+    "entities": {
+     "mentions": [
+      {
+       "end": 384,
+       "id": "2696643955",
+       "start": 371,
+       "username": "RepMoolenaar"
+      }
+     ],
+     "urls": [
+      {
+       "display_url": "nytimes.com/2026/06/01/bus…",
+       "end": 499,
+       "expanded_url": "https://www.nytimes.com/2026/06/01/business/economy/china-military-nvidia-chips.html",
+       "start": 476,
+       "url": "https://t.co/MHI0ya87c8"
+      }
+     ]
+    },
+    "text": "China’s military is trying to illicitly buy Nvidia chips. The Select Committee has documented that China will buy what it can and steal what it must, and this story shows once again there is a coordinated government effort in China to smuggle and steal American technology for military purposes. That is why we need smart export controls including the SCALE Act Chairman @RepMoolenaar introduced to protect our advantage in the AI race and make sure we are not arming China.  https://t.co/MHI0ya87c8"
+   },
+   "public_metrics": {
+    "bookmark_count": 41,
+    "impression_count": 19447,
+    "like_count": 394,
+    "quote_count": 13,
+    "reply_count": 53,
+    "retweet_count": 176
+   },
+   "text": "China’s military is trying to illicitly buy Nvidia chips. The Select Committee has documented that China will buy what it can and steal what it must, and this story shows once again there is a coordinated government effort in China to smuggle and steal American technology for"
+  },
+  {
+   "author_id": "1619059471484948480",
+   "conversation_id": "2052790763419836499",
+   "created_at": "2026-05-08T16:40:31.000Z",
+   "edit_history_tweet_ids": [
+    "2052790763419836499"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 99,
+      "id": "61559439",
+      "start": 92,
+      "username": "nvidia"
+     },
+     {
+      "end": 197,
+      "id": "374598930",
+      "start": 186,
+      "username": "Supermicro"
+     },
+     {
+      "end": 279,
+      "id": "3421843274",
+      "start": 265,
+      "username": "alibaba_cloud"
+     }
+    ]
+   },
+   "id": "2052790763419836499",
+   "lang": "en",
+   "note_tweet": {
+    "entities": {
+     "mentions": [
+      {
+       "end": 99,
+       "id": "61559439",
+       "start": 92,
+       "username": "nvidia"
+      },
+      {
+       "end": 197,
+       "id": "374598930",
+       "start": 186,
+       "username": "Supermicro"
+      },
+      {
+       "end": 279,
+       "id": "3421843274",
+       "start": 265,
+       "username": "alibaba_cloud"
+      }
+     ],
+     "urls": [
+      {
+       "display_url": "bloomberg.com/news/articles/…",
+       "end": 421,
+       "expanded_url": "https://www.bloomberg.com/news/articles/2026-05-08/us-said-to-suspect-nvidia-chips-smuggled-to-alibaba-via-thailand?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc3ODI0MTg0OCwiZXhwIjoxNzc4ODQ2NjQ4LCJhcnRpY2xlSWQiOiJURUxFOVVUOTZPU1QwMCIsImJjb25uZWN0SWQiOiIxMEU3MTM0QUQyNzc0ODdBODJERDEwQzU2QUMwNUEwMSJ9.c8vDR4e460ifgksTlqA_qUwSb1EkZn_vImuSd6OQIYM",
+       "start": 398,
+       "url": "https://t.co/QEQjozE7Pa"
+      }
+     ]
+    },
+    "text": "A $2.5 BILLION chip smuggling scheme tied to AI hardware raises serious concerns.\n\nAdvanced @nvidia chips, restricted since 2022, were allegedly routed through third-party brokers using @Supermicro Computer systems and may have reached China’s AI sector, including @alibaba_cloud.\n\nExport controls are only as strong as their enforcement. Time to strengthen the export control enforcement system.\n\nhttps://t.co/QEQjozE7Pa"
+   },
+   "public_metrics": {
+    "bookmark_count": 10,
+    "impression_count": 4889,
+    "like_count": 109,
+    "quote_count": 9,
+    "reply_count": 5,
+    "retweet_count": 52
+   },
+   "text": "A $2.5 BILLION chip smuggling scheme tied to AI hardware raises serious concerns.\n\nAdvanced @nvidia chips, restricted since 2022, were allegedly routed through third-party brokers using @Supermicro Computer systems and may have reached China’s AI sector, including @alibaba_cloud."
+  },
+  {
+   "author_id": "1619059471484948480",
+   "conversation_id": "2017337665733947606",
+   "created_at": "2026-01-30T20:42:34.000Z",
+   "edit_history_tweet_ids": [
+    "2017337427723976946",
+    "2017337665733947606"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 10,
+      "id": "61559439",
+      "start": 3,
+      "username": "nvidia"
+     },
+     {
+      "end": 87,
+      "id": "1714580962569588736",
+      "start": 75,
+      "username": "deepseek_ai"
+     }
+    ],
+    "urls": [
+     {
+      "display_url": "pic.x.com/pCwvburfg0",
+      "end": 302,
+      "expanded_url": "https://x.com/ChinaSelect/status/2017337665733947606/video/1",
+      "media_key": "13_2017337368399761408",
+      "start": 279,
+      "url": "https://t.co/pCwvburfg0"
+     }
+    ]
+   },
+   "id": "2017337665733947606",
+   "lang": "en",
+   "note_tweet": {
+    "entities": {
+     "mentions": [
+      {
+       "end": 10,
+       "id": "61559439",
+       "start": 3,
+       "username": "nvidia"
+      },
+      {
+       "end": 87,
+       "id": "1714580962569588736",
+       "start": 75,
+       "username": "deepseek_ai"
+      }
+     ]
+    },
+    "text": "As @nvidia ships millions of advanced H200 chips to Chinese companies like @deepseek_ai, American companies are reporting supply constraints of critical advanced chips thanks to shortages of key AI chip components like high-bandwidth memory. \n\nWe should not be supplying the CCP with advanced U.S. tech particularly when American consumers are disadvantaged by constrained chip supplies."
+   },
+   "public_metrics": {
+    "bookmark_count": 29,
+    "impression_count": 15782,
+    "like_count": 252,
+    "quote_count": 16,
+    "reply_count": 13,
+    "retweet_count": 87
+   },
+   "text": "As @nvidia ships millions of advanced H200 chips to Chinese companies like @deepseek_ai, American companies are reporting supply constraints of critical advanced chips thanks to shortages of key AI chip components like high-bandwidth memory. \n\nWe should not be supplying the CCP https://t.co/pCwvburfg0"
+  },
+  {
+   "author_id": "1619059471484948480",
+   "conversation_id": "2017337427723976946",
+   "created_at": "2026-01-30T20:41:37.000Z",
+   "edit_history_tweet_ids": [
+    "2017337427723976946",
+    "2017337665733947606"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 10,
+      "id": "61559439",
+      "start": 3,
+      "username": "nvidia"
+     },
+     {
+      "end": 87,
+      "id": "1714580962569588736",
+      "start": 75,
+      "username": "deepseek_ai"
+     }
+    ],
+    "urls": [
+     {
+      "display_url": "pic.x.com/xAya22VOAE",
+      "end": 302,
+      "expanded_url": "https://x.com/ChinaSelect/status/2017337427723976946/video/1",
+      "media_key": "13_2017337368399761408",
+      "start": 279,
+      "url": "https://t.co/xAya22VOAE"
+     }
+    ]
+   },
+   "id": "2017337427723976946",
+   "lang": "en",
+   "note_tweet": {
+    "entities": {
+     "mentions": [
+      {
+       "end": 10,
+       "id": "61559439",
+       "start": 3,
+       "username": "nvidia"
+      },
+      {
+       "end": 87,
+       "id": "1714580962569588736",
+       "start": 75,
+       "username": "deepseek_ai"
+      }
+     ]
+    },
+    "text": "As @nvidia ships millions of advanced H200 chips to Chinese companies like @deepseek_ai, American companies are reporting supply constraints of critical advanced chips thanks to shortages of key AI chip components like high bandwidth memory. \n\nWe should not be supplying the CCP with advanced U.S. tech particularly when American consumers are disadvantaged by constrained chip supplies."
+   },
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 151,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "As @nvidia ships millions of advanced H200 chips to Chinese companies like @deepseek_ai, American companies are reporting supply constraints of critical advanced chips thanks to shortages of key AI chip components like high bandwidth memory. \n\nWe should not be supplying the CCP https://t.co/xAya22VOAE"
+  },
+  {
+   "author_id": "1619059471484948480",
+   "conversation_id": "2017295489406816694",
+   "created_at": "2026-01-30T17:54:58.000Z",
+   "edit_history_tweet_ids": [
+    "2017295489406816694"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 53,
+      "id": "61559439",
+      "start": 46,
+      "username": "nvidia"
+     },
+     {
+      "end": 165,
+      "id": "2696643955",
+      "start": 152,
+      "username": "RepMoolenaar"
+     },
+     {
+      "end": 235,
+      "id": "1393335583834091521",
+      "start": 221,
+      "username": "howardlutnick"
+     },
+     {
+      "end": 269,
+      "id": "1714580962569588736",
+      "start": 257,
+      "username": "deepseek_ai"
+     }
+    ]
+   },
+   "id": "2017295489406816694",
+   "lang": "en",
+   "note_tweet": {
+    "entities": {
+     "mentions": [
+      {
+       "end": 53,
+       "id": "61559439",
+       "start": 46,
+       "username": "nvidia"
+      },
+      {
+       "end": 165,
+       "id": "2696643955",
+       "start": 152,
+       "username": "RepMoolenaar"
+      },
+      {
+       "end": 235,
+       "id": "1393335583834091521",
+       "start": 221,
+       "username": "howardlutnick"
+      },
+      {
+       "end": 269,
+       "id": "1714580962569588736",
+       "start": 257,
+       "username": "deepseek_ai"
+      }
+     ],
+     "urls": [
+      {
+       "display_url": "reuters.com/world/china/ch…",
+       "end": 432,
+       "expanded_url": "https://www.reuters.com/world/china/china-conditionally-approves-deepseek-buy-nvidias-h200-chips-sources-2026-01-30/",
+       "start": 409,
+       "url": "https://t.co/vYQ73JMOSi"
+      }
+     ]
+    },
+    "text": "China's move to greenlight major purchases of @nvidia's advanced H200 AI chips, including by DeepSeek—raises real national security concerns.\n\nChairman @RepMoolenaar has highlighted this risk in a letter to Commerce Sec. @howardlutnick, citing reports that @deepseek_ai used NVIDIA technology to help the PLA. \n\nThe Select Committee will continue fighting to keep sensitive U.S. tech out of the CCP’s hands.\n\nhttps://t.co/vYQ73JMOSi"
+   },
+   "public_metrics": {
+    "bookmark_count": 9,
+    "impression_count": 4455,
+    "like_count": 102,
+    "quote_count": 3,
+    "reply_count": 5,
+    "retweet_count": 42
+   },
+   "text": "China's move to greenlight major purchases of @nvidia's advanced H200 AI chips, including by DeepSeek—raises real national security concerns.\n\nChairman @RepMoolenaar has highlighted this risk in a letter to Commerce Sec. @howardlutnick, citing reports that @deepseek_ai used"
+  },
+  {
+   "author_id": "1619059471484948480",
+   "conversation_id": "2016967267129417902",
+   "created_at": "2026-01-29T20:10:44.000Z",
+   "edit_history_tweet_ids": [
+    "2016967267129417902"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 12,
+      "id": "61559439",
+      "start": 5,
+      "username": "nvidia"
+     },
+     {
+      "end": 134,
+      "id": "110541296",
+      "start": 122,
+      "username": "CommerceGov"
+     },
+     {
+      "end": 154,
+      "id": "1393335583834091521",
+      "start": 140,
+      "username": "howardlutnick"
+     },
+     {
+      "end": 276,
+      "id": "1714580962569588736",
+      "start": 264,
+      "username": "deepseek_ai"
+     }
+    ],
+    "urls": [
+     {
+      "display_url": "pic.x.com/uPzkurRmoa",
+      "end": 304,
+      "expanded_url": "https://x.com/ChinaSelect/status/2016967267129417902/photo/1",
+      "media_key": "3_2016966326670016512",
+      "start": 281,
+      "url": "https://t.co/uPzkurRmoa"
+     },
+     {
+      "display_url": "pic.x.com/uPzkurRmoa",
+      "end": 304,
+      "expanded_url": "https://x.com/ChinaSelect/status/2016967267129417902/photo/2",
+      "media_key": "3_2016966358546735104",
+      "start": 281,
+      "url": "https://t.co/uPzkurRmoa"
+     },
+     {
+      "display_url": "pic.x.com/uPzkurRmoa",
+      "end": 304,
+      "expanded_url": "https://x.com/ChinaSelect/status/2016967267129417902/photo/3",
+      "media_key": "3_2016966358869651456",
+      "start": 281,
+      "url": "https://t.co/uPzkurRmoa"
+     },
+     {
+      "display_url": "pic.x.com/uPzkurRmoa",
+      "end": 304,
+      "expanded_url": "https://x.com/ChinaSelect/status/2016967267129417902/photo/4",
+      "media_key": "3_2016966358873833472",
+      "start": 281,
+      "url": "https://t.co/uPzkurRmoa"
+     }
+    ]
+   },
+   "id": "2016967267129417902",
+   "lang": "en",
+   "note_tweet": {
+    "entities": {
+     "mentions": [
+      {
+       "end": 12,
+       "id": "61559439",
+       "start": 5,
+       "username": "nvidia"
+      },
+      {
+       "end": 134,
+       "id": "110541296",
+       "start": 122,
+       "username": "CommerceGov"
+      },
+      {
+       "end": 154,
+       "id": "1393335583834091521",
+       "start": 140,
+       "username": "howardlutnick"
+      },
+      {
+       "end": 276,
+       "id": "1714580962569588736",
+       "start": 264,
+       "username": "deepseek_ai"
+      }
+     ],
+     "urls": [
+      {
+       "display_url": "chinaselectcommittee.house.gov/media/press-re…",
+       "end": 446,
+       "expanded_url": "https://chinaselectcommittee.house.gov/media/press-releases/moolenaar-nvidia-products-used-by-deepseek-people-s-liberation-army",
+       "start": 423,
+       "url": "https://t.co/27wdPPFXXB"
+      }
+     ]
+    },
+    "text": "When @nvidia technology ends up powering China's military, that’s not innovation; it's a security failure.\n\nOur letter to @CommerceGov Sec. @howardlutnick makes clear there’s no such thing as a “purely civilian” AI company in China. NVIDIA's products were used by @deepseek_ai and ended up supporting an AI model used by the PLA. \n\nMilitary-civil fusion is real, and we must protect our country’s technological advantage.\n\nhttps://t.co/27wdPPFXXB"
+   },
+   "public_metrics": {
+    "bookmark_count": 82,
+    "impression_count": 101001,
+    "like_count": 577,
+    "quote_count": 23,
+    "reply_count": 24,
+    "retweet_count": 196
+   },
+   "text": "When @nvidia technology ends up powering China's military, that’s not innovation; it's a security failure.\n\nOur letter to @CommerceGov Sec. @howardlutnick makes clear there’s no such thing as a “purely civilian” AI company in China. NVIDIA's products were used by @deepseek_ai and https://t.co/uPzkurRmoa"
+  },
+  {
+   "author_id": "1619059471484948480",
+   "conversation_id": "2005720097235833138",
+   "created_at": "2025-12-29T19:18:30.000Z",
+   "edit_history_tweet_ids": [
+    "2005720097235833138"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "x.com/ChinaSelect/st…",
+      "end": 267,
+      "expanded_url": "https://x.com/ChinaSelect/status/1998398247656706429?s=20",
+      "start": 244,
+      "url": "https://t.co/TTz39sK3XG"
+     },
+     {
+      "display_url": "pic.x.com/Mcy7cnkjPX",
+      "end": 291,
+      "expanded_url": "https://x.com/ChinaSelect/status/2005720097235833138/photo/1",
+      "media_key": "3_2002110670733529088",
+      "start": 268,
+      "url": "https://t.co/Mcy7cnkjPX"
+     }
+    ]
+   },
+   "id": "2005720097235833138",
+   "lang": "en",
+   "note_tweet": {
+    "entities": {
+     "urls": [
+      {
+       "display_url": "x.com/ChinaSelect/st…",
+       "end": 267,
+       "expanded_url": "https://x.com/ChinaSelect/status/1998398247656706429?s=20",
+       "start": 244,
+       "url": "https://t.co/t2nFgSixmq"
+      }
+     ]
+    },
+    "text": "Next in our ‘Select Committee Wrapped’ series, AI and the chip race.  \n\nAI was at the top of the agenda this year and will continue to be a critical issue moving forwards. This was highlighted by the recent news regarding Nvidia’s H200 chips.\n\nhttps://t.co/t2nFgSixmq"
+   },
+   "public_metrics": {
+    "bookmark_count": 8,
+    "impression_count": 8977,
+    "like_count": 69,
+    "quote_count": 3,
+    "reply_count": 5,
+    "retweet_count": 23
+   },
+   "referenced_tweets": [
+    {
+     "id": "1998398247656706429",
+     "type": "quoted"
+    }
+   ],
+   "text": "Next in our ‘Select Committee Wrapped’ series, AI and the chip race.  \n\nAI was at the top of the agenda this year and will continue to be a critical issue moving forwards. This was highlighted by the recent news regarding Nvidia’s H200 chips.\n\nhttps://t.co/TTz39sK3XG https://t.co/Mcy7cnkjPX"
+  },
+  {
+   "author_id": "1619059471484948480",
+   "conversation_id": "2003140196833911078",
+   "created_at": "2025-12-22T16:26:54.000Z",
+   "edit_history_tweet_ids": [
+    "2003140196833911078"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 225,
+      "id": "61559439",
+      "start": 218,
+      "username": "nvidia"
+     }
+    ]
+   },
+   "id": "2003140196833911078",
+   "lang": "en",
+   "note_tweet": {
+    "entities": {
+     "mentions": [
+      {
+       "end": 225,
+       "id": "61559439",
+       "start": 218,
+       "username": "nvidia"
+      }
+     ],
+     "urls": [
+      {
+       "display_url": "reuters.com/world/china/nv…",
+       "end": 455,
+       "expanded_url": "https://www.reuters.com/world/china/nvidia-aims-begin-h200-chip-shipments-china-by-mid-february-sources-say-2025-12-22/",
+       "start": 432,
+       "url": "https://t.co/LRWkxtbDJU"
+      }
+     ]
+    },
+    "text": "Nvidia’s H200s are far better than what China can produce domestically, both in capability and scale. China will use these highly advanced chips to strengthen its military capabilities and totalitarian surveillance. \n\n@nvidia should be under no illusions – China will rip off its technology, mass produce it themselves and seek to end Nvidia as a competitor. That is China’s playbook and it is using it in every critical industry.\n\nhttps://t.co/LRWkxtbDJU"
+   },
+   "public_metrics": {
+    "bookmark_count": 58,
+    "impression_count": 41683,
+    "like_count": 506,
+    "quote_count": 13,
+    "reply_count": 58,
+    "retweet_count": 125
+   },
+   "text": "Nvidia’s H200s are far better than what China can produce domestically, both in capability and scale. China will use these highly advanced chips to strengthen its military capabilities and totalitarian surveillance. \n\n@nvidia should be under no illusions – China will rip off its"
+  },
+  {
+   "author_id": "1619059471484948480",
+   "conversation_id": "1998398247656706429",
+   "created_at": "2025-12-09T14:24:05.000Z",
+   "edit_history_tweet_ids": [
+    "1998398247656706429"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 196,
+      "id": "61559439",
+      "start": 189,
+      "username": "nvidia"
+     }
+    ]
+   },
+   "id": "1998398247656706429",
+   "lang": "en",
+   "note_tweet": {
+    "entities": {
+     "mentions": [
+      {
+       "end": 196,
+       "id": "61559439",
+       "start": 189,
+       "username": "nvidia"
+      }
+     ]
+    },
+    "text": "Right now, China is far behind the United States in chips that power the AI race. \n\nBecause the H200s are far better than what China can produce domestically, both in capability and scale, @nvidia selling these chips to China could help it catch up to America in total compute. \n\nPublicly available analysis indicates that the H200 provides 32% more processing power and 50% more memory bandwidth than China’s best chip. The CCP will use these highly advanced chips to strengthen its military capabilities and totalitarian surveillance. \n\nFinally, Nvidia should be under no illusions – China will rip off its technology, mass produce it themselves, and seek to end Nvidia as a competitor. That is China’s playbook and it is using it in every critical industry."
+   },
+   "public_metrics": {
+    "bookmark_count": 116,
+    "impression_count": 191963,
+    "like_count": 1172,
+    "quote_count": 62,
+    "reply_count": 124,
+    "retweet_count": 351
+   },
+   "text": "Right now, China is far behind the United States in chips that power the AI race. \n\nBecause the H200s are far better than what China can produce domestically, both in capability and scale, @nvidia selling these chips to China could help it catch up to America in total compute."
+  },
+  {
+   "author_id": "1619059471484948480",
+   "conversation_id": "1986302580952019022",
+   "created_at": "2025-11-06T05:20:13.000Z",
+   "edit_history_tweet_ids": [
+    "1986302580952019022"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "selectcommitteeontheccp.house.gov/media/press-re…",
+      "end": 249,
+      "expanded_url": "http://selectcommitteeontheccp.house.gov/media/press-releases/moolenaar-krishnamoorthi-send-bipartisan-investigatory-letter-demanding-transparency-from-futurewei-technologies",
+      "start": 226,
+      "status": 200,
+      "unwound_url": "https://chinaselectcommittee.house.gov/media/press-releases/moolenaar-krishnamoorthi-send-bipartisan-investigatory-letter-demanding-transparency-from-futurewei-technologies",
+      "url": "https://t.co/81dkMsjvbL"
+     },
+     {
+      "display_url": "pic.x.com/QBUBq9f8HN",
+      "end": 273,
+      "expanded_url": "https://x.com/ChinaSelect/status/1986302580952019022/photo/1",
+      "media_key": "3_1986302577743421440",
+      "start": 250,
+      "url": "https://t.co/QBUBq9f8HN"
+     },
+     {
+      "display_url": "x.com/nvidianewsroom…",
+      "end": 297,
+      "expanded_url": "https://twitter.com/nvidianewsroom/status/1986221177099194484",
+      "start": 274,
+      "url": "https://t.co/OVjBXxDQGe"
+     }
+    ]
+   },
+   "id": "1986302580952019022",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 39,
+    "impression_count": 33256,
+    "like_count": 266,
+    "quote_count": 15,
+    "reply_count": 19,
+    "retweet_count": 110
+   },
+   "referenced_tweets": [
+    {
+     "id": "1986221177099194484",
+     "type": "quoted"
+    }
+   ],
+   "text": "Reminder: Our Select Committee letter earlier this year documented how Nvidia shared a campus with Futurewei, a blacklisted Huawei affiliate. China may be “nanoseconds behind” in AI but for years it was in Nvidia’s backyard.\n\nhttps://t.co/81dkMsjvbL https://t.co/QBUBq9f8HN https://t.co/OVjBXxDQGe"
+  },
+  {
+   "author_id": "1619059471484948480",
+   "conversation_id": "1985446187307012338",
+   "created_at": "2025-11-03T20:37:13.000Z",
+   "edit_history_tweet_ids": [
+    "1985446187307012338"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "wsj.com/world/china/tr…",
+      "end": 260,
+      "expanded_url": "https://www.wsj.com/world/china/trump-nvidia-china-chip-exports-51e00415?mod=mhp",
+      "start": 237,
+      "status": 200,
+      "unwound_url": "https://www.wsj.com/world/china/trump-nvidia-china-chip-exports-51e00415?mod=mhp",
+      "url": "https://t.co/UcayiRmwOu"
+     }
+    ]
+   },
+   "id": "1985446187307012338",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 22,
+    "impression_count": 41942,
+    "like_count": 435,
+    "quote_count": 13,
+    "reply_count": 73,
+    "retweet_count": 139
+   },
+   "text": "The U.S. cannot out-innovate China by arming its tech sector with American breakthroughs.\n\nRestricting exports of Nvidia’s most advanced AI chips isn’t protectionism, it’s common sense. The CCP uses technology for control, not freedom.\n\nhttps://t.co/UcayiRmwOu"
+  },
+  {
+   "author_id": "1619059471484948480",
+   "conversation_id": "1955299428383838427",
+   "created_at": "2025-08-12T16:04:46.000Z",
+   "edit_history_tweet_ids": [
+    "1955299428383838427"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 22,
+      "id": "2696643955",
+      "start": 9,
+      "username": "RepMoolenaar"
+     }
+    ],
+    "urls": [
+     {
+      "display_url": "pic.x.com/K8ElSfZM6z",
+      "end": 87,
+      "expanded_url": "https://x.com/committeeonccp/status/1955299428383838427/photo/1",
+      "media_key": "3_1955299418745225216",
+      "start": 64,
+      "url": "https://t.co/K8ElSfZM6z"
+     }
+    ]
+   },
+   "id": "1955299428383838427",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 13,
+    "impression_count": 23311,
+    "like_count": 134,
+    "quote_count": 11,
+    "reply_count": 10,
+    "retweet_count": 43
+   },
+   "text": "Chairman @RepMoolenaar’s statement on the Nvidia and AMD deals: https://t.co/K8ElSfZM6z"
+  },
+  {
+   "author_id": "1619059471484948480",
+   "conversation_id": "1917636665666920647",
+   "created_at": "2025-04-30T17:46:37.000Z",
+   "edit_history_tweet_ids": [
+    "1917636725150568458"
+   ],
+   "entities": {
+    "hashtags": [
+     {
+      "end": 261,
+      "start": 250,
+      "tag": "CCPExposed"
+     }
+    ]
+   },
+   "id": "1917636725150568458",
+   "in_reply_to_user_id": "1619059471484948480",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 155,
+    "like_count": 3,
+    "quote_count": 0,
+    "reply_count": 1,
+    "retweet_count": 0
+   },
+   "referenced_tweets": [
+    {
+     "id": "1917636673267195932",
+     "type": "replied_to"
+    }
+   ],
+   "text": "At the same time, CCP-linked AI like DeepSeek is infiltrating U.S. markets—spreading censorship and surveillance aligned with Xi Jinping Thought.\nBuilt on 60,000 illegally routed Nvidia chips. Powered by authoritarian infrastructure. This must stop. #CCPExposed"
+  },
+  {
+   "author_id": "1619059471484948480",
+   "conversation_id": "1917631706233987150",
+   "created_at": "2025-04-30T17:26:42.000Z",
+   "edit_history_tweet_ids": [
+    "1917631712252621261"
+   ],
+   "entities": {
+    "hashtags": [
+     {
+      "end": 261,
+      "start": 250,
+      "tag": "CCPExposed"
+     }
+    ]
+   },
+   "id": "1917631712252621261",
+   "in_reply_to_user_id": "1619059471484948480",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 85,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 1,
+    "retweet_count": 0
+   },
+   "referenced_tweets": [
+    {
+     "id": "1917631711074005455",
+     "type": "replied_to"
+    }
+   ],
+   "text": "At the same time, CCP-linked AI like DeepSeek is infiltrating U.S. markets—spreading censorship and surveillance aligned with Xi Jinping Thought.\nBuilt on 60,000 illegally routed Nvidia chips. Powered by authoritarian infrastructure. This must stop. #CCPExposed"
+  },
+  {
+   "author_id": "1619059471484948480",
+   "conversation_id": "1913260324523827307",
+   "created_at": "2025-04-18T15:56:23.000Z",
+   "edit_history_tweet_ids": [
+    "1913260327010975928"
+   ],
+   "id": "1913260327010975928",
+   "in_reply_to_user_id": "1619059471484948480",
+   "lang": "en",
+   "note_tweet": {
+    "text": "Our new report exposes how Nvidia CEO Jensen Huang reportedly directed the company to design a modified chip specifically to exploit U.S. export loopholes—helping Chinese AI app DeepSeek access restricted technology."
+   },
+   "public_metrics": {
+    "bookmark_count": 8,
+    "impression_count": 11013,
+    "like_count": 100,
+    "quote_count": 7,
+    "reply_count": 7,
+    "retweet_count": 56
+   },
+   "referenced_tweets": [
+    {
+     "id": "1913260324523827307",
+     "type": "replied_to"
+    }
+   ],
+   "text": "Our new report exposes how Nvidia CEO Jensen Huang reportedly directed the company to design a modified chip specifically to exploit U.S. export loopholes—helping Chinese AI app DeepSeek access restricted technology."
+  },
+  {
+   "author_id": "1619059471484948480",
+   "conversation_id": "1912876619229778104",
+   "created_at": "2025-04-17T14:31:40.000Z",
+   "edit_history_tweet_ids": [
+    "1912876619229778104"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "x.com/FT/status/1912…",
+      "end": 296,
+      "expanded_url": "https://twitter.com/FT/status/1912778674329256154",
+      "start": 273,
+      "url": "https://t.co/Fog9xTMLBN"
+     }
+    ]
+   },
+   "id": "1912876619229778104",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 77,
+    "impression_count": 138853,
+    "like_count": 822,
+    "quote_count": 57,
+    "reply_count": 176,
+    "retweet_count": 337
+   },
+   "referenced_tweets": [
+    {
+     "id": "1912778674329256154",
+     "type": "quoted"
+    }
+   ],
+   "text": "The CCP is guilty of genocide, forced sterilization, slave labor, market manipulation, and ruthless censorship.\n\nYesterday, we asked NVIDIA why they’ve produced 1M+ chips for the China market. Hours later, their CEO flew to Beijing—to talk about how to produce even more.🤔 https://t.co/Fog9xTMLBN"
+  },
+  {
+   "author_id": "1619059471484948480",
+   "conversation_id": "1883247858641678640",
+   "created_at": "2025-01-25T20:17:33.000Z",
+   "edit_history_tweet_ids": [
+    "1883247858641678640"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 10,
+      "id": "752712449321644032",
+      "start": 1,
+      "username": "scale_AI"
+     },
+     {
+      "end": 29,
+      "id": "615818451",
+      "start": 15,
+      "username": "alexandr_wang"
+     },
+     {
+      "end": 47,
+      "id": "1714580962569588736",
+      "start": 35,
+      "username": "deepseek_ai"
+     },
+     {
+      "end": 63,
+      "id": "61559439",
+      "start": 56,
+      "username": "nvidia"
+     },
+     {
+      "end": 134,
+      "id": "110541296",
+      "start": 122,
+      "username": "CommerceGov"
+     }
+    ],
+    "urls": [
+     {
+      "display_url": "selectcommitteeontheccp.house.gov/media/letters/…",
+      "end": 272,
+      "expanded_url": "http://selectcommitteeontheccp.house.gov/media/letters/letter-commerce-secretary-dangerous-loopholes-new-export-control-rules",
+      "start": 249,
+      "unwound_url": "http://selectcommitteeontheccp.house.gov/media/letters/letter-commerce-secretary-dangerous-loopholes-new-export-control-rules",
+      "url": "https://t.co/dDMMbyeyjb"
+     },
+     {
+      "display_url": "x.com/kimmonismus/st…",
+      "end": 296,
+      "expanded_url": "https://twitter.com/kimmonismus/status/1882824571281436713",
+      "start": 273,
+      "url": "https://t.co/Nx3T81oyIn"
+     }
+    ]
+   },
+   "id": "1883247858641678640",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 56,
+    "impression_count": 67359,
+    "like_count": 500,
+    "quote_count": 22,
+    "reply_count": 67,
+    "retweet_count": 193
+   },
+   "referenced_tweets": [
+    {
+     "id": "1882824571281436713",
+     "type": "quoted"
+    }
+   ],
+   "text": "🚨@scale_AI CEO @alexandr_wang says @deepseek_ai has 50K @nvidia chips — in violation of U.S. export controls. \n\nWe warned @CommerceGov over a month ago about dangerous loopholes in U.S. chip export controls, that could lead to events like this… ⬇️ \nhttps://t.co/dDMMbyeyjb https://t.co/Nx3T81oyIn"
+  }
+ ],
+ "meta": {
+  "ids_asked": 74,
+  "result_count": 74,
+  "not_returned": []
+ }
+}

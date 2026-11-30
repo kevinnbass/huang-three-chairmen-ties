@@ -1,0 +1,65 @@
+<?xml-stylesheet type='text/xsl' href='/xslt/cr-public.xslt'?>
+<committee-meeting congress-num="119" session-num="1" meeting-id="HHRG118674" meeting-type="HHRG" create-date="2025-11-12T16:04:11.740" orig-publish-date="2025-11-12T16:25:50.967" update-date="2025-11-19T12:54:53.780">
+  <current-status>S</current-status>
+  <language>en-us</language>
+  <copyright>Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain.</copyright>
+  <publish-dates>
+    <publish-date date="2025-11-12T16:25:50.967" />
+    <publish-date date="2025-11-17T12:23:54.077" />
+    <publish-date date="2025-11-17T17:58:23.283" />
+    <publish-date date="2025-11-18T10:02:31.177" />
+    <publish-date date="2025-11-18T10:03:10.743" />
+    <publish-date date="2025-11-18T10:03:11.870" />
+    <publish-date date="2025-11-18T10:03:18.003" />
+    <publish-date date="2025-11-18T10:03:23.120" />
+    <publish-date date="2025-11-18T10:03:24.060" />
+    <publish-date date="2025-11-18T10:03:31.350" />
+    <publish-date date="2025-11-18T10:03:43.760" />
+    <publish-date date="2025-11-18T10:03:44.840" />
+    <publish-date date="2025-11-18T10:03:45.497" />
+    <publish-date date="2025-11-18T10:06:43.080" />
+    <publish-date date="2025-11-18T10:06:44.033" />
+    <publish-date date="2025-11-18T10:06:44.723" />
+    <publish-date date="2025-11-18T10:06:47.697" />
+    <publish-date date="2025-11-19T12:54:53.780" />
+  </publish-dates>
+  <meeting-details>
+    <subcommittees>
+      <committee-name id="FA05" parent-id="FA00" parent-name="Committee on Foreign Affairs">East Asia and Pacific Subcommittee</committee-name>
+    </subcommittees>
+    <meeting-date>
+      <calendar-date>2025-11-19</calendar-date>
+      <start-time>10:00:00</start-time>
+    </meeting-date>
+    <meeting-location>
+      <capitol-complex>
+        <room>2172</room>
+        <building>RHOB</building>
+      </capitol-complex>
+    </meeting-location>
+    <meeting-title>No Exit Strategy: Burma's Endless Crisis and America's Limited Options</meeting-title>
+  </meeting-details>
+  <meeting-documents>
+    <meeting-document type="SD" add-date="2025-11-12T16:04:49.610" remove-date="" publish-date="2025-11-12T16:25:50.967">
+      <description>Hearing Notice</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>SD</doc-type>
+        <version-num>1</version-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA05/20251119/118674/HHRG-119-FA05-20251119-SD001.pdf" doc-type="PDF" add-date="2025-11-12T16:04:49.627" publish-date="2025-11-12T16:25:50.967" />
+      </files>
+    </meeting-document>
+    <meeting-document type="HM" add-date="2025-11-19T12:54:39.367" remove-date="" publish-date="2025-11-19T12:54:53.780">
+      <description>Member Attendance</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>HM</doc-type>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA05/20251119/118674/HHRG-119-FA05-20251119-MbrRoster.pdf" doc-type="PDF" add-date="2025-11-19T12:54:39.383" publish-date="2025-11-19T12:54:53.780" />
+      </files>
+    </meeting-document>
+  </meeting-documents>
+</committee-meeting>

@@ -1,0 +1,77 @@
+<?xml-stylesheet type='text/xsl' href='/xslt/cr-public.xslt'?>
+<committee-meeting congress-num="119" session-num="1" meeting-id="HHRG118242" meeting-type="HHRG" create-date="2025-05-07T12:30:52.820" orig-publish-date="2025-05-07T12:33:06.140" update-date="2025-05-14T14:59:04.857">
+  <current-status>S</current-status>
+  <language>en-us</language>
+  <copyright>Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain.</copyright>
+  <publish-dates>
+    <publish-date date="2025-05-07T12:33:06.140" />
+    <publish-date date="2025-05-08T14:31:40.420" />
+    <publish-date date="2025-05-12T11:05:21.740" />
+    <publish-date date="2025-05-12T12:42:46.687" />
+    <publish-date date="2025-05-12T13:16:06.797" />
+    <publish-date date="2025-05-12T13:28:46.820" />
+    <publish-date date="2025-05-12T13:28:49.023" />
+    <publish-date date="2025-05-12T13:28:51.283" />
+    <publish-date date="2025-05-12T13:28:55.297" />
+    <publish-date date="2025-05-12T13:28:56.517" />
+    <publish-date date="2025-05-12T13:28:58.763" />
+    <publish-date date="2025-05-12T13:28:59.950" />
+    <publish-date date="2025-05-12T13:29:34.153" />
+    <publish-date date="2025-05-12T13:29:35.223" />
+    <publish-date date="2025-05-12T13:30:51.520" />
+    <publish-date date="2025-05-12T13:31:22.233" />
+    <publish-date date="2025-05-12T13:31:23.150" />
+    <publish-date date="2025-05-12T13:31:23.883" />
+    <publish-date date="2025-05-12T13:31:24.757" />
+    <publish-date date="2025-05-12T13:33:56.270" />
+    <publish-date date="2025-05-12T13:33:57.600" />
+    <publish-date date="2025-05-12T13:33:58.830" />
+    <publish-date date="2025-05-12T13:33:59.800" />
+    <publish-date date="2025-05-14T14:59:04.857" />
+  </publish-dates>
+  <meeting-details>
+    <subcommittees>
+      <committee-name id="FA05" parent-id="FA00" parent-name="Committee on Foreign Affairs">East Asia and Pacific Subcommittee</committee-name>
+    </subcommittees>
+    <meeting-date>
+      <calendar-date>2025-05-14</calendar-date>
+      <start-time>10:00:00</start-time>
+    </meeting-date>
+    <meeting-location>
+      <capitol-complex>
+        <room>2172</room>
+        <building>RHOB</building>
+      </capitol-complex>
+    </meeting-location>
+    <meeting-title>National Economic Security, Advancing US Interests Abroad</meeting-title>
+  </meeting-details>
+  <meeting-documents>
+    <meeting-document type="SD" add-date="2025-05-07T12:31:12.453" remove-date="" publish-date="2025-05-07T12:33:06.140">
+      <description>Hearing Notice</description>
+      <updates>
+        <update-date date="2025-05-08T14:31:34.883" publish-date="2025-05-12T11:05:21.740">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>SD</doc-type>
+        <version-num>1</version-num>
+        <update-num>1</update-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA05/20250514/118242/HHRG-119-FA05-20250514-SD001-U1.pdf" doc-type="PDF" add-date="2025-05-08T14:31:34.900" publish-date="2025-05-07T12:33:06.140" />
+      </files>
+    </meeting-document>
+    <meeting-document type="HM" add-date="2025-05-14T14:58:54.190" remove-date="" publish-date="2025-05-14T14:59:04.857">
+      <description>Member Attendance</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>HM</doc-type>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA05/20250514/118242/HHRG-119-FA05-20250514-MbrRoster.pdf" doc-type="PDF" add-date="2025-05-14T14:58:54.190" publish-date="2025-05-14T14:59:04.857" />
+      </files>
+    </meeting-document>
+  </meeting-documents>
+</committee-meeting>

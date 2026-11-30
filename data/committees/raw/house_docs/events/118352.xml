@@ -1,0 +1,32 @@
+<?xml-stylesheet type='text/xsl' href='/xslt/cr-public.xslt'?>
+<committee-meeting congress-num="119" session-num="1" meeting-id="HHRG118352" meeting-type="HHRG" create-date="2025-06-02T16:35:30.613" orig-publish-date="2025-06-05T15:40:38.747" update-date="2025-06-05T15:40:38.747">
+  <current-status>S</current-status>
+  <language>en-us</language>
+  <copyright>Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain.</copyright>
+  <publish-dates>
+    <publish-date date="2025-06-05T15:40:38.747" />
+  </publish-dates>
+  <meeting-details>
+    <updates>
+      <update-date date="2025-06-02T16:35:46.327" publish-date="2025-06-05T15:40:38.747">
+        <explanatory-notes doc-modified="False" />
+      </update-date>
+      <update-date date="2025-06-05T15:37:55.760" publish-date="2025-06-05T15:40:38.747">
+        <explanatory-notes doc-modified="False" />
+      </update-date>
+    </updates>
+    <committees>
+      <committee-name id="IG00">Permanent Select Committee on Intelligence</committee-name>
+    </committees>
+    <meeting-date>
+      <calendar-date>2025-06-12</calendar-date>
+      <start-time>09:00:00</start-time>
+    </meeting-date>
+    <meeting-location>
+      <capitol-complex>
+        <building>CAPITOL</building>
+      </capitol-complex>
+    </meeting-location>
+    <meeting-title>FY 2026 Budget Request for the Office of the Director of National Intelligence and the Office of the Under Secretary of Defense for Intelligence &amp; Security (CLOSED)</meeting-title>
+  </meeting-details>
+</committee-meeting>

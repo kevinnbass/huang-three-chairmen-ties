@@ -1,0 +1,63 @@
+<?xml-stylesheet type='text/xsl' href='/xslt/cr-public.xslt'?>
+<committee-meeting congress-num="119" session-num="1" meeting-id="HHRG118682" meeting-type="HHRG" create-date="2025-11-13T13:23:23.887" orig-publish-date="2025-11-24T15:00:05.130" update-date="2025-12-02T19:19:22.830">
+  <current-status>S</current-status>
+  <language>en-us</language>
+  <copyright>Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain.</copyright>
+  <publish-dates>
+    <publish-date date="2025-11-24T15:00:05.130" />
+    <publish-date date="2025-11-24T20:34:58.820" />
+    <publish-date date="2025-11-28T12:50:55.673" />
+    <publish-date date="2025-12-01T13:41:28.830" />
+    <publish-date date="2025-12-01T14:36:22.083" />
+    <publish-date date="2025-12-01T15:50:45.547" />
+    <publish-date date="2025-12-02T19:19:22.830" />
+  </publish-dates>
+  <meeting-details>
+    <subcommittees>
+      <committee-name id="FA14" parent-id="FA00" parent-name="Committee on Foreign Affairs">Europe Subcommittee</committee-name>
+    </subcommittees>
+    <meeting-date>
+      <calendar-date>2025-12-02</calendar-date>
+      <start-time>14:00:00</start-time>
+    </meeting-date>
+    <meeting-location>
+      <capitol-complex>
+        <room>2172</room>
+        <building>RHOB</building>
+      </capitol-complex>
+    </meeting-location>
+    <meeting-title>Flashpoint: A Path Toward Stability in the Western Balkans</meeting-title>
+  </meeting-details>
+  <meeting-documents>
+    <meeting-document type="SD" add-date="2025-11-24T14:48:40.690" remove-date="" publish-date="2025-11-24T15:00:05.130">
+      <description>Hearing Notice</description>
+      <updates>
+        <update-date date="2025-11-24T14:57:58.427" publish-date="2025-11-24T15:00:05.130">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2025-11-24T20:34:52.517" publish-date="2025-11-28T12:50:55.673">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>SD</doc-type>
+        <version-num>1</version-num>
+        <update-num>2</update-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA14/20251202/118682/HHRG-119-FA14-20251202-SD001-U2.pdf" doc-type="PDF" add-date="2025-11-24T20:34:52.533" publish-date="2025-11-24T15:00:05.130" />
+      </files>
+    </meeting-document>
+    <meeting-document type="HM" add-date="2025-12-02T19:19:07.480" remove-date="" publish-date="2025-12-02T19:19:22.830">
+      <description>Member Attendance</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>HM</doc-type>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA14/20251202/118682/HHRG-119-FA14-20251202-MbrRoster.pdf" doc-type="PDF" add-date="2025-12-02T19:19:07.510" publish-date="2025-12-02T19:19:22.830" />
+      </files>
+    </meeting-document>
+  </meeting-documents>
+</committee-meeting>

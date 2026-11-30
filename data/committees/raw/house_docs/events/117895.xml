@@ -1,0 +1,90 @@
+<?xml-stylesheet type='text/xsl' href='/xslt/cr-public.xslt'?>
+<committee-meeting congress-num="119" session-num="1" meeting-id="HHRG117895" meeting-type="HHRG" create-date="2025-02-11T22:50:35.540" orig-publish-date="2025-02-18T15:10:01.630" update-date="2025-02-25T17:56:26.240">
+  <current-status>S</current-status>
+  <language>en-us</language>
+  <copyright>Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain.</copyright>
+  <publish-dates>
+    <publish-date date="2025-02-18T15:10:01.630" />
+    <publish-date date="2025-02-19T12:02:47.473" />
+    <publish-date date="2025-02-21T12:29:29.577" />
+    <publish-date date="2025-02-24T10:50:02.127" />
+    <publish-date date="2025-02-24T11:12:47.747" />
+    <publish-date date="2025-02-24T12:39:01.483" />
+    <publish-date date="2025-02-24T14:13:01.367" />
+    <publish-date date="2025-02-24T16:30:22.037" />
+    <publish-date date="2025-02-25T17:56:26.240" />
+  </publish-dates>
+  <meeting-details>
+    <updates>
+      <update-date date="2025-02-19T11:10:58.170" publish-date="2025-02-19T12:02:47.473">
+        <explanatory-notes doc-modified="False" />
+      </update-date>
+      <update-date date="2025-02-21T12:06:49.347" publish-date="2025-02-21T12:29:29.577">
+        <explanatory-notes doc-modified="False" />
+      </update-date>
+      <update-date date="2025-02-21T12:12:30.783" publish-date="2025-02-21T12:29:29.577">
+        <explanatory-notes doc-modified="False" />
+      </update-date>
+      <update-date date="2025-02-21T12:14:29.570" publish-date="2025-02-21T12:29:29.577">
+        <explanatory-notes doc-modified="False" />
+      </update-date>
+      <update-date date="2025-02-21T12:14:30.640" publish-date="2025-02-21T12:29:29.577">
+        <explanatory-notes doc-modified="False" />
+      </update-date>
+    </updates>
+    <subcommittees>
+      <committee-name id="FA05" parent-id="FA00" parent-name="Committee on Foreign Affairs">East Asia and Pacific Subcommittee</committee-name>
+    </subcommittees>
+    <meeting-date>
+      <calendar-date>2025-02-25</calendar-date>
+      <start-time>14:00:00</start-time>
+    </meeting-date>
+    <meeting-location>
+      <capitol-complex>
+        <room>2172</room>
+        <building>RHOB</building>
+      </capitol-complex>
+    </meeting-location>
+    <meeting-title>Missed Milestones: Evaluating The Last Four Years in the EAP Region and Unseized Opportunities Under President Trump</meeting-title>
+  </meeting-details>
+  <meeting-documents>
+    <meeting-document type="SD" add-date="2025-02-18T13:27:36.407" remove-date="" publish-date="2025-02-18T15:10:01.630">
+      <description>Hearing Notice</description>
+      <updates>
+        <update-date date="2025-02-19T12:02:38.833" publish-date="">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2025-02-24T10:49:55.933" publish-date="">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2025-02-24T11:12:41.200" publish-date="">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>SD</doc-type>
+        <version-num>1</version-num>
+        <update-num>3</update-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA05/20250225/117895/HHRG-119-FA05-20250225-SD001-U3.pdf" doc-type="PDF" add-date="2025-02-24T11:12:41.230" publish-date="2025-02-18T15:10:01.630" />
+      </files>
+    </meeting-document>
+    <meeting-document type="HM" add-date="2025-02-25T17:45:53.010" remove-date="" publish-date="2025-02-25T17:56:26.240">
+      <description>Member Attendance</description>
+      <updates>
+        <update-date date="2025-02-25T17:54:20.570" publish-date="2025-02-25T17:56:26.240">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>HM</doc-type>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA05/20250225/117895/HHRG-119-FA05-20250225-MbrRoster.pdf" doc-type="PDF" add-date="2025-02-25T17:45:53.027" publish-date="2025-02-25T17:56:26.240" />
+      </files>
+    </meeting-document>
+  </meeting-documents>
+</committee-meeting>

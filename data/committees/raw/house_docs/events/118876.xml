@@ -1,0 +1,621 @@
+<?xml-stylesheet type='text/xsl' href='/xslt/cr-public.xslt'?>
+<committee-meeting congress-num="119" session-num="2" meeting-id="HMKP118876" meeting-type="HMKP" create-date="2026-01-14T13:39:08.850" orig-publish-date="2026-01-14T17:21:19.580" update-date="2026-01-21T17:05:20.943">
+  <current-status>S</current-status>
+  <language>en-us</language>
+  <copyright>Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain.</copyright>
+  <publish-dates>
+    <publish-date date="2026-01-14T17:21:19.580" />
+    <publish-date date="2026-01-15T12:33:42.870" />
+    <publish-date date="2026-01-15T21:18:46.810" />
+    <publish-date date="2026-01-15T21:42:22.693" />
+    <publish-date date="2026-01-16T12:37:11.123" />
+    <publish-date date="2026-01-16T17:24:37.503" />
+    <publish-date date="2026-01-18T23:41:29.700" />
+    <publish-date date="2026-01-19T10:39:04.130" />
+    <publish-date date="2026-01-19T10:55:59.747" />
+    <publish-date date="2026-01-19T11:13:45.143" />
+    <publish-date date="2026-01-19T11:13:49.243" />
+    <publish-date date="2026-01-19T11:14:04.220" />
+    <publish-date date="2026-01-19T11:19:44.133" />
+    <publish-date date="2026-01-19T11:20:01.463" />
+    <publish-date date="2026-01-19T11:20:03.297" />
+    <publish-date date="2026-01-19T12:17:14.853" />
+    <publish-date date="2026-01-19T12:51:41.390" />
+    <publish-date date="2026-01-19T14:18:15.487" />
+    <publish-date date="2026-01-19T14:18:17.413" />
+    <publish-date date="2026-01-19T14:21:04.770" />
+    <publish-date date="2026-01-19T14:21:37.113" />
+    <publish-date date="2026-01-19T14:21:39.140" />
+    <publish-date date="2026-01-19T14:21:54.447" />
+    <publish-date date="2026-01-19T14:21:56.663" />
+    <publish-date date="2026-01-19T14:22:13.470" />
+    <publish-date date="2026-01-19T14:22:16.177" />
+    <publish-date date="2026-01-19T14:22:26.050" />
+    <publish-date date="2026-01-19T14:22:27.960" />
+    <publish-date date="2026-01-19T14:22:56.740" />
+    <publish-date date="2026-01-19T14:22:58.683" />
+    <publish-date date="2026-01-19T14:23:01.747" />
+    <publish-date date="2026-01-19T14:23:03.500" />
+    <publish-date date="2026-01-19T14:23:13.797" />
+    <publish-date date="2026-01-19T14:23:15.503" />
+    <publish-date date="2026-01-19T14:23:20.277" />
+    <publish-date date="2026-01-19T14:23:22.173" />
+    <publish-date date="2026-01-19T14:23:29.230" />
+    <publish-date date="2026-01-19T14:23:30.920" />
+    <publish-date date="2026-01-19T14:24:16.330" />
+    <publish-date date="2026-01-19T14:24:18.180" />
+    <publish-date date="2026-01-19T14:24:23.263" />
+    <publish-date date="2026-01-19T14:24:48.727" />
+    <publish-date date="2026-01-19T14:24:51.283" />
+    <publish-date date="2026-01-19T14:24:53.200" />
+    <publish-date date="2026-01-19T14:26:46.747" />
+    <publish-date date="2026-01-19T14:26:48.797" />
+    <publish-date date="2026-01-19T14:27:50.203" />
+    <publish-date date="2026-01-19T14:27:51.880" />
+    <publish-date date="2026-01-19T14:27:53.863" />
+    <publish-date date="2026-01-19T14:27:55.593" />
+    <publish-date date="2026-01-19T14:27:57.670" />
+    <publish-date date="2026-01-19T14:28:00.330" />
+    <publish-date date="2026-01-19T14:28:02.130" />
+    <publish-date date="2026-01-20T10:38:06.073" />
+    <publish-date date="2026-01-20T10:38:08.153" />
+    <publish-date date="2026-01-20T10:57:31.357" />
+    <publish-date date="2026-01-20T10:57:34.457" />
+    <publish-date date="2026-01-20T10:57:43.003" />
+    <publish-date date="2026-01-20T10:58:21.610" />
+    <publish-date date="2026-01-20T11:35:51.773" />
+    <publish-date date="2026-01-20T12:47:46.897" />
+    <publish-date date="2026-01-20T15:18:05.733" />
+    <publish-date date="2026-01-20T15:18:07.867" />
+    <publish-date date="2026-01-20T21:36:25.330" />
+    <publish-date date="2026-01-20T23:40:42.710" />
+    <publish-date date="2026-01-21T08:39:01.270" />
+    <publish-date date="2026-01-21T09:28:57.253" />
+    <publish-date date="2026-01-21T09:37:41.660" />
+    <publish-date date="2026-01-21T09:37:43.850" />
+    <publish-date date="2026-01-21T09:38:22.167" />
+    <publish-date date="2026-01-21T09:42:18.907" />
+    <publish-date date="2026-01-21T09:43:09.697" />
+    <publish-date date="2026-01-21T09:43:11.827" />
+    <publish-date date="2026-01-21T10:09:26.110" />
+    <publish-date date="2026-01-21T10:37:22.693" />
+    <publish-date date="2026-01-21T10:51:21.350" />
+    <publish-date date="2026-01-21T14:22:02.657" />
+    <publish-date date="2026-01-21T14:56:45.563" />
+    <publish-date date="2026-01-21T14:58:46.320" />
+    <publish-date date="2026-01-21T17:05:20.943" />
+  </publish-dates>
+  <meeting-details>
+    <committees>
+      <committee-name id="FA00">Committee on Foreign Affairs</committee-name>
+    </committees>
+    <meeting-date>
+      <calendar-date>2026-01-21</calendar-date>
+      <start-time>10:00:00</start-time>
+      <end-time>16:00:00</end-time>
+    </meeting-date>
+    <meeting-location>
+      <capitol-complex>
+        <room>2172</room>
+        <building>RHOB</building>
+      </capitol-complex>
+    </meeting-location>
+    <meeting-title>Various Measures</meeting-title>
+  </meeting-details>
+  <meeting-documents>
+    <meeting-document type="BR" add-date="2026-01-14T16:59:55.603" remove-date="" publish-date="2026-01-14T17:21:19.580">
+      <description>H.R. 6875, To require the Under Secretary of Commerce for Industry and Security to require a license for the export, reexport, or in-country transfer of certain integrated circuits, and for other purposes.</description>
+      <legis-num>6875</legis-num>
+      <filename-metadata>
+        <legis-num>6875</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>BR</doc-type>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260121/118876/BILLS-1196875ih.pdf" doc-type="PDF" add-date="2026-01-14T16:59:55.633" publish-date="2026-01-14T17:21:19.580" />
+      </files>
+    </meeting-document>
+    <meeting-document type="BR" add-date="2026-01-14T17:00:20.200" remove-date="" publish-date="2026-01-14T17:21:19.580">
+      <description>H.R. 6275, To require the Secretary of Commerce to submit a report annually on the advanced artificial intelligence capabilities of the People’s Republic of China, and for other purposes.</description>
+      <legis-num>6275</legis-num>
+      <filename-metadata>
+        <legis-num>6275</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>BR</doc-type>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260121/118876/BILLS-1196275ih.pdf" doc-type="PDF" add-date="2026-01-14T17:00:20.233" publish-date="2026-01-14T17:21:19.580" />
+      </files>
+    </meeting-document>
+    <meeting-document type="BR" add-date="2026-01-14T17:01:03.233" remove-date="" publish-date="2026-01-14T17:21:19.580">
+      <description>H.R. 7036, To increase collaboration within the Department of State between the Office of Opinion Research of the Bureau of Intelligence and Research and the Bureau of Global Public Affairs.</description>
+      <legis-num>7036</legis-num>
+      <updates>
+        <update-date date="2026-01-14T17:01:24.400" publish-date="2026-01-14T17:21:19.580">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2026-01-16T12:37:03.610" publish-date="2026-01-16T17:24:37.503">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-num>7036</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>BR</doc-type>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260121/118876/BILLS-1197036ih.pdf" doc-type="PDF" add-date="2026-01-16T12:37:03.643" publish-date="2026-01-14T17:21:19.580" />
+      </files>
+    </meeting-document>
+    <meeting-document type="BR" add-date="2026-01-14T17:02:00.110" remove-date="" publish-date="2026-01-14T17:21:19.580">
+      <description>H.R. 7028, To require the Secretary of State to submit a notification to Congress prior to obligating funds for certain art-related purchases, and for other purposes.</description>
+      <legis-num>7028</legis-num>
+      <updates>
+        <update-date date="2026-01-16T12:36:53.880" publish-date="2026-01-16T17:24:37.503">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-num>7028</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>BR</doc-type>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260121/118876/BILLS-1197028ih.pdf" doc-type="PDF" add-date="2026-01-16T12:36:53.893" publish-date="2026-01-14T17:21:19.580" />
+      </files>
+    </meeting-document>
+    <meeting-document type="BR" add-date="2026-01-14T17:02:20.810" remove-date="" publish-date="2026-01-14T17:21:19.580">
+      <description>H.R. 6411, To direct the Secretary of State to prepare a report on the treatment of ethnic minorities in Serbia.</description>
+      <legis-num>6411</legis-num>
+      <filename-metadata>
+        <legis-num>6411</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>BR</doc-type>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260121/118876/BILLS-1196411ih.pdf" doc-type="PDF" add-date="2026-01-14T17:02:20.827" publish-date="2026-01-14T17:21:19.580" />
+      </files>
+    </meeting-document>
+    <meeting-document type="BR" add-date="2026-01-14T17:02:40.840" remove-date="" publish-date="2026-01-14T17:21:19.580">
+      <description>H.R. 7054, To require the Secretary of State to submit to Congress a notification of certain construction projects using nonstandard designs.</description>
+      <legis-num>7054</legis-num>
+      <updates>
+        <update-date date="2026-01-15T12:33:28.643" publish-date="2026-01-15T12:33:42.870">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-num>7054</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>BR</doc-type>
+        <update-num>1</update-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260121/118876/BILLS-1197054ih-U1.pdf" doc-type="PDF" add-date="2026-01-15T12:33:28.660" publish-date="2026-01-14T17:21:19.580" />
+      </files>
+    </meeting-document>
+    <meeting-document type="BR" add-date="2026-01-14T17:03:29.773" remove-date="" publish-date="2026-01-14T17:21:19.580">
+      <description>H.R. 4532, To direct the Secretary of State to develop a strategy on efforts to strengthen subnational cooperation between the United States and Mexico, and for other purposes.</description>
+      <legis-num>4532</legis-num>
+      <filename-metadata>
+        <legis-num>4532</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>BR</doc-type>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260121/118876/BILLS-1194532ih.pdf" doc-type="PDF" add-date="2026-01-14T17:03:29.803" publish-date="2026-01-14T17:21:19.580" />
+      </files>
+    </meeting-document>
+    <meeting-document type="BR" add-date="2026-01-14T17:03:47.940" remove-date="" publish-date="2026-01-14T17:21:19.580">
+      <description>H.Res. 515, Commemorating the 90th birthday of His Holiness the Dalai Lama on July 6, 2025, as “A Day of Compassion”, and expressing support for the human rights, religious freedom, and cultural and linguistic protection of the Tibetan people.</description>
+      <legis-num>515</legis-num>
+      <filename-metadata>
+        <legis-num>515</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>BR</doc-type>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260121/118876/BILLS-119515ih.pdf" doc-type="PDF" add-date="2026-01-14T17:03:47.973" publish-date="2026-01-14T17:21:19.580" />
+      </files>
+    </meeting-document>
+    <meeting-document type="BR" add-date="2026-01-14T17:04:07.010" remove-date="" publish-date="2026-01-14T17:21:19.580">
+      <description>H.R. 4368, To authorize the Caribbean Basin Security Initiative, to enhance the United States-Caribbean security partnership, to prioritize natural disaster resilience, and for other purposes.</description>
+      <legis-num>4368</legis-num>
+      <filename-metadata>
+        <legis-num>4368</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>BR</doc-type>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260121/118876/BILLS-1194368ih.pdf" doc-type="PDF" add-date="2026-01-14T17:04:07.040" publish-date="2026-01-14T17:21:19.580" />
+      </files>
+    </meeting-document>
+    <meeting-document type="BR" add-date="2026-01-14T17:04:27.973" remove-date="" publish-date="2026-01-14T17:21:19.580">
+      <description>H.R. 3307, To increase cooperation with countries in the Eastern Mediterranean region in order to strengthen energy security and defense capabilities, and for other purposes.</description>
+      <legis-num>3307</legis-num>
+      <filename-metadata>
+        <legis-num>3307</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>BR</doc-type>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260121/118876/BILLS-1193307ih.pdf" doc-type="PDF" add-date="2026-01-14T17:04:27.990" publish-date="2026-01-14T17:21:19.580" />
+      </files>
+    </meeting-document>
+    <meeting-document type="BR" add-date="2026-01-14T17:04:45.517" remove-date="" publish-date="2026-01-14T17:21:19.580">
+      <description>H.R. 7052, To establish a Center for Conflict Analysis, Planning, and Prevention in the Department of State, and for other purposes.</description>
+      <legis-num>7052</legis-num>
+      <updates>
+        <update-date date="2026-01-16T12:36:38.120" publish-date="2026-01-16T17:24:37.503">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-num>7052</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>BR</doc-type>
+        <update-num>1</update-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260121/118876/BILLS-1197052ih-U1.pdf" doc-type="PDF" add-date="2026-01-16T12:36:38.150" publish-date="2026-01-14T17:21:19.580" />
+      </files>
+    </meeting-document>
+    <meeting-document type="SD" add-date="2026-01-14T17:19:18.810" remove-date="" publish-date="2026-01-14T17:21:19.580">
+      <description>Markup Notice</description>
+      <updates>
+        <update-date date="2026-01-20T15:16:22.200" publish-date="2026-01-20T15:18:05.733">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>SD</doc-type>
+        <version-num>1</version-num>
+        <update-num>1</update-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260121/118876/HMKP-119-FA00-20260121-SD001-U1.pdf" doc-type="PDF" add-date="2026-01-20T15:16:22.230" publish-date="2026-01-14T17:21:19.580" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-01-15T21:17:34.357" remove-date="" publish-date="2026-01-15T21:18:46.810">
+      <description>Self Amendment #127 to H.R. 4532</description>
+      <legis-num>4532</legis-num>
+      <updates>
+        <update-date date="2026-01-15T21:42:15.917" publish-date="2026-01-16T17:24:37.503">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-num>4532</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>S001224</bioguideID>
+        <amdt-num>127</amdt-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260121/118876/BILLS-119-4532-S001224-Amdt-127.pdf" doc-type="PDF" add-date="2026-01-15T21:17:34.373" publish-date="2026-01-15T21:18:46.810" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-01-16T17:24:25.927" remove-date="" publish-date="2026-01-16T17:24:37.503">
+      <description>Mast Amendment in the Nature of a Substitute #106 to H.R. 6875</description>
+      <legis-num>6875</legis-num>
+      <updates>
+        <update-date date="2026-01-19T12:51:31.393" publish-date="2026-01-19T14:18:15.487">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2026-01-20T21:36:05.920" publish-date="2026-01-20T21:36:25.330">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2026-01-20T23:40:33.530" publish-date="2026-01-21T08:39:01.270">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2026-01-21T08:38:49.250" publish-date="2026-01-21T08:39:01.270">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2026-01-21T09:37:31.783" publish-date="2026-01-21T09:37:41.660">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2026-01-21T09:42:53.717" publish-date="2026-01-21T09:43:09.697">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-num>6875</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>M001199</bioguideID>
+        <amdt-num>106</amdt-num>
+        <update-num>5</update-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260121/118876/BILLS-119-6875-M001199-Amdt-106-U5.pdf" doc-type="PDF" add-date="2026-01-21T09:42:53.747" publish-date="2026-01-16T17:24:37.503" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-01-18T23:41:10.310" remove-date="" publish-date="2026-01-18T23:41:29.700">
+      <description>McCaul Amendment in the Nature of a Substitute #36 to H.Res. 515</description>
+      <legis-num>515</legis-num>
+      <updates>
+        <update-date date="2026-01-20T10:57:22.877" publish-date="2026-01-20T11:35:51.773">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-num>515</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>M001157</bioguideID>
+        <amdt-num>36</amdt-num>
+        <update-num>1</update-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260121/118876/BILLS-119-515-M001157-Amdt-36-U1.pdf" doc-type="PDF" add-date="2026-01-20T10:57:22.907" publish-date="2026-01-18T23:41:29.700" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-01-19T10:38:49.887" remove-date="" publish-date="2026-01-19T10:39:04.130">
+      <description>Salazar Amendment in the Nature of a Substitute #37 to H.R. 4368</description>
+      <legis-num>4386</legis-num>
+      <updates>
+        <update-date date="2026-01-20T12:47:40.073" publish-date="2026-01-20T15:18:05.733">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2026-01-21T09:26:46.827" publish-date="2026-01-21T09:28:57.253">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2026-01-21T10:37:10.677" publish-date="2026-01-21T10:37:22.693">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2026-01-21T10:51:08.177" publish-date="2026-01-21T10:51:21.350">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-num>4386</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>S000168</bioguideID>
+        <amdt-num>37</amdt-num>
+        <update-num>1</update-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260121/118876/BILLS-119-4386-S000168-Amdt-37-U1.pdf" doc-type="PDF" add-date="2026-01-21T10:51:08.210" publish-date="2026-01-19T10:39:04.130" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-01-19T10:54:13.667" remove-date="" publish-date="2026-01-19T10:55:59.747">
+      <description>Castro Amendment to the Amendment in the Nature of a Substitute #94 to H.R. 4368</description>
+      <legis-num>4368</legis-num>
+      <updates>
+        <update-date date="2026-01-19T14:17:45.363" publish-date="2026-01-19T14:18:15.487">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2026-01-19T14:20:54.840" publish-date="2026-01-19T14:22:56.740">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-num>4368</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>C001091</bioguideID>
+        <amdt-num>4368</amdt-num>
+        <update-num>1</update-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260121/118876/BILLS-119-4368-C001091-Amdt-4368-U1.pdf" doc-type="PDF" add-date="2026-01-19T14:17:45.380" publish-date="2026-01-19T10:55:59.747" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-01-19T10:55:41.283" remove-date="" publish-date="2026-01-19T10:55:59.747">
+      <description>Kean Amendment #44 to H.R. 4532</description>
+      <legis-num>4532</legis-num>
+      <filename-metadata>
+        <legis-num>4532</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>K000398</bioguideID>
+        <amdt-num>44</amdt-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260121/118876/BILLS-119-4532-K000398-Amdt-44.pdf" doc-type="PDF" add-date="2026-01-19T10:55:41.300" publish-date="2026-01-19T10:55:59.747" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-01-20T10:37:43.437" remove-date="" publish-date="2026-01-20T10:38:06.073">
+      <description>Moylan Amendment #108 to H.R. 6275</description>
+      <legis-num>6275</legis-num>
+      <filename-metadata>
+        <legis-num>6275</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>M001219</bioguideID>
+        <amdt-num>108</amdt-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260121/118876/BILLS-119-6275-M001219-Amdt-108.pdf" doc-type="PDF" add-date="2026-01-20T10:37:43.460" publish-date="2026-01-20T10:38:06.073" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-01-21T09:28:43.850" remove-date="" publish-date="2026-01-21T09:28:57.253">
+      <description>Amo Amendment to the Amendment in the Nature of a Substitute to H.R. 6875</description>
+      <legis-num>6875</legis-num>
+      <filename-metadata>
+        <legis-num>6875</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>A000380</bioguideID>
+        <amdt-num>-</amdt-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260121/118876/BILLS-119-6875-A000380-Amdt--.pdf" doc-type="PDF" add-date="2026-01-21T09:28:43.863" publish-date="2026-01-21T09:28:57.253" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-01-21T10:09:04.757" remove-date="" publish-date="2026-01-21T10:09:26.110">
+      <description>Stanton Amendment in the Nature of a Substitute #57 to H.R. 4532</description>
+      <legis-num>4532</legis-num>
+      <updates>
+        <update-date date="2026-01-21T14:58:34.017" publish-date="2026-01-21T14:58:46.320">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-num>4532</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>S001211</bioguideID>
+        <amdt-num>57</amdt-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260121/118876/BILLS-119-4532-S001211-Amdt-57.pdf" doc-type="PDF" add-date="2026-01-21T10:09:04.773" publish-date="2026-01-21T10:09:26.110" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2026-01-21T14:15:00.280" remove-date="" publish-date="2026-01-21T14:22:02.657">
+      <description>Amo Amendment to the Amendment in the Nature of a Substitute to H.R. 6875</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>1</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260121/118876/CRPT-119-FA00-Vote001-20260121.pdf" doc-type="PDF" add-date="2026-01-21T14:15:00.310" publish-date="2026-01-21T14:22:02.657" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2026-01-21T14:15:48.730" remove-date="" publish-date="2026-01-21T14:22:02.657">
+      <description>To Report H.R. 6875 as amended</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>2</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260121/118876/CRPT-119-FA00-Vote002-20260121.pdf" doc-type="PDF" add-date="2026-01-21T14:15:48.747" publish-date="2026-01-21T14:22:02.657" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2026-01-21T14:17:01.907" remove-date="" publish-date="2026-01-21T14:22:02.657">
+      <description>To Report H.R. 7036</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>3</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260121/118876/CRPT-119-FA00-Vote003-20260121.pdf" doc-type="PDF" add-date="2026-01-21T14:17:01.920" publish-date="2026-01-21T14:22:02.657" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2026-01-21T14:17:26.620" remove-date="" publish-date="2026-01-21T14:22:02.657">
+      <description>To Report H.R. 7028</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>4</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260121/118876/CRPT-119-FA00-Vote004-20260121.pdf" doc-type="PDF" add-date="2026-01-21T14:17:26.633" publish-date="2026-01-21T14:22:02.657" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2026-01-21T14:17:46.807" remove-date="" publish-date="2026-01-21T14:22:02.657">
+      <description>To Report H.R. 6411</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>5</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260121/118876/CRPT-119-FA00-Vote005-20260121.pdf" doc-type="PDF" add-date="2026-01-21T14:17:46.840" publish-date="2026-01-21T14:22:02.657" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2026-01-21T14:18:11.317" remove-date="" publish-date="2026-01-21T14:22:02.657">
+      <description>To Report H.R. 7054</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>6</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260121/118876/CRPT-119-FA00-Vote006-20260121.pdf" doc-type="PDF" add-date="2026-01-21T14:18:11.347" publish-date="2026-01-21T14:22:02.657" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2026-01-21T14:19:10.990" remove-date="" publish-date="2026-01-21T14:22:02.657">
+      <description>To Report H.R. 4532 as amended</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>7</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260121/118876/CRPT-119-FA00-Vote007-20260121.pdf" doc-type="PDF" add-date="2026-01-21T14:19:11.007" publish-date="2026-01-21T14:22:02.657" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2026-01-21T14:19:37.053" remove-date="" publish-date="2026-01-21T14:22:02.657">
+      <description>To Report H.Res. 515 as amended</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>8</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260121/118876/CRPT-119-FA00-Vote008-20260121.pdf" doc-type="PDF" add-date="2026-01-21T14:19:37.070" publish-date="2026-01-21T14:22:02.657" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2026-01-21T14:20:05.257" remove-date="" publish-date="2026-01-21T14:22:02.657">
+      <description>To Report H.R. 4368 as amended</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>9</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260121/118876/CRPT-119-FA00-Vote009-20260121.pdf" doc-type="PDF" add-date="2026-01-21T14:20:05.273" publish-date="2026-01-21T14:22:02.657" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2026-01-21T14:20:31.530" remove-date="" publish-date="2026-01-21T14:22:02.657">
+      <description>To Report H.R. 3307</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>10</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260121/118876/CRPT-119-FA00-Vote010-20260121.pdf" doc-type="PDF" add-date="2026-01-21T14:20:31.547" publish-date="2026-01-21T14:22:02.657" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2026-01-21T14:20:51.647" remove-date="" publish-date="2026-01-21T14:22:02.657">
+      <description>To Report H.R. 7052</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>11</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260121/118876/CRPT-119-FA00-Vote011-20260121.pdf" doc-type="PDF" add-date="2026-01-21T14:20:51.660" publish-date="2026-01-21T14:22:02.657" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2026-01-21T14:21:14.097" remove-date="" publish-date="2026-01-21T14:22:02.657">
+      <description>To Report H.R. 6275 as amended</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>12</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260121/118876/CRPT-119-FA00-Vote012-20260121.pdf" doc-type="PDF" add-date="2026-01-21T14:21:14.130" publish-date="2026-01-21T14:22:02.657" />
+      </files>
+    </meeting-document>
+    <meeting-document type="HM" add-date="2026-01-21T14:56:26.060" remove-date="" publish-date="2026-01-21T14:56:45.563">
+      <description>Member Attendance</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>HM</doc-type>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260121/118876/HMKP-119-FA00-20260121-MbrRoster.pdf" doc-type="PDF" add-date="2026-01-21T14:56:26.073" publish-date="2026-01-21T14:56:45.563" />
+      </files>
+    </meeting-document>
+    <meeting-document type="SD" add-date="2026-01-21T17:05:08.033" remove-date="" publish-date="2026-01-21T17:05:20.943">
+      <description>Markup Summary</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>SD</doc-type>
+        <version-num>3</version-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260121/118876/HMKP-119-FA00-20260121-SD003.pdf" doc-type="PDF" add-date="2026-01-21T17:05:08.050" publish-date="2026-01-21T17:05:20.943" />
+      </files>
+    </meeting-document>
+  </meeting-documents>
+</committee-meeting>

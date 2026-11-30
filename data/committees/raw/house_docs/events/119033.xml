@@ -1,0 +1,86 @@
+<?xml-stylesheet type='text/xsl' href='/xslt/cr-public.xslt'?>
+<committee-meeting congress-num="119" session-num="2" meeting-id="HHRG119033" meeting-type="HHRG" create-date="2026-03-06T12:19:55.257" orig-publish-date="2026-03-11T09:56:14.890" update-date="2026-06-29T17:24:23.680">
+  <current-status>S</current-status>
+  <language>en-us</language>
+  <copyright>Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain.</copyright>
+  <publish-dates>
+    <publish-date date="2026-03-11T09:56:14.890" />
+    <publish-date date="2026-03-11T09:56:21.860" />
+    <publish-date date="2026-03-16T17:39:46.933" />
+    <publish-date date="2026-03-16T17:39:56.290" />
+    <publish-date date="2026-03-16T17:39:57.387" />
+    <publish-date date="2026-03-27T14:43:17.517" />
+    <publish-date date="2026-03-27T14:44:13.087" />
+    <publish-date date="2026-04-13T14:24:12.683" />
+    <publish-date date="2026-06-29T17:24:23.680" />
+  </publish-dates>
+  <meeting-details>
+    <updates>
+      <update-date date="2026-03-11T09:56:00.440" publish-date="2026-03-11T09:56:14.890">
+        <explanatory-notes doc-modified="False" />
+      </update-date>
+      <update-date date="2026-03-16T17:39:50.580" publish-date="2026-03-16T17:39:56.290">
+        <explanatory-notes doc-modified="False" />
+      </update-date>
+      <update-date date="2026-06-29T17:23:47.923" publish-date="2026-06-29T17:24:23.680">
+        <explanatory-notes doc-modified="False" />
+      </update-date>
+    </updates>
+    <committees>
+      <committee-name id="ZS00">Select Committee on the Strategic Competition Between the United States and the Chinese Communist Pa</committee-name>
+    </committees>
+    <meeting-date>
+      <calendar-date>2026-03-18</calendar-date>
+      <start-time>10:00:00</start-time>
+      <end-time>12:00:00</end-time>
+    </meeting-date>
+    <meeting-location>
+      <capitol-complex>
+        <room>390</room>
+        <building>CHOB</building>
+      </capitol-complex>
+    </meeting-location>
+    <meeting-title>From the Science Lab to the Medicine Cabinet: How China is Cornering the Market on Our Medicines</meeting-title>
+  </meeting-details>
+  <meeting-documents>
+    <meeting-document type="HT" add-date="2026-03-27T14:17:27.977" remove-date="" publish-date="2026-03-27T14:43:17.517">
+      <updates>
+        <update-date date="2026-03-27T14:42:53.237" publish-date="2026-03-27T14:43:17.517">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2026-06-29T17:24:03.083" publish-date="">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>HT</doc-type>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/ZS/ZS00/20260318/119033/HHRG-119-ZS00-Transcript-20260318.pdf" doc-type="PDF" add-date="2026-03-27T14:42:53.253" publish-date="2026-03-27T14:43:17.517" />
+      </files>
+    </meeting-document>
+    <meeting-document type="HQ" add-date="2026-04-13T14:23:19.673" remove-date="" publish-date="2026-04-13T14:24:12.683">
+      <description>QFR: Dr. Wonsinska</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>HQ</doc-type>
+        <version-num>1</version-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/ZS/ZS00/20260318/119033/HHRG-119-ZS00-20260318-QFR001.pdf" doc-type="PDF" add-date="2026-04-13T14:23:19.700" publish-date="2026-04-13T14:24:12.683" />
+      </files>
+    </meeting-document>
+    <meeting-document type="HQ" add-date="2026-04-13T14:23:55.297" remove-date="" publish-date="2026-04-13T14:24:12.683">
+      <description>QFR:MR. CASHMAN</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>HQ</doc-type>
+        <version-num>2</version-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/ZS/ZS00/20260318/119033/HHRG-119-ZS00-20260318-QFR002.pdf" doc-type="PDF" add-date="2026-04-13T14:23:55.323" publish-date="2026-04-13T14:24:12.683" />
+      </files>
+    </meeting-document>
+  </meeting-documents>
+</committee-meeting>

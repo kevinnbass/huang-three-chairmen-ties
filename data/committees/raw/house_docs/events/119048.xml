@@ -1,0 +1,47 @@
+<?xml-stylesheet type='text/xsl' href='/xslt/cr-public.xslt'?>
+<committee-meeting congress-num="119" session-num="2" meeting-id="HHRG119048" meeting-type="HHRG" create-date="2026-03-10T10:14:25.647" orig-publish-date="2026-03-10T13:30:56.767" update-date="2026-03-19T07:14:52.063">
+  <current-status>R</current-status>
+  <language>en-us</language>
+  <copyright>Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain.</copyright>
+  <publish-dates>
+    <publish-date date="2026-03-10T13:30:56.767" />
+    <publish-date date="2026-03-16T18:15:29.430" />
+    <publish-date date="2026-03-18T08:51:57.920" />
+    <publish-date date="2026-03-18T10:49:51.890" />
+    <publish-date date="2026-03-19T07:14:52.063" />
+  </publish-dates>
+  <meeting-details>
+    <updates>
+      <update-date date="2026-03-10T10:37:04.160" publish-date="2026-03-10T13:30:56.767">
+        <explanatory-notes doc-modified="False" />
+      </update-date>
+      <update-date date="2026-03-16T18:14:05.013" publish-date="2026-03-16T18:15:29.430">
+        <explanatory-notes doc-modified="False" />
+      </update-date>
+      <update-date date="2026-03-19T07:14:18.333" publish-date="2026-03-19T07:14:52.063">
+        <explanatory-notes doc-modified="False" />
+      </update-date>
+    </updates>
+    <committees>
+      <committee-name id="IG00">Permanent Select Committee on Intelligence</committee-name>
+    </committees>
+    <meeting-date>
+      <calendar-date>2026-03-19</calendar-date>
+      <start-time>08:30:00</start-time>
+    </meeting-date>
+    <rescheduled-dates>
+      <meeting-dates>
+        <calendar-date>2026-03-17</calendar-date>
+        <start-time>14:00:00</start-time>
+        <end-time>00:00:00</end-time>
+      </meeting-dates>
+    </rescheduled-dates>
+    <meeting-location>
+      <capitol-complex>
+        <room>210</room>
+        <building>CAPITOL</building>
+      </capitol-complex>
+    </meeting-location>
+    <meeting-title>Annual Worldwide Threats Assessment Hearing (OPEN)</meeting-title>
+  </meeting-details>
+</committee-meeting>

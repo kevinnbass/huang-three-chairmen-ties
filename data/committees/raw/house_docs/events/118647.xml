@@ -1,0 +1,41 @@
+<?xml-stylesheet type='text/xsl' href='/xslt/cr-public.xslt'?>
+<committee-meeting congress-num="119" session-num="1" meeting-id="HHRG118647" meeting-type="HHRG" create-date="2025-10-01T09:22:21.023" orig-publish-date="2025-10-01T09:23:28.720" update-date="2025-10-02T15:23:56.840">
+  <current-status>P</current-status>
+  <language>en-us</language>
+  <copyright>Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain.</copyright>
+  <publish-dates>
+    <publish-date date="2025-10-01T09:23:28.720" />
+    <publish-date date="2025-10-01T09:23:33.967" />
+    <publish-date date="2025-10-01T15:12:38.320" />
+    <publish-date date="2025-10-02T15:23:29.830" />
+    <publish-date date="2025-10-02T15:23:56.840" />
+  </publish-dates>
+  <meeting-details>
+    <updates>
+      <update-date date="2025-10-02T15:20:49.517" publish-date="2025-10-02T15:23:29.830">
+        <explanatory-notes doc-modified="False" />
+      </update-date>
+      <update-date date="2025-10-02T15:22:35.697" publish-date="2025-10-02T15:23:29.830">
+        <explanatory-notes doc-modified="False" />
+      </update-date>
+      <update-date date="2025-10-02T15:22:47.983" publish-date="2025-10-02T15:23:29.830">
+        <explanatory-notes doc-modified="False" />
+      </update-date>
+    </updates>
+    <committees>
+      <committee-name id="ZS00">Select Committee on the Strategic Competition Between the United States and the Chinese Communist Pa</committee-name>
+    </committees>
+    <meeting-date>
+      <calendar-date>2025-10-09</calendar-date>
+      <start-time>10:00:00</start-time>
+    </meeting-date>
+    <meeting-location>
+      <capitol-complex>
+        <room>390</room>
+        <building>CHOB</building>
+        <zip-suffix>515</zip-suffix>
+      </capitol-complex>
+    </meeting-location>
+    <meeting-title>Trojan Horse: China's Auto Threat to America</meeting-title>
+  </meeting-details>
+</committee-meeting>

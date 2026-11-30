@@ -1,0 +1,154 @@
+<?xml-stylesheet type='text/xsl' href='/xslt/cr-public.xslt'?>
+<committee-meeting congress-num="119" session-num="1" meeting-id="HMTG117833" meeting-type="HMTG" create-date="2025-01-16T16:59:09.090" orig-publish-date="2025-01-16T17:00:15.343" update-date="2025-02-21T13:54:20.847">
+  <current-status>S</current-status>
+  <language>en-us</language>
+  <copyright>Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain.</copyright>
+  <publish-dates>
+    <publish-date date="2025-01-16T17:00:15.343" />
+    <publish-date date="2025-01-16T17:26:33.067" />
+    <publish-date date="2025-01-20T12:55:37.843" />
+    <publish-date date="2025-01-22T16:32:50.977" />
+    <publish-date date="2025-01-22T16:36:44.647" />
+    <publish-date date="2025-01-22T17:29:15.343" />
+    <publish-date date="2025-01-22T17:33:24.397" />
+    <publish-date date="2025-01-22T17:43:36.607" />
+    <publish-date date="2025-02-21T13:54:20.847" />
+  </publish-dates>
+  <meeting-details>
+    <committees>
+      <committee-name id="FA00">Committee on Foreign Affairs</committee-name>
+    </committees>
+    <meeting-date>
+      <calendar-date>2025-01-22</calendar-date>
+      <start-time>14:00:00</start-time>
+    </meeting-date>
+    <meeting-location>
+      <capitol-complex>
+        <room>2172</room>
+        <building>RHOB</building>
+      </capitol-complex>
+    </meeting-location>
+    <meeting-title>Organizational Meeting</meeting-title>
+  </meeting-details>
+  <meeting-documents>
+    <meeting-document type="SD" add-date="2025-01-16T16:59:57.297" remove-date="" publish-date="2025-01-16T17:00:15.343">
+      <description>Meeting Notice</description>
+      <updates>
+        <update-date date="2025-01-16T17:26:27.327" publish-date="">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>SD</doc-type>
+        <version-num>1</version-num>
+        <update-num>1</update-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20250122/117833/HMTG-119-FA00-20250122-SD001-U1.pdf" doc-type="PDF" add-date="2025-01-16T17:26:27.343" publish-date="2025-01-16T17:00:15.343" />
+      </files>
+    </meeting-document>
+    <meeting-document type="SD" add-date="2025-01-20T12:54:47.117" remove-date="" publish-date="2025-01-20T12:55:37.843">
+      <description>HFAC Oversight Plan for the 119th Congress - DRAFT</description>
+      <updates>
+        <update-date date="2025-01-22T16:36:34.630" publish-date="">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>SD</doc-type>
+        <version-num>2</version-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20250122/117833/HMTG-119-FA00-20250122-SD002.pdf" doc-type="PDF" add-date="2025-01-20T12:54:47.147" publish-date="2025-01-20T12:55:37.843" />
+      </files>
+    </meeting-document>
+    <meeting-document type="SD" add-date="2025-01-20T12:55:14.537" remove-date="" publish-date="2025-01-20T12:55:37.843">
+      <description>HFAC Rules for 118th Congress - DRAFT</description>
+      <updates>
+        <update-date date="2025-01-22T16:34:56.703" publish-date="">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>SD</doc-type>
+        <version-num>3</version-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20250122/117833/HMTG-119-FA00-20250122-SD003.pdf" doc-type="PDF" add-date="2025-01-20T12:55:14.553" publish-date="2025-01-20T12:55:37.843" />
+      </files>
+    </meeting-document>
+    <meeting-document type="SD" add-date="2025-01-22T16:32:13.500" remove-date="" publish-date="2025-01-22T16:32:50.977">
+      <description>HFAC Oversight Plan for 119th Congress - Adopted</description>
+      <updates>
+        <update-date date="2025-01-22T16:35:32.113" publish-date="">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2025-01-22T17:04:54.973" publish-date="">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2025-01-22T17:17:17.310" publish-date="">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>SD</doc-type>
+        <version-num>8</version-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20250122/117833/HMTG-119-FA00-20250122-SD008.pdf" doc-type="PDF" add-date="2025-01-22T17:04:55.007" publish-date="2025-01-22T16:32:50.977" />
+      </files>
+    </meeting-document>
+    <meeting-document type="SD" add-date="2025-01-22T16:32:40.793" remove-date="" publish-date="2025-01-22T16:32:50.977">
+      <description>HFAC Rules for 119th Congress - Adopted</description>
+      <updates>
+        <update-date date="2025-01-22T16:34:45.470" publish-date="">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>SD</doc-type>
+        <version-num>5</version-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20250122/117833/HMTG-119-FA00-20250122-SD005.pdf" doc-type="PDF" add-date="2025-01-22T16:32:40.810" publish-date="2025-01-22T16:32:50.977" />
+      </files>
+    </meeting-document>
+    <meeting-document type="SD" add-date="2025-01-22T17:33:17.687" remove-date="" publish-date="2025-01-22T17:33:24.397">
+      <description>Meeting Summary</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>SD</doc-type>
+        <version-num>13</version-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20250122/117833/HMTG-119-FA00-20250122-SD013.pdf" doc-type="PDF" add-date="2025-01-22T17:33:17.720" publish-date="2025-01-22T17:33:24.397" />
+      </files>
+    </meeting-document>
+    <meeting-document type="HM" add-date="2025-01-22T17:43:29.890" remove-date="" publish-date="2025-01-22T17:43:36.607">
+      <description>Member Attendance</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>HM</doc-type>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20250122/117833/HMTG-119-FA00-20250122-MbrRoster.pdf" doc-type="PDF" add-date="2025-01-22T17:43:29.907" publish-date="2025-01-22T17:43:36.607" />
+      </files>
+    </meeting-document>
+    <meeting-document type="SD" add-date="2025-02-21T13:54:11.003" remove-date="" publish-date="2025-02-21T13:54:20.847">
+      <description>Staff List</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>SD</doc-type>
+        <version-num>9</version-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20250122/117833/HMTG-119-FA00-20250122-SD009.pdf" doc-type="PDF" add-date="2025-02-21T13:54:11.020" publish-date="2025-02-21T13:54:20.847" />
+      </files>
+    </meeting-document>
+  </meeting-documents>
+</committee-meeting>

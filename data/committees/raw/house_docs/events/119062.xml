@@ -1,0 +1,62 @@
+<?xml-stylesheet type='text/xsl' href='/xslt/cr-public.xslt'?>
+<committee-meeting congress-num="119" session-num="2" meeting-id="HHRG119062" meeting-type="HHRG" create-date="2026-03-10T11:18:53.817" orig-publish-date="2026-03-10T11:31:34.703" update-date="2026-03-17T13:05:52.320">
+  <current-status>S</current-status>
+  <language>en-us</language>
+  <copyright>Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain.</copyright>
+  <publish-dates>
+    <publish-date date="2026-03-10T11:31:34.703" />
+    <publish-date date="2026-03-10T12:26:06.407" />
+    <publish-date date="2026-03-10T14:47:02.760" />
+    <publish-date date="2026-03-16T23:00:54.413" />
+    <publish-date date="2026-03-17T09:22:48.643" />
+    <publish-date date="2026-03-17T13:05:52.320" />
+  </publish-dates>
+  <meeting-details>
+    <committees>
+      <committee-name id="FA00">Committee on Foreign Affairs</committee-name>
+    </committees>
+    <meeting-date>
+      <calendar-date>2026-03-17</calendar-date>
+      <start-time>10:00:00</start-time>
+    </meeting-date>
+    <meeting-location>
+      <capitol-complex>
+        <room>2172</room>
+        <building>RHOB</building>
+      </capitol-complex>
+    </meeting-location>
+    <meeting-title>Reforming America’s Defense Sales</meeting-title>
+  </meeting-details>
+  <meeting-documents>
+    <meeting-document type="SD" add-date="2026-03-10T11:21:24.887" remove-date="" publish-date="2026-03-10T11:31:34.703">
+      <description>Hearing Notice</description>
+      <updates>
+        <update-date date="2026-03-10T12:26:00.143" publish-date="2026-03-10T14:47:02.760">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2026-03-10T14:37:47.290" publish-date="2026-03-10T14:47:02.760">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>SD</doc-type>
+        <version-num>1</version-num>
+        <update-num>2</update-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260317/119062/HHRG-119-FA00-20260317-SD001-U2.pdf" doc-type="PDF" add-date="2026-03-10T14:37:47.317" publish-date="2026-03-10T11:31:34.703" />
+      </files>
+    </meeting-document>
+    <meeting-document type="HM" add-date="2026-03-17T13:05:21.733" remove-date="" publish-date="2026-03-17T13:05:52.320">
+      <description>Member Attendance</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>HM</doc-type>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260317/119062/HHRG-119-FA00-20260317-MbrRoster.pdf" doc-type="PDF" add-date="2026-03-17T13:05:21.750" publish-date="2026-03-17T13:05:52.320" />
+      </files>
+    </meeting-document>
+  </meeting-documents>
+</committee-meeting>

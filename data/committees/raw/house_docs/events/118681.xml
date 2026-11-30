@@ -1,0 +1,80 @@
+<?xml-stylesheet type='text/xsl' href='/xslt/cr-public.xslt'?>
+<committee-meeting congress-num="119" session-num="1" meeting-id="HHRG118681" meeting-type="HHRG" create-date="2025-11-13T12:31:39.350" orig-publish-date="2025-11-13T16:32:16.970" update-date="2025-11-25T11:01:25.527">
+  <current-status>S</current-status>
+  <language>en-us</language>
+  <copyright>Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain.</copyright>
+  <publish-dates>
+    <publish-date date="2025-11-13T16:32:16.970" />
+    <publish-date date="2025-11-13T16:41:36.487" />
+    <publish-date date="2025-11-13T23:39:26.083" />
+    <publish-date date="2025-11-18T14:50:22.503" />
+    <publish-date date="2025-11-19T14:22:34.030" />
+    <publish-date date="2025-11-19T17:15:05.810" />
+    <publish-date date="2025-11-19T17:36:26.557" />
+    <publish-date date="2025-11-19T18:01:36.870" />
+    <publish-date date="2025-11-19T19:04:44.470" />
+    <publish-date date="2025-11-20T16:40:27.440" />
+    <publish-date date="2025-11-21T13:45:35.950" />
+    <publish-date date="2025-11-25T11:01:25.527" />
+  </publish-dates>
+  <meeting-details>
+    <subcommittees>
+      <committee-name id="FA16" parent-id="FA00" parent-name="Committee on Foreign Affairs">Africa Subcommittee</committee-name>
+    </subcommittees>
+    <meeting-date>
+      <calendar-date>2025-11-20</calendar-date>
+      <start-time>11:00:00</start-time>
+    </meeting-date>
+    <meeting-location>
+      <capitol-complex>
+        <room>2172</room>
+        <building>RHOB</building>
+      </capitol-complex>
+    </meeting-location>
+    <meeting-title>President Trump’s redesignation of Nigeria as a “Country of Particular Concern—CPC”: A serious, well-founded wake-up call</meeting-title>
+  </meeting-details>
+  <meeting-documents>
+    <meeting-document type="SD" add-date="2025-11-13T16:19:09.847" remove-date="" publish-date="2025-11-13T16:32:16.970">
+      <description>Hearing Notice</description>
+      <updates>
+        <update-date date="2025-11-13T16:41:13.610" publish-date="2025-11-13T23:39:26.083">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2025-11-13T16:41:31.730" publish-date="2025-11-13T23:39:26.083">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2025-11-13T23:36:34.600" publish-date="2025-11-13T23:39:26.083">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2025-11-19T14:22:26.427" publish-date="2025-11-19T17:15:05.810">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>SD</doc-type>
+        <version-num>1</version-num>
+        <update-num>3</update-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA16/20251120/118681/HHRG-119-FA16-20251120-SD001-U3.pdf" doc-type="PDF" add-date="2025-11-19T14:22:26.427" publish-date="2025-11-13T16:32:16.970" />
+      </files>
+    </meeting-document>
+    <meeting-document type="HM" add-date="2025-11-20T16:40:20.837" remove-date="" publish-date="2025-11-20T16:40:27.440">
+      <description>Member Attendance</description>
+      <updates>
+        <update-date date="2025-11-21T13:45:29.407" publish-date="2025-11-21T13:45:35.950">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>HM</doc-type>
+        <update-num>1</update-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA16/20251120/118681/HHRG-119-FA16-20251120-MbrRoster-U1.pdf" doc-type="PDF" add-date="2025-11-21T13:45:29.423" publish-date="2025-11-20T16:40:27.440" />
+      </files>
+    </meeting-document>
+  </meeting-documents>
+</committee-meeting>

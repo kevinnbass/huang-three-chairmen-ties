@@ -1,0 +1,60 @@
+<?xml-stylesheet type='text/xsl' href='/xslt/cr-public.xslt'?>
+<committee-meeting congress-num="119" session-num="1" meeting-id="HHRG118091" meeting-type="HHRG" create-date="2025-03-27T23:44:12.153" orig-publish-date="2025-04-01T15:36:01.190" update-date="2025-04-09T10:28:05.717">
+  <current-status>S</current-status>
+  <language>en-us</language>
+  <copyright>Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain.</copyright>
+  <publish-dates>
+    <publish-date date="2025-04-01T15:36:01.190" />
+    <publish-date date="2025-04-04T13:57:42.047" />
+    <publish-date date="2025-04-04T15:36:01.653" />
+    <publish-date date="2025-04-04T20:29:15.630" />
+    <publish-date date="2025-04-06T11:24:40.500" />
+    <publish-date date="2025-04-06T12:13:40.100" />
+    <publish-date date="2025-04-09T10:28:05.717" />
+  </publish-dates>
+  <meeting-details>
+    <subcommittees>
+      <committee-name id="FA17" parent-id="FA00" parent-name="Committee on Foreign Affairs">Oversight and Intelligence Subcommittee</committee-name>
+    </subcommittees>
+    <meeting-date>
+      <calendar-date>2025-04-08</calendar-date>
+      <start-time>14:00:00</start-time>
+    </meeting-date>
+    <meeting-location>
+      <capitol-complex>
+        <room>2172</room>
+        <building>RHOB</building>
+      </capitol-complex>
+    </meeting-location>
+    <meeting-title>Deficient, Enfeebled, and Ineffective: The Consequences of the Biden Administration’s Far-Left Priorities on U.S. Foreign Policy</meeting-title>
+  </meeting-details>
+  <meeting-documents>
+    <meeting-document type="SD" add-date="2025-04-01T13:47:21.740" remove-date="" publish-date="2025-04-01T15:36:01.190">
+      <description>Hearing Notice</description>
+      <updates>
+        <update-date date="2025-04-04T15:35:21.367" publish-date="2025-04-04T20:29:15.630">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>SD</doc-type>
+        <version-num>1</version-num>
+        <update-num>1</update-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA17/20250408/118091/HHRG-119-FA17-20250408-SD001-U1.pdf" doc-type="PDF" add-date="2025-04-04T15:35:21.380" publish-date="2025-04-01T15:36:01.190" />
+      </files>
+    </meeting-document>
+    <meeting-document type="HM" add-date="2025-04-09T10:27:46.590" remove-date="" publish-date="2025-04-09T10:28:05.717">
+      <description>Member Attendance</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>HM</doc-type>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA17/20250408/118091/HHRG-119-FA17-20250408-MbrRoster.pdf" doc-type="PDF" add-date="2025-04-09T10:27:46.607" publish-date="2025-04-09T10:28:05.717" />
+      </files>
+    </meeting-document>
+  </meeting-documents>
+</committee-meeting>

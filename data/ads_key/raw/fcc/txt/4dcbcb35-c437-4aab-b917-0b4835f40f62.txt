@@ -1,0 +1,893 @@
+                                                                                                                                                                                                     Page 1 of 12
+                                                                                                        INVOICE
+                                                                                                                Property                 KTHV                   Order #      3309125
+                                     KTHV-TV                                                                    Invoice #                3309125-1              Alt Order #  WOC15797123
+                                     720 S. Izard Street                                                        Invoice Date             07/26/26               Ext. Opp. ID
+                                     Little Rock, AR 72201                                                      Invoice Month            July 2026              Deal #
+                                     Main: (501)376-1111                                                        Invoice Period           06/29/26 - 07/24/26 Flight Dates 07/11/26 - 07/24/26
+                                     Billing: (501)244-4503                                                     Advertiser               ISS/ Public First Action
+                                                                                                                Product                  9039-ISSUE-US SENATOR COTTON
+www.THV11.com                                                                                                   Estimate #               9039
+                                                                                                                                         Account Executive      Kristen Waskie
+Billing Address:
+                                                                                                                                         Sales Office           TEGNA Sales Philadelphia
+                                                                                                                                         Sales Region           National
+                          Total Video Placements / POL
+                                                                                                                                         Agency Code
+                          Attention: Neal McDonald
+                                                                                                                                         Advertiser Code        1002
+                          PO Box 1051
+                          New Albany, OH 43054                                                                                           Billing Calendar       Broadcast
+                                                                                                                                         Billing Type           Cash
+                                                                                                                                         Special Handling
+                                                                                                                                         Agency Ref             M228134AG
+Send Payment To:                                                                                                                         Advertiser Ref                M288962
+ KTHV-TV                                                                                                                                 Product 1                     1382
+ KTHV                                                                                                                                    Product 2
+ PO BOX: 637386
+ Cincinnati, OH 45263-7386
+
+
+                                                                                                                                                     Spots/
+Line   Start Date        End Date           Description                        Start/End Time               MTWTFSS                    Length        Week                Rate          Type
+
+    1 07/11/26           07/24/26
+                          THV11 MORNING NEW 5-6a                11111--                                                                     :30             5           $250.00          NM
+                          S-5A
+    Weeks:   Start Date End Date     MTWTFSS         Spots/Week     Rate
+             07/11/26    07/17/26    11111--                  5  $250.00
+ Spots: # Ch    Day Air Date    Air Time Description              Start/End Time                                                            Length Ad-ID                                                Rate Type
+        1 KTHV    M 07/13/26     5:11 AM THV11 MORNING NEWS-5A    5-6a                                                                         :30 PFAARTV01H                                         $250.00 NM
+        2 KTHV    Tu 07/14/26    5:28 AM THV11 MORNING NEWS-5A    5-6a                                                                         :30 PFAARTV01H                                         $250.00 NM
+        3 KTHV    W 07/15/26     5:54 AM THV11 MORNING NEWS-5A    5-6a                                                                         :30 PFAARTV01H                                         $250.00 NM
+        4 KTHV    Th 07/16/26    5:52 AM THV11 MORNING NEWS-5A    5-6a                                                                         :30 PFAARTV01H                                         $250.00 NM
+        5 KTHV    F 07/17/26     5:25 AM THV11 MORNING NEWS-5A    5-6a                                                                         :30 PFAARTV01H                                         $250.00 NM
+    Weeks:   Start Date End Date     MTWTFSS         Spots/Week     Rate
+             07/18/26    07/24/26    11111--                  5  $250.00
+ Spots: # Ch    Day Air Date    Air Time Description              Start/End Time                                                            Length Ad-ID                                                Rate Type
+        6 KTHV    M 07/20/26     5:41 AM THV11 MORNING NEWS-5A    5-6a                                                                         :30 PFAARTV01H                                         $250.00 NM
+        7 KTHV    Tu 07/21/26    5:52 AM THV11 MORNING NEWS-5A    5-6a                                                                         :30 PFAARTV01H                                         $250.00 NM
+        8 KTHV    W 07/22/26     5:11 AM THV11 MORNING NEWS-5A    5-6a                                                                         :30 PFAARTV01H                                         $250.00 NM
+        9 KTHV    Th 07/23/26    5:29 AM THV11 MORNING NEWS-5A    5-6a                                                                         :30 PFAARTV01H                                         $250.00 NM
+       10 KTHV    F 07/24/26     5:11 AM THV11 MORNING NEWS-5A    5-6a                                                                         :30 PFAARTV01H                                         $250.00 NM
+
+    2 07/11/26           07/24/26           CBS MORNINGS                       M-F 7-9A                     22222--                         :30           10            $425.00          NM
+
+       Weeks:       Start Date End Date     MTWTFSS         Spots/Week                                           Rate
+                    07/11/26    07/17/26    22222--                 10                                        $425.00
+ Spots: #        Ch    Day Air Date    Air Time Description                                                    Start/End Time               Length Ad-ID                                                Rate Type
+        1        KTHV    M 07/13/26     8:13 AM CBS MORNINGS                                                   M-F 7-9A                        :30 PFAARTV01H                                         $425.00 NM
+        2        KTHV    M 07/13/26     8:54 AM CBS MORNINGS                                                   M-F 7-9A                        :30 PFAARTV01H                                         $425.00 NM
+        3        KTHV    Tu 07/14/26    7:29 AM CBS MORNINGS                                                   M-F 7-9A                        :30 PFAARTV01H                                         $425.00 NM
+        4        KTHV    Tu 07/14/26    8:28 AM CBS MORNINGS                                                   M-F 7-9A                        :30 PFAARTV01H                                         $425.00 NM
+
+Standard Terms: If you are purchasing broadcast spot advertising, station website advertising, or OTT advertising from a TEGNA national seller or TEGNA broadcast station, the transaction is subject to the TEGNA
+ Standard Advertising Terms and Conditions (“TEGNA Terms”), which are available at http://bit.ly/2eyrbCA, as well as on the Advertise page from the Connect menu of the Station’s website. If you are purchasing
+      only OTT advertising directly from Premion and not from a local station, the transaction is subject to the Premion Standard Advertising Terms and Conditions (“Premion Terms”), which are available at
+                                                                                https://premion.com/advertising-terms-and-conditions/.
+
+  You will be deemed to have accepted the TEGNA Terms or Premion Terms, as applicable, upon the earliest of (i) the date the campaign contemplated by this Contract first launches, or (ii) the date on which you
+  pay any amounts specified on an invoice related to this Contract. We warrant that the actual broadcast information shown on our invoice was taken from the program log. We warrant spots are posted within two
+                                                                                               minutes of actual airtime.
+
+  Non-Discrimination: TEGNA, its stations and Premion do not discriminate in advertising contracts on the basis of race, gender or ethnicity. Any provision in any order or agreement for advertising that purports to
+                              discriminate on the basis of race, gender or ethnicity, even if handwritten, typed or otherwise made a part of the particular contract, is hereby rejected.
+
+
+                                                                                                                                                                                                  powered by WideOrbit
+                                                                                                                                                                                                     Page 2 of 12
+                                                                                                INVOICE
+                                     Send Payment To:
+                                     KTHV-TV                                                                    Invoice #           3309125-1                Invoice Month July 2026
+                                     KTHV                                                                       Invoice Date        07/26/26                 Invoice Period 06/29/26 - 07/24/26
+                                     PO BOX: 637386                                                             Advertiser          ISS/ Public First Action
+                                     Cincinnati, OH 45263-7386                                                  Product             9039-ISSUE-US SENATOR COTTON
+                                                                                                                Estimate #          9039
+
+www.THV11.com
+                                                                                                                                                     Spots/
+Line   Start Date        End Date           Description                        Start/End Time               MTWTFSS                    Length        Week                Rate          Type
+
+    2 07/11/26           07/24/26           CBS MORNINGS                       M-F 7-9A                     22222--                         :30           10            $425.00          NM
+
+ Spots: # Ch    Day Air Date    Air Time Description                                                           Start/End Time               Length Ad-ID                                                Rate Type
+        6 KTHV    W 07/15/26     7:40 AM CBS MORNINGS                                                          M-F 7-9A                        :30 PFAARTV01H                                         $425.00 NM
+        5 KTHV    W 07/15/26     8:44 AM CBS MORNINGS                                                          M-F 7-9A                        :30 PFAARTV01H                                         $425.00 NM
+        8 KTHV    Th 07/16/26    8:20 AM CBS MORNINGS                                                          M-F 7-9A                        :30 PFAARTV01H                                         $425.00 NM
+        7 KTHV    Th 07/16/26    8:36 AM CBS MORNINGS                                                          M-F 7-9A                        :30 PFAARTV01H                                         $425.00 NM
+       10 KTHV    F 07/17/26     7:28 AM CBS MORNINGS                                                          M-F 7-9A                        :30 PFAARTV01H                                         $425.00 NM
+        9 KTHV    F 07/17/26     8:48 AM CBS MORNINGS                                                          M-F 7-9A                        :30 PFAARTV01H                                         $425.00 NM
+    Weeks:   Start Date End Date     MTWTFSS         Spots/Week                                                  Rate
+             07/18/26    07/24/26    22222--                 10                                               $425.00
+ Spots: # Ch    Day Air Date    Air Time Description                                                           Start/End Time               Length Ad-ID                                                Rate Type
+       12 KTHV    M 07/20/26     8:17 AM CBS MORNINGS                                                          M-F 7-9A                        :30 PFAARTV01H                                         $425.00 NM
+       11 KTHV    M 07/20/26     8:44 AM CBS MORNINGS                                                          M-F 7-9A                        :30 PFAARTV01H                                         $425.00 NM
+       14 KTHV    Tu 07/21/26    8:12 AM CBS MORNINGS                                                          M-F 7-9A                        :30 PFAARTV01H                                         $425.00 NM
+       13 KTHV    Tu 07/21/26    8:47 AM CBS MORNINGS                                                          M-F 7-9A                        :30 PFAARTV01H                                         $425.00 NM
+       15 KTHV    W 07/22/26     7:38 AM CBS MORNINGS                                                          M-F 7-9A                        :30 PFAARTV01H                                         $425.00 NM
+       16 KTHV    W 07/22/26     7:59 AM CBS MORNINGS                                                          M-F 7-9A                        :30 PFAARTV01H                                         $425.00 NM
+       17 KTHV    Th 07/23/26    7:38 AM CBS MORNINGS                                                          M-F 7-9A                        :30 PFAARTV01H                                         $425.00 NM
+       18 KTHV    Th 07/23/26    8:28 AM CBS MORNINGS                                                          M-F 7-9A                        :30 PFAARTV01H                                         $425.00 NM
+       19 KTHV    F 07/24/26     7:59 AM CBS MORNINGS                                                          M-F 7-9A                        :30 PFAARTV01H                                         $425.00 NM
+       20 KTHV    F 07/24/26     8:17 AM CBS MORNINGS                                                          M-F 7-9A                        :30 PFAARTV01H                                         $425.00 NM
+
+    3 07/11/26           07/24/26           CBS NEWS MORNINGS M-F 430-5a                                    11111--                         :30             5             $65.00         NM
+
+       Weeks:Start Date End Date     MTWTFSS         Spots/Week                                                  Rate
+             07/11/26    07/17/26    11111--                  5                                                $65.00
+ Spots: # Ch    Day Air Date    Air Time Description                                                           Start/End Time               Length Ad-ID                                                 Rate Type
+        1 KTHV    M 07/13/26     4:54 AM CBS NEWS MORNINGS                                                     M-F 430-5a                      :30 PFAARTV01H                                           $65.00 NM
+        2 KTHV    Tu 07/14/26    4:54 AM CBS NEWS MORNINGS                                                     M-F 430-5a                      :30 PFAARTV01H                                           $65.00 NM
+        3 KTHV    W 07/15/26     4:54 AM CBS NEWS MORNINGS                                                     M-F 430-5a                      :30 PFAARTV01H                                           $65.00 NM
+        4 KTHV    Th 07/16/26    4:50 AM CBS NEWS MORNINGS                                                     M-F 430-5a                      :30 PFAARTV01H                                           $65.00 NM
+        5 KTHV    F 07/17/26     4:54 AM CBS NEWS MORNINGS                                                     M-F 430-5a                      :30 PFAARTV01H                                           $65.00 NM
+    Weeks:   Start Date End Date     MTWTFSS         Spots/Week                                                  Rate
+             07/18/26    07/24/26    11111--                  5                                                $65.00
+ Spots: # Ch    Day Air Date    Air Time Description                                                           Start/End Time               Length Ad-ID                                                 Rate Type
+        6 KTHV    M 07/20/26     4:59 AM CBS NEWS MORNINGS                                                     M-F 430-5a                      :30 PFAARTV01H                                           $65.00 NM
+        7 KTHV    Tu 07/21/26    4:50 AM CBS NEWS MORNINGS                                                     M-F 430-5a                      :30 PFAARTV01H                                           $65.00 NM
+        8 KTHV    W 07/22/26     4:54 AM CBS NEWS MORNINGS                                                     M-F 430-5a                      :30 PFAARTV01H                                           $65.00 NM
+        9 KTHV    Th 07/23/26    4:54 AM CBS NEWS MORNINGS                                                     M-F 430-5a                      :30 PFAARTV01H                                           $65.00 NM
+       10 KTHV    F 07/24/26     4:54 AM CBS NEWS MORNINGS                                                     M-F 430-5a                      :30 PFAARTV01H                                           $65.00 NM
+
+    4 07/11/26           07/18/26          THV11 MORNING NEW 6-7a                                           -----1-                         :30             1           $160.00          NM
+                                           S- SAT 6A
+       Weeks:           Start Date        End Date   MTWTFSS   Spots/Week                                        Rate
+                        07/11/26          07/17/26   -----1-            1                                     $160.00
+
+Standard Terms: If you are purchasing broadcast spot advertising, station website advertising, or OTT advertising from a TEGNA national seller or TEGNA broadcast station, the transaction is subject to the TEGNA
+ Standard Advertising Terms and Conditions (“TEGNA Terms”), which are available at http://bit.ly/2eyrbCA, as well as on the Advertise page from the Connect menu of the Station’s website. If you are purchasing
+      only OTT advertising directly from Premion and not from a local station, the transaction is subject to the Premion Standard Advertising Terms and Conditions (“Premion Terms”), which are available at
+                                                                                https://premion.com/advertising-terms-and-conditions/.
+
+  You will be deemed to have accepted the TEGNA Terms or Premion Terms, as applicable, upon the earliest of (i) the date the campaign contemplated by this Contract first launches, or (ii) the date on which you
+  pay any amounts specified on an invoice related to this Contract. We warrant that the actual broadcast information shown on our invoice was taken from the program log. We warrant spots are posted within two
+                                                                                               minutes of actual airtime.
+
+  Non-Discrimination: TEGNA, its stations and Premion do not discriminate in advertising contracts on the basis of race, gender or ethnicity. Any provision in any order or agreement for advertising that purports to
+                              discriminate on the basis of race, gender or ethnicity, even if handwritten, typed or otherwise made a part of the particular contract, is hereby rejected.
+
+
+                                                                                                                                                                                                  powered by WideOrbit
+                                                                                                                                                                                                     Page 3 of 12
+                                                                                                INVOICE
+                                     Send Payment To:
+                                     KTHV-TV                                                                    Invoice #           3309125-1                Invoice Month July 2026
+                                     KTHV                                                                       Invoice Date        07/26/26                 Invoice Period 06/29/26 - 07/24/26
+                                     PO BOX: 637386                                                             Advertiser          ISS/ Public First Action
+                                     Cincinnati, OH 45263-7386                                                  Product             9039-ISSUE-US SENATOR COTTON
+                                                                                                                Estimate #          9039
+
+www.THV11.com
+                                                                                                                                                     Spots/
+Line   Start Date        End Date           Description                        Start/End Time               MTWTFSS                    Length        Week                Rate          Type
+
+    4 07/11/26           07/18/26
+                          THV11 MORNING NEW 6-7a                -----1-                                                                     :30             1           $160.00          NM
+                          S- SAT 6A
+ Spots: # Ch    Day Air Date    Air Time Description              Start/End Time                                                            Length Ad-ID                                                Rate Type
+        1 KTHV    Sa 07/11/26    6:58 AM THV11 MORNING NEWS- SAT 6A
+                                                                  6-7a                                                                         :30 PFAARTV01H                                         $160.00 NM
+    Weeks:   Start Date End Date     MTWTFSS         Spots/Week     Rate
+             07/18/26    07/24/26    -----1-                  1  $160.00
+ Spots: # Ch    Day Air Date    Air Time Description              Start/End Time                                                            Length Ad-ID                                                Rate Type
+        2 KTHV    Sa 07/18/26    6:09 AM THV11 MORNING NEWS- SAT 6A
+                                                                  6-7a                                                                         :30 PFAARTV01H                                         $160.00 NM
+
+    5 07/11/26           07/18/26
+                          THV11 MORNING NEW 7-8a                -----1-                                                                     :30             1           $375.00          NM
+                          S-SAT 7A
+    Weeks:   Start Date End Date     MTWTFSS         Spots/Week     Rate
+             07/11/26    07/17/26    -----1-                  1  $375.00
+ Spots: # Ch    Day Air Date    Air Time Description              Start/End Time                                                            Length Ad-ID                                                Rate Type
+        1 KTHV    Sa 07/11/26    7:27 AM THV11 MORNING NEWS-SAT 7A7-8a                                                                         :30 PFAARTV01H                                         $375.00 NM
+    Weeks:   Start Date End Date     MTWTFSS         Spots/Week     Rate
+             07/18/26    07/24/26    -----1-                  1  $375.00
+ Spots: # Ch    Day Air Date    Air Time Description              Start/End Time                                                            Length Ad-ID                                                Rate Type
+        2 KTHV    Sa 07/18/26    7:55 AM THV11 MORNING NEWS-SAT 7A7-8a                                                                         :30 PFAARTV01H                                         $375.00 NM
+
+    6 07/11/26           07/18/26
+                          CBS SATURDAY MORN Sat 8-10a           -----1-                                                                     :30             1           $350.00          NM
+                          ING
+    Weeks:   Start Date End Date     MTWTFSS         Spots/Week     Rate
+             07/11/26    07/17/26    -----1-                  1  $350.00
+ Spots: # Ch    Day Air Date    Air Time Description              Start/End Time                                                            Length Ad-ID                                                Rate Type
+        1 KTHV    Sa 07/11/26    9:59 AM CBS SATURDAY MORNING     Sat 8-10a                                                                    :30 PFAARTV01H                                         $350.00 NM
+    Weeks:   Start Date End Date     MTWTFSS         Spots/Week     Rate
+             07/18/26    07/24/26    -----1-                  1  $350.00
+ Spots: # Ch    Day Air Date    Air Time Description              Start/End Time                                                            Length Ad-ID                                                Rate Type
+        2 KTHV    Sa 07/18/26    8:18 AM CBS SATURDAY MORNING     Sat 8-10a                                                                    :30 PFAARTV01H                                         $350.00 NM
+
+    7 07/11/26           07/19/26                               ------1
+                          ARKANSAS GREAT OU Arkansas Great Outdoors                :30         1                                                                          $80.00         NM
+                          TDOORS
+    Weeks:   Start Date End Date     MTWTFSS         Spots/Week     Rate
+             07/11/26    07/17/26    ------1                  1   $80.00
+ Spots: # Ch    Day Air Date    Air Time Description              Start/End Time  Length Ad-ID                                                                                                           Rate Type
+        1 KTHV    Su 07/12/26    5:59 AM ARKANSAS GREAT OUTDOORSArkansas Great Outdoors:30 PFAARTV01H                                                                                                   $80.00 NM
+    Weeks:   Start Date End Date     MTWTFSS         Spots/Week     Rate
+             07/18/26    07/24/26    ------1                  1   $80.00
+ Spots: # Ch    Day Air Date    Air Time Description              Start/End Time  Length Ad-ID                                                                                                           Rate Type
+        2 KTHV    Su 07/19/26    5:52 AM ARKANSAS GREAT OUTDOORSArkansas Great Outdoors:30 PFAARTV01H                                                                                                   $80.00 NM
+
+    8 07/11/26           07/19/26
+                          CBS SUNDAY MORNIN SU8-930A                                                        ------1                         :30             1           $800.00          NM
+                          G
+    Weeks:   Start Date End Date     MTWTFSS         Spots/Week                                                  Rate
+             07/11/26    07/17/26    ------1                  1                                               $800.00
+ Spots: # Ch    Day Air Date    Air Time Description                                                           Start/End Time               Length Ad-ID                                                Rate Type
+        1 KTHV    Su 07/12/26    9:01 AM CBS SUNDAY MORNING                                                    SU8-930A                        :30 PFAARTV01H                                         $800.00 NM
+    Weeks:   Start Date End Date     MTWTFSS         Spots/Week                                                  Rate
+             07/18/26    07/24/26    ------2                  2                                               $800.00
+Standard Terms: If you are purchasing broadcast spot advertising, station website advertising, or OTT advertising from a TEGNA national seller or TEGNA broadcast station, the transaction is subject to the TEGNA
+ Standard Advertising Terms and Conditions (“TEGNA Terms”), which are available at http://bit.ly/2eyrbCA, as well as on the Advertise page from the Connect menu of the Station’s website. If you are purchasing
+      only OTT advertising directly from Premion and not from a local station, the transaction is subject to the Premion Standard Advertising Terms and Conditions (“Premion Terms”), which are available at
+                                                                                https://premion.com/advertising-terms-and-conditions/.
+
+  You will be deemed to have accepted the TEGNA Terms or Premion Terms, as applicable, upon the earliest of (i) the date the campaign contemplated by this Contract first launches, or (ii) the date on which you
+  pay any amounts specified on an invoice related to this Contract. We warrant that the actual broadcast information shown on our invoice was taken from the program log. We warrant spots are posted within two
+                                                                                               minutes of actual airtime.
+
+  Non-Discrimination: TEGNA, its stations and Premion do not discriminate in advertising contracts on the basis of race, gender or ethnicity. Any provision in any order or agreement for advertising that purports to
+                              discriminate on the basis of race, gender or ethnicity, even if handwritten, typed or otherwise made a part of the particular contract, is hereby rejected.
+
+
+                                                                                                                                                                                                  powered by WideOrbit
+                                                                                                                                                                                                     Page 4 of 12
+                                                                                                INVOICE
+                                     Send Payment To:
+                                     KTHV-TV                                                                    Invoice #           3309125-1                Invoice Month July 2026
+                                     KTHV                                                                       Invoice Date        07/26/26                 Invoice Period 06/29/26 - 07/24/26
+                                     PO BOX: 637386                                                             Advertiser          ISS/ Public First Action
+                                     Cincinnati, OH 45263-7386                                                  Product             9039-ISSUE-US SENATOR COTTON
+                                                                                                                Estimate #          9039
+
+www.THV11.com
+                                                                                                                                                     Spots/
+Line   Start Date        End Date           Description                        Start/End Time               MTWTFSS                    Length        Week                Rate          Type
+
+    8 07/11/26           07/19/26           CBS SUNDAY MORNIN SU8-930A                                      ------1                         :30             1           $800.00          NM
+                                            G
+
+
+ Spots: #        Ch   Day Air Date                   Air Time Description                                       Start/End Time              Length Ad-ID                                                Rate Type
+        2        KTHV  Su 07/19/26                   8:32 AM CBS SUNDAY MORNING                                 SU8-930A                       :30 PFAARTV01H                                         $800.00 NM
+        3        KTHV  Su 07/19/26                   8:55 AM CBS SUNDAY MORNING                                 SU8-930A                       :30 PFAARTV01H                                         $800.00 NM
+
+    9 07/11/26           07/19/26           FACE THE NATION                    SU930-1030A                  ------1                         :30             1           $775.00          NM
+
+       Weeks:Start Date End Date     MTWTFSS         Spots/Week                                                  Rate
+             07/11/26    07/17/26    ------1                  1                                               $775.00
+ Spots: # Ch    Day Air Date    Air Time Description                                                           Start/End Time               Length Ad-ID                                                Rate Type
+        1 KTHV    Su 07/12/26 10:17 AM FACE THE NATION                                                         SU930-1030A                     :30 PFAARTV01H                                         $775.00 NM
+    Weeks:   Start Date End Date     MTWTFSS         Spots/Week                                                  Rate
+             07/18/26    07/24/26    ------1                  1                                               $775.00
+ Spots: # Ch    Day Air Date    Air Time Description                                                           Start/End Time               Length Ad-ID                                                Rate Type
+        2 KTHV    Su 07/19/26 10:28 AM FACE THE NATION                                                         SU930-1030A                     :30 PFAARTV01H                                         $775.00 NM
+
+  10 07/11/26            07/24/26           THE VINE @ 9                       M-F 9-10a                    11111--                         :30             5           $185.00          NM
+
+       Weeks:Start Date End Date     MTWTFSS         Spots/Week                                                  Rate
+             07/11/26    07/17/26    11111--                  5                                               $185.00
+ Spots: # Ch    Day Air Date    Air Time Description                                                           Start/End Time               Length Ad-ID                                                Rate Type
+        1 KTHV    M 07/13/26     9:43 AM THE VINE @ 9                                                          M-F 9-10a                       :30 PFAARTV01H                                         $185.00 NM
+        2 KTHV    Tu 07/14/26    9:06 AM THE VINE @ 9                                                          M-F 9-10a                       :30 PFAARTV01H                                         $185.00 NM
+        3 KTHV    W 07/15/26     9:44 AM THE VINE @ 9                                                          M-F 9-10a                       :30 PFAARTV01H                                         $185.00 NM
+        4 KTHV    Th 07/16/26    9:54 AM THE VINE @ 9                                                          M-F 9-10a                       :30 PFAARTV01H                                         $185.00 NM
+        5 KTHV    F 07/17/26     9:28 AM THE VINE @ 9                                                          M-F 9-10a                       :30 PFAARTV01H                                         $185.00 NM
+    Weeks:   Start Date End Date     MTWTFSS         Spots/Week                                                  Rate
+             07/18/26    07/24/26    11111--                  5                                               $185.00
+ Spots: # Ch    Day Air Date    Air Time Description                                                           Start/End Time               Length Ad-ID                                                Rate Type
+        6 KTHV    M 07/20/26     9:42 AM THE VINE @ 9                                                          M-F 9-10a                       :30 PFAARTV01H                                         $185.00 NM
+        7 KTHV    Tu 07/21/26    9:43 AM THE VINE @ 9                                                          M-F 9-10a                       :30 PFAARTV01H                                         $185.00 NM
+        8 KTHV    W 07/22/26     9:37 AM THE VINE @ 9                                                          M-F 9-10a                       :30 PFAARTV01H                                         $185.00 NM
+        9 KTHV    Th 07/23/26    9:26 AM THE VINE @ 9                                                          M-F 9-10a                       :30 PFAARTV01H                                         $185.00 NM
+       10 KTHV    F 07/24/26     9:42 AM THE VINE @ 9                                                          M-F 9-10a                       :30 PFAARTV01H                                         $185.00 NM
+
+  11 07/11/26            07/24/26           PRICE IS RIGHT                     M-F 10-11A                   11111--                         :30             5           $750.00          NM
+
+       Weeks:       Start Date End Date     MTWTFSS         Spots/Week                                           Rate
+                    07/11/26    07/17/26    11111--                  5                                        $750.00
+ Spots: #        Ch    Day Air Date    Air Time Description                                                    Start/End Time               Length Ad-ID                                                Rate Type
+        1        KTHV    M 07/13/26     9:58 AM PRICE IS RIGHT                                                 M-F 10-11A                      :30 PFAARTV01H                                         $750.00 NM
+        2        KTHV    Tu 07/14/26    9:58 AM PRICE IS RIGHT                                                 M-F 10-11A                      :30 PFAARTV01H                                         $750.00 NM
+        3        KTHV    W 07/15/26     9:59 AM PRICE IS RIGHT                                                 M-F 10-11A                      :30 PFAARTV01H                                         $750.00 NM
+        4        KTHV    Th 07/16/26 10:59 AM PRICE IS RIGHT                                                   M-F 10-11A                      :30 PFAARTV01H                                         $750.00 NM
+        5        KTHV    F 07/17/26     9:59 AM PRICE IS RIGHT                                                 M-F 10-11A                      :30 PFAARTV01H                                         $750.00 NM
+Standard Terms: If you are purchasing broadcast spot advertising, station website advertising, or OTT advertising from a TEGNA national seller or TEGNA broadcast station, the transaction is subject to the TEGNA
+ Standard Advertising Terms and Conditions (“TEGNA Terms”), which are available at http://bit.ly/2eyrbCA, as well as on the Advertise page from the Connect menu of the Station’s website. If you are purchasing
+      only OTT advertising directly from Premion and not from a local station, the transaction is subject to the Premion Standard Advertising Terms and Conditions (“Premion Terms”), which are available at
+                                                                                https://premion.com/advertising-terms-and-conditions/.
+
+  You will be deemed to have accepted the TEGNA Terms or Premion Terms, as applicable, upon the earliest of (i) the date the campaign contemplated by this Contract first launches, or (ii) the date on which you
+  pay any amounts specified on an invoice related to this Contract. We warrant that the actual broadcast information shown on our invoice was taken from the program log. We warrant spots are posted within two
+                                                                                               minutes of actual airtime.
+
+  Non-Discrimination: TEGNA, its stations and Premion do not discriminate in advertising contracts on the basis of race, gender or ethnicity. Any provision in any order or agreement for advertising that purports to
+                              discriminate on the basis of race, gender or ethnicity, even if handwritten, typed or otherwise made a part of the particular contract, is hereby rejected.
+
+
+                                                                                                                                                                                                  powered by WideOrbit
+                                                                                                                                                                                                     Page 5 of 12
+                                                                                                INVOICE
+                                     Send Payment To:
+                                     KTHV-TV                                                                    Invoice #           3309125-1                Invoice Month July 2026
+                                     KTHV                                                                       Invoice Date        07/26/26                 Invoice Period 06/29/26 - 07/24/26
+                                     PO BOX: 637386                                                             Advertiser          ISS/ Public First Action
+                                     Cincinnati, OH 45263-7386                                                  Product             9039-ISSUE-US SENATOR COTTON
+                                                                                                                Estimate #          9039
+
+www.THV11.com
+                                                                                                                                                     Spots/
+Line   Start Date        End Date           Description                        Start/End Time               MTWTFSS                    Length        Week                Rate          Type
+
+  11 07/11/26            07/24/26           PRICE IS RIGHT                     M-F 10-11A                   11111--                         :30             5           $750.00          NM
+
+       Weeks:       Start Date End Date     MTWTFSS         Spots/Week                                           Rate
+                    07/18/26    07/24/26    11111--                  5                                        $750.00
+ Spots: #        Ch    Day Air Date    Air Time Description                                                    Start/End Time               Length Ad-ID                                                Rate Type
+        6        KTHV    M 07/20/26     9:59 AM PRICE IS RIGHT                                                 M-F 10-11A                      :30 PFAARTV01H                                         $750.00 NM
+        7        KTHV    Tu 07/21/26    9:58 AM PRICE IS RIGHT                                                 M-F 10-11A                      :30 PFAARTV01H                                         $750.00 NM
+        8        KTHV    W 07/22/26     9:58 AM PRICE IS RIGHT                                                 M-F 10-11A                      :30 PFAARTV01H                                         $750.00 NM
+        9        KTHV    Th 07/23/26 10:29 AM PRICE IS RIGHT                                                   M-F 10-11A                      :30 PFAARTV01H                                         $750.00 NM
+       10        KTHV    F 07/24/26     9:58 AM PRICE IS RIGHT                                                 M-F 10-11A                      :30 PFAARTV01H                                         $750.00 NM
+
+  12 07/11/26            07/24/26           THV11 NEWS AT NOON M-F 12-1230p                                 11111--                         :30             5           $500.00          NM
+
+       Weeks:Start Date End Date     MTWTFSS         Spots/Week                                                  Rate
+             07/11/26    07/17/26    11111--                  5                                               $500.00
+ Spots: # Ch    Day Air Date    Air Time Description                                                           Start/End Time               Length Ad-ID                                                Rate Type
+        1 KTHV    M 07/13/26 12:25 PM THV11 NEWS AT NOON                                                       M-F 12-1230p                    :30 PFAARTV01H                                         $500.00 NM
+        2 KTHV    Tu 07/14/26 12:19 PM THV11 NEWS AT NOON                                                      M-F 12-1230p                    :30 PFAARTV01H                                         $500.00 NM
+        3 KTHV    W 07/15/26 12:29 PM THV11 NEWS AT NOON                                                       M-F 12-1230p                    :30 PFAARTV01H                                         $500.00 NM
+        4 KTHV    Th 07/16/26 12:27 PM THV11 NEWS AT NOON                                                      M-F 12-1230p                    :30 PFAARTV01H                                         $500.00 NM
+        5 KTHV    F 07/17/26 12:26 PM THV11 NEWS AT NOON                                                       M-F 12-1230p                    :30 PFAARTV01H                                         $500.00 NM
+    Weeks:   Start Date End Date     MTWTFSS         Spots/Week                                                  Rate
+             07/18/26    07/24/26    11111--                  5                                               $500.00
+ Spots: # Ch    Day Air Date    Air Time Description                                                           Start/End Time               Length Ad-ID                                                Rate Type
+        6 KTHV    M 07/20/26 12:11 PM THV11 NEWS AT NOON                                                       M-F 12-1230p                    :30 PFAARTV01H                                         $500.00 NM
+        7 KTHV    Tu 07/21/26 12:25 PM THV11 NEWS AT NOON                                                      M-F 12-1230p                    :30 PFAARTV01H                                         $500.00 NM
+        8 KTHV    W 07/22/26 12:21 PM THV11 NEWS AT NOON                                                       M-F 12-1230p                    :30 PFAARTV01H                                         $500.00 NM
+        9 KTHV    Th 07/23/26 12:19 PM THV11 NEWS AT NOON                                                      M-F 12-1230p                    :30 PFAARTV01H                                         $500.00 NM
+       10 KTHV    F 07/24/26 12:19 PM THV11 NEWS AT NOON                                                       M-F 12-1230p                    :30 PFAARTV01H                                         $500.00 NM
+
+  13 07/11/26            07/24/26           LET'S MAKE A DEAL                  2-3p                         11111--                         :30             5           $180.00          NM
+
+       Weeks:Start Date End Date     MTWTFSS         Spots/Week                                                  Rate
+             07/11/26    07/17/26    11111--                  5                                               $180.00
+ Spots: # Ch    Day Air Date    Air Time Description                                                           Start/End Time               Length Ad-ID                                                Rate Type
+        1 KTHV    M 07/13/26     2:59 PM LET'S MAKE A DEAL                                                     2-3p                            :30 PFAARTV01H                                         $180.00 NM
+        2 KTHV    Tu 07/14/26    2:58 PM LET'S MAKE A DEAL                                                     2-3p                            :30 PFAARTV01H                                         $180.00 NM
+        3 KTHV    W 07/15/26     2:24 PM LET'S MAKE A DEAL                                                     2-3p                            :30 PFAARTV01H                                         $180.00 NM
+        4 KTHV    Th 07/16/26    2:58 PM LET'S MAKE A DEAL                                                     2-3p                            :30 PFAARTV01H                                         $180.00 NM
+        5 KTHV    F 07/17/26     2:25 PM LET'S MAKE A DEAL                                                     2-3p                            :30 PFAARTV01H                                         $180.00 NM
+    Weeks:   Start Date End Date     MTWTFSS         Spots/Week                                                  Rate
+             07/18/26    07/24/26    11111--                  5                                               $180.00
+ Spots: # Ch    Day Air Date    Air Time Description                                                           Start/End Time               Length Ad-ID                                                Rate Type
+        6 KTHV    M 07/20/26     2:28 PM LET'S MAKE A DEAL                                                     2-3p                            :30 PFAARTV01H                                         $180.00 NM
+        7 KTHV    Tu 07/21/26    2:25 PM LET'S MAKE A DEAL                                                     2-3p                            :30 PFAARTV01H                                         $180.00 NM
+        8 KTHV    W 07/22/26     2:26 PM LET'S MAKE A DEAL                                                     2-3p                            :30 PFAARTV01H                                         $180.00 NM
+        9 KTHV    Th 07/23/26    2:26 PM LET'S MAKE A DEAL                                                     2-3p                            :30 PFAARTV01H                                         $180.00 NM
+Standard Terms: If you are purchasing broadcast spot advertising, station website advertising, or OTT advertising from a TEGNA national seller or TEGNA broadcast station, the transaction is subject to the TEGNA
+ Standard Advertising Terms and Conditions (“TEGNA Terms”), which are available at http://bit.ly/2eyrbCA, as well as on the Advertise page from the Connect menu of the Station’s website. If you are purchasing
+      only OTT advertising directly from Premion and not from a local station, the transaction is subject to the Premion Standard Advertising Terms and Conditions (“Premion Terms”), which are available at
+                                                                                https://premion.com/advertising-terms-and-conditions/.
+
+  You will be deemed to have accepted the TEGNA Terms or Premion Terms, as applicable, upon the earliest of (i) the date the campaign contemplated by this Contract first launches, or (ii) the date on which you
+  pay any amounts specified on an invoice related to this Contract. We warrant that the actual broadcast information shown on our invoice was taken from the program log. We warrant spots are posted within two
+                                                                                               minutes of actual airtime.
+
+  Non-Discrimination: TEGNA, its stations and Premion do not discriminate in advertising contracts on the basis of race, gender or ethnicity. Any provision in any order or agreement for advertising that purports to
+                              discriminate on the basis of race, gender or ethnicity, even if handwritten, typed or otherwise made a part of the particular contract, is hereby rejected.
+
+
+                                                                                                                                                                                                  powered by WideOrbit
+                                                                                                                                                                                                     Page 6 of 12
+                                                                                                INVOICE
+                                     Send Payment To:
+                                     KTHV-TV                                                                    Invoice #           3309125-1                Invoice Month July 2026
+                                     KTHV                                                                       Invoice Date        07/26/26                 Invoice Period 06/29/26 - 07/24/26
+                                     PO BOX: 637386                                                             Advertiser          ISS/ Public First Action
+                                     Cincinnati, OH 45263-7386                                                  Product             9039-ISSUE-US SENATOR COTTON
+                                                                                                                Estimate #          9039
+
+www.THV11.com
+                                                                                                                                                     Spots/
+Line   Start Date        End Date           Description                        Start/End Time               MTWTFSS                    Length        Week                Rate          Type
+
+  13 07/11/26            07/24/26           LET'S MAKE A DEAL                  2-3p                         11111--                         :30             5           $180.00          NM
+
+ Spots: #        Ch   Day Air Date                   Air Time Description                                       Start/End Time              Length Ad-ID                                                Rate Type
+       10        KTHV  F 07/24/26                    2:58 PM LET'S MAKE A DEAL                                  2-3p                           :30 PFAARTV01H                                         $180.00 NM
+
+  14 07/11/26            07/24/26           THV11 NEWS AT 4P                   4-5p                         22222--                         :30           10            $400.00          NM
+
+       Weeks:Start Date End Date     MTWTFSS         Spots/Week                                                  Rate
+             07/11/26    07/17/26    22222--                 10                                               $400.00
+ Spots: # Ch    Day Air Date    Air Time Description                                                           Start/End Time               Length Ad-ID                                                Rate Type
+        2 KTHV    M 07/13/26     4:09 PM THV11 NEWS AT 4P                                                      4-5p                            :30 PFAARTV01H                                         $400.00 NM
+        1 KTHV    M 07/13/26     4:40 PM THV11 NEWS AT 4P                                                      4-5p                            :30 PFAARTV01H                                         $400.00 NM
+        4 KTHV    Tu 07/14/26    4:10 PM THV11 NEWS AT 4P                                                      4-5p                            :30 PFAARTV01H                                         $400.00 NM
+        3 KTHV    Tu 07/14/26    4:24 PM THV11 NEWS AT 4P                                                      4-5p                            :30 PFAARTV01H                                         $400.00 NM
+        5 KTHV    W 07/15/26     4:19 PM THV11 NEWS AT 4P                                                      4-5p                            :30 PFAARTV01H                                         $400.00 NM
+        6 KTHV    W 07/15/26     4:51 PM THV11 NEWS AT 4P                                                      4-5p                            :30 PFAARTV01H                                         $400.00 NM
+        7 KTHV    Th 07/16/26    4:19 PM THV11 NEWS AT 4P                                                      4-5p                            :30 PFAARTV01H                                         $400.00 NM
+        8 KTHV    Th 07/16/26    4:51 PM THV11 NEWS AT 4P                                                      4-5p                            :30 PFAARTV01H                                         $400.00 NM
+        9 KTHV    F 07/17/26     4:28 PM THV11 NEWS AT 4P                                                      4-5p                            :30 PFAARTV01H                                         $400.00 NM
+       10 KTHV    F 07/17/26     4:38 PM THV11 NEWS AT 4P                                                      4-5p                            :30 PFAARTV01H                                         $400.00 NM
+    Weeks:   Start Date End Date     MTWTFSS         Spots/Week                                                  Rate
+             07/18/26    07/24/26    22222--                 10                                               $400.00
+ Spots: # Ch    Day Air Date    Air Time Description                                                           Start/End Time               Length Ad-ID                                                Rate Type
+       11 KTHV    M 07/20/26     4:07 PM THV11 NEWS AT 4P                                                      4-5p                            :30 PFAARTV01H                                         $400.00 NM
+       12 KTHV    M 07/20/26     4:51 PM THV11 NEWS AT 4P                                                      4-5p                            :30 PFAARTV01H                                         $400.00 NM
+       13 KTHV    Tu 07/21/26    4:07 PM THV11 NEWS AT 4P                                                      4-5p                            :30 PFAARTV01H                                         $400.00 NM
+       14 KTHV    Tu 07/21/26    4:25 PM THV11 NEWS AT 4P                                                      4-5p                            :30 PFAARTV01H                                         $400.00 NM
+       15 KTHV    W 07/22/26     4:19 PM THV11 NEWS AT 4P                                                      4-5p                            :30 PFAARTV01H                                         $400.00 NM
+       16 KTHV    W 07/22/26     4:52 PM THV11 NEWS AT 4P                                                      4-5p                            :30 PFAARTV01H                                         $400.00 NM
+       18 KTHV    Th 07/23/26    4:40 PM THV11 NEWS AT 4P                                                      4-5p                            :30 PFAARTV01H                                         $400.00 NM
+       17 KTHV    Th 07/23/26    4:56 PM THV11 NEWS AT 4P                                                      4-5p                            :30 PFAARTV01H                                         $400.00 NM
+       19 KTHV    F 07/24/26     4:24 PM THV11 NEWS AT 4P                                                      4-5p                            :30 PFAARTV01H                                         $400.00 NM
+       20 KTHV    F 07/24/26     4:55 PM THV11 NEWS AT 4P                                                      4-5p                            :30 PFAARTV01H                                         $400.00 NM
+
+  15 07/11/26            07/24/26           THV11 NEWS AT 5P                   5-530p                       11111--                         :30             5           $900.00          NM
+
+       Weeks:Start Date End Date     MTWTFSS         Spots/Week                                                  Rate
+             07/11/26    07/17/26    11111--                  5                                               $900.00
+ Spots: # Ch    Day Air Date    Air Time Description                                                           Start/End Time               Length Ad-ID                                                Rate Type
+        1 KTHV    M 07/13/26     5:24 PM THV11 NEWS AT 5P                                                      5-530p                          :30 PFAARTV01H                                         $900.00 NM
+        2 KTHV    Tu 07/14/26    5:27 PM THV11 NEWS AT 5P                                                      5-530p                          :30 PFAARTV01H                                         $900.00 NM
+        3 KTHV    W 07/15/26     5:26 PM THV11 NEWS AT 5P                                                      5-530p                          :30 PFAARTV01H                                         $900.00 NM
+        4 KTHV    Th 07/16/26    5:25 PM THV11 NEWS AT 5P                                                      5-530p                          :30 PFAARTV01H                                         $900.00 NM
+        5 KTHV    F 07/17/26     5:25 PM THV11 NEWS AT 5P                                                      5-530p                          :30 PFAARTV01H                                         $900.00 NM
+    Weeks:   Start Date End Date     MTWTFSS         Spots/Week                                                  Rate
+             07/18/26    07/24/26    11111--                  5                                               $900.00
+
+Standard Terms: If you are purchasing broadcast spot advertising, station website advertising, or OTT advertising from a TEGNA national seller or TEGNA broadcast station, the transaction is subject to the TEGNA
+ Standard Advertising Terms and Conditions (“TEGNA Terms”), which are available at http://bit.ly/2eyrbCA, as well as on the Advertise page from the Connect menu of the Station’s website. If you are purchasing
+      only OTT advertising directly from Premion and not from a local station, the transaction is subject to the Premion Standard Advertising Terms and Conditions (“Premion Terms”), which are available at
+                                                                                https://premion.com/advertising-terms-and-conditions/.
+
+  You will be deemed to have accepted the TEGNA Terms or Premion Terms, as applicable, upon the earliest of (i) the date the campaign contemplated by this Contract first launches, or (ii) the date on which you
+  pay any amounts specified on an invoice related to this Contract. We warrant that the actual broadcast information shown on our invoice was taken from the program log. We warrant spots are posted within two
+                                                                                               minutes of actual airtime.
+
+  Non-Discrimination: TEGNA, its stations and Premion do not discriminate in advertising contracts on the basis of race, gender or ethnicity. Any provision in any order or agreement for advertising that purports to
+                              discriminate on the basis of race, gender or ethnicity, even if handwritten, typed or otherwise made a part of the particular contract, is hereby rejected.
+
+
+                                                                                                                                                                                                  powered by WideOrbit
+                                                                                                                                                                                                     Page 7 of 12
+                                                                                                INVOICE
+                                     Send Payment To:
+                                     KTHV-TV                                                                    Invoice #           3309125-1                Invoice Month July 2026
+                                     KTHV                                                                       Invoice Date        07/26/26                 Invoice Period 06/29/26 - 07/24/26
+                                     PO BOX: 637386                                                             Advertiser          ISS/ Public First Action
+                                     Cincinnati, OH 45263-7386                                                  Product             9039-ISSUE-US SENATOR COTTON
+                                                                                                                Estimate #          9039
+
+www.THV11.com
+                                                                                                                                                     Spots/
+Line   Start Date        End Date           Description                        Start/End Time               MTWTFSS                    Length        Week                Rate          Type
+
+  15 07/11/26            07/24/26           THV11 NEWS AT 5P                   5-530p                       11111--                         :30             5           $900.00          NM
+
+ Spots: #        Ch   Day Air Date                   Air Time Description                                       Start/End Time              Length Ad-ID                                                Rate Type
+        6        KTHV  M 07/20/26                    5:10 PM THV11 NEWS AT 5P                                   5-530p                         :30 PFAARTV01H                                         $900.00 NM
+        7        KTHV  Tu 07/21/26                   5:25 PM THV11 NEWS AT 5P                                   5-530p                         :30 PFAARTV01H                                         $900.00 NM
+        8        KTHV  W 07/22/26                    5:12 PM THV11 NEWS AT 5P                                   5-530p                         :30 PFAARTV01H                                         $900.00 NM
+        9        KTHV  Th 07/23/26                   5:27 PM THV11 NEWS AT 5P                                   5-530p                         :30 PFAARTV01H                                         $900.00 NM
+       10        KTHV  F 07/24/26                    5:27 PM THV11 NEWS AT 5P                                   5-530p                         :30 PFAARTV01H                                         $900.00 NM
+
+  16 07/11/26            07/24/26           THV11 NEWS AT 6P                   6-630p                       11111--                         :30             5         $1,050.00          NM
+
+       Weeks:Start Date End Date     MTWTFSS         Spots/Week                                                 Rate
+             07/11/26    07/17/26    11111--                  5                                            $1,050.00
+ Spots: # Ch    Day Air Date    Air Time Description                                                          Start/End Time                Length Ad-ID                                                Rate Type
+        1 KTHV    M 07/13/26     6:22 PM THV11 NEWS AT 6P                                                     6-630p                           :30 PFAARTV01H                                       $1,050.00 NM
+        2 KTHV    Tu 07/14/26    6:21 PM THV11 NEWS AT 6P                                                     6-630p                           :30 PFAARTV01H                                       $1,050.00 NM
+        3 KTHV    W 07/15/26     6:09 PM THV11 NEWS AT 6P                                                     6-630p                           :30 PFAARTV01H                                       $1,050.00 NM
+        4 KTHV    Th 07/16/26    6:21 PM THV11 NEWS AT 6P                                                     6-630p                           :30 PFAARTV01H                                       $1,050.00 NM
+        5 KTHV    F 07/17/26     6:21 PM THV11 NEWS AT 6P                                                     6-630p                           :30 PFAARTV01H                                       $1,050.00 NM
+    Weeks:   Start Date End Date     MTWTFSS         Spots/Week                                                 Rate
+             07/18/26    07/24/26    11111--                  5                                            $1,050.00
+ Spots: # Ch    Day Air Date    Air Time Description                                                          Start/End Time                Length Ad-ID                                                Rate Type
+        6 KTHV    M 07/20/26     6:26 PM THV11 NEWS AT 6P                                                     6-630p                           :30 PFAARTV01H                                       $1,050.00 NM
+        7 KTHV    Tu 07/21/26    6:13 PM THV11 NEWS AT 6P                                                     6-630p                           :30 PFAARTV01H                                       $1,050.00 NM
+        8 KTHV    W 07/22/26     6:24 PM THV11 NEWS AT 6P                                                     6-630p                           :30 PFAARTV01H                                       $1,050.00 NM
+        9 KTHV    Th 07/23/26    6:24 PM THV11 NEWS AT 6P                                                     6-630p                           :30 PFAARTV01H                                       $1,050.00 NM
+       10 KTHV    F 07/24/26     6:21 PM THV11 NEWS AT 6P                                                     6-630p                           :30 PFAARTV01H                                       $1,050.00 NM
+
+  17 07/11/26            07/24/26           630CENTRAL                         M-F 630-7P                   11111--                         :30             5           $900.00          NM
+
+       Weeks:Start Date End Date     MTWTFSS         Spots/Week                                                  Rate
+             07/11/26    07/17/26    11111--                  5                                               $900.00
+ Spots: # Ch    Day Air Date    Air Time Description                                                           Start/End Time               Length Ad-ID                                                Rate Type
+        1 KTHV    M 07/13/26     6:43 PM 630CENTRAL                                                            M-F 630-7P                      :30 PFAARTV01H                                         $900.00 NM
+        2 KTHV    Tu 07/14/26    6:47 PM 630CENTRAL                                                            M-F 630-7P                      :30 PFAARTV01H                                         $900.00 NM
+        3 KTHV    W 07/15/26     6:39 PM 630CENTRAL                                                            M-F 630-7P                      :30 PFAARTV01H                                         $900.00 NM
+        4 KTHV    Th 07/16/26    6:53 PM 630CENTRAL                                                            M-F 630-7P                      :30 PFAARTV01H                                         $900.00 NM
+        5 KTHV    F 07/17/26     6:41 PM 630CENTRAL                                                            M-F 630-7P                      :30 PFAARTV01H                                         $900.00 NM
+    Weeks:   Start Date End Date     MTWTFSS         Spots/Week                                                  Rate
+             07/18/26    07/24/26    11111--                  5                                               $900.00
+ Spots: # Ch    Day Air Date    Air Time Description                                                           Start/End Time               Length Ad-ID                                                Rate Type
+        6 KTHV    M 07/20/26     6:53 PM 630CENTRAL                                                            M-F 630-7P                      :30 PFAARTV01H                                         $900.00 NM
+        7 KTHV    Tu 07/21/26    6:38 PM 630CENTRAL                                                            M-F 630-7P                      :30 PFAARTV01H                                         $900.00 NM
+        8 KTHV    W 07/22/26     6:52 PM 630CENTRAL                                                            M-F 630-7P                      :30 PFAARTV01H                                         $900.00 NM
+        9 KTHV    Th 07/23/26    6:54 PM 630CENTRAL                                                            M-F 630-7P                      :30 PFAARTV01H                                         $900.00 NM
+       10 KTHV    F 07/24/26     6:54 PM 630CENTRAL                                                            M-F 630-7P                      :30 PFAARTV01H                                         $900.00 NM
+
+Standard Terms: If you are purchasing broadcast spot advertising, station website advertising, or OTT advertising from a TEGNA national seller or TEGNA broadcast station, the transaction is subject to the TEGNA
+ Standard Advertising Terms and Conditions (“TEGNA Terms”), which are available at http://bit.ly/2eyrbCA, as well as on the Advertise page from the Connect menu of the Station’s website. If you are purchasing
+      only OTT advertising directly from Premion and not from a local station, the transaction is subject to the Premion Standard Advertising Terms and Conditions (“Premion Terms”), which are available at
+                                                                                https://premion.com/advertising-terms-and-conditions/.
+
+  You will be deemed to have accepted the TEGNA Terms or Premion Terms, as applicable, upon the earliest of (i) the date the campaign contemplated by this Contract first launches, or (ii) the date on which you
+  pay any amounts specified on an invoice related to this Contract. We warrant that the actual broadcast information shown on our invoice was taken from the program log. We warrant spots are posted within two
+                                                                                               minutes of actual airtime.
+
+  Non-Discrimination: TEGNA, its stations and Premion do not discriminate in advertising contracts on the basis of race, gender or ethnicity. Any provision in any order or agreement for advertising that purports to
+                              discriminate on the basis of race, gender or ethnicity, even if handwritten, typed or otherwise made a part of the particular contract, is hereby rejected.
+
+
+                                                                                                                                                                                                  powered by WideOrbit
+                                                                                                                                                                                                     Page 8 of 12
+                                                                                                INVOICE
+                                     Send Payment To:
+                                     KTHV-TV                                                                    Invoice #           3309125-1                Invoice Month July 2026
+                                     KTHV                                                                       Invoice Date        07/26/26                 Invoice Period 06/29/26 - 07/24/26
+                                     PO BOX: 637386                                                             Advertiser          ISS/ Public First Action
+                                     Cincinnati, OH 45263-7386                                                  Product             9039-ISSUE-US SENATOR COTTON
+                                                                                                                Estimate #          9039
+
+www.THV11.com
+                                                                                                                                                     Spots/
+Line   Start Date        End Date           Description                        Start/End Time               MTWTFSS                    Length        Week                Rate          Type
+  18 07/11/26            07/18/26
+                          THV11 NEWS AT 6P SA 6-630p / 630-7p                                               -----1-                         :30             1           $400.00          NM
+                          T
+    Weeks:   Start Date End Date     MTWTFSS         Spots/Week                                                  Rate
+             07/11/26    07/17/26    -----1-                  1                                               $400.00
+ Spots: # Ch    Day Air Date    Air Time Description                                                           Start/End Time               Length Ad-ID                                                Rate Type
+        1 KTHV    Sa 07/11/26    6:26 PM THV11 NEWS AT 6P SAT                                                  6-630p / 630-7p                 :30 PFAARTV01H                                         $400.00 NM
+    Weeks:   Start Date End Date     MTWTFSS         Spots/Week                                                  Rate
+             07/18/26    07/24/26    -----1-                  1                                               $400.00
+ Spots: # Ch    Day Air Date    Air Time Description                                                           Start/End Time               Length Ad-ID                                                Rate Type
+        2 KTHV    Sa 07/18/26    6:20 PM THV11 NEWS AT 6P SAT                                                  6-630p / 630-7p                 :30 PFAARTV01H                                         $400.00 NM
+
+  19 07/11/26            07/19/26
+                          THV11 NEWS AT 5:30P 530-6p             ------1                                                                    :30             1           $525.00          NM
+                          SUN
+    Weeks:   Start Date End Date     MTWTFSS         Spots/Week      Rate
+             07/11/26    07/17/26    ------1                  1   $525.00
+ Spots: # Ch    Day Air Date    Air Time Description               Start/End Time                                                           Length Ad-ID                                                Rate Type
+        1 KTHV    Su 07/12/26    5:54 PM THV11 NEWS AT 5:30P SUN   530-6p                                                                      :30 PFAARTV01H                                         $525.00 NM
+    Weeks:   Start Date End Date     MTWTFSS         Spots/Week      Rate
+             07/18/26    07/24/26    ------1                  1   $525.00
+ Spots: # Ch    Day Air Date    Air Time Description               Start/End Time                                                           Length Ad-ID                                                Rate Type
+        2 KTHV    Su 07/19/26    5:53 PM THV11 NEWS AT 5:30P SUN   530-6p                                                                      :30 PFAARTV01H                                         $525.00 NM
+
+  20 07/11/26            07/22/26
+                           GEORGIE & MANDY EN W 8-9P                                                        --1----                         :30             1         $1,400.00          NM
+                           C
+    Weeks:   Start Date End Date       MTWTFSS         Spots/Week                                               Rate
+             07/11/26     07/17/26     --1----                  1                                          $1,400.00
+ Spots: # Ch    Day Air Date      Air Time Description                                                        Start/End Time                Length Ad-ID                                                Rate Type
+        1 KTHV    W 07/15/26      8:44 PM GEORGIE & MANDY ENC                                                 W 8-9P                           :30 PFAARTV01H                                       $1,400.00 NM
+    Weeks:   Start Date End Date       MTWTFSS         Spots/Week                                               Rate
+             07/18/26     07/24/26     --1----                  1                                          $1,400.00
+ Spots: # Ch    Day Air Date      Air Time Description                                                        Start/End Time                Length Ad-ID                                                Rate Type
+        2 KTHV    W 07/22/26               GEORGIE & MANDY ENC                                                W 8-9P                           :00                                                  $1,400.00 NM
+                See MG 20.3
+                Survivor on log
+        3 KTHV    W 07/22/26      9:33 PM SURVIVOR                                                              830-10P                           :30 PFAARTV01H                                    $1,400.00 NM
+                MG for 20.2 07/22
+
+  21 07/11/26            07/19/26           60 MINUTES                         Su 6-7P                      ------1                         :30             1         $4,300.00          NM
+
+       Weeks:Start Date End Date     MTWTFSS         Spots/Week                                                 Rate
+             07/11/26    07/17/26    ------1                  1                                            $4,300.00
+ Spots: # Ch    Day Air Date    Air Time Description                                                          Start/End Time                Length Ad-ID                                                Rate Type
+        1 KTHV    Su 07/12/26    6:56 PM 60 MINUTES                                                           Su 6-7P                          :30 PFAARTV01H                                       $4,300.00 NM
+    Weeks:   Start Date End Date     MTWTFSS         Spots/Week                                                 Rate
+             07/18/26    07/24/26    ------1                  1                                            $4,300.00
+ Spots: # Ch    Day Air Date    Air Time Description                                                          Start/End Time                Length Ad-ID                                                Rate Type
+        2 KTHV    Su 07/19/26    6:56 PM 60 MINUTES                                                           Su 6-7P                          :30 PFAARTV01H                                       $4,300.00 NM
+
+  22 07/11/26            07/19/26           MARSHALS ENC                       Su 9-10P                     ------1                         :30             1         $1,275.00          NM
+
+Standard Terms: If you are purchasing broadcast spot advertising, station website advertising, or OTT advertising from a TEGNA national seller or TEGNA broadcast station, the transaction is subject to the TEGNA
+ Standard Advertising Terms and Conditions (“TEGNA Terms”), which are available at http://bit.ly/2eyrbCA, as well as on the Advertise page from the Connect menu of the Station’s website. If you are purchasing
+      only OTT advertising directly from Premion and not from a local station, the transaction is subject to the Premion Standard Advertising Terms and Conditions (“Premion Terms”), which are available at
+                                                                                https://premion.com/advertising-terms-and-conditions/.
+
+  You will be deemed to have accepted the TEGNA Terms or Premion Terms, as applicable, upon the earliest of (i) the date the campaign contemplated by this Contract first launches, or (ii) the date on which you
+  pay any amounts specified on an invoice related to this Contract. We warrant that the actual broadcast information shown on our invoice was taken from the program log. We warrant spots are posted within two
+                                                                                               minutes of actual airtime.
+
+  Non-Discrimination: TEGNA, its stations and Premion do not discriminate in advertising contracts on the basis of race, gender or ethnicity. Any provision in any order or agreement for advertising that purports to
+                              discriminate on the basis of race, gender or ethnicity, even if handwritten, typed or otherwise made a part of the particular contract, is hereby rejected.
+
+
+                                                                                                                                                                                                  powered by WideOrbit
+                                                                                                                                                                                                     Page 9 of 12
+                                                                                                INVOICE
+                                     Send Payment To:
+                                     KTHV-TV                                                                    Invoice #           3309125-1                Invoice Month July 2026
+                                     KTHV                                                                       Invoice Date        07/26/26                 Invoice Period 06/29/26 - 07/24/26
+                                     PO BOX: 637386                                                             Advertiser          ISS/ Public First Action
+                                     Cincinnati, OH 45263-7386                                                  Product             9039-ISSUE-US SENATOR COTTON
+                                                                                                                Estimate #          9039
+
+www.THV11.com
+                                                                                                                                                     Spots/
+Line   Start Date        End Date           Description                        Start/End Time               MTWTFSS                    Length        Week                Rate          Type
+
+  22 07/11/26            07/19/26           MARSHALS ENC                       Su 9-10P                     ------1                         :30             1         $1,275.00          NM
+
+       Weeks:Start Date End Date     MTWTFSS         Spots/Week                                                 Rate
+             07/11/26    07/17/26    ------1                  1                                            $1,275.00
+ Spots: # Ch    Day Air Date    Air Time Description                                                          Start/End Time                Length Ad-ID                                                Rate Type
+        1 KTHV    Su 07/12/26    9:33 PM MARSHALS ENC                                                         Su 9-10P                         :30 PFAARTV01H                                       $1,275.00 NM
+    Weeks:   Start Date End Date     MTWTFSS         Spots/Week                                                 Rate
+             07/18/26    07/24/26    ------1                  1                                            $1,275.00
+ Spots: # Ch    Day Air Date    Air Time Description                                                          Start/End Time                Length Ad-ID                                                Rate Type
+        2 KTHV    Su 07/19/26    9:38 PM MARSHALS ENC                                                         Su 9-10P                         :30 PFAARTV01H                                       $1,275.00 NM
+
+  23 07/11/26            07/24/26           THV11 NEWS AT 10P                  10-1035p                     11111--                         :30             5         $1,300.00          NM
+
+       Weeks:Start Date End Date     MTWTFSS         Spots/Week                                                 Rate
+             07/11/26    07/17/26    11111--                  5                                            $1,300.00
+ Spots: # Ch    Day Air Date    Air Time Description                                                          Start/End Time                Length Ad-ID                                                Rate Type
+        1 KTHV    M 07/13/26 10:10 PM THV11 NEWS AT 10P                                                       10-1035p                         :30 PFAARTV01H                                       $1,300.00 NM
+        2 KTHV    Tu 07/14/26 10:33 PM THV11 NEWS AT 10P                                                      10-1035p                         :30 PFAARTV01H                                       $1,300.00 NM
+        3 KTHV    W 07/15/26 10:23 PM THV11 NEWS AT 10P                                                       10-1035p                         :30 PFAARTV01H                                       $1,300.00 NM
+        4 KTHV    Th 07/16/26 10:34 PM THV11 NEWS AT 10P                                                      10-1035p                         :30 PFAARTV01H                                       $1,300.00 NM
+        5 KTHV    F 07/17/26 10:30 PM THV11 NEWS AT 10P                                                       10-1035p                         :30 PFAARTV01H                                       $1,300.00 NM
+    Weeks:   Start Date End Date     MTWTFSS         Spots/Week                                                 Rate
+             07/18/26    07/24/26    11111--                  5                                            $1,300.00
+ Spots: # Ch    Day Air Date    Air Time Description                                                          Start/End Time                Length Ad-ID                                                Rate Type
+        6 KTHV    M 07/20/26 10:28 PM THV11 NEWS AT 10P                                                       10-1035p                         :30 PFAARTV01H                                       $1,300.00 NM
+        7 KTHV    Tu 07/21/26 10:31 PM THV11 NEWS AT 10P                                                      10-1035p                         :30 PFAARTV01H                                       $1,300.00 NM
+        8 KTHV    W 07/22/26 10:12 PM THV11 NEWS AT 10P                                                       10-1035p                         :30 PFAARTV01H                                       $1,300.00 NM
+        9 KTHV    Th 07/23/26 10:11 PM THV11 NEWS AT 10P                                                      10-1035p                         :30 PFAARTV01H                                       $1,300.00 NM
+       10 KTHV    F 07/24/26 10:23 PM THV11 NEWS AT 10P                                                       10-1035p                         :30 PFAARTV01H                                       $1,300.00 NM
+
+  24 07/11/26            07/18/26
+                          THV11 NEWS AT 10P S 10-1035p                                                      -----1-                         :30             1         $1,000.00          NM
+                          AT
+    Weeks:   Start Date End Date     MTWTFSS         Spots/Week                                                 Rate
+             07/11/26    07/17/26    -----1-                  1                                            $1,000.00
+ Spots: # Ch    Day Air Date    Air Time Description                                                          Start/End Time                Length Ad-ID                                                Rate Type
+        1 KTHV    Sa 07/11/26 10:30 PM THV11 NEWS AT 10P SAT                                                  10-1035p                         :30 PFAARTV01H                                       $1,000.00 NM
+    Weeks:   Start Date End Date     MTWTFSS         Spots/Week                                                 Rate
+             07/18/26    07/24/26    -----1-                  1                                            $1,000.00
+ Spots: # Ch    Day Air Date    Air Time Description                                                          Start/End Time                Length Ad-ID                                                Rate Type
+        2 KTHV    Sa 07/18/26 10:58 PM THV11 NEWS AT 10P SAT                                                  10-1035p                         :30 PFAARTV01H                                       $1,000.00 NM
+
+  25 07/11/26            07/19/26
+                          THV11 NEWS AT 10P S 10-1035p                                                      ------1                         :30             1         $1,100.00          NM
+                          UN
+    Weeks:   Start Date End Date     MTWTFSS         Spots/Week                                                 Rate
+             07/11/26    07/17/26    ------1                  1                                            $1,100.00
+ Spots: # Ch    Day Air Date    Air Time Description                                                          Start/End Time                Length Ad-ID                                                Rate Type
+        1 KTHV    Su 07/12/26 10:33 PM THV11 NEWS AT 10P SUN                                                  10-1035p                         :30 PFAARTV01H                                       $1,100.00 NM
+    Weeks:   Start Date End Date     MTWTFSS         Spots/Week                                                 Rate
+
+Standard Terms: If you are purchasing broadcast spot advertising, station website advertising, or OTT advertising from a TEGNA national seller or TEGNA broadcast station, the transaction is subject to the TEGNA
+ Standard Advertising Terms and Conditions (“TEGNA Terms”), which are available at http://bit.ly/2eyrbCA, as well as on the Advertise page from the Connect menu of the Station’s website. If you are purchasing
+      only OTT advertising directly from Premion and not from a local station, the transaction is subject to the Premion Standard Advertising Terms and Conditions (“Premion Terms”), which are available at
+                                                                                https://premion.com/advertising-terms-and-conditions/.
+
+  You will be deemed to have accepted the TEGNA Terms or Premion Terms, as applicable, upon the earliest of (i) the date the campaign contemplated by this Contract first launches, or (ii) the date on which you
+  pay any amounts specified on an invoice related to this Contract. We warrant that the actual broadcast information shown on our invoice was taken from the program log. We warrant spots are posted within two
+                                                                                               minutes of actual airtime.
+
+  Non-Discrimination: TEGNA, its stations and Premion do not discriminate in advertising contracts on the basis of race, gender or ethnicity. Any provision in any order or agreement for advertising that purports to
+                              discriminate on the basis of race, gender or ethnicity, even if handwritten, typed or otherwise made a part of the particular contract, is hereby rejected.
+
+
+                                                                                                                                                                                                  powered by WideOrbit
+                                                                                                                                                                                                     Page 10 of 12
+                                                                                                INVOICE
+                                     Send Payment To:
+                                     KTHV-TV                                                                    Invoice #           3309125-1                Invoice Month July 2026
+                                     KTHV                                                                       Invoice Date        07/26/26                 Invoice Period 06/29/26 - 07/24/26
+                                     PO BOX: 637386                                                             Advertiser          ISS/ Public First Action
+                                     Cincinnati, OH 45263-7386                                                  Product             9039-ISSUE-US SENATOR COTTON
+                                                                                                                Estimate #          9039
+
+www.THV11.com
+                                                                                                                                                     Spots/
+Line   Start Date        End Date           Description                        Start/End Time               MTWTFSS                    Length        Week                Rate          Type
+
+  25 07/11/26            07/19/26           THV11 NEWS AT 10P S 10-1035p                                    ------1                         :30             1         $1,100.00          NM
+                                            UN
+
+                    07/18/26    07/24/26    ------1           1                                            $1,100.00
+ Spots: #        Ch    Day Air Date    Air Time Description                                                   Start/End Time                Length Ad-ID                                                Rate Type
+        2        KTHV   Su 07/19/26 10:22 PM THV11 NEWS AT 10P SUN                                            10-1035p                         :30 PFAARTV01H                                       $1,100.00 NM
+
+  26 07/11/26            07/11/26
+                          GOLF: SCOTTISH OPE Various                                                        -----2-                         :30             2         $1,300.00          NM
+                          N
+    Weeks:   Start Date End Date     MTWTFSS         Spots/Week                                                 Rate
+             07/11/26    07/17/26    -----2-                  2                                            $1,300.00
+ Spots: # Ch    Day Air Date    Air Time Description                                                          Start/End Time                Length Ad-ID                                                Rate Type
+        1 KTHV    Sa 07/11/26 11:27 AM GOLF: SCOTTISH OPEN                                                    Various                          :30 PFAARTV01H                                       $1,300.00 NM
+        2 KTHV    Sa 07/11/26    2:01 PM GOLF: SCOTTISH OPEN                                                  Various                          :30 PFAARTV01H                                       $1,300.00 NM
+
+  27 07/18/26             NWSL - DENVER VS PO NWSL - DENVER VS-------
+                         07/18/26                               PORTLAND          :30       0      $200.00                                                                               NM
+                          RTLAND
+    Weeks:   Start Date End Date     MTWTFSS         Spots/Week     Rate
+             07/18/26    07/24/26    -----1-                  1  $200.00
+ Spots: # Ch    Day Air Date    Air Time Description              Start/End Time Length Ad-ID                                                                                                           Rate Type
+        1 KTHV    Sa 07/18/26    2:23 PM NWSL - DENVER VS PORTLANDNWSL - DENVER VS :30  PFAARTV01H
+                                                                                   PORTLAND                                                                                                           $200.00 NM
+
+  28 07/19/26             WOMEN'S RUGBY - US CBS Sports Specials -------
+                         07/19/26                                                   :30        0    $225.00                                                                              NM
+                          A V. FI
+    Weeks:   Start Date End Date     MTWTFSS         Spots/Week      Rate
+             07/18/26    07/24/26    ------1                  1   $225.00
+ Spots: # Ch    Day Air Date    Air Time Description               Start/End Time   Length Ad-ID                                                                                                        Rate Type
+        1 KTHV    Su 07/19/26 10:59 AM WOMEN'S RUGBY - USA V. FI CBS Sports Specials :30 PFAARTV01H                                                                                                   $225.00 NM
+
+  29 07/11/26            07/11/26
+                          WNBA - PORTLAND VS 3-5p               -------                                                                     :30             0           $400.00          NM
+                          ATLANT
+    Weeks:   Start Date End Date     MTWTFSS         Spots/Week     Rate
+             07/11/26    07/17/26    -----1-                  1  $400.00
+ Spots: # Ch    Day Air Date    Air Time Description              Start/End Time                                                            Length Ad-ID                                                Rate Type
+        1 KTHV    Sa 07/11/26    4:04 PM WNBA - PORTLAND VS ATLANT3-5p                                                                         :30 PFAARTV01H                                         $400.00 NM
+
+  30 07/18/26            07/18/26
+                          NWSL - BAY VS NORTH Non-Prime         -----1-                                                                     :30             1           $200.00          NM
+                          CAROLINA
+    Weeks:   Start Date End Date     MTWTFSS         Spots/Week     Rate
+             07/18/26    07/24/26    -----1-                  1  $200.00
+ Spots: # Ch    Day Air Date    Air Time Description              Start/End Time                                                            Length Ad-ID                                                Rate Type
+        1 KTHV    Sa 07/18/26    3:23 PM NWSL - BAY VS NORTH CAROLINA
+                                                                  Non-Prime                                                                    :30 PFAARTV01H                                         $200.00 NM
+
+  31 07/18/26            07/18/26                                  -------
+                          WNBA Basketball Pre-G WNBA Basketball Pre-Game               :30         0      $225.00                                                                        NM
+                          ame
+    Weeks:   Start Date End Date     MTWTFSS         Spots/Week        Rate
+             07/18/26    07/24/26    -----1-                  1     $225.00
+ Spots: # Ch    Day Air Date    Air Time Description                 Start/End Time    Length Ad-ID                                                                                                     Rate Type
+        1 KTHV    Sa 07/18/26    6:59 PM WNBA Basketball Pre-Game                          :30 PFAARTV01H
+                                                                     WNBA Basketball Pre-Game                                                                                                         $225.00 NM
+
+
+Standard Terms: If you are purchasing broadcast spot advertising, station website advertising, or OTT advertising from a TEGNA national seller or TEGNA broadcast station, the transaction is subject to the TEGNA
+ Standard Advertising Terms and Conditions (“TEGNA Terms”), which are available at http://bit.ly/2eyrbCA, as well as on the Advertise page from the Connect menu of the Station’s website. If you are purchasing
+      only OTT advertising directly from Premion and not from a local station, the transaction is subject to the Premion Standard Advertising Terms and Conditions (“Premion Terms”), which are available at
+                                                                                https://premion.com/advertising-terms-and-conditions/.
+
+  You will be deemed to have accepted the TEGNA Terms or Premion Terms, as applicable, upon the earliest of (i) the date the campaign contemplated by this Contract first launches, or (ii) the date on which you
+  pay any amounts specified on an invoice related to this Contract. We warrant that the actual broadcast information shown on our invoice was taken from the program log. We warrant spots are posted within two
+                                                                                               minutes of actual airtime.
+
+  Non-Discrimination: TEGNA, its stations and Premion do not discriminate in advertising contracts on the basis of race, gender or ethnicity. Any provision in any order or agreement for advertising that purports to
+                              discriminate on the basis of race, gender or ethnicity, even if handwritten, typed or otherwise made a part of the particular contract, is hereby rejected.
+
+
+                                                                                                                                                                                                  powered by WideOrbit
+                                                                                                                                                                                                     Page 11 of 12
+                                                                                                INVOICE
+                                     Send Payment To:
+                                     KTHV-TV                                                                    Invoice #           3309125-1                Invoice Month July 2026
+                                     KTHV                                                                       Invoice Date        07/26/26                 Invoice Period 06/29/26 - 07/24/26
+                                     PO BOX: 637386                                                             Advertiser          ISS/ Public First Action
+                                     Cincinnati, OH 45263-7386                                                  Product             9039-ISSUE-US SENATOR COTTON
+                                                                                                                Estimate #          9039
+
+www.THV11.com
+                                                                                                                                                     Spots/
+Line   Start Date        End Date           Description                        Start/End Time               MTWTFSS                    Length        Week                Rate          Type
+  32 07/18/26            07/18/26                                -------
+                          WNBA - NEW YORK VS WNBA Basketball Prime                    :30       0      $675.00                                                                           NM
+                          INDIAN
+    Weeks:   Start Date End Date     MTWTFSS         Spots/Week      Rate
+             07/18/26    07/24/26    -----1-                  1   $675.00
+ Spots: # Ch    Day Air Date    Air Time Description               Start/End Time    Length Ad-ID                                                                                                       Rate Type
+        1 KTHV    Sa 07/18/26    8:06 PM WNBA - NEW YORK VS INDIAN WNBA Basketball Prime:30 PFAARTV01H                                                                                                $675.00 NM
+
+  33 07/11/26            07/12/26
+                          GOLF: SCOTTISH OPE Various                                                        ------2                         :30             2         $1,300.00          NM
+                          N
+    Weeks:   Start Date End Date     MTWTFSS         Spots/Week                                                 Rate
+             07/11/26    07/17/26    ------2                  2                                            $1,300.00
+ Spots: # Ch    Day Air Date    Air Time Description                                                          Start/End Time                Length Ad-ID                                                Rate Type
+        1 KTHV    Su 07/12/26 10:59 AM GOLF: SCOTTISH OPEN                                                    Various                          :30 PFAARTV01H                                       $1,300.00 NM
+        2 KTHV    Su 07/12/26    1:59 PM GOLF: SCOTTISH OPEN                                                  Various                          :30 PFAARTV01H                                       $1,300.00 NM
+
+  34 07/18/26             AVP VOLLEYBALL - NY CBS Sports Specials -------
+                         07/19/26                                                      :30        0    $225.00                                                                           NM
+                          C
+    Weeks:   Start Date End Date     MTWTFSS         Spots/Week       Rate
+             07/18/26    07/24/26    ------1                  1    $225.00
+ Spots: # Ch    Day Air Date    Air Time Description                Start/End Time     Length Ad-ID                                                                                                     Rate Type
+        1 KTHV    Su 07/19/26 11:59 AM AVP VOLLEYBALL - NYC         CBS Sports Specials :30 PFAARTV01H                                                                                                $225.00 NM
+
+  35 07/18/26            07/19/26           BIG 3 BB - CHICAGO                 1-3P                         -------                         :30             0           $300.00          NM
+
+       Weeks:       Start Date End Date     MTWTFSS         Spots/Week                                           Rate
+                    07/18/26    07/24/26    ------1                  1                                        $300.00
+ Spots: #        Ch    Day Air Date    Air Time Description                                                    Start/End Time               Length Ad-ID                                                Rate Type
+        1        KTHV    Su 07/19/26    2:42 PM BIG 3 BB - CHICAGO                                             1-3P                            :30 PFAARTV01H                                         $300.00 NM
+
+  36 07/11/26            07/12/26
+                          BIG 3 BB - LOS ANGEL 3-5P                                                         ------1                         :30             1           $300.00          NM
+                          ES
+    Weeks:   Start Date End Date     MTWTFSS         Spots/Week                                                  Rate
+             07/11/26    07/17/26    ------1                  1                                               $300.00
+ Spots: # Ch    Day Air Date    Air Time Description                                                           Start/End Time               Length Ad-ID                                                Rate Type
+        1 KTHV    Su 07/12/26    5:09 PM BIG 3 BB - LOS ANGELES                                                3-5P                            :30 PFAARTV01H                                         $300.00 NM
+
+  37 07/18/26            07/19/26
+                          WNBA - CHICAGO VS A 11a-6p            ------1                                                                     :30             1           $400.00          NM
+                          TLANTA
+    Weeks:   Start Date End Date     MTWTFSS         Spots/Week     Rate
+             07/18/26    07/24/26    ------1                  1  $400.00
+ Spots: # Ch    Day Air Date    Air Time Description              Start/End Time                                                            Length Ad-ID                                                Rate Type
+        1 KTHV    Su 07/19/26    4:45 PM WNBA - CHICAGO VS ATLANTA11a-6p                                                                       :30 PFAARTV01H                                         $400.00 NM
+
+                                                                                                                Total Spots                       181
+
+
+
+Include Invoice # on Check - Payment Terms 30 Days                                                                                                                    Gross Total                 $111,530.00
+
+
+
+
+Standard Terms: If you are purchasing broadcast spot advertising, station website advertising, or OTT advertising from a TEGNA national seller or TEGNA broadcast station, the transaction is subject to the TEGNA
+ Standard Advertising Terms and Conditions (“TEGNA Terms”), which are available at http://bit.ly/2eyrbCA, as well as on the Advertise page from the Connect menu of the Station’s website. If you are purchasing
+      only OTT advertising directly from Premion and not from a local station, the transaction is subject to the Premion Standard Advertising Terms and Conditions (“Premion Terms”), which are available at
+                                                                                https://premion.com/advertising-terms-and-conditions/.
+
+  You will be deemed to have accepted the TEGNA Terms or Premion Terms, as applicable, upon the earliest of (i) the date the campaign contemplated by this Contract first launches, or (ii) the date on which you
+  pay any amounts specified on an invoice related to this Contract. We warrant that the actual broadcast information shown on our invoice was taken from the program log. We warrant spots are posted within two
+                                                                                               minutes of actual airtime.
+
+  Non-Discrimination: TEGNA, its stations and Premion do not discriminate in advertising contracts on the basis of race, gender or ethnicity. Any provision in any order or agreement for advertising that purports to
+                              discriminate on the basis of race, gender or ethnicity, even if handwritten, typed or otherwise made a part of the particular contract, is hereby rejected.
+
+
+                                                                                                                                                                                                  powered by WideOrbit
+                                                                                                                                                                                                     Page 12 of 12
+                                                                                                INVOICE
+                                     Send Payment To:
+                                     KTHV-TV                                                                    Invoice #           3309125-1                Invoice Month July 2026
+                                     KTHV                                                                       Invoice Date        07/26/26                 Invoice Period 06/29/26 - 07/24/26
+                                     PO BOX: 637386                                                             Advertiser          ISS/ Public First Action
+                                     Cincinnati, OH 45263-7386                                                  Product             9039-ISSUE-US SENATOR COTTON
+                                                                                                                Estimate #          9039
+
+www.THV11.com
+                                                                                                                                                         Agency Commission                          $16,729.50
+
+                                                                                                                                                               Net Amount Due                       $94,800.50
+
+                                                                                                                    Invoice Balance as of 07/29/26 5:00:07 PM CT                                            $0.00
+
+
+
+
+Standard Terms: If you are purchasing broadcast spot advertising, station website advertising, or OTT advertising from a TEGNA national seller or TEGNA broadcast station, the transaction is subject to the TEGNA
+ Standard Advertising Terms and Conditions (“TEGNA Terms”), which are available at http://bit.ly/2eyrbCA, as well as on the Advertise page from the Connect menu of the Station’s website. If you are purchasing
+      only OTT advertising directly from Premion and not from a local station, the transaction is subject to the Premion Standard Advertising Terms and Conditions (“Premion Terms”), which are available at
+                                                                                https://premion.com/advertising-terms-and-conditions/.
+
+ You will be deemed to have accepted the TEGNA Terms or Premion Terms, as applicable, upon the earliest of (i) the date the campaign contemplated by this Contract first launches, or (ii) the date on which you
+ pay any amounts specified on an invoice related to this Contract. We warrant that the actual broadcast information shown on our invoice was taken from the program log. We warrant spots are posted within two
+                                                                                              minutes of actual airtime.
+
+  Non-Discrimination: TEGNA, its stations and Premion do not discriminate in advertising contracts on the basis of race, gender or ethnicity. Any provision in any order or agreement for advertising that purports to
+                              discriminate on the basis of race, gender or ethnicity, even if handwritten, typed or otherwise made a part of the particular contract, is hereby rejected.
+
+
+                                                                                                                                                                                                  powered by WideOrbit
+

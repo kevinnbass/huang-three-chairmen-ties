@@ -1,0 +1,70 @@
+<?xml-stylesheet type='text/xsl' href='/xslt/cr-public.xslt'?>
+<committee-meeting congress-num="119" session-num="2" meeting-id="HHRG119432" meeting-type="HHRG" create-date="2026-06-26T14:09:16.437" orig-publish-date="2026-07-15T14:00:23.883" update-date="2026-07-22T20:00:29.960">
+  <current-status>S</current-status>
+  <language>en-us</language>
+  <copyright>Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain.</copyright>
+  <publish-dates>
+    <publish-date date="2026-07-15T14:00:23.883" />
+    <publish-date date="2026-07-20T11:01:04.117" />
+    <publish-date date="2026-07-20T11:11:48.010" />
+    <publish-date date="2026-07-20T11:16:54.200" />
+    <publish-date date="2026-07-20T11:59:47.053" />
+    <publish-date date="2026-07-20T13:24:43.493" />
+    <publish-date date="2026-07-20T13:44:48.817" />
+    <publish-date date="2026-07-22T20:00:29.960" />
+  </publish-dates>
+  <meeting-details>
+    <subcommittees>
+      <committee-name id="FA05" parent-id="FA00" parent-name="Committee on Foreign Affairs">East Asia and Pacific Subcommittee</committee-name>
+    </subcommittees>
+    <meeting-date>
+      <calendar-date>2026-07-22</calendar-date>
+      <start-time>14:00:00</start-time>
+    </meeting-date>
+    <meeting-location>
+      <capitol-complex>
+        <room>2172</room>
+        <building>RHOB</building>
+      </capitol-complex>
+    </meeting-location>
+    <meeting-title>Charting a New Course: Countering China's Dominance in Global Shipbuilding</meeting-title>
+  </meeting-details>
+  <meeting-documents>
+    <meeting-document type="SD" add-date="2026-07-12T09:39:02.200" remove-date="" publish-date="2026-07-15T14:00:23.883">
+      <description>Hearing Notice</description>
+      <updates>
+        <update-date date="2026-07-12T09:45:32.270" publish-date="2026-07-15T14:00:23.883">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2026-07-12T09:45:44.003" publish-date="2026-07-15T14:00:23.883">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2026-07-12T09:48:30.330" publish-date="2026-07-15T14:00:23.883">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2026-07-15T13:54:47.697" publish-date="2026-07-15T14:00:23.883">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>SD</doc-type>
+        <version-num>1</version-num>
+        <update-num>1</update-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA05/20260722/119432/HHRG-119-FA05-20260722-SD001-U1.pdf" doc-type="PDF" add-date="2026-07-15T13:54:47.733" publish-date="2026-07-15T14:00:23.883" />
+      </files>
+    </meeting-document>
+    <meeting-document type="HM" add-date="2026-07-22T20:00:22.780" remove-date="" publish-date="2026-07-22T20:00:29.960">
+      <description>Member Attendance</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>HM</doc-type>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA05/20260722/119432/HHRG-119-FA05-20260722-MbrRoster.pdf" doc-type="PDF" add-date="2026-07-22T20:00:22.803" publish-date="2026-07-22T20:00:29.960" />
+      </files>
+    </meeting-document>
+  </meeting-documents>
+</committee-meeting>

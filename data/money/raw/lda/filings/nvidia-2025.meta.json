@@ -1,0 +1,13 @@
+{
+ "id": "lda-gov-nvidia-2025",
+ "url": "https://lda.gov/api/v1/filings/?client_name=nvidia&filing_year=2025&page_size=25",
+ "route": "https://lda.gov/api/v1/filings/?client_name=nvidia&filing_year=2025&page_size=25",
+ "fetched_utc": "2026-11-12T21:19:37Z",
+ "status": 200,
+ "final_url": "https://lda.gov/api/v1/filings/?client_name=nvidia&filing_year=2025&page_size=25",
+ "content_type": "application/json",
+ "bytes": 173486,
+ "sha256": "f739f50dc4d3332e059e092a1ed0c294e80427d087c03040a25e86a391fbcba8",
+ "body": "body.json",
+ "text_chars": 235141
+}

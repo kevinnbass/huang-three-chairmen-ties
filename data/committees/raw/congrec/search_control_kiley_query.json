@@ -1,0 +1,1 @@
+{"query": "collection:(CREC) AND (Anthropic OR Amodei) AND (\"Mr. KILEY of California\" OR \"Mr. KILEY\") AND publishdate:range(2025-01-01,2026-11-29)", "pageSize": 100, "offsetMark": "*", "sorts": [{"field": "publishdate", "sortOrder": "DESC"}]}

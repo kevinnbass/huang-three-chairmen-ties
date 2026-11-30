@@ -1,0 +1,108 @@
+# lake.congress_committee_meetings (Congress.gov committee-meeting data in the hhs_doge lake), rows of the three committees, read with lake-psql on 2026-11-30; columns: event_id, committee_system_code, date, meeting_type, title, meeting_status
+117833	hsfa00	2025-01-22	Meeting	Organizational Meeting	Scheduled
+117873	hlig00	2025-02-07	Markup	Rules of the Permanent Select Committee on Intelligence for the 119th Congress - Committee Organizational Meeting	Scheduled
+117885	hlzs00	2025-02-07	Meeting	Select Committee on the CCP Organizing Meeting	Scheduled
+117889	hsfa00	2025-02-13	Hearing	The USAID Betrayal	Scheduled
+117895	hsfa05	2025-02-25	Hearing	Missed Milestones: Evaluating The Last Four Years in the EAP Region and Unseized Opportunities Under President Trump	Scheduled
+117927	hsfa14	2025-03-05	Hearing	Bridging the Gap: Turkey Between East and West	Scheduled
+117983	hlzs00	2025-03-05	Hearing	End the Typhoons: How to Deter Beijing's Cyber Actions and Enhance America's Lackluster Cyber Defenses	Scheduled
+117998	hsfa14	2025-03-11	Hearing	Arms Control, International Security, and U.S. Assistance to Europe: Review and Reforms for the State Department	Scheduled
+117928	hsfa05	2025-03-11	Hearing	Reauthorizing the U.S. Development Finance Corporation	Scheduled
+118015	hsfa16	2025-03-12	Hearing	Conflict and Persecution in Nigeria: The Case for a CPC Designation	Scheduled
+118053	hsfa13	2025-03-25	Hearing	Streamlined and Rightsized: Consolidating State Department Administrative Services	Scheduled
+118052	hsfa16	2025-03-25	Hearing	Metals, Minerals, and Mining: How the CCP Fuels Conflict and Exploitation in Africa	Scheduled
+118029	hlig00	2025-03-26	Hearing	Annual Worldwide Threats Assessment Hearing (Closed)	Scheduled
+118033	hlig00	2025-03-26	Hearing	Annual Worldwide Threats Assessment Hearing (Open)	Scheduled
+118054	hsfa07	2025-03-27	Hearing	INL Should Fight Crime, Not Fight Conservatives	Rescheduled
+118069	hsfa00	2025-04-01	Hearing	A Return to Maximum Pressure: Comprehensively Countering the Iranian Regime's Malign Activities	Scheduled
+118072	hsfa19	2025-04-01	Hearing	Censorship-Industrial Complex: The Need for First Amendment Safeguards at the State Department	Scheduled
+118091	hsfa17	2025-04-08	Hearing	Deficient, Enfeebled, and Ineffective: The Consequences of the Biden Administration’s Far-Left Priorities on U.S. Foreign Policy	Scheduled
+118127	hsfa00	2025-04-09	Markup	Various Measures	Scheduled
+118132	hlzs00	2025-04-09	Hearing	Joint Hearing with U.S. Senate Special Committee on Aging: Financial Aggression: How the Chinese Communist Party Exploits American Retirees and Undermines National Security	Scheduled
+118161	hsfa14	2025-04-29	Hearing	Shaping the Future of Cyber Diplomacy: Review for State Department Reauthorization	Scheduled
+118162	hsfa00	2025-04-30	Hearing	The Need for an Authorized State Department	Scheduled
+118197	hsfa13	2025-05-06	Hearing	Maximum Impact: Assessing the Effectiveness of the State Department’s Bureau of Counterterrorism and Charting the Path Forward	Scheduled
+118216	hsfa07	2025-05-08	Hearing	Spread Freedom, Not Woke Values: An American Agenda for Democracy and Human Rights	Scheduled
+118242	hsfa05	2025-05-14	Hearing	National Economic Security, Advancing US Interests Abroad	Scheduled
+118257	hlzs00	2025-05-15	Hearing	Deterrence Amid Rising Tensions: Preventing CCP Aggression on Taiwan	Scheduled
+118286	hsfa00	2025-05-21	Hearing	FY26 State Department Posture: Protecting American Interests	Scheduled
+118289	hsfa16	2025-05-22	Hearing	A Dire Crisis in Sudan: A Global Call to Action	Scheduled
+118313	hsfa14	2025-06-04	Hearing	Assessing the Challenges Facing NATO	Scheduled
+118311	hlig04	2025-06-04	Hearing	National Reconnaissance Office, National Geospatial-Intelligence Agency, Defense Intelligence Agency FY 2026 Budget Hearing (CLOSED)	Scheduled
+118328	hlig02	2025-06-04	Hearing	FY 2026 Budget Request for the National Security Agency (Closed)	Rescheduled
+118315	hlig04	2025-06-05	Hearing	FY 2026 Budget Request for United States Cyber Command and United States Special Operations Command (CLOSED)	Scheduled
+118316	hlig06	2025-06-05	Hearing	FY 2026 Budget Request for the Federal Bureau of Investigation and Department of Homeland Security (CLOSED)	Scheduled
+118325	hsfa13	2025-06-05	Hearing	After Assad: The Future of Syria	Scheduled
+118314	hlig04	2025-06-05	Hearing	FY 2026 Budget Request for the Military Services (CLOSED)	Scheduled
+118349	hsfa05	2025-06-10	Hearing	Building Bridges, Countering Rivals: Strengthening U.S.-ASEAN Ties to Combat Chinese Influence	Scheduled
+118351	hlig01	2025-06-10	Hearing	FY 2026 Budget Request for the Central Intelligence Agency (Closed)	Scheduled
+118352	hlig00	2025-06-12	Hearing	FY 2026 Budget Request for the Office of the Director of National Intelligence and the Office of the Under Secretary of Defense for Intelligence & Security (CLOSED)	Scheduled
+118369	hsfa19	2025-06-12	Hearing	Bureau of Industry and Security FY26 Budget: Export Controls and the AI Arms Race	Scheduled
+118430	hsfa00	2025-06-25	Hearing	Spies, Lies, and Mismanagement: Examining the U.S. Agency for Global Media’s Downfall	Scheduled
+118428	hlzs00	2025-06-25	Hearing	Algorithms and Authoritarians: Why U.S. AI Must Lead	Scheduled
+118287	hsfa19	2025-06-26	Hearing	Assessing the Terror Threat Landscape in South and Central Asia and Examining Opportunities for Cooperation	Rescheduled
+118462	hsfa05	2025-07-15	Hearing	Breaking China's Chokehold on Critical Mineral Supply Chains	Rescheduled
+118470	hsfa00	2025-07-15	Hearing	FY26 State Department Posture: Management and Resources	Rescheduled
+118500	hsfa13	2025-07-16	Hearing	Management Family FY26 Budget Posture Hearing	Scheduled
+118516	hsfa00	2025-07-22	Markup	Various Measures	Scheduled
+118514	hsfa13	2025-07-23	Hearing	Bureau of Counterterrorism FY26 Budget Posture Hearing	Scheduled
+118515	hsfa00	2025-07-23	Hearing	FY26 State Department Posture: Bureau of Political Affairs	Scheduled
+118528	hlig00	2025-07-23	Hearing	Today's Reform for Tomorrow's Victory: Strategic Transformation of U.S. Counterintelligence	Canceled
+118535	hlzs00	2025-07-23	Hearing	United We Stand: Strategies to Counter PRC Economic Coercion Against Democracies	Scheduled
+118589	hlig00	2025-09-10	Markup	Intelligence Authorization Act for Fiscal Year 2026 (Closed)	Scheduled
+118618	hsfa00	2025-09-17	Markup	Various Measures	Scheduled
+118647	hlzs00	2025-10-09	Hearing	Trojan Horse: China's Auto Threat to America	Postponed
+118674	hsfa05	2025-11-19	Hearing	No Exit Strategy: Burma's Endless Crisis and America's Limited Options	Scheduled
+118668	hlzs00	2025-11-19	Hearing	Predatory Pricing: How The Chinese Communist Party Manipulates Global Mineral Prices to Maintain Its Dominance	Scheduled
+118684	hsfa07	2025-11-20	Hearing	Democracy in Peril: the Fight for Free Elections in Honduras	Scheduled
+118681	hsfa16	2025-11-20	Hearing	President Trump’s redesignation of Nigeria as a “Country of Particular Concern—CPC”: A serious, well-founded wake-up call	Scheduled
+118680	hsfa19	2025-11-20	Hearing	Export Control Loopholes: Chipmaking Tools and their Subcomponents	Scheduled
+118682	hsfa14	2025-12-02	Hearing	Flashpoint: A Path Toward Stability in the Western Balkans	Scheduled
+118670	hsfa00	2025-12-03	Markup	Various Measures	Scheduled
+118734	hsfa13	2025-12-10	Hearing	Understanding Judea and Samaria: Historical, Strategic, and Political Dynamics in U.S.–Israel Relations	Scheduled
+118737	hsfa19	2025-12-10	Hearing	The U.S. India Strategic Partnership: Securing a Free and Open Indo-Pacific	Scheduled
+118745	hsfa16	2025-12-11	Hearing	Stopping the Bloodshed: U.S. Response to Crimes Against Humanity in Sudan	Rescheduled
+118729	hlzs00	2025-12-11	Hearing	Trojan Horse: China's Auto Threat to America	Scheduled
+118742	hsfa00	2025-12-11	Hearing	Member Day	Scheduled
+118785	hlig09	2025-12-16	Meeting	Deposition (CLOSED)	Scheduled
+118755	hsfa14	2025-12-16	Hearing	Hybrid Warfare in Europe Against U.S. Interests: Moscow and Beijing’s Playbook	Scheduled
+118771	hsfa07	2025-12-17	Hearing	Mexico’s Relationships with the Region	Scheduled
+118754	hsfa05	2025-12-17	Hearing	Advancing National Security through Commercial Diplomacy	Postponed
+118779	hlig00	2025-12-18	Hearing	Examining the Intelligence Community's use of Commercial Information (CLOSED)	Scheduled
+118814	hsfa00	2026-01-14	Hearing	Winning the AI Arms Race Against the Chinese Communist Party	Scheduled
+118876	hsfa00	2026-01-21	Markup	Various Measures	Scheduled
+118744	hlig04	2026-01-22	Hearing	FY 2026 Department of Defense Proposal for Cover Enhancement Authority (CLOSED)	Rescheduled
+118868	hsfa16	2026-01-22	Hearing	Advancing Peace in DRC and Rwanda through President Trump’s Washington Accords	Scheduled
+118912	hsfa13	2026-02-03	Hearing	U.S. Policy Toward Lebanon: Obstacles to Dismantling Hezbollah’s Grip on Power	Scheduled
+118926	hsfa16	2026-02-04	Hearing	Defending Religious Freedom Around the World	Scheduled
+118946	hsfa16	2026-02-10	Hearing	Advancing Peace in DRC and Rwanda through President Trump’s Washington Accords – Part II	Scheduled
+118891	hsfa00	2026-02-10	Hearing	Syria at a Crossroads: U.S. Policy Challenges Post-Assad	Scheduled
+118911	hsfa14	2026-02-10	Hearing	Weaponized Mass Migration: A Security Risk to Europe and the United States	Scheduled
+118956	hlzs00	2026-02-11	Hearing	Lies, Lawfare, and Leverage: The CCP’s Gaslighting and Manipulation to Marginalize Taiwan	Scheduled
+118958	hsfa19	2026-02-11	Hearing	South Asia: U.S. Foreign Policy in the Region	Scheduled
+118974	hsfa19	2026-02-24	Hearing	Strengthening Export Control Enforcement	Scheduled
+118902	hsfa00	2026-02-24	Hearing	Advancing National Security through Commercial Diplomacy	Scheduled
+119025	hlig00	2026-03-04	Hearing	CI Screening, Vetting, & Watch listing (CLOSED)	Scheduled
+118978	hsfa13	2026-03-05	Hearing	Merit, Accountability, and Performance at State: Evaluating Promotion and Placement	Scheduled
+119022	hsfa00	2026-03-05	Hearing	Advancing National Security through Public Diplomacy	Scheduled
+119062	hsfa00	2026-03-17	Hearing	Reforming America’s Defense Sales	Scheduled
+118979	hsfa17	2026-03-17	Hearing	Waste, Fraud, and Abuse in Foreign Assistance: Lessons Learned and Charting a Path Forward	Scheduled
+118906	hsfa00	2026-03-18	Hearing	Restoring Mission Focus at the State Department: Authority, Accountability, and the Role of the Foreign Service	Rescheduled
+119033	hlzs00	2026-03-18	Hearing	Hearing:  From the Science Lab to the Medicine Cabinet: How China is Cornering the Market on Our Medicines	Scheduled
+119063	hlig00	2026-03-19	Hearing	Annual Worldwide Threats Assessment Hearing (CLOSED)	Rescheduled
+119048	hlig00	2026-03-19	Hearing	Annual Worldwide Threats Assessment Hearing (OPEN)	Rescheduled
+119034	hlig00	2026-03-24	Meeting	Committee Business to Consider: 1) Amendment to Committee Rules; 2) Release of Committee Transcripts.	Scheduled
+119086	hsfa00	2026-03-25	Hearing	Securing the Future: Arms Control and International Security for the Modern Age	Scheduled
+118999	hsfa00	2026-03-26	Markup	Various Measures	Rescheduled
+119124	hsfa05	2026-04-15	Hearing	Helping American Businesses Win Abroad: Strengthening U.S. Commercial Diplomacy	Scheduled
+119175	hlig06	2026-04-16	Hearing	Fiscal Year 2027 Budget Request for the Federal Bureau of Investigation and the Department of Homeland Security (CLOSED)	Scheduled
+119174	hlig04	2026-04-16	Hearing	Fiscal Year 2027 Budget Request for the National Reconnaissance Office, the National Geospatial-Intelligence Agency, and the United States Space Force (CLOSED)	Scheduled
+119114	hsfa07	2026-04-16	Hearing	Latin America After the Fall of Maduro	Rescheduled
+119165	hlzs00	2026-04-16	Hearing	Hearing: China’s Campaign to Steal America’s AI Edge	Scheduled
+119176	hlig00	2026-04-20	Hearing	Fiscal Year 2027 Budget Request for Compartmented Programs (CLOSED)	Scheduled
+119178	hlig01	2026-04-21	Hearing	Fiscal Year 2027 Budget Request for the Central Intelligence Agency (CLOSED)	Scheduled
+119177	hlig06	2026-04-21	Hearing	Fiscal Year 2027 Budget Hearing for the Department of Energy (CLOSED)	Scheduled
+119180	hlig04	2026-04-22	Hearing	Fiscal Year 2027 Budget Request for the Defense Intelligence Agency, United States Cyber Command, and United States Special Operations Command (CLOSED)	Scheduled
+119181	hlig02	2026-04-22	Hearing	Fiscal Year 2027 Budget Request for the National Security Agency (CLOSED)	Scheduled
+119179	hlig04	2026-04-22	Hearing	Fiscal Year 2027 Budget Request for the Military Services (CLOSED)	Scheduled
+119182	hlig00	2026-04-27	Hearing	Fiscal Year 2027 Budget Request for the Office of the Director of National Intelligence and the Office of the Under Secretary of Defense for Intelligence and Security (CLOSED)	Scheduled

@@ -1,0 +1,1 @@
+{"query": "collection:(CREC) AND (Nvidia OR Anthropic OR \"export controls\" OR semiconductor OR \"AI OVERWATCH\" OR \"GAIN AI\" OR \"Chip Security\") AND (\"Mr. MAST\" OR \"Mr. MOOLENAAR\" OR \"Mr. CRAWFORD\") AND publishdate:range(2025-01-01,2026-11-29)", "pageSize": 100, "offsetMark": "*", "sorts": [{"field": "publishdate", "sortOrder": "DESC"}]}

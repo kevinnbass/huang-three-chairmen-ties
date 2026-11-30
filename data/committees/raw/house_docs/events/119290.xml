@@ -1,0 +1,55 @@
+<?xml-stylesheet type='text/xsl' href='/xslt/cr-public.xslt'?>
+<committee-meeting congress-num="119" session-num="2" meeting-id="HHRG119290" meeting-type="HHRG" create-date="2026-05-11T16:07:59.563" orig-publish-date="2026-05-11T16:08:20.177" update-date="2026-06-01T15:49:34.797">
+  <current-status>S</current-status>
+  <language>en-us</language>
+  <copyright>Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain.</copyright>
+  <publish-dates>
+    <publish-date date="2026-05-11T16:08:20.177" />
+    <publish-date date="2026-05-13T14:15:25.380" />
+    <publish-date date="2026-05-13T14:17:55.140" />
+    <publish-date date="2026-05-18T10:40:37.140" />
+    <publish-date date="2026-05-18T15:07:16.153" />
+    <publish-date date="2026-05-18T15:10:04.230" />
+    <publish-date date="2026-05-20T11:50:21.683" />
+    <publish-date date="2026-05-20T11:54:40.677" />
+    <publish-date date="2026-05-20T11:55:37.283" />
+    <publish-date date="2026-05-20T12:00:11" />
+    <publish-date date="2026-06-01T15:49:33.273" />
+    <publish-date date="2026-06-01T15:49:34.797" />
+  </publish-dates>
+  <meeting-details>
+    <updates>
+      <update-date date="2026-05-11T16:08:01.723" publish-date="2026-05-11T16:08:20.177">
+        <explanatory-notes doc-modified="False" />
+      </update-date>
+      <update-date date="2026-05-13T14:15:10.523" publish-date="2026-05-13T14:15:25.380">
+        <explanatory-notes doc-modified="False" />
+      </update-date>
+      <update-date date="2026-05-13T14:17:25.537" publish-date="2026-05-13T14:17:55.140">
+        <explanatory-notes doc-modified="False" />
+      </update-date>
+      <update-date date="2026-05-13T14:17:28.917" publish-date="2026-05-13T14:17:55.140">
+        <explanatory-notes doc-modified="False" />
+      </update-date>
+      <update-date date="2026-05-18T10:40:27.187" publish-date="2026-05-18T10:40:37.140">
+        <explanatory-notes doc-modified="False" />
+      </update-date>
+    </updates>
+    <committees>
+      <committee-name id="ZS00">Select Committee on the Strategic Competition Between the United States and the Chinese Communist Pa</committee-name>
+    </committees>
+    <meeting-date>
+      <calendar-date>2026-05-19</calendar-date>
+      <start-time>10:00:00</start-time>
+      <end-time>12:00:00</end-time>
+    </meeting-date>
+    <meeting-location>
+      <capitol-complex>
+        <room>210</room>
+        <building>CHOB</building>
+      </capitol-complex>
+    </meeting-location>
+    <meeting-title>Crime, Corruption, and Power:
+The Rise of CCP-linked Scam Networks Targeting Americans And Threatening U.S. Security</meeting-title>
+  </meeting-details>
+</committee-meeting>

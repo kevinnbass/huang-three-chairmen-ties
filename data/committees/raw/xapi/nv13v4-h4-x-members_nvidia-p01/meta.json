@@ -1,0 +1,15 @@
+{
+ "id": "nv13v4-h4-x-members_nvidia-p01",
+ "url": "https://api.twitter.com/2/tweets/search/all",
+ "route": "X's own API, v2, app token",
+ "query": "(from:RepBrianMast OR from:BrianMastFL OR from:RepMoolenaar OR from:johnmoolenaar OR from:RepRickCrawford) (Nvidia OR @nvidia OR Huang OR Jensen OR @JensenHuang OR Megaspeed OR \"AI OVERWATCH\" OR \"GAIN AI\" OR \"Chip Security Act\" OR \"MATCH Act\" OR \"export control\" OR \"export controls\" OR chip OR chips OR semiconductor OR semiconductors OR H20 OR H200 OR Blackwell)",
+ "start_time": "2025-01-01T00:00:00Z",
+ "end_time": "2026-11-30T01:50:00Z",
+ "sort_order": "recency",
+ "fetched_utc": "2026-11-30T01:56:50Z",
+ "status": 200,
+ "posts": 54,
+ "held_owner": 0,
+ "body": "body.json",
+ "sha256": "aaced9724ddf4af3b936e45d86e505d0f34c42353f0aaa842519bc9f7c6fdc1f"
+}

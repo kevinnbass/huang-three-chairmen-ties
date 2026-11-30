@@ -1,0 +1,48 @@
+<?xml-stylesheet type='text/xsl' href='/xslt/cr-public.xslt'?>
+<committee-meeting congress-num="119" session-num="2" meeting-id="HHRG118956" meeting-type="HHRG" create-date="2026-02-04T14:54:55.390" orig-publish-date="2026-02-04T14:57:11.650" update-date="2026-02-24T14:40:37.633">
+  <current-status>S</current-status>
+  <language>en-us</language>
+  <copyright>Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain.</copyright>
+  <publish-dates>
+    <publish-date date="2026-02-04T14:57:11.650" />
+    <publish-date date="2026-02-04T14:57:18.377" />
+    <publish-date date="2026-02-09T13:26:12.977" />
+    <publish-date date="2026-02-11T13:15:54.520" />
+    <publish-date date="2026-02-11T13:16:00.577" />
+    <publish-date date="2026-02-19T13:01:31.510" />
+    <publish-date date="2026-02-24T14:40:37.633" />
+  </publish-dates>
+  <meeting-details>
+    <updates>
+      <update-date date="2026-02-04T14:55:09.613" publish-date="2026-02-04T14:57:11.650">
+        <explanatory-notes doc-modified="False" />
+      </update-date>
+    </updates>
+    <committees>
+      <committee-name id="ZS00">Select Committee on the Strategic Competition Between the United States and the Chinese Communist Pa</committee-name>
+    </committees>
+    <meeting-date>
+      <calendar-date>2026-02-11</calendar-date>
+      <start-time>10:00:00</start-time>
+    </meeting-date>
+    <meeting-location>
+      <capitol-complex>
+        <room>1310</room>
+        <building>LHOB</building>
+        <zip-suffix>515</zip-suffix>
+      </capitol-complex>
+    </meeting-location>
+    <meeting-title>Lies, Lawfare, and Leverage: The CCP’s Gaslighting and Manipulation to Marginalize Taiwan</meeting-title>
+  </meeting-details>
+  <meeting-documents>
+    <meeting-document type="HT" add-date="2026-02-19T13:01:24.283" remove-date="" publish-date="2026-02-19T13:01:31.510">
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>HT</doc-type>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/ZS/ZS00/20260211/118956/HHRG-119-ZS00-Transcript-20260211.pdf" doc-type="PDF" add-date="2026-02-19T13:01:24.310" publish-date="2026-02-19T13:01:31.510" />
+      </files>
+    </meeting-document>
+  </meeting-documents>
+</committee-meeting>

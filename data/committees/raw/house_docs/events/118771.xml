@@ -1,0 +1,51 @@
+<?xml-stylesheet type='text/xsl' href='/xslt/cr-public.xslt'?>
+<committee-meeting congress-num="119" session-num="1" meeting-id="HHRG118771" meeting-type="HHRG" create-date="2025-12-10T20:31:19.770" orig-publish-date="2025-12-10T20:41:41.027" update-date="2025-12-17T16:29:30.547">
+  <current-status>S</current-status>
+  <language>en-us</language>
+  <copyright>Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain.</copyright>
+  <publish-dates>
+    <publish-date date="2025-12-10T20:41:41.027" />
+    <publish-date date="2025-12-16T23:06:35.560" />
+    <publish-date date="2025-12-17T11:30:01.733" />
+    <publish-date date="2025-12-17T16:29:30.547" />
+  </publish-dates>
+  <meeting-details>
+    <subcommittees>
+      <committee-name id="FA07" parent-id="FA00" parent-name="Committee on Foreign Affairs">Western Hemisphere Subcommittee</committee-name>
+    </subcommittees>
+    <meeting-date>
+      <calendar-date>2025-12-17</calendar-date>
+      <start-time>14:00:00</start-time>
+    </meeting-date>
+    <meeting-location>
+      <capitol-complex>
+        <room>2172</room>
+        <building>RHOB</building>
+      </capitol-complex>
+    </meeting-location>
+    <meeting-title>Mexico’s Relationships with the Region</meeting-title>
+  </meeting-details>
+  <meeting-documents>
+    <meeting-document type="SD" add-date="2025-12-10T20:31:57.403" remove-date="" publish-date="2025-12-10T20:41:41.027">
+      <description>Hearing Notice</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>SD</doc-type>
+        <version-num>1</version-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA07/20251217/118771/HHRG-119-FA07-20251217-SD001.pdf" doc-type="PDF" add-date="2025-12-10T20:31:57.423" publish-date="2025-12-10T20:41:41.027" />
+      </files>
+    </meeting-document>
+    <meeting-document type="HM" add-date="2025-12-17T16:29:04.647" remove-date="" publish-date="2025-12-17T16:29:30.547">
+      <description>Member Attendance</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>HM</doc-type>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA07/20251217/118771/HHRG-119-FA07-20251217-MbrRoster.pdf" doc-type="PDF" add-date="2025-12-17T16:29:04.680" publish-date="2025-12-17T16:29:30.547" />
+      </files>
+    </meeting-document>
+  </meeting-documents>
+</committee-meeting>

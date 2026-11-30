@@ -1,0 +1,123 @@
+<?xml-stylesheet type='text/xsl' href='/xslt/cr-public.xslt'?>
+<committee-meeting congress-num="119" session-num="1" meeting-id="HHRG118054" meeting-type="HHRG" create-date="2025-03-19T12:51:09.317" orig-publish-date="2025-03-19T14:18:25.643" update-date="2025-03-27T17:04:19.597">
+  <current-status>R</current-status>
+  <language>en-us</language>
+  <copyright>Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain.</copyright>
+  <publish-dates>
+    <publish-date date="2025-03-19T14:18:25.643" />
+    <publish-date date="2025-03-19T19:33:58.187" />
+    <publish-date date="2025-03-24T21:33:23.823" />
+    <publish-date date="2025-03-25T11:39:07.327" />
+    <publish-date date="2025-03-25T11:39:17.170" />
+    <publish-date date="2025-03-25T11:41:56.810" />
+    <publish-date date="2025-03-25T11:42:49.813" />
+    <publish-date date="2025-03-25T11:42:52.010" />
+    <publish-date date="2025-03-25T11:42:53.510" />
+    <publish-date date="2025-03-25T11:42:54.580" />
+    <publish-date date="2025-03-25T11:42:55.443" />
+    <publish-date date="2025-03-25T11:43:11.050" />
+    <publish-date date="2025-03-25T11:43:15.377" />
+    <publish-date date="2025-03-25T11:43:16.017" />
+    <publish-date date="2025-03-25T11:43:16.723" />
+    <publish-date date="2025-03-25T11:43:24.587" />
+    <publish-date date="2025-03-25T11:43:25.183" />
+    <publish-date date="2025-03-25T11:43:25.730" />
+    <publish-date date="2025-03-25T11:44:03.337" />
+    <publish-date date="2025-03-25T11:44:04.523" />
+    <publish-date date="2025-03-25T11:44:05.217" />
+    <publish-date date="2025-03-25T11:44:08.093" />
+    <publish-date date="2025-03-25T11:44:14.997" />
+    <publish-date date="2025-03-25T11:44:26.183" />
+    <publish-date date="2025-03-25T11:44:32.417" />
+    <publish-date date="2025-03-25T11:44:33.150" />
+    <publish-date date="2025-03-25T11:44:33.890" />
+    <publish-date date="2025-03-25T11:44:47.017" />
+    <publish-date date="2025-03-25T11:44:48.023" />
+    <publish-date date="2025-03-25T11:44:48.400" />
+    <publish-date date="2025-03-25T11:44:48.790" />
+    <publish-date date="2025-03-25T11:44:49.467" />
+    <publish-date date="2025-03-25T11:45:33.263" />
+    <publish-date date="2025-03-25T11:46:17.583" />
+    <publish-date date="2025-03-25T17:19:41.570" />
+    <publish-date date="2025-03-25T17:44:22.103" />
+    <publish-date date="2025-03-25T17:44:28.177" />
+    <publish-date date="2025-03-25T17:44:29.223" />
+    <publish-date date="2025-03-25T17:44:30.057" />
+    <publish-date date="2025-03-25T17:44:45.797" />
+    <publish-date date="2025-03-25T17:44:46.680" />
+    <publish-date date="2025-03-25T17:44:47.273" />
+    <publish-date date="2025-03-25T17:44:47.870" />
+    <publish-date date="2025-03-25T17:44:58.387" />
+    <publish-date date="2025-03-25T17:45:04.313" />
+    <publish-date date="2025-03-25T17:45:05.123" />
+    <publish-date date="2025-03-25T17:47:58.280" />
+    <publish-date date="2025-03-27T10:50:13.960" />
+    <publish-date date="2025-03-27T17:04:19.597" />
+  </publish-dates>
+  <meeting-details>
+    <updates>
+      <update-date date="2025-03-19T19:33:24.123" publish-date="2025-03-19T19:33:58.187">
+        <explanatory-notes doc-modified="False" />
+      </update-date>
+      <update-date date="2025-03-25T11:40:05.090" publish-date="2025-03-25T11:41:56.810">
+        <explanatory-notes doc-modified="False" />
+      </update-date>
+    </updates>
+    <subcommittees>
+      <committee-name id="FA07" parent-id="FA00" parent-name="Committee on Foreign Affairs">Western Hemisphere Subcommittee</committee-name>
+    </subcommittees>
+    <meeting-date>
+      <calendar-date>2025-03-27</calendar-date>
+      <start-time>11:00:00</start-time>
+    </meeting-date>
+    <rescheduled-dates>
+      <meeting-dates>
+        <calendar-date>2025-03-26</calendar-date>
+        <start-time>14:00:00</start-time>
+        <end-time>00:00:00</end-time>
+      </meeting-dates>
+    </rescheduled-dates>
+    <meeting-location>
+      <capitol-complex>
+        <room>2172</room>
+        <building>RHOB</building>
+      </capitol-complex>
+    </meeting-location>
+    <meeting-title>INL Should Fight Crime, Not Fight Conservatives</meeting-title>
+  </meeting-details>
+  <meeting-documents>
+    <meeting-document type="SD" add-date="2025-03-19T12:51:35.607" remove-date="" publish-date="2025-03-19T14:18:25.643">
+      <description>Hearing Notice</description>
+      <updates>
+        <update-date date="2025-03-19T19:33:49.013" publish-date="2025-03-25T11:44:32.417">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2025-03-24T21:19:49.387" publish-date="2025-03-25T11:44:32.417">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2025-03-24T21:22:55.840" publish-date="2025-03-25T11:44:32.417">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>SD</doc-type>
+        <version-num>1</version-num>
+        <update-num>3</update-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA07/20250327/118054/HHRG-119-FA07-20250327-SD001-U3.pdf" doc-type="PDF" add-date="2025-03-24T21:22:55.857" publish-date="2025-03-19T14:18:25.643" />
+      </files>
+    </meeting-document>
+    <meeting-document type="HM" add-date="2025-03-27T17:04:11.503" remove-date="" publish-date="2025-03-27T17:04:19.597">
+      <description>Member Attendance</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>HM</doc-type>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA07/20250327/118054/HHRG-119-FA07-20250327-MbrRoster.pdf" doc-type="PDF" add-date="2025-03-27T17:04:11.537" publish-date="2025-03-27T17:04:19.597" />
+      </files>
+    </meeting-document>
+  </meeting-documents>
+</committee-meeting>

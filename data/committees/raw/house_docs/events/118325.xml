@@ -1,0 +1,61 @@
+<?xml-stylesheet type='text/xsl' href='/xslt/cr-public.xslt'?>
+<committee-meeting congress-num="119" session-num="1" meeting-id="HHRG118325" meeting-type="HHRG" create-date="2025-05-28T11:44:57.200" orig-publish-date="2025-05-29T16:13:05.707" update-date="2025-06-05T15:58:56.933">
+  <current-status>S</current-status>
+  <language>en-us</language>
+  <copyright>Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain.</copyright>
+  <publish-dates>
+    <publish-date date="2025-05-29T16:13:05.707" />
+    <publish-date date="2025-06-03T10:27:36.720" />
+    <publish-date date="2025-06-03T13:05:07.067" />
+    <publish-date date="2025-06-03T15:02:10.603" />
+    <publish-date date="2025-06-05T15:58:56.933" />
+  </publish-dates>
+  <meeting-details>
+    <subcommittees>
+      <committee-name id="FA13" parent-id="FA00" parent-name="Committee on Foreign Affairs">Middle East and North Africa Subcommittee</committee-name>
+    </subcommittees>
+    <meeting-date>
+      <calendar-date>2025-06-05</calendar-date>
+      <start-time>14:00:00</start-time>
+    </meeting-date>
+    <meeting-location>
+      <capitol-complex>
+        <room>2200</room>
+        <building>RHOB</building>
+      </capitol-complex>
+    </meeting-location>
+    <meeting-title>After Assad: The Future of Syria</meeting-title>
+  </meeting-details>
+  <meeting-documents>
+    <meeting-document type="SD" add-date="2025-05-28T11:47:12.527" remove-date="" publish-date="2025-05-29T16:13:05.707">
+      <description>Hearing Notice</description>
+      <updates>
+        <update-date date="2025-05-28T13:28:23.090" publish-date="2025-05-29T16:13:05.707">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2025-06-03T10:27:19.397" publish-date="2025-06-03T13:05:07.067">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>SD</doc-type>
+        <version-num>1</version-num>
+        <update-num>2</update-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA13/20250605/118325/HHRG-119-FA13-20250605-SD001-U2.pdf" doc-type="PDF" add-date="2025-06-03T10:27:19.413" publish-date="2025-05-29T16:13:05.707" />
+      </files>
+    </meeting-document>
+    <meeting-document type="HM" add-date="2025-06-05T15:58:49.600" remove-date="" publish-date="2025-06-05T15:58:56.933">
+      <description>Member Attendance</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>HM</doc-type>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA13/20250605/118325/HHRG-119-FA13-20250605-MbrRoster.pdf" doc-type="PDF" add-date="2025-06-05T15:58:49.617" publish-date="2025-06-05T15:58:56.933" />
+      </files>
+    </meeting-document>
+  </meeting-documents>
+</committee-meeting>

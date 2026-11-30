@@ -1,0 +1,85 @@
+<?xml-stylesheet type='text/xsl' href='/xslt/cr-public.xslt'?>
+<committee-meeting congress-num="119" session-num="2" meeting-id="HHRG119086" meeting-type="HHRG" create-date="2026-03-17T19:09:12.350" orig-publish-date="2026-03-18T10:04:00.380" update-date="2026-03-27T14:36:22.900">
+  <current-status>S</current-status>
+  <language>en-us</language>
+  <copyright>Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain.</copyright>
+  <publish-dates>
+    <publish-date date="2026-03-18T10:04:00.380" />
+    <publish-date date="2026-03-23T13:55:39.183" />
+    <publish-date date="2026-03-25T14:32:39.620" />
+    <publish-date date="2026-03-27T14:22:11.300" />
+    <publish-date date="2026-03-27T14:36:22.900" />
+  </publish-dates>
+  <meeting-details>
+    <committees>
+      <committee-name id="FA00">Committee on Foreign Affairs</committee-name>
+    </committees>
+    <meeting-date>
+      <calendar-date>2026-03-25</calendar-date>
+      <start-time>10:00:00</start-time>
+    </meeting-date>
+    <meeting-location>
+      <capitol-complex>
+        <room>2172</room>
+        <building>RHOB</building>
+      </capitol-complex>
+    </meeting-location>
+    <meeting-title>Securing the Future: Arms Control and International Security for the Modern Age</meeting-title>
+  </meeting-details>
+  <meeting-documents>
+    <meeting-document type="SD" add-date="2026-03-17T19:09:39.527" remove-date="" publish-date="2026-03-18T10:04:00.380">
+      <description>Hearing Notice</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>SD</doc-type>
+        <version-num>1</version-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260325/119086/HHRG-119-FA00-20260325-SD001.pdf" doc-type="PDF" add-date="2026-03-17T19:09:39.540" publish-date="2026-03-18T10:04:00.380" />
+      </files>
+    </meeting-document>
+    <meeting-document type="HM" add-date="2026-03-25T14:32:06.920" remove-date="" publish-date="2026-03-25T14:32:39.620">
+      <description>Member Attendance</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>HM</doc-type>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260325/119086/HHRG-119-FA00-20260325-MbrRoster.pdf" doc-type="PDF" add-date="2026-03-25T14:32:06.950" publish-date="2026-03-25T14:32:39.620" />
+      </files>
+    </meeting-document>
+    <meeting-document type="MS" add-date="2026-03-27T14:21:47.513" remove-date="" publish-date="2026-03-27T14:22:11.300">
+      <description>Meeks Motion to Subpoena</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>MS</doc-type>
+        <bioguideID>M001137</bioguideID>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260325/119086/HHRG-119-FA00-MState-M001137-20260325.pdf" doc-type="PDF" add-date="2026-03-27T14:21:47.540" publish-date="2026-03-27T14:22:11.300" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2026-03-27T14:35:45.240" remove-date="" publish-date="2026-03-27T14:36:22.900">
+      <description>Motion to Subpoena</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>2</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260325/119086/CRPT-119-FA00-Vote002-20260325.pdf" doc-type="PDF" add-date="2026-03-27T14:35:45.257" publish-date="2026-03-27T14:36:22.900" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2026-03-27T14:36:10.633" remove-date="" publish-date="2026-03-27T14:36:22.900">
+      <description>Previous Question</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>1</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260325/119086/CRPT-119-FA00-Vote001-20260325.pdf" doc-type="PDF" add-date="2026-03-27T14:36:10.650" publish-date="2026-03-27T14:36:22.900" />
+      </files>
+    </meeting-document>
+  </meeting-documents>
+</committee-meeting>

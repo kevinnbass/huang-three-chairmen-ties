@@ -1,0 +1,78 @@
+<?xml-stylesheet type='text/xsl' href='/xslt/cr-public.xslt'?>
+<committee-meeting congress-num="119" session-num="2" meeting-id="HHRG118958" meeting-type="HHRG" create-date="2026-02-04T15:59:01.740" orig-publish-date="2026-02-04T16:44:07.353" update-date="2026-02-11T15:10:16.480">
+  <current-status>S</current-status>
+  <language>en-us</language>
+  <copyright>Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain.</copyright>
+  <publish-dates>
+    <publish-date date="2026-02-04T16:44:07.353" />
+    <publish-date date="2026-02-10T17:45:50.977" />
+    <publish-date date="2026-02-10T17:51:29.533" />
+    <publish-date date="2026-02-10T17:51:36.333" />
+    <publish-date date="2026-02-10T17:51:42.210" />
+    <publish-date date="2026-02-10T17:51:51.060" />
+    <publish-date date="2026-02-10T17:51:51.753" />
+    <publish-date date="2026-02-10T17:52:03.733" />
+    <publish-date date="2026-02-10T17:52:26.230" />
+    <publish-date date="2026-02-10T17:52:27.487" />
+    <publish-date date="2026-02-10T17:52:28.110" />
+    <publish-date date="2026-02-10T17:52:28.610" />
+    <publish-date date="2026-02-10T17:52:29.103" />
+    <publish-date date="2026-02-10T17:52:34.760" />
+    <publish-date date="2026-02-10T17:52:35.730" />
+    <publish-date date="2026-02-10T17:52:36.407" />
+    <publish-date date="2026-02-10T17:52:37.160" />
+    <publish-date date="2026-02-10T17:52:57.410" />
+    <publish-date date="2026-02-10T17:52:58.453" />
+    <publish-date date="2026-02-10T17:52:58.840" />
+    <publish-date date="2026-02-10T17:52:59.220" />
+    <publish-date date="2026-02-10T17:52:59.720" />
+    <publish-date date="2026-02-10T17:53:00.190" />
+    <publish-date date="2026-02-10T17:53:01.017" />
+    <publish-date date="2026-02-10T18:59:46.017" />
+    <publish-date date="2026-02-11T15:10:16.480" />
+  </publish-dates>
+  <meeting-details>
+    <subcommittees>
+      <committee-name id="FA19" parent-id="FA00" parent-name="Committee on Foreign Affairs">South and Central Asia Subcommittee</committee-name>
+    </subcommittees>
+    <meeting-date>
+      <calendar-date>2026-02-11</calendar-date>
+      <start-time>14:00:00</start-time>
+    </meeting-date>
+    <meeting-location>
+      <capitol-complex>
+        <room>2172</room>
+        <building>RHOB</building>
+      </capitol-complex>
+    </meeting-location>
+    <meeting-title>South Asia: U.S. Foreign Policy in the Region</meeting-title>
+  </meeting-details>
+  <meeting-documents>
+    <meeting-document type="SD" add-date="2026-02-04T15:59:26.847" remove-date="" publish-date="2026-02-04T16:44:07.353">
+      <description>Hearing Notice</description>
+      <updates>
+        <update-date date="2026-02-04T16:40:28.263" publish-date="2026-02-04T16:44:07.353">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>SD</doc-type>
+        <version-num>1</version-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA19/20260211/118958/HHRG-119-FA19-20260211-SD001.pdf" doc-type="PDF" add-date="2026-02-04T16:40:28.283" publish-date="2026-02-04T16:44:07.353" />
+      </files>
+    </meeting-document>
+    <meeting-document type="HM" add-date="2026-02-11T15:08:41.687" remove-date="" publish-date="2026-02-11T15:10:16.480">
+      <description>Member Attendance</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>HM</doc-type>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA19/20260211/118958/HHRG-119-FA19-20260211-MbrRoster.pdf" doc-type="PDF" add-date="2026-02-11T15:08:41.710" publish-date="2026-02-11T15:10:16.480" />
+      </files>
+    </meeting-document>
+  </meeting-documents>
+</committee-meeting>

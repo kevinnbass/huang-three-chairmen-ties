@@ -1,0 +1,49 @@
+<?xml-stylesheet type='text/xsl' href='/xslt/cr-public.xslt'?>
+<committee-meeting congress-num="119" session-num="2" meeting-id="HHRG119315" meeting-type="HHRG" create-date="2026-05-13T17:28:25.557" orig-publish-date="2026-05-13T17:34:06.220" update-date="2026-05-19T20:59:41.090">
+  <current-status>S</current-status>
+  <language>en-us</language>
+  <copyright>Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain.</copyright>
+  <publish-dates>
+    <publish-date date="2026-05-13T17:34:06.220" />
+    <publish-date date="2026-05-14T11:00:48.103" />
+    <publish-date date="2026-05-15T17:02:33.273" />
+    <publish-date date="2026-05-15T17:07:55.337" />
+    <publish-date date="2026-05-19T12:31:43.653" />
+    <publish-date date="2026-05-19T13:22:05.487" />
+    <publish-date date="2026-05-19T20:59:20.057" />
+    <publish-date date="2026-05-19T20:59:41.090" />
+  </publish-dates>
+  <meeting-details>
+    <updates>
+      <update-date date="2026-05-13T17:31:29.193" publish-date="2026-05-13T17:34:06.220">
+        <explanatory-notes doc-modified="False" />
+      </update-date>
+      <update-date date="2026-05-13T17:32:03.017" publish-date="2026-05-13T17:34:06.220">
+        <explanatory-notes doc-modified="False" />
+      </update-date>
+      <update-date date="2026-05-13T17:32:44.640" publish-date="2026-05-13T17:34:06.220">
+        <explanatory-notes doc-modified="False" />
+      </update-date>
+      <update-date date="2026-05-13T17:33:41.917" publish-date="2026-05-13T17:34:06.220">
+        <explanatory-notes doc-modified="False" />
+      </update-date>
+      <update-date date="2026-05-19T20:59:33.407" publish-date="2026-05-19T20:59:41.090">
+        <explanatory-notes doc-modified="False" />
+      </update-date>
+    </updates>
+    <committees>
+      <committee-name id="IG00">Permanent Select Committee on Intelligence</committee-name>
+    </committees>
+    <meeting-date>
+      <calendar-date>2026-05-20</calendar-date>
+      <start-time>09:00:00</start-time>
+    </meeting-date>
+    <meeting-location>
+      <capitol-complex>
+        <room>1334</room>
+        <building>LHOB</building>
+      </capitol-complex>
+    </meeting-location>
+    <meeting-title>25 Years After 9/11 - Reviewing the 9/11 Commission &amp; Intelligence Reform Impacts (OPEN)</meeting-title>
+  </meeting-details>
+</committee-meeting>

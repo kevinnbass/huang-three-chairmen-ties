@@ -1,0 +1,211 @@
+{
+ "data": [
+  {
+   "author_id": "1619059471484948480",
+   "conversation_id": "2044474818028847492",
+   "created_at": "2026-04-15T17:55:55.000Z",
+   "edit_history_tweet_ids": [
+    "2044474818028847492"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 28,
+      "id": "4398626122",
+      "start": 21,
+      "username": "OpenAI"
+     },
+     {
+      "end": 42,
+      "id": "1353836358901501952",
+      "start": 30,
+      "username": "AnthropicAI"
+     },
+     {
+      "end": 55,
+      "id": "20536157",
+      "start": 48,
+      "username": "Google"
+     },
+     {
+      "end": 195,
+      "id": "1619059471484948480",
+      "start": 183,
+      "username": "ChinaSelect"
+     }
+    ]
+   },
+   "id": "2044474818028847492",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 129,
+    "impression_count": 59998,
+    "like_count": 583,
+    "quote_count": 22,
+    "reply_count": 36,
+    "retweet_count": 177
+   },
+   "text": "U.S. AI leaders like @OpenAI, @AnthropicAI, and @Google are sounding the alarm. Chinese firms are attempting to “distill” and replicate America’s most advanced AI models.\n\nTomorrow’s @ChinaSelect hearing, “China’s Campaign to Steal America’s AI Edge,” will examine how the CCP"
+  },
+  {
+   "author_id": "1619059471484948480",
+   "conversation_id": "2041547229974929684",
+   "created_at": "2026-04-07T16:02:44.000Z",
+   "edit_history_tweet_ids": [
+    "2041547229974929684"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 20,
+      "id": "4398626122",
+      "start": 13,
+      "username": "OpenAI"
+     },
+     {
+      "end": 38,
+      "id": "1619059471484948480",
+      "start": 26,
+      "username": "ChinaSelect"
+     },
+     {
+      "end": 69,
+      "id": "1714580962569588736",
+      "start": 57,
+      "username": "deepseek_ai"
+     },
+     {
+      "end": 165,
+      "id": "4398626122",
+      "start": 158,
+      "username": "OpenAI"
+     },
+     {
+      "end": 174,
+      "id": "20536157",
+      "start": 167,
+      "username": "Google"
+     },
+     {
+      "end": 192,
+      "id": "1353836358901501952",
+      "start": 180,
+      "username": "AnthropicAI"
+     }
+    ]
+   },
+   "id": "2041547229974929684",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 9,
+    "impression_count": 3353,
+    "like_count": 57,
+    "quote_count": 4,
+    "reply_count": 2,
+    "retweet_count": 32
+   },
+   "text": "In February, @OpenAI told @ChinaSelect that Chinese firm @deepseek_ai used third-party access points and resellers to extract outputs from @ChatGPTapp.\n\nNow, @OpenAI, @Google, and @AnthropicAI are sharing information to detect “adversarial distillation,” where users attempt to"
+  },
+  {
+   "author_id": "1619059471484948480",
+   "conversation_id": "2039000956260471247",
+   "created_at": "2026-03-31T15:24:45.000Z",
+   "edit_history_tweet_ids": [
+    "2039000956260471247"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 49,
+      "id": "1714580962569588736",
+      "start": 37,
+      "username": "deepseek_ai"
+     },
+     {
+      "end": 190,
+      "id": "20536157",
+      "start": 183,
+      "username": "Google"
+     },
+     {
+      "end": 199,
+      "id": "4398626122",
+      "start": 192,
+      "username": "OpenAI"
+     },
+     {
+      "end": 217,
+      "id": "1353836358901501952",
+      "start": 205,
+      "username": "AnthropicAI"
+     }
+    ]
+   },
+   "id": "2039000956260471247",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 31,
+    "impression_count": 9149,
+    "like_count": 155,
+    "quote_count": 7,
+    "reply_count": 12,
+    "retweet_count": 62
+   },
+   "text": "This report highlights the fact that @deepseek_ai's \"breakthrough\" wasn't due to technological efficiency, but instead thanks to extraction from U.S. AI models. \n\nU.S. companies like @Google, @OpenAI, and @AnthropicAI have reported large-scale extraction campaigns aimed at"
+  },
+  {
+   "author_id": "1619059471484948480",
+   "conversation_id": "2026327006959595850",
+   "created_at": "2026-02-24T16:03:00.000Z",
+   "edit_history_tweet_ids": [
+    "2026327006959595850"
+   ],
+   "id": "2026327006959595850",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 179,
+    "impression_count": 121232,
+    "like_count": 1461,
+    "quote_count": 70,
+    "reply_count": 191,
+    "retweet_count": 486
+   },
+   "text": "Anthropic just revealed that Chinese AI labs created 24,000 fraudulent accounts and ran over 16 MILLION exchanges to illicitly extract U.S. AI capabilities.\n\nThis isn’t innovation, it’s theft. Chinese AI companies used the investment of billions of dollars of American capital and"
+  },
+  {
+   "author_id": "1619059471484948480",
+   "conversation_id": "1990436849718878412",
+   "created_at": "2025-11-17T15:08:20.000Z",
+   "edit_history_tweet_ids": [
+    "1990436849718878412"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 29,
+      "id": "1353836358901501952",
+      "start": 17,
+      "username": "AnthropicAI"
+     }
+    ]
+   },
+   "id": "1990436849718878412",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 23,
+    "impression_count": 10123,
+    "like_count": 143,
+    "quote_count": 5,
+    "reply_count": 14,
+    "retweet_count": 74
+   },
+   "text": "🚨New report from @AnthropicAI exposes the first known AI-led cyber espionage campaign by a Chinese state-sponsored group. China is weaponizing advanced AI to target Americans and U.S. companies. This marks a dangerous shift in the speed, scale, and sophistication of CCP-backed"
+  }
+ ],
+ "meta": {
+  "newest_id": "2044474818028847492",
+  "next_token": "b26v89c19zqg8o3fscn4j140xfz1cfdi2h459zoq6zu65",
+  "oldest_id": "1990436849718878412",
+  "result_count": 5
+ }
+}

@@ -1,0 +1,51 @@
+                                                                                                                     Print Date 08/05/26 09:32:21       Page 1 of 1
+
+                                                                             ORDER
+
+Orders             Order / Rev:              1542189
+                   Alt Order #:              WOC15820150
+                   Product Desc:             FL-21
+                   Estimate:                 9237                                                                           WPTV
+
+                   Flight Dates:             08/23/26 - 08/23/26                             Primary AE:                    Margie MacDonald
+                   Original Date / Rev:      08/04/26 / 08/04/26                             Sales Office:                  EWSDC
+                   Order Type:               GENERAL                                         Sales Region:                  NAT
+
+
+Agency             Name:                     Total Video Placements
+                   Buying Contact:                                                           Billing Type:                  Cash
+                   Billing Contact:                                                          Billing Calendar:              Broadcast
+                                             PO Box 86                                       Billing Cycle:                 EOM/EOC
+                                             Mount Vernon, VA 22121                          Agency Commission:             15%
+
+
+Advertiser         Name:                     Public First Action
+                   Demographic:              A35+                                            New Business End:
+                   Product Codes:            Non-Ballot Issue                                Advertiser External ID:        289204
+                   Revenue Code 1:           DISC                                            Agency External ID:            155330
+                   Revenue Code 2:           POL                                             Unit Code:                     General
+                   Revenue Code 3:           ISS                                             Order Separation:              00:10:00
+                   Priority:                 P-2
+
+Bill Plan                                                                          Totals
+Start Date   End Date              # Spots Gross Amount         Net Amount         Month                         # Spots    Gross Amount         Net Amount        Rating
+07/27/26     08/23/26                    1          $1,600.00        $1,360.00     August 2026                          1        $1,600.00           $1,360.00       0.00
+                                                                                   Totals                              1           $1,600.00         $1,360.00        0.00
+
+Account Executives
+Account Executive                 Sales Office     Sales Region      Start Date / End Date                       Order %
+Margie MacDonald                                                     Start Of Order - End Of Order                  100%
+
+
+
+
+ Ln Ch       Start        End         Inventory Code            Break Start/End Time         Days       Len Spots           Rate Pri Rtg Type Spots              Amount
+N 1 WPTV 08/23/26 08/23/26 SU 9-10am Meet The Press
+                                                CM    9:00 AM-10:00 AM------S       :30     1 $1,600.00 P-2 0.00 NM                                      1       $1,600.00
+                             MEET THE PRESS
+    (Program: MEET THE PRESS)
+    3Q26 COMSCORE (sell) - WEST PALM BEACH-FT. PIERCE - ACTUAL Jul/2025 Sun 9:00a-10:00a TIME PERIOD ON WPTV
+        Start Date End Date   Weekdays     Spots/Week      Rate    Rating
+  Week: 08/17/26   08/23/26   ------S               1 $1,600.00      0.00
+                                                                                                                                        Totals           1       $1,600.00
+

@@ -2,6 +2,298 @@
 
 This file lists what changed between drafts and every error found on the way, with what was done about it.
 
+## 2026-11-30: v4, re-excavated and reproducible
+
+**What was done.** Every record behind the figure, the tables and the README was read again from its source on Nov 29 to
+30, 2026, in four streams, each in its own folder under `data/`: money (`data/money/`), lobbying reports and bills
+(`data/lobbying/`), the ads, the funders, the key and what is at stake (`data/ads_key/`), and the committees, the people,
+the posts and the summons (`data/committees/`). Each folder holds the primary records whole (`raw/`, with
+`MANIFEST.sha256`), the pages linked and quoted (`raw/links.tsv`), the builder that turns them into rows
+(`build_<stream>.py`), the rows (`rows/`), a report (`REPORT.md`) and `RECONCILE.tsv`, which gives every statement the third
+version made in the stream's scope one disposition: kept, corrected, added or dropped, with why and the record that shows
+it. Every table in `research/` is now written from those rows by `scripts/derive_research.py`, the figure from the tables by
+`scripts/build_nv13.py`, this repository's README from `docs/README.template.md` by `scripts/build_readme.py`, and
+`scripts/verify_nv13.py` checks the figure against the tables and recounts the tables from the primary records a second
+way. `python3 scripts/build_all.py --check` runs all of it. Where the rows and the third version differ, the rows win;
+every such line is below, grouped by stream, with its cause. The fourth version has been checked by script only: no
+independent reader has read its rows yet.
+
+### Money (`data/money/RECONCILE.tsv`: 17 kept, 16 corrected, 1 added, 1 dropped)
+
+Corrected:
+- **Mast: employees' gifts $57,000 from 7 people, not $43,000 from 5.** Two gifts of $7,000 (Apr 29 and May 11, 2026) were
+  filed with the employer and occupation fields swapped: the occupation field holds ANTHROPIC, the employer field the job
+  (FEC file 2043226, lines 2119, 2120, 885, 886). The third version read the employer field only.
+- **Moolenaar: $31,750 from 6 people, not $28,000 from 4.** Two gifts ($3,500 on Oct 6 and $250 on Oct 14, 2026) are on the
+  committee's pre-general report, filed Oct 22, 2026 (file 2039153, lines 7 and 18); neither the FEC bulk file of Nov 13
+  nor the API pull the third version used held them.
+- **Crawford: $45,500 from 3 people, not $42,000 from 2.** A gift of $3,500 (Jul 22, 2026) was filed with the employer
+  misspelt "ANTRHOPIC" (file 2025883, line 35); the third version required the employer to begin with ANTHROPIC.
+- **The three together: $134,250 from 11 people, $76,000 of it dated Apr 29 to May 20, 2026**, not $113,000 and $62,000
+  (the lines above). Three of the people gave to more than one chairman, two of them to all three.
+- **Mast's detail row.** Dates now Oct 6, 2025 to May 11, 2026 (not May 4). Share: the $49,000 his campaign committee itself
+  reported is 0.96% of its $5,097,731.89 receipts (Jan 1, 2025 to Oct 14, 2026), not 0.8%; the third version set gifts to
+  the joint committee against the campaign's receipts. Rank: 10th of the 433 serving House members, those with nothing
+  included, not 38th of the 154 members of both chambers who received such a gift (the owner's ruling on ranks).
+- **Moolenaar's detail row.** Dates now Sep 29, 2025 to Oct 14, 2026; share 1.53% (not 1.4%); rank 51st of 433 (not joint
+  69th of 154). The rank is settled: Rep. Katherine Clark's $12,000 line, which decides it, is on file (file 1993726, line
+  18, less a $500 refund).
+- **Crawford's detail row.** Share 0.92% ($10,500 in his campaign's own receipts), not 3.7%: the third version set the
+  $35,000 given to the Crawford Victory Committee against the campaign's receipts; rank 23rd of 433 (not 39th of 154).
+- **Mast Victory Committee.** The third version said the records do not show how much of the $17,000 reached the campaign.
+  The participants' reports show it: $9,000 reached Mast for Congress and $5,000 his leadership PAC, Valor PAC; $3,000 is on
+  neither (the joint committee paid the NRCC after the gift).
+- **Crawford Victory Committee.** None of the $35,000 had moved by Oct 14, 2026: the committee reports no transfer out after
+  the gift of Oct 5. Where it went shows in the post-general reports, public Dec 4, 2026.
+- **Across Congress: 212 of the 533 serving members (2 seats vacant), $7,145,848 in 1,316 lines, 125 Democrats, 85
+  Republicans, 2 independents**, not 154 of 535, $4.6 million in 788 gifts, 89/64/1. The counted rule (no date cutoff;
+  misspellings and the occupation field counted; leadership PACs and joint-committee shares; 48-hour notices; refunds netted)
+  applied to every serving member through a ledger of each line read again from its filing. The third version's rule on
+  the same files gives 152 members and $4,587,749 (`research/employee_gift_rates.csv`, row `old_basis`).
+- **AnthroPAC: 81 of the 533 serving members, $195,750**, not 78 of 535 and $190,250: the Senate campaign committees of
+  Hern, Husted and Moody (Hern For Senate $1,000, Husted For Senate $2,500, Moody For Florida $2,000) were not linked to
+  them.
+- **Mast, lobbyists at firms of the groups in the key: $0 from a lobbyist listed for the client**, not $1,000. The Kyle
+  House Group lobbyist who gave $1,000 on Sep 25, 2024 is named for Open Philanthropy Action Fund only on its filings for
+  the first quarter of 2023, so was not listed when he gave (the firm's own LD-1/LD-2 filings). Moolenaar's $500 from a
+  Navigators Global lobbyist listed for ARI is kept.
+- **The PAC of the Semiconductor Industry Association gave to 13 candidates** (its own reports, Jan 2025 to Oct 14, 2026),
+  not 11 (the FEC's bulk file lags).
+- **The PAC of the Information Technology Industry Council gave to 38 candidates**, not 35 (the same cause).
+- **How the employees' gifts were counted.** The rule of the third version (employer beginning with the company's name,
+  Jan 1, 2025 cutoff, people by name) is replaced by the counted rule above; a person is one person across lines only on
+  the same name and ZIP code, or where a committee's own aggregate ties two addresses.
+- **Moolenaar's rank (an open point of the first round of re-reading)** is 51, settled as above.
+
+Added: **the base rate on lines read on file only**: 212 members, $7,062,348; 19 ledger rows ($83,500) are in doubt or
+not found (`data/money/rows/reread.tsv`). The ranks do not move: 10, 51, 23.
+
+Dropped: **"Not searched: gifts on which the employer field does not begin with Anthropic, and committees not keyed to a
+member."** They are now searched: misspellings, the occupation field, leadership PACs and the shared joint committees
+(Hispanic Leadership Trust Partnership and FARM Trust: none).
+
+### Lobbying reports and bills (`data/lobbying/RECONCILE.tsv`: 379 kept, 17 corrected, 32 added)
+
+Corrected:
+- **GAIN AI Act (Moolenaar's H.R. 5885): 4 reports filed for Anthropic, not 3.** The third version's panel and table counted
+  1 by bill number and 2 without one, and left out Fierce Government Relations' report (2025 Q4) that names the Senate
+  bill, S. 3150, which its own `lobbying_family_reports.csv` counted. Now: 1 by H.R. 5885, 1 by S. 3150 only, 1 as Senate
+  amendment 3505 with the act's name, 1 by name only; for Nvidia 3 (1 by number, 2 as the amendment). The Center for AI
+  Safety Action Fund's reports name it twice.
+- **Moolenaar's at-a-glance line** now gives 12 reports filed for Anthropic naming a bill of his (4 his own bill), from the
+  widened search below.
+- **Crawford's at-a-glance line and panel ("cosponsors both"; "reports naming other bills of his were not counted").**
+  Reports filed for Anthropic name four chip-export bills he cosponsors (H.R. 6875, H.R. 5885, H.R. 3447, H.R. 8170): 12
+  reports name at least one of them (9 by a House number), and none names all four. Anthropic's own report for Apr to Jun
+  2026 names S. 4615, the Senate's intelligence authorization bill for fiscal 2027, before his House bill of that title
+  (H.R. 9624, Jul 9, 2026) was introduced.
+- **"Not searched: bills other than the two chip bills."** Searched now: all 645 bill roles of the three in the 119th
+  Congress (Mast 140, Moolenaar 371, Crawford 134) and the 118th-Congress House bills the 2024 reports name.
+- **`research/chip_bills.csv`: the Senate bills' cosponsors changed after the third version read them**: S. 4456 has 12
+  (was 10), S. 1705 22 (21), S. 3519 7 (6).
+- **`research/lobbying_filings.csv`: the registrant of seven filings is now "AQUIA GROUP INC."** (was "AQUIA GROUP, LLC"):
+  the lobbying-disclosure API now gives the firm's current name; the filings are the same (f2354091-a552-400f-a3e1-6da35cf3d3cb,
+  d6f37c84-ef4f-4422-bb98-419abaf28588, b1589260-954e-4ec1-a2e2-a576d12b3d2c, 7d16065c-e4c6-465e-8b1b-1dc1e0bd3105,
+  342832c2-08e4-49cf-99d3-8c0a79549a6c, eae91755-71b5-4876-89fa-b65a1e0fb75a, 7c921e66-2c9a-4838-afc6-82fc4633c673).
+- **Two of Anthropic's own reports for 2025 Q2 name H.R. 1** (3021d048-40e2-4dd5-9ed9-1e44b7b1219b and
+  df03939f-9d1d-4d6f-8798-54d9204993d7): the third version's builder read bill numbers of three to five digits only. H.R. 1
+  is not a bill of the three.
+
+Added:
+- **22 filings of 2024** (the window now starts in 2024 Q1): Anthropic's own (6), Aquia Group's for Anthropic (4), Tower 19's
+  for Aquia Group on behalf of Anthropic (4), The Nickles Group's for Nvidia (4) and Tiber Creek Group's for Nvidia (4).
+- **`lobbying_bill_reports.csv`: anthropic, H.R. 1** (one report, its own, 2025 Q2), for the cause above.
+- **Four cosponsors who joined the Senate bills after the third version read them**: Sen. Blunt Rochester (S. 1705, Nov 16,
+  2026; S. 3519, Nov 18; S. 4456, Nov 19) and Sen. Curtis (S. 4456, Nov 19). (`research/chip_bill_backers.csv` is no longer
+  kept: see the building changes below; the counts are in `chip_bills.csv`.)
+- **Mast's State Department bill, H.R. 5300**, is named by the Center for AI Safety Action Fund (2025 Q3) and by Kyle House
+  Group for Open Philanthropy Action Fund (2025 Q3, Q4); his committee ordered it reported 27–24 on Sep 18, 2025.
+- **Nvidia's firm The Nickles Group named H.R. 8315 (118th Congress), the ENFORCE Act**, in its reports for 2024 Q2 and Q3;
+  Moolenaar was an original cosponsor, Mast a cosponsor.
+- **Anthropic's own report for Jul to Sep 2026 names H.R. 9340, the Ratepayer Protection Act**, which Moolenaar cosponsored on
+  Sep 2, 2026; Nvidia's reports name H.R. 2683, the Remote Access Security Act (Moolenaar an original cosponsor), in 5 reports.
+- **The Chip Security Act (H.R. 3447) and the MATCH Act (H.R. 8170)**, which Moolenaar and Crawford cosponsor, are named in 5
+  reports filed for Anthropic each (the Chip Security Act in 2 of them by its Senate number S. 1705 only); the Center for AI
+  Safety Action Fund names H.R. 3447 in 5 quarters.
+- **"GUARD Act" in Anthropic's reports is S. 3062**, a chatbot age-verification bill, not Moolenaar's H.R. 9129 (robotics
+  equipment): not counted.
+
+The committee votes on H.R. 6875 (42–2, one abstaining), H.R. 3447 (42–0), H.R. 8170 (36–8), H.R. 2683 (51–0) and H.R. 5300
+(27–24) were read from page images with no text layer and checked against the bill records; an independent reader has not
+read them.
+
+### Ads, funders, the key and what is at stake (`data/ads_key/RECONCILE.tsv`: 92 kept, 13 corrected, 6 added)
+
+Corrected:
+- **Who funds Public First Action (README bullet and key line CK09).** Anthropic is still the only donor named. The group
+  said on Jun 30, 2026 it had raised more than $80 million; a spokesperson told Reuters on Aug 27 it had raised $100
+  million, and told Mission Local on Oct 14 that Anthropic's $40 million is "half of its total fundraising". Its one FEC
+  filing reports $0 in donations.
+- **The ads as they ran, Mast and Moolenaar, and the figure's panels (CT06, CT27).** The voice-over, "not captured" in the
+  third version, is now transcribed (two machine transcriptions of the saved videos agree but for single words).
+- **"What the records do not show: the voice-over"** is no longer so.
+- **"Not searched: ads outside Google's report."** Searched now: the political files of the 71 TV stations of the markets
+  that reach the three districts, and the FEC's records of independent expenditures and electioneering communications.
+  Public First Action bought TV time in Mast's market (5 West Palm Beach stations: 6 spots ordered for $7,325, 5 aired for
+  $5,725, Aug 23 to 30, 2026) and in Moolenaar's (5 Grand Rapids-market stations: 5 spots for $8,410, 1 aired, Aug 16); none
+  at the stations of Crawford's markets; its Arkansas TV buy names Sen. Cotton. Cable systems and radio were not searched.
+- **Grant totals.** The third version said two totals followed the funder's index as read Nov 24 and the others older
+  evidence sets. Every total of the key is now read from the index of Nov 30, 2026; all equal the published totals.
+- **Open Philanthropy, "three records link the two" (CK10).** More records link them: Holden Karnofsky is still a director on
+  its 2024 tax return, filed Nov 16, 2025, after he joined Anthropic, and Fortune describes him as the husband of
+  Anthropic's president. The line now reads "These records link the two".
+- **Luke Muehlhauser (CK12)**: "leads its grantmaking on 'AI governance and international policy'", in his page's words.
+- **CNAS and the Long-Term Benefit Trust (CK18).** Anthropic's prospectus of Nov 19, 2026 says the trust "generally has the
+  authority to elect and remove" directors "who together will constitute a majority" of the board (the third version: a
+  power that will "phase in"), that one of its five seats is vacant, and that Richard Fontaine has been a trustee since
+  April 2025 (announced in June).
+- **Also partners (CS09): "Nvidia's own share is not given" is wrong.** The prospectus (offering price $83.00) says Nvidia
+  will buy 120,481,927 Class N shares for about $10.0 billion of the $26.0 billion placement, as many as Google. On Nov 18,
+  2025 Nvidia had committed to invest up to $10 billion in Anthropic, with "a deep technology partnership", which the third
+  version left out. The prospectus also lists commitments of up to $120.5 billion, $44.6 billion and $41.3 billion for
+  compute on Nvidia GPUs.
+- **The Mast and Moolenaar ad rows (CT06, CT27)** gain the voice-over; the TV spots are new rows (CT63, CT64).
+
+Added: Nvidia's quarterly report to Jul 26, 2026 does not name Anthropic (it names OpenAI; the next is not yet filed);
+and five dated events on the timeline: Nov 18, 2025 (Nvidia commits up to $10 billion), the TV spots (Aug 2026), Nov 11,
+2026 (Nvidia accepts Huang's resignation), Nov 19 (Anthropic prices its offering; Nvidia to buy about $10.0 billion) and
+Nov 22 (Nvidia reinstates Huang).
+
+### Committees, people, posts and the summons (`data/committees/RECONCILE.tsv`: 19 kept, 9 corrected, 3 added)
+
+Corrected:
+- **"Its co-founder testifying to his committee": Mast and Crawford were not "–".** On Mar 11, 2025 Mast hosted a closed
+  full-committee roundtable with Anthropic's chief executive, Dario Amodei (the House Majority Leader's weekly recap);
+  on Jul 21, 2026 Crawford's committee heard Ben Buchanan, whose written statement calls him "an outside advisor to AI and
+  cybersecurity companies, such as Anthropic" (he is not listed with Anthropic). Moolenaar's Jun 25, 2025 hearing holds.
+- **Witnesses (CT09).** The six witnesses from three groups in the key hold through Nov 2026 (94 Foreign Affairs events,
+  205 listings in the House Committee Repository, and 4 participants the committee's own page lists for its closed
+  roundtable of Feb 12, 2025, none from a group in the key). "Groups Open Philanthropy has funded" was wider than the key: 25 more listings are of people from other
+  organisations the funder's index lists for at least one award, mostly on other subjects. The line now says "groups in
+  the key" and gives the wider count as a ceiling.
+- **The former Mast aide (CT10) is Julian Fleischman**, listed for Open Philanthropy Action Fund in all 8 of Kyle House
+  Group's reports from 2025 Q1 to 2026 Q3, not one; his time in Mast's office is still undated.
+- **David Sacks and the bill (CT13).** The post he endorsed, now saved, says the bill "is being orchestrated by a several
+  notable Never Trumpers and Obama/Biden former staffers" and, separately, that Amodei gave money to Democrats and hired
+  Biden staffers "to push this issue". It does not say Amodei paid for the bill: "with financial support from" is The
+  Register's paraphrase. Sacks's "Correct" is dated Jan 16, 2026 (UTC), five days before the Register's report.
+- **"Posts on X were searched only for Anthropic-side terms."** Nvidia's side is searched now: since Jan 2025 Mast's own
+  accounts posted 14 times on Nvidia, Huang or chips (11 naming Nvidia or Huang) and reposted once (his committee's post);
+  Moolenaar's posted 0 times and reposted 21 (19 of them his committee's posts); Crawford's posted 4 times (1 naming Nvidia)
+  and reposted 4 (2 his committee's). The committees' accounts posted 56, 188 and 3 times. (The stream's first round gave
+  Moolenaar "37 reposts", adding his committee account's own 16 reposts to his 21; its second round, of Nov 30, corrected it.)
+  Among @ChinaSelect's reposts: on Oct 31, 2025, a post of Americans for Responsible Innovation urging passage of the GAIN AI
+  Act, the day after the committee announced that Moolenaar "is introducing" it (new record CT80).
+- **"The search responses themselves were not saved."** They are saved whole, through X's own API, in
+  `data/committees/raw/xapi/`.
+- **"Crawford has the fewest records ... all of his are gifts of money ... no fellow, adviser or witness."** He still has the
+  fewest, but not all are money: an outside adviser to Anthropic testified to his committee, and its open roundtable on AI
+  data centres (Sep 15, 2026) had three CSIS briefers (CSIS is in the funder's index, not in the key).
+- **What is at stake, "On export controls": "That is its general position, not a statement on either bill."** Anthropic has
+  since spoken on Mast's bill: Axios (Sep 8, 2026), "Anthropic supports all three bills" (AI OVERWATCH, Chip Security,
+  MATCH); its head of policy on X (Nov 22, 2026), "We've long championed the AI OVERWATCH Act".
+- **"What the records do not show: any contact between the members themselves and Nvidia beyond the letters."** Outdated:
+  Huang met Mast's committee in 2025 (Fortune, Reuters); Huang and Nvidia's general counsel agreed on Nov 17, 2026 to
+  transcribed interviews on Dec 1 and Dec 2, and on Nov 23 the chairmen said both "confirmed they will appear"; Mast's posts
+  of Jan 16 to 18, 2026 addressed Huang and @nvidia.
+
+Added: the Horizon page's second fellow with Foreign Affairs (Zeena Nisar, 2023–24) is dated before Mast chaired it, so not
+a tie of his; no Foreign Affairs witness was listed with Anthropic, but the Amodei roundtable (above) has no witness list;
+Moolenaar named Anthropic in his hearing words (Apr 16 and Jun 25, 2026), the committees issued 79 releases on chips, AI or
+Nvidia in 2025–26, and no floor passage of the three names Anthropic or Nvidia (132 Congressional Record sections). The
+House's pay records now date the Select Committee's people: Saif M. Khan, Senior Advisor, May 20 to Aug 20, 2025; Aaron
+Dorshow, Policy Assistant, Jun 3, 2024 to Aug 22, 2025; Isaac Harris, staff, Feb 14, 2025 to Mar 12, 2026. ARI's president
+wrote to Mast and Moolenaar on Aug 7, 2025 urging hearings on whether Nvidia "took sufficient measures"; the Foreign Affairs
+release of Dec 19, 2025 already listed ARI as a supporter of Mast's bill.
+
+### Changes made in building v4 (not in the streams' reconciliations)
+
+- **New:** `data/` (the four streams), `scripts/derive_research.py`, `scripts/build_all.py`, `scripts/build_readme.py`,
+  `docs/README.template.md` (README.md is now written from it), `research/grants_paid.csv` (payments in tax returns).
+- **Rewritten from the rows, same file names:** `nv13_ties.csv` (its `audit` column is replaced by `rows`, the data rows each
+  record rests on; new records CT61 to CT80), `nv13_key.csv`, `nv13_stake.csv`, `nv13_events.csv`, `nv13_numbers.csv` (now
+  with the data rows behind each number), `nv13_glance.csv`, `nv13_members.csv`, `evidence.tsv` (one line per data row a
+  record rests on, with its copy in `data/` or its link), `employee_gifts.csv` (now the 22 counted lines to the three
+  chairmen, with each line's filing and line number; the lines of every other member are in the ledger in
+  `data/money/raw/fec/all_members/`), `employee_gift_rates.csv` (the counted rule and the old one), `lobbyist_gifts.csv`,
+  `trade_pac_gifts.csv`, `pac_base_rates.csv` (AnthroPAC and Nvidia's PAC), `grants_cited.csv`, `lobbying_filings.csv`
+  (every filing of Anthropic, Nvidia and the groups in the key, 2024 to 2026), `lobbying_bill_reports.csv`,
+  `lobbying_family_reports.csv` (it now tells a Senate companion's number apart from the House bill's own),
+  `chip_bills.csv`, `story_pages.tsv` (unchanged: the recount gives the same pages).
+- **Removed:** `committee_keys.csv` (the third version's keying of committees to members; the counted rule replaces it, and
+  a copy is kept at `data/money/raw/repo/committee_keys.csv`); `pacs_by_member.csv` and `pac_lines.csv` (the PACs of eight
+  technology companies; only AnthroPAC's and Nvidia's were re-read, and they are in `pac_base_rates.csv`); with them the
+  Nvidia-side record CT19 (AMD's, Google's and Microsoft's PACs' gifts to Mast), which was not re-read and is dropped;
+  `chip_bill_backers.csv` (the cosponsor lists are in the bill-status records in `data/lobbying/raw/billstatus/`; the counts
+  are in `chip_bills.csv`). The base rate of gifts from Nvidia employees across Congress (the fuller version's tile) was not
+  recounted and is no longer given; for the three chairmen, Nvidia employees' gifts are $0, read in every report and
+  notice of their committees.
+- **What is at stake**, re-read: Nvidia's open models (CS02), its opposition to the GAIN AI Act (CS03) and the clash of May 1,
+  2025 (CS07, CS08) are quoted as far as the stream re-read them (the third version's longer quotations, including Huang's
+  of May 2, 2025 in Fortune, are not carried); Anthropic's use of others' chips is now quoted from its prospectus (CS04), and
+  the prospectus's sentence on custom chips is added (CS05); a line on Nvidia's own filings (CS11) and one on the
+  partnership of Nov 2025 (CS12) are new.
+- **The key**: AnthroPAC's line no longer gives its registration date (not re-read); Public First Action's founders are both
+  named (CK08); ARI's line adds Open Philanthropy Action Fund's payment of $2,948,728 in 2024 and the $3.0 million award to
+  its sister group, the Center for Responsible Innovation (CK14); Horizon's adds that Good Ventures' next return shows no
+  payment and that the Action Fund paid it $100,000 in 2022 (CK15); the Institute for Progress's and Carnegie's lines no
+  longer tell the history of their corrections of Nov 24 (below), which this file keeps.
+- **The figure**: the section "Said in public about his bill" is now "Said in public"; the timeline has more label rows and
+  draws a TV order as a thin bar over the Google ad's; its notes give the counted rule, what is not yet public and the
+  sources' dates; the status sentence is computed from the tables; the statement that Crawford's records are all gifts of
+  money is gone; "any contact between the members themselves and Nvidia beyond the letters" is gone from "What the record
+  does not show".
+- **`scripts/`**: `fig_ties.py`, `fig_common.py`, `rows_chairmen.py`, `rows_ties.py`, `nv13_status.py`, `build_nv13.py` and
+  `verify_nv13.py` are changed to read the new tables; `build_nv13.py --check` compares the page; `verify_nv13.py` now also
+  recounts from the primary records. `scripts/as_built/` keeps the third version's builders as they were.
+
+### The post of 20 cards (new in v4)
+
+- **What.** [`cards/`](cards/) holds one post of 20 cards for social media, built by `cards/build_cards.py` from
+  `data/*/rows/`; each card asserts the numbers it prints against the rows, and `--final --check` compares every card's page
+  with `cards/html_sha256.tsv` and the post's order and headlines with `cards/story_post.tsv`. [`matrix/`](matrix/) is the
+  completeness matrix the build refuses on: 366 rows, 122 kinds of check for each of the three chairmen, none open. Card 18
+  sets Nvidia's side beside Anthropic's, counted the same way; the figure does not draw it (the README's "What the figure
+  leaves out" gives the same result).
+- **First readings** (a story reader and a number reader, on all 20 cards; each found both faults planted in its copy).
+  Done: every chairman's section runs in the same order (the gifts in order, his bills and the lobbying, his committee);
+  Crawford's two cards are one; the lead's headline states a finding; Megaspeed and Alice Huang are introduced from the
+  Times report's own passages, and a card sentence of the third version, that Huang was "the target of a Chinese spy
+  plot", is gone as a statement of the cards' own (no saved passage says it; the Times headline is still quoted as its
+  headline); "the groups this post follows" is defined once, on card 4; the ads' voice-over is quoted with the sentence
+  before "won't let that happen" (the ads stream's row of the voice-over was lengthened to carry it); card 6 says why the
+  FEC shows $0 from Anthropic to Public First Action; card 3 says the prospectus does not say whether the $10 billion
+  purchase is the commitment of Nov 2025. The number reader read all six Foreign Affairs vote tallies from page images of
+  the committee's vote records: all six match.
+- **Found while building.** The count of Crawford's committee's reposts took in his reposts of Mast's committee (4, not 2):
+  each count now takes only the chairman's own committee's account.
+- **Second readings** (a story reader on all 20 cards, a number reader on the 12 that changed; each found both faults
+  planted in its copy). Not yet in this version; for the next:
+  - Card 2: the Times reported that officials *believed* Alice Huang was gathering information for China; the deck
+    should say so in those terms, as the timeline below it does.
+  - Cards 10 and 14: the vote markers on Moolenaar's and Crawford's timelines are votes of the Foreign Affairs Committee
+    (Mast's), not of their own committees; the legend reads "committee vote".
+  - Card 8: its note says the groups' three reports naming H.R. 5300 came "in 2025, before the AI bill existed". Two did;
+    the third covers Oct to Dec 2025 and was filed on Jan 20, 2026, after the AI bill (H.R. 6875) was introduced on
+    Dec 18, 2025.
+  - Card 1: "150 members received something, 283 nothing" is right by a recount from the filings, but it has no row of its
+    own in `data/money/rows/` yet.
+  - Card 15: the headline count is of reports ("in 12 reports"); the one Anthropic report the table gives H.R. 9624 named
+    the Senate version of that bill, a quarter before the House bill was introduced, and needs a footnote; the bill is the
+    yearly intelligence authorization bill, not a funding bill; the note should also say that lobbyists at Nvidia's firms
+    gave Mast $13,625 and Moolenaar $2,875 (card 18 gives both).
+  - Wording: bills are given by number before the card that names them (cards 7, 10, 14); the committee accounts' post
+    counts on card 16 need their unit; card 4 draws the Long-Term Benefit Trust's tie to Anthropic as an arrow that reads
+    as money; card 9's deck counts a closed roundtable and then says the chiefs' closed meetings are not among the
+    listings; card 17's headline holds two findings; card 19's finding, that two people gave $70,000 of the $134,250,
+    comes after the cards it explains; smaller points of wording on cards 1, 2, 3, 11, 14, 18, 19 and 20.
+  - Layout, from the look at each card before this version: on cards 7, 10 and 14 the timeline's dashed lines cross the
+    labels stacked above it, and on card 14 two markers of July 2026 touch; on card 17 two phrases of the first row nearly
+    touch; on card 19 the amount labels run across the panel's border.
+  - The counts of reports naming a bill take only reports that name it outright; a report that names it only as "a
+    portion of" a larger bill is marked not decidable and left out (counted in, Moolenaar's would be 13 and 13, not 12 and
+    12, and Crawford's 12 and 13).
+
 ## Second correction of Nov 24, 2026: the Carnegie Endowment's awards, read again from the funder's grants index
 
 - **What was wrong.** The key said of the Carnegie Endowment for International Peace: "$2.4M in awards, 2015–26, for

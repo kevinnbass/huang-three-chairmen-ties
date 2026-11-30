@@ -1,0 +1,17 @@
+{
+ "id": "fec-bulk-weball26-20261113",
+ "url": "https://www.fec.gov/files/bulk-downloads/2026/weball26.zip",
+ "what": "FEC bulk file \"all candidates\" for the 2026 cycle: one line of totals per candidate",
+ "status": 200,
+ "fetched_utc": "2026-11-13T23:18:34Z",
+ "sha256": "6464f3eba860a1e5d97e755cdc7f9e88fafe4b04d3980b0c6885c32abd2198b3",
+ "bytes": 200002,
+ "candidates": 4372,
+ "record_status": "official record",
+ "saved_utc": "2026-11-13T23:35:04Z",
+ "files": {
+  "weball26.zip": "6464f3eba860a1e5d97e755cdc7f9e88fafe4b04d3980b0c6885c32abd2198b3",
+  "weball26.txt": "ab2632d97ed09de77fce4079ed37614c3b0e94c7ee79ddf844accd70b81722b6",
+  "text.txt": "d23c02de89c1b28cfe46b3f4364b903d5f6a7d8eed187901dbe1e9970e96406e"
+ }
+}

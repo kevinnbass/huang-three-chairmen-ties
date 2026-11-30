@@ -1,0 +1,65 @@
+<?xml-stylesheet type='text/xsl' href='/xslt/cr-public.xslt'?>
+<committee-meeting congress-num="119" session-num="1" meeting-id="HHRG118257" meeting-type="HHRG" create-date="2025-05-08T10:57:37.097" orig-publish-date="2025-05-08T11:03:03.947" update-date="2025-06-24T11:19:35.703">
+  <current-status>S</current-status>
+  <language>en-us</language>
+  <copyright>Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain.</copyright>
+  <publish-dates>
+    <publish-date date="2025-05-08T11:03:03.947" />
+    <publish-date date="2025-05-16T13:04:39.150" />
+    <publish-date date="2025-05-16T13:07:08.987" />
+    <publish-date date="2025-05-16T13:07:12.113" />
+    <publish-date date="2025-05-16T13:07:13.427" />
+    <publish-date date="2025-05-16T13:07:17.943" />
+    <publish-date date="2025-05-16T13:07:18.390" />
+    <publish-date date="2025-05-16T13:07:19.223" />
+    <publish-date date="2025-05-16T13:07:23.087" />
+    <publish-date date="2025-05-16T13:07:23.823" />
+    <publish-date date="2025-05-16T13:07:35.320" />
+    <publish-date date="2025-05-16T13:07:35.937" />
+    <publish-date date="2025-05-16T13:07:43.533" />
+    <publish-date date="2025-05-16T13:07:44.097" />
+    <publish-date date="2025-05-16T13:07:57.473" />
+    <publish-date date="2025-05-19T09:32:51.770" />
+    <publish-date date="2025-06-24T11:19:35.703" />
+  </publish-dates>
+  <meeting-details>
+    <committees>
+      <committee-name id="ZS00">Select Committee on the Strategic Competition Between the United States and the Chinese Communist Party</committee-name>
+    </committees>
+    <meeting-date>
+      <calendar-date>2025-05-15</calendar-date>
+      <start-time>09:00:00</start-time>
+    </meeting-date>
+    <meeting-location>
+      <capitol-complex>
+        <room>390</room>
+        <building>CHOB</building>
+        <zip-suffix>515</zip-suffix>
+      </capitol-complex>
+    </meeting-location>
+    <meeting-title>Deterrence Amid Rising Tensions: Preventing CCP Aggression on Taiwan</meeting-title>
+  </meeting-details>
+  <meeting-documents>
+    <meeting-document type="SD" add-date="2025-05-16T13:07:02.350" remove-date="" publish-date="2025-05-16T13:07:08.987">
+      <description>Dr. Daniel R. Green, Former Deputy Assistant Secretary of
+Defense for Strategy and Force Development</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>SD</doc-type>
+        <version-num>1</version-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/ZS/ZS00/20250515/118257/HHRG-119-ZS00-20250515-SD001.pdf" doc-type="PDF" add-date="2025-05-16T13:07:02.367" publish-date="2025-05-16T13:07:08.987" />
+      </files>
+    </meeting-document>
+    <meeting-document type="HT" add-date="2025-06-24T09:46:56.970" remove-date="" publish-date="2025-06-24T11:19:35.703">
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>HT</doc-type>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/ZS/ZS00/20250515/118257/HHRG-119-ZS00-Transcript-20250515.pdf" doc-type="PDF" add-date="2025-06-24T09:46:56.987" publish-date="2025-06-24T11:19:35.703" />
+      </files>
+    </meeting-document>
+  </meeting-documents>
+</committee-meeting>

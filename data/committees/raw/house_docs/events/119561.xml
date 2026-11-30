@@ -1,0 +1,66 @@
+<?xml-stylesheet type='text/xsl' href='/xslt/cr-public.xslt'?>
+<committee-meeting congress-num="119" session-num="2" meeting-id="HHRG119561" meeting-type="HHRG" create-date="2026-09-09T12:39:31.233" orig-publish-date="2026-09-09T14:02:30.547" update-date="2026-09-16T15:51:19.203">
+  <current-status>S</current-status>
+  <language>en-us</language>
+  <copyright>Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain.</copyright>
+  <publish-dates>
+    <publish-date date="2026-09-09T14:02:30.547" />
+    <publish-date date="2026-09-10T09:48:09.243" />
+    <publish-date date="2026-09-14T10:02:49.153" />
+    <publish-date date="2026-09-14T13:25:47.930" />
+    <publish-date date="2026-09-14T13:26:19.480" />
+    <publish-date date="2026-09-15T09:33:30.377" />
+    <publish-date date="2026-09-15T10:13:34.670" />
+    <publish-date date="2026-09-15T17:53:48.170" />
+    <publish-date date="2026-09-16T15:51:19.203" />
+  </publish-dates>
+  <meeting-details>
+    <subcommittees>
+      <committee-name id="FA05" parent-id="FA00" parent-name="Committee on Foreign Affairs">East Asia and Pacific Subcommittee</committee-name>
+    </subcommittees>
+    <meeting-date>
+      <calendar-date>2026-09-16</calendar-date>
+      <start-time>14:00:00</start-time>
+    </meeting-date>
+    <meeting-location>
+      <capitol-complex>
+        <room>2172</room>
+        <building>RHOB</building>
+      </capitol-complex>
+    </meeting-location>
+    <meeting-title>Lives, not Leverage: the Long Arm of China and North Korea’s Repression</meeting-title>
+  </meeting-details>
+  <meeting-documents>
+    <meeting-document type="SD" add-date="2026-09-09T12:42:17.600" remove-date="" publish-date="2026-09-09T14:02:30.547">
+      <description>Hearing Notice</description>
+      <updates>
+        <update-date date="2026-09-14T13:26:13.603" publish-date="2026-09-16T15:51:19.203">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>SD</doc-type>
+        <version-num>2</version-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA05/20260916/119561/HHRG-119-FA05-20260916-SD002.pdf" doc-type="PDF" add-date="2026-09-14T13:26:14.213" publish-date="2026-09-09T14:02:30.547" />
+      </files>
+    </meeting-document>
+    <meeting-document type="HM" add-date="2026-09-16T15:49:55.830" remove-date="" publish-date="2026-09-16T15:51:19.203">
+      <description>Member Attendance</description>
+      <updates>
+        <update-date date="2026-09-16T15:50:49.357" publish-date="2026-09-16T15:51:19.203">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>HM</doc-type>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA05/20260916/119561/HHRG-119-FA05-20260916-MbrRoster.pdf" doc-type="PDF" add-date="2026-09-16T15:50:49.373" publish-date="2026-09-16T15:51:19.203" />
+      </files>
+    </meeting-document>
+  </meeting-documents>
+</committee-meeting>

@@ -1,0 +1,563 @@
+<?xml-stylesheet type='text/xsl' href='/xslt/cr-public.xslt'?>
+<committee-meeting congress-num="119" session-num="2" meeting-id="HMKP119474" meeting-type="HMKP" create-date="2026-07-14T11:24:54.043" orig-publish-date="2026-07-14T15:46:57.690" update-date="2026-09-10T10:58:36.077">
+  <current-status>S</current-status>
+  <language>en-us</language>
+  <copyright>Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain.</copyright>
+  <publish-dates>
+    <publish-date date="2026-07-14T15:46:57.690" />
+    <publish-date date="2026-07-14T15:48:41.483" />
+    <publish-date date="2026-07-16T18:05:17.160" />
+    <publish-date date="2026-07-21T16:37:51.213" />
+    <publish-date date="2026-07-21T16:37:55.793" />
+    <publish-date date="2026-07-23T11:20:27.533" />
+    <publish-date date="2026-07-23T11:20:30.887" />
+    <publish-date date="2026-09-10T10:58:21.940" />
+    <publish-date date="2026-09-10T10:58:27.280" />
+    <publish-date date="2026-09-10T10:58:31.587" />
+    <publish-date date="2026-09-10T10:58:36.077" />
+  </publish-dates>
+  <meeting-details>
+    <updates>
+      <update-date date="2026-07-14T11:27:40.493" publish-date="2026-07-14T15:46:57.690">
+        <explanatory-notes doc-modified="False" />
+      </update-date>
+      <update-date date="2026-07-14T11:45:40.610" publish-date="2026-07-14T15:46:57.690">
+        <explanatory-notes doc-modified="False" />
+      </update-date>
+      <update-date date="2026-07-14T11:53:50.243" publish-date="2026-07-14T15:46:57.690">
+        <explanatory-notes doc-modified="False" />
+      </update-date>
+      <update-date date="2026-07-14T11:55:50.670" publish-date="2026-07-14T15:46:57.690">
+        <explanatory-notes doc-modified="False" />
+      </update-date>
+      <update-date date="2026-07-14T15:46:42.960" publish-date="2026-07-14T15:46:57.690">
+        <explanatory-notes doc-modified="False" />
+      </update-date>
+      <update-date date="2026-07-21T16:18:39.403" publish-date="2026-07-21T16:37:51.213">
+        <explanatory-notes doc-modified="False" />
+      </update-date>
+    </updates>
+    <committees>
+      <committee-name id="IG00">Permanent Select Committee on Intelligence</committee-name>
+    </committees>
+    <meeting-date>
+      <calendar-date>2026-07-20</calendar-date>
+      <start-time>17:15:00</start-time>
+    </meeting-date>
+    <meeting-location>
+      <capitol-complex>
+        <room>HVC-304</room>
+        <building>CAPITOL</building>
+      </capitol-complex>
+    </meeting-location>
+    <meeting-title>Intelligence Authorization Act for Fiscal Year 2027 (Closed)</meeting-title>
+  </meeting-details>
+  <meeting-documents>
+    <meeting-document type="BR" add-date="2026-07-14T11:26:56.590" remove-date="" publish-date="2026-07-14T15:46:57.690">
+      <legis-num>H.R. 9624</legis-num>
+      <updates>
+        <update-date date="2026-07-14T11:45:34.917" publish-date="2026-07-14T15:46:57.690">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2026-07-14T15:48:17.497" publish-date="">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-num>H.R. 9624</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>BR</doc-type>
+        <short-desc>Intelligence Authorization Act</short-desc>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/IG/IG00/20260720/119474/BILLS-119HR9624ih-IntelligenceAuthorizationAct.pdf" doc-type="PDF" add-date="2026-07-14T15:48:17.513" publish-date="2026-07-14T15:46:57.690" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-07-16T18:00:42.677" remove-date="" publish-date="2026-07-16T18:05:17.160">
+      <description>Crawford Amendment in the Nature of a Substitute to H.R. 9624</description>
+      <legis-num>H.R. 9624</legis-num>
+      <updates>
+        <update-date date="2026-07-16T18:01:43.500" publish-date="2026-07-16T18:05:17.160">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2026-07-16T18:03:17.593" publish-date="2026-07-16T18:05:17.160">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-num>H.R. 9624</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>C001087</bioguideID>
+        <amdt-num>00</amdt-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/IG/IG00/20260720/119474/BILLS-119-HR9624-C001087-Amdt-AmendmentintheNatureofaSubstitute.pdf" doc-type="PDF" add-date="2026-07-16T18:00:42.703" publish-date="2026-07-16T18:05:17.160" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-07-21T14:55:44.083" remove-date="" publish-date="2026-07-21T16:37:51.213">
+      <description>Scott Amendment #1 to ANS (Adopted by Voice)</description>
+      <legis-num>HRXX</legis-num>
+      <updates>
+        <update-date date="2026-07-21T15:13:56.040" publish-date="2026-07-21T16:37:51.213">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2026-07-21T15:14:56" publish-date="2026-07-21T16:37:51.213">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2026-07-21T15:16:39.940" publish-date="2026-07-21T16:37:51.213">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-num>HRXX</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>S001189</bioguideID>
+        <amdt-num>001</amdt-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/IG/IG00/20260720/119474/BILLS-119-HRXX-S001189-Amdt-001.pdf" doc-type="PDF" add-date="2026-07-21T14:55:44.113" publish-date="2026-07-21T16:37:51.213" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-07-21T15:02:17.633" remove-date="" publish-date="2026-07-21T16:37:51.213">
+      <description>Houlahan Amendment #2 to ANS (Adopted by Voice as Amended)</description>
+      <legis-num>HRXX</legis-num>
+      <updates>
+        <update-date date="2026-07-21T15:02:25.527" publish-date="2026-07-21T16:37:51.213">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2026-07-21T15:14:08.410" publish-date="2026-07-21T16:37:51.213">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2026-07-21T15:14:41.643" publish-date="2026-07-21T16:37:51.213">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-num>HRXX</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>H001085</bioguideID>
+        <amdt-num>2</amdt-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/IG/IG00/20260720/119474/BILLS-119-HRXX-H001085-Amdt-2.pdf" doc-type="PDF" add-date="2026-07-21T15:02:17.653" publish-date="2026-07-21T16:37:51.213" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-07-21T15:13:28.077" remove-date="" publish-date="2026-07-21T16:37:51.213">
+      <description>Steube Perfecting Amendment to Amendment #2 (Adopted by Voice)</description>
+      <legis-num>HRXX</legis-num>
+      <updates>
+        <update-date date="2026-07-21T15:13:47.873" publish-date="2026-07-21T16:37:51.213">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2026-07-21T15:15:07.410" publish-date="2026-07-21T16:37:51.213">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2026-07-21T16:24:20.463" publish-date="2026-07-21T16:37:51.213">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-num>HRXX</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>S001214</bioguideID>
+        <amdt-num>2A</amdt-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/IG/IG00/20260720/119474/BILLS-119-HRXX-S001214-Amdt-2.pdf" doc-type="PDF" add-date="2026-07-21T15:13:28.097" publish-date="2026-07-21T16:37:51.213" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-07-21T15:16:32.410" remove-date="" publish-date="2026-07-21T16:37:51.213">
+      <description>Jackson Amendment #3 to ANS (Adopted by Voice)</description>
+      <legis-num>HRXX</legis-num>
+      <filename-metadata>
+        <legis-num>HRXX</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>J000304</bioguideID>
+        <amdt-num>3</amdt-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/IG/IG00/20260720/119474/BILLS-119-HRXX-J000304-Amdt-3.pdf" doc-type="PDF" add-date="2026-07-21T15:16:32.423" publish-date="2026-07-21T16:37:51.213" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-07-21T15:18:53.793" remove-date="" publish-date="2026-07-21T16:37:51.213">
+      <description>Himes Amendment #4 to ANS (Adopted by Voice as Amended)</description>
+      <legis-num>HRXX</legis-num>
+      <updates>
+        <update-date date="2026-07-21T15:27:05.520" publish-date="2026-07-21T16:37:51.213">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2026-07-21T15:40:42.127" publish-date="2026-07-21T16:37:51.213">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-num>HRXX</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>H001047</bioguideID>
+        <amdt-num>4</amdt-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/IG/IG00/20260720/119474/BILLS-119-HRXX-H001047-Amdt-4.pdf" doc-type="PDF" add-date="2026-07-21T15:27:05.537" publish-date="2026-07-21T16:37:51.213" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-07-21T15:19:58.937" remove-date="" publish-date="2026-07-21T16:37:51.213">
+      <description>Tenney Perfecting Amendment to Amendment #4 (Adopted by Voice)</description>
+      <legis-num>HRXX</legis-num>
+      <updates>
+        <update-date date="2026-07-21T15:24:53.437" publish-date="2026-07-21T16:37:51.213">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2026-07-21T16:24:08.430" publish-date="2026-07-21T16:37:51.213">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-num>HRXX</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>T000478</bioguideID>
+        <amdt-num>4A</amdt-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/IG/IG00/20260720/119474/BILLS-119-HRXX-T000478-Amdt-4A.pdf" doc-type="PDF" add-date="2026-07-21T15:24:53.450" publish-date="2026-07-21T16:37:51.213" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-07-21T15:22:02.910" remove-date="" publish-date="2026-07-21T16:37:51.213">
+      <description>Jackson Amendment #5 to ANS (Adopted by Voice)</description>
+      <legis-num>HRXX</legis-num>
+      <updates>
+        <update-date date="2026-07-21T15:22:16.743" publish-date="2026-07-21T16:37:51.213">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-num>HRXX</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>J000304</bioguideID>
+        <amdt-num>5</amdt-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/IG/IG00/20260720/119474/BILLS-119-HRXX-J000304-Amdt-5.pdf" doc-type="PDF" add-date="2026-07-21T15:22:16.763" publish-date="2026-07-21T16:37:51.213" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-07-21T15:23:56.370" remove-date="" publish-date="2026-07-21T16:37:51.213">
+      <description>Krishnamoorthi Amendment #6 to ANS (Failed by Voice)</description>
+      <legis-num>HRXX</legis-num>
+      <filename-metadata>
+        <legis-num>HRXX</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>K000391</bioguideID>
+        <amdt-num>6</amdt-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/IG/IG00/20260720/119474/BILLS-119-HRXX-K000391-Amdt-6.pdf" doc-type="PDF" add-date="2026-07-21T15:23:56.387" publish-date="2026-07-21T16:37:51.213" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-07-21T15:26:13.847" remove-date="" publish-date="2026-07-21T16:37:51.213">
+      <description>Jackson Amendment #7 to ANS (Adopted by Voice)</description>
+      <legis-num>HRXX</legis-num>
+      <filename-metadata>
+        <legis-num>HRXX</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>J000304</bioguideID>
+        <amdt-num>7</amdt-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/IG/IG00/20260720/119474/BILLS-119-HRXX-J000304-Amdt-7.pdf" doc-type="PDF" add-date="2026-07-21T15:26:13.863" publish-date="2026-07-21T16:37:51.213" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-07-21T15:31:39.423" remove-date="" publish-date="2026-07-21T16:37:51.213">
+      <description>Crow Amendment #8 to ANS (Adopted by Voice as Amended)</description>
+      <legis-num>HRXX</legis-num>
+      <updates>
+        <update-date date="2026-07-21T15:40:54.320" publish-date="2026-07-21T16:37:51.213">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2026-07-21T15:45:18.190" publish-date="2026-07-21T16:37:51.213">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2026-07-23T10:47:31.800" publish-date="">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-num>HRXX</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>C001121</bioguideID>
+        <amdt-num>8</amdt-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/IG/IG00/20260720/119474/BILLS-119-HRXX-C001121-Amdt-8.pdf" doc-type="PDF" add-date="2026-07-23T10:47:31.827" publish-date="2026-07-21T16:37:51.213" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-07-21T15:32:24.480" remove-date="" publish-date="2026-07-21T16:37:51.213">
+      <description>Tenney Perfecting Amendment to Amendment #8 (Adopted by Voice)</description>
+      <legis-num>HRXX</legis-num>
+      <updates>
+        <update-date date="2026-07-21T16:23:46.640" publish-date="2026-07-21T16:37:51.213">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-num>HRXX</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>A000370</bioguideID>
+        <amdt-num>8A</amdt-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/IG/IG00/20260720/119474/BILLS-119-HRXX-A000370-Amdt-8A.pdf" doc-type="PDF" add-date="2026-07-21T15:32:24.497" publish-date="2026-07-21T16:37:51.213" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-07-21T15:35:28.710" remove-date="" publish-date="2026-07-21T16:37:51.213">
+      <description>Perry Amendment #9 to ANS (Adopted by Voice)</description>
+      <legis-num>HRXX</legis-num>
+      <filename-metadata>
+        <legis-num>HRXX</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>P000605</bioguideID>
+        <amdt-num>9</amdt-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/IG/IG00/20260720/119474/BILLS-119-HRXX-P000605-Amdt-9.pdf" doc-type="PDF" add-date="2026-07-21T15:35:28.733" publish-date="2026-07-21T16:37:51.213" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-07-21T15:37:34.410" remove-date="" publish-date="2026-07-21T16:37:51.213">
+      <description>Gomez Amendment #10 to ANS (Vote Requested)</description>
+      <legis-num>HRXX</legis-num>
+      <filename-metadata>
+        <legis-num>HRXX</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>G000585</bioguideID>
+        <amdt-num>10</amdt-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/IG/IG00/20260720/119474/BILLS-119-HRXX-G000585-Amdt-10.pdf" doc-type="PDF" add-date="2026-07-21T15:37:34.437" publish-date="2026-07-21T16:37:51.213" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-07-21T15:39:28.090" remove-date="" publish-date="2026-07-21T16:37:51.213">
+      <description>Perry Amendment #11 to ANS (Adopted by Voice)</description>
+      <legis-num>HRXX</legis-num>
+      <filename-metadata>
+        <legis-num>HRXX</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>A000370</bioguideID>
+        <amdt-num>11</amdt-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/IG/IG00/20260720/119474/BILLS-119-HRXX-A000370-Amdt-11.pdf" doc-type="PDF" add-date="2026-07-21T15:39:28.110" publish-date="2026-07-21T16:37:51.213" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-07-21T15:43:04.167" remove-date="" publish-date="2026-07-21T16:37:51.213">
+      <description>Perry Amendment #12 to ANS (Adopted by Voice)</description>
+      <legis-num>HRXX</legis-num>
+      <filename-metadata>
+        <legis-num>HRXX</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>P000605</bioguideID>
+        <amdt-num>12</amdt-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/IG/IG00/20260720/119474/BILLS-119-HRXX-P000605-Amdt-12.pdf" doc-type="PDF" add-date="2026-07-21T15:43:04.183" publish-date="2026-07-21T16:37:51.213" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-07-21T15:44:45.347" remove-date="" publish-date="2026-07-21T16:37:51.213">
+      <description>Gottheimer Amendment #13 to ANS (Adopted by Voice as Amended)</description>
+      <legis-num>HRXX</legis-num>
+      <updates>
+        <update-date date="2026-07-21T15:44:54.487" publish-date="2026-07-21T16:37:51.213">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-num>HRXX</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>G000583</bioguideID>
+        <amdt-num>13</amdt-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/IG/IG00/20260720/119474/BILLS-119-HRXX-G000583-Amdt-13.pdf" doc-type="PDF" add-date="2026-07-21T15:44:45.373" publish-date="2026-07-21T16:37:51.213" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-07-21T15:46:16.080" remove-date="" publish-date="2026-07-21T16:37:51.213">
+      <description>Crenshaw Perfecting Amendment to Amendment #13 (Adopted by Voice)</description>
+      <legis-num>HRXX</legis-num>
+      <updates>
+        <update-date date="2026-07-21T16:24:50.547" publish-date="2026-07-21T16:37:51.213">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-num>HRXX</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>C001120</bioguideID>
+        <amdt-num>13A</amdt-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/IG/IG00/20260720/119474/BILLS-119-HRXX-A000370-Amdt-13A.pdf" doc-type="PDF" add-date="2026-07-21T15:46:16.110" publish-date="2026-07-21T16:37:51.213" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-07-21T15:54:01.500" remove-date="" publish-date="2026-07-21T16:37:51.213">
+      <description>Castro Amendment #14 to ANS (Withdrawn)</description>
+      <legis-num>HRXX</legis-num>
+      <filename-metadata>
+        <legis-num>HRXX</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>C001091</bioguideID>
+        <amdt-num>14</amdt-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/IG/IG00/20260720/119474/BILLS-119-HRXX-C001091-Amdt-14.pdf" doc-type="PDF" add-date="2026-07-21T15:54:01.567" publish-date="2026-07-21T16:37:51.213" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-07-21T15:55:06.603" remove-date="" publish-date="2026-07-21T16:37:51.213">
+      <description>Perry Amendment #15 to ANS (Withdrawn)</description>
+      <legis-num>HRXX</legis-num>
+      <filename-metadata>
+        <legis-num>HRXX</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>P000605</bioguideID>
+        <amdt-num>15</amdt-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/IG/IG00/20260720/119474/BILLS-119-HRXX-P000605-Amdt-15.pdf" doc-type="PDF" add-date="2026-07-21T15:55:06.633" publish-date="2026-07-21T16:37:51.213" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-07-21T15:56:27.690" remove-date="" publish-date="2026-07-21T16:37:51.213">
+      <description>Perry Amendment #16 to ANS (Withdrawn)</description>
+      <legis-num>HRXX</legis-num>
+      <filename-metadata>
+        <legis-num>HRXX</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>P000605</bioguideID>
+        <amdt-num>16</amdt-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/IG/IG00/20260720/119474/BILLS-119-HRXX-P000605-Amdt-16.pdf" doc-type="PDF" add-date="2026-07-21T15:56:27.733" publish-date="2026-07-21T16:37:51.213" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-07-21T16:01:07.787" remove-date="" publish-date="2026-07-21T16:37:51.213">
+      <description>Tenney Amendment #17 to ANS (Vote Requested)</description>
+      <legis-num>HRXX</legis-num>
+      <filename-metadata>
+        <legis-num>HRXX</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>T000478</bioguideID>
+        <amdt-num>17</amdt-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/IG/IG00/20260720/119474/BILLS-119-HRXX-T000478-Amdt-17.pdf" doc-type="PDF" add-date="2026-07-21T16:01:07.810" publish-date="2026-07-21T16:37:51.213" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-07-21T16:03:20.293" remove-date="" publish-date="2026-07-21T16:37:51.213">
+      <description>Fallon Amendment #18 to ANS (Adopted by Voice)</description>
+      <legis-num>HRXX</legis-num>
+      <filename-metadata>
+        <legis-num>HRXX</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>F000246</bioguideID>
+        <amdt-num>18</amdt-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/IG/IG00/20260720/119474/BILLS-119-HRXX-F000246-Amdt-18.pdf" doc-type="PDF" add-date="2026-07-21T16:03:20.330" publish-date="2026-07-21T16:37:51.213" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-07-21T16:13:27.120" remove-date="" publish-date="2026-07-21T16:37:51.213">
+      <description>Quigley Amendment #19 to Annex (Adopted by Voice)</description>
+      <legis-num>HRXX</legis-num>
+      <filename-metadata>
+        <legis-num>HRXX</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>Q000023</bioguideID>
+        <amdt-num>19</amdt-num>
+      </filename-metadata>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-07-21T16:14:25.897" remove-date="" publish-date="2026-07-21T16:37:51.213">
+      <description>Castro Amendment #20 to Annex (Vote Requested)</description>
+      <legis-num>HRXX</legis-num>
+      <filename-metadata>
+        <legis-num>HRXX</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>C001091</bioguideID>
+        <amdt-num>20</amdt-num>
+      </filename-metadata>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2026-07-21T16:15:03.770" remove-date="" publish-date="2026-07-21T16:37:51.213">
+      <description>To Move to Closed Session</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>1</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/IG/IG00/20260720/119474/CRPT-119-IG00-Vote001-20260720.pdf" doc-type="PDF" add-date="2026-07-21T16:15:03.783" publish-date="2026-07-21T16:37:51.213" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2026-07-21T16:16:46.413" remove-date="" publish-date="2026-07-21T16:37:51.213">
+      <description>Gomez Amendment #10 to ANS</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>2</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/IG/IG00/20260720/119474/CRPT-119-IG00-Vote002-20260720.pdf" doc-type="PDF" add-date="2026-07-21T16:16:46.427" publish-date="2026-07-21T16:37:51.213" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2026-07-21T16:17:20.917" remove-date="" publish-date="2026-07-21T16:37:51.213">
+      <description>Tenney Amendment #17 to ANS</description>
+      <updates>
+        <update-date date="2026-07-21T16:17:32.533" publish-date="2026-07-21T16:37:51.213">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>3</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/IG/IG00/20260720/119474/CRPT-119-IG00-Vote003-20260720.pdf" doc-type="PDF" add-date="2026-07-21T16:17:20.950" publish-date="2026-07-21T16:37:51.213" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2026-07-21T16:18:00.653" remove-date="" publish-date="2026-07-21T16:37:51.213">
+      <description>Castro Amendment #20 to Annex</description>
+      <updates>
+        <update-date date="2026-09-10T10:57:47.607" publish-date="">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>4</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/IG/IG00/20260720/119474/CRPT-119-IG00-Vote004-20260720.pdf" doc-type="PDF" add-date="2026-09-10T10:57:47.630" publish-date="2026-07-21T16:37:51.213" />
+      </files>
+    </meeting-document>
+  </meeting-documents>
+</committee-meeting>

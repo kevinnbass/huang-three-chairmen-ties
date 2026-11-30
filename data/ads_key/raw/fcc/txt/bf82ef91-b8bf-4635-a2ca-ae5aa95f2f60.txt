@@ -1,0 +1,50 @@
+                                                                                                                     Print Date 08/04/26 14:01:20            Page 1 of 1
+
+                                                                           ORDER
+
+Orders           Order / Rev:              1542201
+                 Alt Order #:              WOC15820167
+                 Product Desc:             MI-02
+                 Estimate:                 9238                                                                                 WXMI
+
+                 Flight Dates:             08/05/26 - 08/18/26                             Primary AE:                          Christopher Murphy
+                 Original Date / Rev:      08/04/26 / 08/04/26                             Sales Office:                        EWSDC
+                 Order Type:               GENERAL                                         Sales Region:                        NAT
+
+
+Agency           Name:                     Total Video Placements
+                 Buying Contact:                                                           Billing Type:                        Cash
+                 Billing Contact:                                                          Billing Calendar:                    Broadcast
+                                           PO Box 86                                       Billing Cycle:                       EOM/EOC
+                                           Mount Vernon, VA 22121                          Agency Commission:                   15%
+
+
+Advertiser       Name:                     Public First Action
+                 Demographic:              A35+                                            New Business End:
+                 Product Codes:            Non-Ballot Issue                                Advertiser External ID:              289204
+                 Revenue Code 1:           DISC                                            Agency External ID:                  155330
+                 Revenue Code 2:           POL                                             Unit Code:                           General
+                 Revenue Code 3:           ISS                                             Order Separation:                    00:20:00
+                 Priority:                 DEF
+
+Bill Plan                                                                        Totals
+Start Date    End Date           # Spots Gross Amount         Net Amount         Month                           # Spots         Gross Amount         Net Amount      Rating
+07/27/26      08/09/26                 1           $410.00           $348.50     August 2026                               1            $410.00            $348.50      0.00
+                                                                                 Totals                                    1              $410.00          $348.50       0.00
+
+Account Executives
+Account Executive               Sales Office     Sales Region      Start Date / End Date                         Order %
+Christopher Murphy                                                 Start Of Order - End Of Order                    100%
+
+
+
+
+ Ln Ch       Start       End        Inventory Code           Break Start/End Time          Days       Len Spots                 Rate Pri Rtg Type Spots              Amount
+N 1 WXMI 08/05/26 08/09/26 FOX News Sunday     CM    9:00 AM-10:00 AM------S                               :30        1        $410.00 P-2    0.00 NM        1        $410.00
+                             FOX NEWS SUN
+    (Program: FOX NEWS SUN)
+    3Q26 COMSCORE (sell) - GRAND RAPIDS-KALMZOO-B.CRK
+        Start Date End Date   Weekdays    Spots/Week      Rate    Rating
+  Week: 08/03/26   08/09/26   ------S              1 $410.00        0.00
+                                                                                                                                             Totals          1        $410.00
+

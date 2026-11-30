@@ -1,0 +1,656 @@
+<?xml-stylesheet type='text/xsl' href='/xslt/cr-public.xslt'?>
+<committee-meeting congress-num="119" session-num="1" meeting-id="HMKP118516" meeting-type="HMKP" create-date="2025-07-15T11:46:20.173" orig-publish-date="2025-07-15T19:50:41.827" update-date="2025-07-23T09:24:19.707">
+  <current-status>S</current-status>
+  <language>en-us</language>
+  <copyright>Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain.</copyright>
+  <publish-dates>
+    <publish-date date="2025-07-15T19:50:41.827" />
+    <publish-date date="2025-07-16T13:24:56.543" />
+    <publish-date date="2025-07-16T13:29:29.090" />
+    <publish-date date="2025-07-17T15:07:01.777" />
+    <publish-date date="2025-07-17T15:07:34.953" />
+    <publish-date date="2025-07-17T17:37:38.483" />
+    <publish-date date="2025-07-17T23:38:37.803" />
+    <publish-date date="2025-07-17T23:42:07.507" />
+    <publish-date date="2025-07-18T13:59:46.070" />
+    <publish-date date="2025-07-20T16:41:14.523" />
+    <publish-date date="2025-07-21T10:21:29.613" />
+    <publish-date date="2025-07-21T21:33:31.083" />
+    <publish-date date="2025-07-21T22:27:11.980" />
+    <publish-date date="2025-07-22T09:41:05.830" />
+    <publish-date date="2025-07-22T09:47:18.790" />
+    <publish-date date="2025-07-22T09:48:45.550" />
+    <publish-date date="2025-07-22T10:18:39.557" />
+    <publish-date date="2025-07-22T10:39:19.303" />
+    <publish-date date="2025-07-22T11:14:15.403" />
+    <publish-date date="2025-07-22T12:02:27.630" />
+    <publish-date date="2025-07-22T12:30:35.850" />
+    <publish-date date="2025-07-22T19:57:19.080" />
+    <publish-date date="2025-07-22T20:08:23.610" />
+    <publish-date date="2025-07-23T09:24:19.707" />
+  </publish-dates>
+  <meeting-details>
+    <committees>
+      <committee-name id="FA00">Committee on Foreign Affairs</committee-name>
+    </committees>
+    <meeting-date>
+      <calendar-date>2025-07-22</calendar-date>
+      <start-time>10:00:00</start-time>
+    </meeting-date>
+    <meeting-location>
+      <capitol-complex>
+        <room>2172</room>
+        <building>RHOB</building>
+      </capitol-complex>
+    </meeting-location>
+    <meeting-title>Various Measures</meeting-title>
+  </meeting-details>
+  <meeting-documents>
+    <meeting-document type="SD" add-date="2025-07-15T19:30:17.603" remove-date="" publish-date="2025-07-15T19:50:41.827">
+      <description>Markup Notice</description>
+      <updates>
+        <update-date date="2025-07-18T13:59:38.747" publish-date="2025-07-20T16:41:14.523">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2025-07-21T10:21:23.050" publish-date="2025-07-21T21:33:31.083">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2025-07-22T09:11:36.850" publish-date="2025-07-22T09:47:18.790">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>SD</doc-type>
+        <version-num>1</version-num>
+        <update-num>3</update-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20250722/118516/HMKP-119-FA00-20250722-SD001-U3.pdf" doc-type="PDF" add-date="2025-07-22T09:11:36.880" publish-date="2025-07-15T19:50:41.827" />
+      </files>
+    </meeting-document>
+    <meeting-document type="BR" add-date="2025-07-15T19:32:43.353" remove-date="" publish-date="2025-07-15T19:50:41.827">
+      <description>H.R. 4490, To amend the International Organizations Immunities Act to extend diplomatic privileges and immunities to certain additional international and regional organizations, and for other purposes</description>
+      <legis-num>4490</legis-num>
+      <updates>
+        <update-date date="2025-07-15T19:33:09.613" publish-date="2025-07-15T19:50:41.827">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2025-07-16T13:29:24.870" publish-date="2025-07-17T17:37:38.483">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2025-07-17T15:06:53.837" publish-date="2025-07-17T17:37:38.483">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2025-07-17T15:07:28.987" publish-date="2025-07-17T17:37:38.483">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2025-07-17T17:38:35.703" publish-date="2025-07-17T23:42:07.507">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2025-07-18T13:43:18.390" publish-date="2025-07-20T16:41:14.523">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-num>4490</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>BR</doc-type>
+        <update-num>6</update-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20250722/118516/BILLS-119-ih.pdf" doc-type="PDF" add-date="2025-07-16T13:29:24.883" publish-date="2025-07-15T19:50:41.827" />
+      </files>
+    </meeting-document>
+    <meeting-document type="BR" add-date="2025-07-15T19:33:21.463" remove-date="" publish-date="2025-07-15T19:50:41.827">
+      <description>H.R. 2505, To require the development of strategies and options to prevent the export to Iran of certain technologies related to unmanned aircraft systems, and for other purposes.</description>
+      <legis-num>2505</legis-num>
+      <updates>
+        <update-date date="2025-07-15T19:35:56.640" publish-date="2025-07-15T19:50:41.827">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-num>2505</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>BR</doc-type>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20250722/118516/BILLS-1192505ih.pdf" doc-type="PDF" add-date="2025-07-15T19:35:56.657" publish-date="2025-07-15T19:50:41.827" />
+      </files>
+    </meeting-document>
+    <meeting-document type="BR" add-date="2025-07-15T19:36:38.603" remove-date="" publish-date="2025-07-15T19:50:41.827">
+      <description>H.R. 3429, To establish an inter-parliamentary dialogue to facilitate closer cooperation between the United States, Japan, and the Republic of Korea on shared interests and values.</description>
+      <legis-num>H.R. 3429</legis-num>
+      <filename-metadata>
+        <legis-num>H.R. 3429</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>BR</doc-type>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20250722/118516/BILLS-119HR3429ih.pdf" doc-type="PDF" add-date="2025-07-15T19:36:38.620" publish-date="2025-07-15T19:50:41.827" />
+      </files>
+    </meeting-document>
+    <meeting-document type="BR" add-date="2025-07-15T19:37:10.407" remove-date="" publish-date="2025-07-15T19:50:41.827">
+      <description>H.R. 4215, To require the Secretary of State to promulgate expedited and fixed timelines for the decision-making process to license the export of certain defense articles and defense services, and for other purposes.</description>
+      <legis-num>4215</legis-num>
+      <updates>
+        <update-date date="2025-07-16T13:24:29.793" publish-date="2025-07-16T13:24:56.543">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2025-07-17T23:38:07.090" publish-date="2025-07-17T23:42:07.507">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-num>4215</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>BR</doc-type>
+        <update-num>1</update-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20250722/118516/BILLS-1194215ih-U1.pdf" doc-type="PDF" add-date="2025-07-17T23:38:07.107" publish-date="2025-07-15T19:50:41.827" />
+      </files>
+    </meeting-document>
+    <meeting-document type="BR" add-date="2025-07-15T19:37:35.483" remove-date="" publish-date="2025-07-15T19:50:41.827">
+      <description>H.R. 4233, To modify provisions relating to defense trade and cooperation among Australia, the United Kingdom, and the United States.</description>
+      <legis-num>4233</legis-num>
+      <updates>
+        <update-date date="2025-07-16T13:24:44.827" publish-date="2025-07-16T13:24:56.543">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2025-07-17T23:31:44.140" publish-date="2025-07-17T23:42:07.507">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-num>4233</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>BR</doc-type>
+        <update-num>1</update-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20250722/118516/BILLS-1194233ih-U1.pdf" doc-type="PDF" add-date="2025-07-17T23:31:44.157" publish-date="2025-07-15T19:50:41.827" />
+      </files>
+    </meeting-document>
+    <meeting-document type="BR" add-date="2025-07-15T19:37:58.250" remove-date="" publish-date="2025-07-15T19:50:41.827">
+      <description>H.R. 4216, To direct the Secretary of State, in coordination with the Secretary of Defense, to carry out a review of the list of defense articles and services required to be transferred under the foreign military sales program as opposed to direct commercial sale (FMS-Only List).</description>
+      <legis-num>4216</legis-num>
+      <updates>
+        <update-date date="2025-07-16T13:24:37.593" publish-date="2025-07-16T13:24:56.543">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2025-07-17T23:34:54.560" publish-date="2025-07-17T23:42:07.507">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2025-07-17T23:39:09.550" publish-date="2025-07-17T23:42:07.507">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-num>4216</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>BR</doc-type>
+        <update-num>1</update-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20250722/118516/BILLS-1194216ih-U1.pdf" doc-type="PDF" add-date="2025-07-17T23:39:09.567" publish-date="2025-07-15T19:50:41.827" />
+      </files>
+    </meeting-document>
+    <meeting-document type="BR" add-date="2025-07-15T19:38:31.517" remove-date="" publish-date="2025-07-15T19:50:41.827">
+      <description>H.R. 3068, To amend the Arms Export Control Act to modify certain provisions relating to AUKUS defense trade cooperation, and for other purposes.</description>
+      <legis-num>3068</legis-num>
+      <filename-metadata>
+        <legis-num>3068</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>BR</doc-type>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20250722/118516/BILLS-1193068ih.pdf" doc-type="PDF" add-date="2025-07-15T19:38:31.517" publish-date="2025-07-15T19:50:41.827" />
+      </files>
+    </meeting-document>
+    <meeting-document type="BR" add-date="2025-07-15T19:38:51.200" remove-date="" publish-date="2025-07-15T19:50:41.827">
+      <description>H.R. 3613, To amend the Arms Export Control Act to streamline Foreign Military Sales under that Act.</description>
+      <legis-num>3613</legis-num>
+      <updates>
+        <update-date date="2025-07-16T13:24:21.273" publish-date="2025-07-16T13:24:56.543">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-num>3613</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>BR</doc-type>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20250722/118516/BILLS-1193613ih.pdf" doc-type="PDF" add-date="2025-07-16T13:24:21.287" publish-date="2025-07-15T19:50:41.827" />
+      </files>
+    </meeting-document>
+    <meeting-document type="BR" add-date="2025-07-15T19:39:20.050" remove-date="" publish-date="2025-07-15T19:50:41.827">
+      <description>H.R. 4335, To provide authority to enhance security assistance with countries that are engaged in regional security cooperation efforts in the Middle East and North Africa, and for other purposes.</description>
+      <legis-num>4335</legis-num>
+      <updates>
+        <update-date date="2025-07-17T15:06:35.087" publish-date="2025-07-17T17:37:38.483">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-num>4335</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>BR</doc-type>
+        <update-num>1</update-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20250722/118516/BILLS-119--ih.pdf" doc-type="PDF" add-date="2025-07-15T19:39:20.067" publish-date="2025-07-15T19:50:41.827" />
+      </files>
+    </meeting-document>
+    <meeting-document type="BR" add-date="2025-07-17T17:33:45.177" remove-date="" publish-date="2025-07-17T17:37:38.483">
+      <description>Amendment in the Nature of a Substitute to H.R. 3068, To amend the Arms Export Control Act to modify certain provisions relating to AUKUS defense trade cooperation, and for other purposes.</description>
+      <legis-num>3068 ANS</legis-num>
+      <filename-metadata>
+        <legis-num>3068 ANS</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>BR</doc-type>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20250722/118516/BILLS-1193068ANSih.pdf" doc-type="PDF" add-date="2025-07-17T17:33:45.240" publish-date="2025-07-17T17:37:38.483" />
+      </files>
+    </meeting-document>
+    <meeting-document type="BR" add-date="2025-07-17T17:36:22.597" remove-date="" publish-date="2025-07-17T17:37:38.483">
+      <description>Amendment in the Nature of a Substitute to H.R. 4335, To provide authority to enhance security assistance with countries that are engaged in regional security cooperation efforts in the Middle East and North Africa, and for other purposes.</description>
+      <legis-num>4335 ANS</legis-num>
+      <filename-metadata>
+        <legis-num>4335 ANS</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>BR</doc-type>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20250722/118516/BILLS-1194335ANSih.pdf" doc-type="PDF" add-date="2025-07-17T17:36:22.613" publish-date="2025-07-17T17:37:38.483" />
+      </files>
+    </meeting-document>
+    <meeting-document type="BR" add-date="2025-07-17T23:41:51.103" remove-date="" publish-date="2025-07-17T23:42:07.507">
+      <description>Amendment in the Nature of a Substitute to H.R. 4216, To direct the Secretary of State, in coordination with the Secretary of Defense, to carry out a review of the list of defense articles and services required to be transferred under the foreign military sales program as opposed to direct commercial sale (FMS-Only List).</description>
+      <legis-num>4216 ANS</legis-num>
+      <filename-metadata>
+        <legis-num>4216 ANS</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>BR</doc-type>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20250722/118516/BILLS-1194216ANSih.pdf" doc-type="PDF" add-date="2025-07-17T23:41:51.120" publish-date="2025-07-17T23:42:07.507" />
+      </files>
+    </meeting-document>
+    <meeting-document type="BR" add-date="2025-07-18T13:44:13.813" remove-date="" publish-date="2025-07-20T16:41:14.523">
+      <description>H.R. 2633, To require a full review of the bilateral relationship between the United States and South Africa and identify South African government officials and ANC leaders eligible for the imposition of sanctions, and for other purposes.</description>
+      <legis-num>2633</legis-num>
+      <filename-metadata>
+        <legis-num>2633</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>BR</doc-type>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20250722/118516/BILLS-1192633ih.pdf" doc-type="PDF" add-date="2025-07-18T13:44:13.830" publish-date="2025-07-20T16:41:14.523" />
+      </files>
+    </meeting-document>
+    <meeting-document type="BR" add-date="2025-07-18T13:45:14.733" remove-date="" publish-date="2025-07-20T16:41:14.523">
+      <description>H.R. 1144, To reauthorize the Trafficking Victims Protection Act of 2000, and for other purposes.</description>
+      <legis-num>1144</legis-num>
+      <filename-metadata>
+        <legis-num>1144</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>BR</doc-type>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20250722/118516/BILLS-1191144ih.pdf" doc-type="PDF" add-date="2025-07-18T13:45:14.750" publish-date="2025-07-20T16:41:14.523" />
+      </files>
+    </meeting-document>
+    <meeting-document type="BR" add-date="2025-07-18T13:56:14.570" remove-date="" publish-date="2025-07-20T16:41:14.523">
+      <description>Amendment in the Nature of a Substitutete to H.R. 1144, To reauthorize the Trafficking Victims Protection Act of 2000, and for other purposes.</description>
+      <legis-num>1144 ANS</legis-num>
+      <filename-metadata>
+        <legis-num>1144 ANS</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>BR</doc-type>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20250722/118516/BILLS-1191144ANSih.pdf" doc-type="PDF" add-date="2025-07-18T13:56:14.583" publish-date="2025-07-20T16:41:14.523" />
+      </files>
+    </meeting-document>
+    <meeting-document type="BR" add-date="2025-07-18T13:58:36.490" remove-date="" publish-date="2025-07-20T16:41:14.523">
+      <description>H.R. 4140, To provide protection, support, and humanitarian assistance to Rohingya refugees and internally displaced people in Burma as well as promote accountability and a path out of genocide and crimes against humanity for Rohingya.</description>
+      <legis-num>4140</legis-num>
+      <filename-metadata>
+        <legis-num>4140</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>BR</doc-type>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20250722/118516/BILLS-1194140ih.pdf" doc-type="PDF" add-date="2025-07-18T13:58:36.523" publish-date="2025-07-20T16:41:14.523" />
+      </files>
+    </meeting-document>
+    <meeting-document type="BR" add-date="2025-07-18T13:59:24.940" remove-date="" publish-date="2025-07-20T16:41:14.523">
+      <description>Amendment in the Nature of a Substitute to H.R. 4140, To provide protection, support, and humanitarian assistance to Rohingya refugees and internally displaced people in Burma as well as promote accountability and a path out of genocide and crimes against humanity for Rohingya.</description>
+      <legis-num>4140 ANS</legis-num>
+      <filename-metadata>
+        <legis-num>4140 ANS</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>BR</doc-type>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20250722/118516/BILLS-1194140ANSih.pdf" doc-type="PDF" add-date="2025-07-18T13:59:24.940" publish-date="2025-07-20T16:41:14.523" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2025-07-21T21:32:47.677" remove-date="" publish-date="2025-07-21T21:33:31.083">
+      <description>Schneider Amendment #43 to the Amendment in the Nature of a Substitute to H.R. 4335</description>
+      <legis-num>4335</legis-num>
+      <filename-metadata>
+        <legis-num>4335</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>S001190</bioguideID>
+        <amdt-num>43</amdt-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20250722/118516/BILLS-119-4335-S001190-Amdt-43.pdf" doc-type="PDF" add-date="2025-07-21T21:32:47.693" publish-date="2025-07-21T21:33:31.083" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2025-07-21T22:24:52.153" remove-date="" publish-date="2025-07-21T22:27:11.980">
+      <description>Meeks Amendment #41 to H.R. 2633</description>
+      <legis-num>2633</legis-num>
+      <updates>
+        <update-date date="2025-07-21T22:25:52.953" publish-date="2025-07-21T22:27:11.980">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2025-07-22T11:13:56.520" publish-date="2025-07-22T12:02:27.630">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-num>2633</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>M001137</bioguideID>
+        <amdt-num>41</amdt-num>
+        <update-num>1</update-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20250722/118516/BILLS-119-2633-M001137-Amdt-41-U1.pdf" doc-type="PDF" add-date="2025-07-22T11:13:56.537" publish-date="2025-07-21T22:27:11.980" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2025-07-21T22:25:42.867" remove-date="" publish-date="2025-07-21T22:27:11.980">
+      <description>Meeks Amendment #42 to H.R. 2633</description>
+      <legis-num>2633</legis-num>
+      <filename-metadata>
+        <legis-num>2633</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>M001137</bioguideID>
+        <amdt-num>42</amdt-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20250722/118516/BILLS-119-2633-M001137-Amdt-42.pdf" doc-type="PDF" add-date="2025-07-21T22:25:42.883" publish-date="2025-07-21T22:27:11.980" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2025-07-22T09:40:52.333" remove-date="" publish-date="2025-07-22T09:41:05.830">
+      <description>Schneider Amendment #41 to the Amendment in the Nature of a Substitute to H.R. 4335</description>
+      <legis-num>4335</legis-num>
+      <updates>
+        <update-date date="2025-07-22T09:46:43.720" publish-date="2025-07-22T09:47:18.790">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-num>4335</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>S001190</bioguideID>
+        <amdt-num>41</amdt-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20250722/118516/BILLS-119-4335-S001190-Amdt-41.pdf" doc-type="PDF" add-date="2025-07-22T09:46:43.733" publish-date="2025-07-22T09:41:05.830" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2025-07-22T09:48:36.293" remove-date="" publish-date="2025-07-22T09:48:45.550">
+      <description>Jacobs Amendment #3 to H.R. 2633</description>
+      <legis-num>2633</legis-num>
+      <filename-metadata>
+        <legis-num>2633</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>J000305</bioguideID>
+        <amdt-num>3</amdt-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20250722/118516/BILLS-119-2633-J000305-Amdt-3.pdf" doc-type="PDF" add-date="2025-07-22T09:48:36.323" publish-date="2025-07-22T09:48:45.550" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2025-07-22T10:14:07.090" remove-date="" publish-date="2025-07-22T10:18:39.557">
+      <description>Jackson Amendment #1 to H.R. 2633</description>
+      <legis-num>2633</legis-num>
+      <filename-metadata>
+        <legis-num>2633</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>J000309</bioguideID>
+        <amdt-num>1</amdt-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20250722/118516/BILLS-119-2633-J000309-Amdt-1.pdf" doc-type="PDF" add-date="2025-07-22T10:14:07.090" publish-date="2025-07-22T10:18:39.557" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2025-07-22T10:38:27.463" remove-date="" publish-date="2025-07-22T10:39:19.303">
+      <description>Keating Amendment to H.R. 2633</description>
+      <legis-num>2633</legis-num>
+      <filename-metadata>
+        <legis-num>2633</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>K000375</bioguideID>
+        <amdt-num>--</amdt-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20250722/118516/BILLS-119-2633-K000375-Amdt---.pdf" doc-type="PDF" add-date="2025-07-22T10:38:27.480" publish-date="2025-07-22T10:39:19.303" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2025-07-22T11:18:35.620" remove-date="" publish-date="2025-07-22T12:02:27.630">
+      <description>Olszewski Amendment #2 to H.R. 2633</description>
+      <legis-num>2633</legis-num>
+      <filename-metadata>
+        <legis-num>2633</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>O000176</bioguideID>
+        <amdt-num>2</amdt-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20250722/118516/BILLS-119-2633-O000176-Amdt-2.pdf" doc-type="PDF" add-date="2025-07-22T11:18:35.620" publish-date="2025-07-22T12:02:27.630" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2025-07-22T19:46:09.930" remove-date="" publish-date="2025-07-22T19:57:19.080">
+      <description>To Report H.R. 2505</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>1</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20250722/118516/CRPT-119-FA00-Vote001-20250722.pdf" doc-type="PDF" add-date="2025-07-22T19:46:09.960" publish-date="2025-07-22T19:57:19.080" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2025-07-22T19:46:55.533" remove-date="" publish-date="2025-07-22T19:57:19.080">
+      <description>To Report H.R. 4233</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>2</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20250722/118516/CRPT-119-FA00-Vote002-20250722.pdf" doc-type="PDF" add-date="2025-07-22T19:46:55.550" publish-date="2025-07-22T19:57:19.080" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2025-07-22T19:47:50.137" remove-date="" publish-date="2025-07-22T19:57:19.080">
+      <description>To Report H.R. 4216 as amended</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>3</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20250722/118516/CRPT-119-FA00-Vote003-20250722.pdf" doc-type="PDF" add-date="2025-07-22T19:47:50.153" publish-date="2025-07-22T19:57:19.080" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2025-07-22T19:48:54.870" remove-date="" publish-date="2025-07-22T19:57:19.080">
+      <description>To Report H.R. 4215</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>4</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20250722/118516/CRPT-119-FA00-Vote004-20250722.pdf" doc-type="PDF" add-date="2025-07-22T19:48:54.883" publish-date="2025-07-22T19:57:19.080" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2025-07-22T19:49:46.137" remove-date="" publish-date="2025-07-22T19:57:19.080">
+      <description>To Report H.R. 3429</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>5</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20250722/118516/CRPT-119-FA00-Vote005-20250722.pdf" doc-type="PDF" add-date="2025-07-22T19:49:46.153" publish-date="2025-07-22T19:57:19.080" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2025-07-22T19:50:29.370" remove-date="" publish-date="2025-07-22T19:57:19.080">
+      <description>To Report H.R. 4335 as amended</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>6</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20250722/118516/CRPT-119-FA00-Vote006-20250722.pdf" doc-type="PDF" add-date="2025-07-22T19:50:29.383" publish-date="2025-07-22T19:57:19.080" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2025-07-22T19:51:18.103" remove-date="" publish-date="2025-07-22T19:57:19.080">
+      <description>To Report H.R. 3068 as amended</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>7</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20250722/118516/CRPT-119-FA00-Vote007-20250722.pdf" doc-type="PDF" add-date="2025-07-22T19:51:18.120" publish-date="2025-07-22T19:57:19.080" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2025-07-22T19:51:54.940" remove-date="" publish-date="2025-07-22T19:57:19.080">
+      <description>To Report H.R. 3613</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>8</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20250722/118516/CRPT-119-FA00-Vote008-20250722.pdf" doc-type="PDF" add-date="2025-07-22T19:51:54.953" publish-date="2025-07-22T19:57:19.080" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2025-07-22T19:52:47.160" remove-date="" publish-date="2025-07-22T19:57:19.080">
+      <description>To Report H.R. 4140 as amended</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>15</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20250722/118516/CRPT-119-FA00-Vote015-20250722.pdf" doc-type="PDF" add-date="2025-07-22T19:52:47.177" publish-date="2025-07-22T19:57:19.080" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2025-07-22T19:53:30.263" remove-date="" publish-date="2025-07-22T19:57:19.080">
+      <description>To Report H.R. 2633 as amended</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>14</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20250722/118516/CRPT-119-FA00-Vote014-20250722.pdf" doc-type="PDF" add-date="2025-07-22T19:53:30.293" publish-date="2025-07-22T19:57:19.080" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2025-07-22T19:54:22.080" remove-date="" publish-date="2025-07-22T19:57:19.080">
+      <description>Olszewski Amendment #2 to H.R. 2633</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>13</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20250722/118516/CRPT-119-FA00-Vote013-20250722.pdf" doc-type="PDF" add-date="2025-07-22T19:54:22.113" publish-date="2025-07-22T19:57:19.080" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2025-07-22T19:54:56.127" remove-date="" publish-date="2025-07-22T19:57:19.080">
+      <description>Keating Amendment to H.R. 2633</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>12</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20250722/118516/CRPT-119-FA00-Vote012-20250722.pdf" doc-type="PDF" add-date="2025-07-22T19:54:56.140" publish-date="2025-07-22T19:57:19.080" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2025-07-22T19:55:38.243" remove-date="" publish-date="2025-07-22T19:57:19.080">
+      <description>Jackson Amendment #1 to H.R. 2633</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>11</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20250722/118516/CRPT-119-FA00-Vote011-20250722.pdf" doc-type="PDF" add-date="2025-07-22T19:55:38.277" publish-date="2025-07-22T19:57:19.080" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2025-07-22T19:56:21.407" remove-date="" publish-date="2025-07-22T19:57:19.080">
+      <description>Jacobs Amendment #3 to H.R. 2633</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>10</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20250722/118516/CRPT-119-FA00-Vote010-20250722.pdf" doc-type="PDF" add-date="2025-07-22T19:56:21.420" publish-date="2025-07-22T19:57:19.080" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2025-07-22T19:57:00.307" remove-date="" publish-date="2025-07-22T19:57:19.080">
+      <description>Meeks Amendment #41 to H.R. 2633</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>9</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20250722/118516/CRPT-119-FA00-Vote009-20250722.pdf" doc-type="PDF" add-date="2025-07-22T19:57:00.320" publish-date="2025-07-22T19:57:19.080" />
+      </files>
+    </meeting-document>
+    <meeting-document type="SD" add-date="2025-07-22T20:07:39.470" remove-date="" publish-date="2025-07-22T20:08:23.610">
+      <description>Markup Summary</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>SD</doc-type>
+        <version-num>2</version-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20250722/118516/HMKP-119-FA00-20250722-SD002.pdf" doc-type="PDF" add-date="2025-07-22T20:07:39.487" publish-date="2025-07-22T20:08:23.610" />
+      </files>
+    </meeting-document>
+    <meeting-document type="HM" add-date="2025-07-23T09:24:00.627" remove-date="" publish-date="2025-07-23T09:24:19.707">
+      <description>Member Attendance</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>HM</doc-type>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20250722/118516/HMKP-119-FA00-20250722-MbrRoster.pdf" doc-type="PDF" add-date="2025-07-23T09:24:00.640" publish-date="2025-07-23T09:24:19.707" />
+      </files>
+    </meeting-document>
+  </meeting-documents>
+</committee-meeting>

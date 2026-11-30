@@ -1,0 +1,3723 @@
+{
+ "data": [
+  {
+   "author_id": "1619059471484948480",
+   "conversation_id": "2044880654584689042",
+   "created_at": "2026-04-16T20:48:34.000Z",
+   "edit_history_tweet_ids": [
+    "2044880654584689042"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 19,
+      "id": "1619059471484948480",
+      "start": 7,
+      "username": "ChinaSelect"
+     }
+    ]
+   },
+   "id": "2044880654584689042",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 44,
+    "impression_count": 22902,
+    "like_count": 229,
+    "quote_count": 10,
+    "reply_count": 19,
+    "retweet_count": 97
+   },
+   "text": "Today, @ChinaSelect released a new investigation detailing how China uses legal and illegal means to build its own semiconductor production and the development of artificial intelligence.\n\nThe investigation found that China:\n◾️Remains the largest market for chipmaking equipment"
+  },
+  {
+   "author_id": "1619059471484948480",
+   "conversation_id": "2044858808258986336",
+   "created_at": "2026-04-16T19:21:46.000Z",
+   "edit_history_tweet_ids": [
+    "2044858808258986336"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 166,
+      "id": "210702531",
+      "start": 156,
+      "username": "kyleichan"
+     },
+     {
+      "end": 187,
+      "id": "2533224018",
+      "start": 172,
+      "username": "BrookingsChina"
+     }
+    ],
+    "urls": [
+     {
+      "display_url": "pic.x.com/mU3SzufV8I",
+      "end": 301,
+      "expanded_url": "https://x.com/ChinaSelect/status/2044858808258986336/video/1",
+      "media_key": "13_2044858307588837376",
+      "start": 278,
+      "url": "https://t.co/mU3SzufV8I"
+     }
+    ]
+   },
+   "id": "2044858808258986336",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 77,
+    "impression_count": 60286,
+    "like_count": 230,
+    "quote_count": 12,
+    "reply_count": 17,
+    "retweet_count": 46
+   },
+   "text": "America has the edge in the world’s most powerful AI models, no question. But China is playing a different game: efficiency, scale, and global deployment.\n\n@kyleichan from @BrookingsChina explains:\n\"Does winning mean developing the world's most powerful AI models? If yes, then https://t.co/mU3SzufV8I"
+  },
+  {
+   "author_id": "1619059471484948480",
+   "conversation_id": "2044068466903142893",
+   "created_at": "2026-04-14T15:01:14.000Z",
+   "edit_history_tweet_ids": [
+    "2044068466903142893"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 21,
+      "id": "73181712",
+      "start": 6,
+      "username": "TheJusticeDept"
+     }
+    ],
+    "urls": [
+     {
+      "display_url": "pic.x.com/G2E6RHn2yJ",
+      "end": 304,
+      "expanded_url": "https://x.com/ChinaSelect/status/2044068466903142893/photo/1",
+      "media_key": "3_2044067449692180480",
+      "start": 281,
+      "url": "https://t.co/G2E6RHn2yJ"
+     },
+     {
+      "display_url": "pic.x.com/G2E6RHn2yJ",
+      "end": 304,
+      "expanded_url": "https://x.com/ChinaSelect/status/2044068466903142893/photo/2",
+      "media_key": "3_2044067449650458625",
+      "start": 281,
+      "url": "https://t.co/G2E6RHn2yJ"
+     },
+     {
+      "display_url": "pic.x.com/G2E6RHn2yJ",
+      "end": 304,
+      "expanded_url": "https://x.com/ChinaSelect/status/2044068466903142893/photo/3",
+      "media_key": "3_2044067449595740161",
+      "start": 281,
+      "url": "https://t.co/G2E6RHn2yJ"
+     }
+    ]
+   },
+   "id": "2044068466903142893",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 95,
+    "impression_count": 40351,
+    "like_count": 599,
+    "quote_count": 18,
+    "reply_count": 26,
+    "retweet_count": 244
+   },
+   "text": "A new @TheJusticeDept indictment reveals a sophisticated network moving restricted U.S. AI technology and chips to China using deception and covert logistics.\n\nFrom repackaging servers in unmarked boxes to staging fake inventory, this is industrial-scale evasion totaling billions https://t.co/G2E6RHn2yJ"
+  },
+  {
+   "author_id": "1619059471484948480",
+   "conversation_id": "2043715175165935675",
+   "created_at": "2026-04-13T15:37:22.000Z",
+   "edit_history_tweet_ids": [
+    "2043715175165935675"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 42,
+      "id": "1619059471484948480",
+      "start": 30,
+      "username": "ChinaSelect"
+     }
+    ],
+    "urls": [
+     {
+      "display_url": "pic.x.com/NI4KaCAy0I",
+      "end": 300,
+      "expanded_url": "https://x.com/ChinaSelect/status/2043715175165935675/photo/1",
+      "media_key": "3_2043711898890231809",
+      "start": 277,
+      "url": "https://t.co/NI4KaCAy0I"
+     }
+    ]
+   },
+   "id": "2043715175165935675",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 50,
+    "impression_count": 70372,
+    "like_count": 175,
+    "quote_count": 16,
+    "reply_count": 14,
+    "retweet_count": 48
+   },
+   "text": "Hearing Notice | On Thursday, @ChinaSelect will have a hearing entitled, \"China's Campaign to Steal America's AI Edge.\" \n\nThe discussion will focus on what China can buy vs. what China attempts to steal when legal acquisition falls short. Topics will include SME and AI chips, https://t.co/NI4KaCAy0I"
+  },
+  {
+   "author_id": "1619059471484948480",
+   "conversation_id": "2041217617923571857",
+   "created_at": "2026-04-06T18:12:58.000Z",
+   "edit_history_tweet_ids": [
+    "2041217617923571857"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 183,
+      "id": "2199934172",
+      "start": 173,
+      "username": "SeanDurns"
+     }
+    ]
+   },
+   "id": "2041217617923571857",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 11,
+    "impression_count": 3858,
+    "like_count": 82,
+    "quote_count": 3,
+    "reply_count": 3,
+    "retweet_count": 26
+   },
+   "text": "China, as outlined in their 15th 5-year plan, is racing to dominate AI and cyber. Chip smuggling plays a role in achieving this strategic goal for the CCP.\n\nThis op-ed from @SeanDurns gets it right: we can’t take America’s AI and technological lead for granted.\n\nThe"
+  },
+  {
+   "author_id": "1619059471484948480",
+   "conversation_id": "2040075311652409408",
+   "created_at": "2026-04-03T14:33:52.000Z",
+   "edit_history_tweet_ids": [
+    "2040075314261299506"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "description": "Explore President Trump's Super Intelligence initiatives, from the Genesis Mission to SI Education and the Presidential SI Challenge.",
+      "display_url": "ai.gov/action-plan",
+      "end": 269,
+      "expanded_url": "https://www.ai.gov/action-plan",
+      "images": [
+       {
+        "height": 1333,
+        "url": "https://pbs.twimg.com/news_img/2125653669467078656/uokwp6vF?format=jpg&name=orig",
+        "width": 2000
+       },
+       {
+        "height": 150,
+        "url": "https://pbs.twimg.com/news_img/2125653669467078656/uokwp6vF?format=jpg&name=150x150",
+        "width": 150
+       }
+      ],
+      "start": 246,
+      "status": 200,
+      "title": "SI.gov | America's Super Intelligence Initiatives",
+      "unwound_url": "https://www.si.gov/",
+      "url": "https://t.co/2xLQ6oBYrx"
+     }
+    ]
+   },
+   "id": "2040075314261299506",
+   "in_reply_to_user_id": "1619059471484948480",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 1767,
+    "like_count": 10,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 6
+   },
+   "referenced_tweets": [
+    {
+     "id": "2040075311652409408",
+     "type": "replied_to"
+    }
+   ],
+   "text": "The MATCH Act aligns with the Administration’s AI Action Plan which seeks to “plug loopholes” in semiconductor export controls and ensure allies don’t backfill U.S. restrictions.\n\nThis is how the U.S. protects its edge in AI and advanced chips.\n\nhttps://t.co/2xLQ6oBYrx"
+  },
+  {
+   "author_id": "1619059471484948480",
+   "conversation_id": "2040075311652409408",
+   "created_at": "2026-04-03T14:33:51.000Z",
+   "edit_history_tweet_ids": [
+    "2040075311652409408"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 22,
+      "id": "2696643955",
+      "start": 9,
+      "username": "RepMoolenaar"
+     }
+    ]
+   },
+   "id": "2040075311652409408",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 12,
+    "impression_count": 20894,
+    "like_count": 112,
+    "quote_count": 5,
+    "reply_count": 12,
+    "retweet_count": 51
+   },
+   "text": "Chairman @RepMoolenaar is backing the bipartisan Multilateral Alignment of Technology Controls on Hardware (MATCH) Act to close gaps in semiconductor export controls.\n\nChina has exploited misalignment with U.S. allies to access critical chipmaking equipment, and this bill ensures"
+  },
+  {
+   "author_id": "1619059471484948480",
+   "conversation_id": "2039717170511298997",
+   "created_at": "2026-04-02T14:50:44.000Z",
+   "edit_history_tweet_ids": [
+    "2039717170511298997"
+   ],
+   "id": "2039717170511298997",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 16,
+    "impression_count": 8624,
+    "like_count": 152,
+    "quote_count": 3,
+    "reply_count": 6,
+    "retweet_count": 53
+   },
+   "text": "Three individuals have been charged in a scheme to smuggle export-controlled AI chips to China. According to DOJ, the group attempted to acquire ~750 servers worth $170M, 600 containing restricted, by routing them through Thailand.\n\nThis case underscores ongoing efforts to bypass"
+  },
+  {
+   "author_id": "75367781",
+   "conversation_id": "2039695263468507628",
+   "created_at": "2026-04-02T13:23:41.000Z",
+   "edit_history_tweet_ids": [
+    "2039695263468507628"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 18,
+      "id": "1869814916430888960",
+      "start": 3,
+      "username": "RepBaumgartner"
+     }
+    ]
+   },
+   "id": "2039695263468507628",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 0,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 14
+   },
+   "referenced_tweets": [
+    {
+     "id": "2039693852898918774",
+     "type": "retweeted"
+    }
+   ],
+   "text": "RT @RepBaumgartner: My bipartisan MATCH Act is about protecting American workers, American innovation, and American security for the long h…"
+  },
+  {
+   "author_id": "1619059471484948480",
+   "conversation_id": "2039362400047219051",
+   "created_at": "2026-04-01T15:21:00.000Z",
+   "edit_history_tweet_ids": [
+    "2039362400047219051"
+   ],
+   "id": "2039362400047219051",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 99,
+    "impression_count": 40222,
+    "like_count": 518,
+    "quote_count": 26,
+    "reply_count": 73,
+    "retweet_count": 182
+   },
+   "text": "China’s 15th Five-Year Plan (2026–2030) prioritizes AI dominance.\n\nXi Jinping wants China to be a \"cyber superpower,\" all of this at the expense of America and U.S. tech leadership. While U.S. AI companies invest billions in advanced compute power, Chinese AI companies are"
+  },
+  {
+   "author_id": "1619059471484948480",
+   "conversation_id": "2039000956260471247",
+   "created_at": "2026-03-31T15:24:45.000Z",
+   "edit_history_tweet_ids": [
+    "2039000956260471247"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 49,
+      "id": "1714580962569588736",
+      "start": 37,
+      "username": "deepseek_ai"
+     },
+     {
+      "end": 190,
+      "id": "20536157",
+      "start": 183,
+      "username": "Google"
+     },
+     {
+      "end": 199,
+      "id": "4398626122",
+      "start": 192,
+      "username": "OpenAI"
+     },
+     {
+      "end": 217,
+      "id": "1353836358901501952",
+      "start": 205,
+      "username": "AnthropicAI"
+     }
+    ]
+   },
+   "id": "2039000956260471247",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 31,
+    "impression_count": 9149,
+    "like_count": 155,
+    "quote_count": 7,
+    "reply_count": 12,
+    "retweet_count": 62
+   },
+   "text": "This report highlights the fact that @deepseek_ai's \"breakthrough\" wasn't due to technological efficiency, but instead thanks to extraction from U.S. AI models. \n\nU.S. companies like @Google, @OpenAI, and @AnthropicAI have reported large-scale extraction campaigns aimed at"
+  },
+  {
+   "author_id": "1619059471484948480",
+   "conversation_id": "2038663138963575195",
+   "created_at": "2026-03-30T17:02:23.000Z",
+   "edit_history_tweet_ids": [
+    "2038663138963575195"
+   ],
+   "entities": {
+    "hashtags": [
+     {
+      "end": 264,
+      "start": 248,
+      "tag": "ChipSecurityAct"
+     }
+    ],
+    "urls": [
+     {
+      "display_url": "pic.x.com/Vsv2K8m2i4",
+      "end": 301,
+      "expanded_url": "https://x.com/ChinaSelect/status/2038663138963575195/photo/1",
+      "media_key": "3_2038662231005761536",
+      "start": 278,
+      "url": "https://t.co/Vsv2K8m2i4"
+     }
+    ]
+   },
+   "id": "2038663138963575195",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 33,
+    "impression_count": 10985,
+    "like_count": 212,
+    "quote_count": 10,
+    "reply_count": 13,
+    "retweet_count": 98
+   },
+   "text": "This case is a wake-up call. Export-controlled U.S. AI chips were targeted for illegal transfer to China through shell companies and deception.\n\nThe CCP is racing to dominate AI, and chip smuggling is one way they’re trying to close the gap. \n\nThe #ChipSecurityAct gives us the https://t.co/Vsv2K8m2i4"
+  },
+  {
+   "author_id": "1619059471484948480",
+   "conversation_id": "2037554574538506302",
+   "created_at": "2026-03-27T15:37:21.000Z",
+   "edit_history_tweet_ids": [
+    "2037554574538506302"
+   ],
+   "entities": {
+    "hashtags": [
+     {
+      "end": 20,
+      "start": 4,
+      "tag": "ChipSecurityAct"
+     }
+    ],
+    "urls": [
+     {
+      "display_url": "pic.x.com/kBVFmnAqGe",
+      "end": 301,
+      "expanded_url": "https://x.com/ChinaSelect/status/2037554574538506302/photo/1",
+      "media_key": "3_2037553972626472960",
+      "start": 278,
+      "url": "https://t.co/kBVFmnAqGe"
+     }
+    ]
+   },
+   "id": "2037554574538506302",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 15,
+    "impression_count": 6315,
+    "like_count": 110,
+    "quote_count": 9,
+    "reply_count": 8,
+    "retweet_count": 33
+   },
+   "text": "The #ChipSecurityAct is about protecting one of America’s greatest strategic advantages: advanced semiconductors.\n\nThe bill requires security mechanisms in high-end chips to verify their location, detect tampering, and ensure they aren’t diverted to unauthorized users. It also https://t.co/kBVFmnAqGe"
+  },
+  {
+   "author_id": "75367781",
+   "conversation_id": "2037293980589940760",
+   "created_at": "2026-03-26T22:21:50.000Z",
+   "edit_history_tweet_ids": [
+    "2037293980589940760"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 26,
+      "id": "73181712",
+      "start": 11,
+      "username": "TheJusticeDept"
+     }
+    ],
+    "urls": [
+     {
+      "display_url": "pic.x.com/H74PwX9yOp",
+      "end": 296,
+      "expanded_url": "https://x.com/HouseForeignGOP/status/2037293980589940760/video/1",
+      "media_key": "13_2037292588680556544",
+      "start": 273,
+      "url": "https://t.co/H74PwX9yOp"
+     }
+    ]
+   },
+   "id": "2037293980589940760",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 3,
+    "impression_count": 3401,
+    "like_count": 73,
+    "quote_count": 1,
+    "reply_count": 11,
+    "retweet_count": 25
+   },
+   "text": "Last week, @TheJusticeDept indicted three people for smuggling AI chips, and it’s just the tip of the iceberg.\n\nThe Chips Security Act is vital for keeping advanced chips out of the hands of China, so they can no longer use our technology to get ahead in the AI arms race. https://t.co/H74PwX9yOp"
+  },
+  {
+   "author_id": "1619059471484948480",
+   "conversation_id": "2037262681133002996",
+   "created_at": "2026-03-26T20:17:28.000Z",
+   "edit_history_tweet_ids": [
+    "2037262681133002996"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 23,
+      "id": "75367781",
+      "start": 7,
+      "username": "HouseForeignGOP"
+     },
+     {
+      "end": 237,
+      "id": "1619059471484948480",
+      "start": 225,
+      "username": "ChinaSelect"
+     }
+    ],
+    "urls": [
+     {
+      "display_url": "pic.x.com/uKPS1x23tw",
+      "end": 302,
+      "expanded_url": "https://x.com/ChinaSelect/status/2037262681133002996/photo/1",
+      "media_key": "3_2037262259299524608",
+      "start": 279,
+      "url": "https://t.co/uKPS1x23tw"
+     }
+    ]
+   },
+   "id": "2037262681133002996",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 8,
+    "impression_count": 4535,
+    "like_count": 95,
+    "quote_count": 3,
+    "reply_count": 4,
+    "retweet_count": 35
+   },
+   "text": "Today, @HouseForeignGOP passed the bipartisan Chip Security Act, critical legislation to safeguard American semiconductor leadership and prevent illicit diversion to adversaries.\n\nThis bill directly responds to findings from @ChinaSelect, which exposed how restricted U.S. chips https://t.co/uKPS1x23tw"
+  },
+  {
+   "author_id": "1619059471484948480",
+   "conversation_id": "2037194683856633902",
+   "created_at": "2026-03-26T15:47:16.000Z",
+   "edit_history_tweet_ids": [
+    "2037194683856633902"
+   ],
+   "entities": {
+    "hashtags": [
+     {
+      "end": 38,
+      "start": 22,
+      "tag": "ChipSecurityAct"
+     }
+    ],
+    "mentions": [
+     {
+      "end": 52,
+      "id": "233949261",
+      "start": 40,
+      "username": "RepHuizenga"
+     }
+    ],
+    "urls": [
+     {
+      "display_url": "pic.x.com/TDnvUSqBgO",
+      "end": 303,
+      "expanded_url": "https://x.com/ChinaSelect/status/2037194683856633902/video/1",
+      "media_key": "13_2037194029662674944",
+      "start": 280,
+      "url": "https://t.co/TDnvUSqBgO"
+     }
+    ]
+   },
+   "id": "2037194683856633902",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 4,
+    "impression_count": 5562,
+    "like_count": 63,
+    "quote_count": 4,
+    "reply_count": 2,
+    "retweet_count": 27
+   },
+   "text": "As the sponsor of the #ChipSecurityAct, @RepHuizenga is leading efforts to confront a serious national security challenge: the illicit diversion of advanced U.S. AI chips.\n\nEvidence from enforcement actions, and congressional hearings, show that U.S. technology is being funneled https://t.co/TDnvUSqBgO"
+  },
+  {
+   "author_id": "75367781",
+   "conversation_id": "2036936275630903470",
+   "created_at": "2026-03-25T22:40:27.000Z",
+   "edit_history_tweet_ids": [
+    "2036936275630903470"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "x.com/DOJNatSec/stat…",
+      "end": 182,
+      "expanded_url": "https://twitter.com/DOJNatSec/status/2036889063119061009",
+      "start": 159,
+      "url": "https://t.co/P6DB3Ie16g"
+     }
+    ]
+   },
+   "id": "2036936275630903470",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 35,
+    "impression_count": 27712,
+    "like_count": 363,
+    "quote_count": 10,
+    "reply_count": 47,
+    "retweet_count": 105
+   },
+   "referenced_tweets": [
+    {
+     "id": "2036889063119061009",
+     "type": "quoted"
+    }
+   ],
+   "text": "The CCP is America’s greatest adversary, and it is stealing our chips to win the AI Arms Race. The Chip Security Act will shutdown China’s AI smuggling rings. https://t.co/P6DB3Ie16g"
+  },
+  {
+   "author_id": "1619059471484948480",
+   "conversation_id": "2036898009561108648",
+   "created_at": "2026-03-25T20:08:23.000Z",
+   "edit_history_tweet_ids": [
+    "2036898009561108648"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 149,
+      "id": "1619059471484948480",
+      "start": 137,
+      "username": "ChinaSelect"
+     }
+    ],
+    "urls": [
+     {
+      "display_url": "x.com/DOJNatSec/stat…",
+      "end": 301,
+      "expanded_url": "https://twitter.com/DOJNatSec/status/2036889063119061009",
+      "start": 278,
+      "url": "https://t.co/MeilBDXBSW"
+     }
+    ]
+   },
+   "id": "2036898009561108648",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 6,
+    "impression_count": 7524,
+    "like_count": 64,
+    "quote_count": 2,
+    "reply_count": 8,
+    "retweet_count": 22
+   },
+   "referenced_tweets": [
+    {
+     "id": "2036889063119061009",
+     "type": "quoted"
+    }
+   ],
+   "text": "A newly charged chip smuggling scheme highlights a persistent vulnerability in U.S. export controls: diversion through third countries.\n\n@ChinaSelect has been actively working to close these gaps. Through support for the Stop Stealing Our Chips Act, the Committee is pushing to https://t.co/MeilBDXBSW"
+  },
+  {
+   "author_id": "1619059471484948480",
+   "conversation_id": "2036509872854851788",
+   "created_at": "2026-03-24T18:26:04.000Z",
+   "edit_history_tweet_ids": [
+    "2036509872854851788"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 24,
+      "id": "2696643955",
+      "start": 11,
+      "username": "RepMoolenaar"
+     },
+     {
+      "end": 48,
+      "id": "2016603968743325696",
+      "start": 32,
+      "username": "HillValleyForum"
+     }
+    ],
+    "urls": [
+     {
+      "display_url": "pic.x.com/u5vKgvFp5Y",
+      "end": 302,
+      "expanded_url": "https://x.com/ChinaSelect/status/2036509872854851788/video/1",
+      "media_key": "13_2036509074406121472",
+      "start": 279,
+      "url": "https://t.co/u5vKgvFp5Y"
+     }
+    ]
+   },
+   "id": "2036509872854851788",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 3040,
+    "like_count": 56,
+    "quote_count": 2,
+    "reply_count": 9,
+    "retweet_count": 20
+   },
+   "text": "🗣️Chairman @RepMoolenaar at the @HillValleyForum today:\n\n\"We need to make sure we're not giving advantages to China with infrastructure, whether it's advanced chips or tools. We need to make sure we're innovating ahead of them and then not allowing them to leverage that against https://t.co/u5vKgvFp5Y"
+  },
+  {
+   "author_id": "1619059471484948480",
+   "conversation_id": "2036489497961955787",
+   "created_at": "2026-03-24T17:05:07.000Z",
+   "edit_history_tweet_ids": [
+    "2036489497961955787"
+   ],
+   "entities": {
+    "hashtags": [
+     {
+      "end": 212,
+      "start": 196,
+      "tag": "ChipSecurityAct"
+     }
+    ],
+    "mentions": [
+     {
+      "end": 22,
+      "id": "2696643955",
+      "start": 9,
+      "username": "RepMoolenaar"
+     }
+    ]
+   },
+   "id": "2036489497961955787",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 4,
+    "impression_count": 3402,
+    "like_count": 57,
+    "quote_count": 2,
+    "reply_count": 4,
+    "retweet_count": 18
+   },
+   "text": "Chairman @RepMoolenaar is pushing for stronger protections for advanced U.S. technology. \n\nRecent cases of advanced AI chips being diverted to China highlight gaps in export enforcement, gaps the #ChipSecurityAct is designed to address. \n\nBy requiring location tracking and"
+  },
+  {
+   "author_id": "1619059471484948480",
+   "conversation_id": "2036162795314839888",
+   "created_at": "2026-03-23T19:26:55.000Z",
+   "edit_history_tweet_ids": [
+    "2036162795314839888"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 22,
+      "id": "2696643955",
+      "start": 9,
+      "username": "RepMoolenaar"
+     },
+     {
+      "end": 74,
+      "id": "73181712",
+      "start": 59,
+      "username": "TheJusticeDept"
+     }
+    ],
+    "urls": [
+     {
+      "display_url": "x.com/DOJNatSec/stat…",
+      "end": 296,
+      "expanded_url": "https://twitter.com/DOJNatSec/status/2034761053536502224",
+      "start": 273,
+      "url": "https://t.co/5R7kniVD1d"
+     }
+    ]
+   },
+   "id": "2036162795314839888",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 6,
+    "impression_count": 6003,
+    "like_count": 88,
+    "quote_count": 2,
+    "reply_count": 6,
+    "retweet_count": 41
+   },
+   "referenced_tweets": [
+    {
+     "id": "2034761053536502224",
+     "type": "quoted"
+    }
+   ],
+   "text": "Chairman @RepMoolenaar made the following statement on the @TheJusticeDept filing of charges against three individuals for a conspiracy to violate U.S. national security laws and smuggle billions of dollars of advanced artificial intelligence chips to China:\n\n“The Justice https://t.co/5R7kniVD1d"
+  },
+  {
+   "author_id": "75367781",
+   "conversation_id": "2036141906690703413",
+   "created_at": "2026-03-23T18:03:54.000Z",
+   "edit_history_tweet_ids": [
+    "2036141906690703413"
+   ],
+   "id": "2036141906690703413",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 22,
+    "impression_count": 7630,
+    "like_count": 131,
+    "quote_count": 6,
+    "reply_count": 5,
+    "retweet_count": 47
+   },
+   "text": "This is likely the biggest export control violation in American history: attempting to smuggle $2.5 billion in America’s crown-jewel AI technologies to China. \n\nThe Chip Security Act would create security mechanisms to ensure that the Chinese Communist Party couldn’t steal their"
+  },
+  {
+   "author_id": "1619059471484948480",
+   "conversation_id": "2035016153064472624",
+   "created_at": "2026-03-20T15:30:34.000Z",
+   "edit_history_tweet_ids": [
+    "2035016153064472624"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 275,
+      "id": "1619059471484948480",
+      "start": 263,
+      "username": "ChinaSelect"
+     }
+    ],
+    "urls": [
+     {
+      "display_url": "x.com/SDNYnews/statu…",
+      "end": 308,
+      "expanded_url": "https://twitter.com/SDNYnews/status/2034749368712995222",
+      "start": 285,
+      "url": "https://t.co/bv07lyruUs"
+     }
+    ]
+   },
+   "id": "2035016153064472624",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 14,
+    "impression_count": 9232,
+    "like_count": 184,
+    "quote_count": 6,
+    "reply_count": 12,
+    "retweet_count": 84
+   },
+   "referenced_tweets": [
+    {
+     "id": "2034749368712995222",
+     "type": "quoted"
+    }
+   ],
+   "text": "Recent indictments reveal $2.5B in U.S. AI servers were allegedly diverted to China using fake documents &amp; staged inspections. This isn’t collaboration. China seeks to steal, copy, and replicate our technology, undercutting American industry and innovation.\n\n@ChinaSelect Chairman https://t.co/bv07lyruUs"
+  },
+  {
+   "author_id": "1619059471484948480",
+   "conversation_id": "2027387494166065291",
+   "created_at": "2026-02-27T14:17:00.000Z",
+   "edit_history_tweet_ids": [
+    "2027387494166065291"
+   ],
+   "id": "2027387494166065291",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 59,
+    "impression_count": 70415,
+    "like_count": 370,
+    "quote_count": 28,
+    "reply_count": 100,
+    "retweet_count": 132
+   },
+   "text": "China dominates rare earth production and is weaponizing access. Rare earths like yttrium and scandium are crucial for aerospace, semiconductors, and defense.\n\nNow, U.S. manufacturers are now facing shortages, halting production, and rationing materials. Our military, aerospace,"
+  },
+  {
+   "author_id": "75367781",
+   "conversation_id": "2026671951016587310",
+   "created_at": "2026-02-25T14:53:41.000Z",
+   "edit_history_tweet_ids": [
+    "2026671951016587310"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 16,
+      "id": "968650362",
+      "start": 3,
+      "username": "SenTomCotton"
+     },
+     {
+      "end": 47,
+      "id": "75367781",
+      "start": 31,
+      "username": "HouseForeignGOP"
+     },
+     {
+      "end": 60,
+      "id": "233949261",
+      "start": 48,
+      "username": "RepHuizenga"
+     }
+    ]
+   },
+   "id": "2026671951016587310",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 0,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 44
+   },
+   "referenced_tweets": [
+    {
+     "id": "2026406439200121254",
+     "type": "retweeted"
+    }
+   ],
+   "text": "RT @SenTomCotton: I appreciate @HouseForeignGOP @RepHuizenga’s continued support for the bipartisan Chip Security Act. \n\nCommunist China wa…"
+  },
+  {
+   "author_id": "75367781",
+   "conversation_id": "2026397990647181457",
+   "created_at": "2026-02-24T20:45:04.000Z",
+   "edit_history_tweet_ids": [
+    "2026397990647181457"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 13,
+      "id": "233949261",
+      "start": 1,
+      "username": "RepHuizenga"
+     }
+    ],
+    "urls": [
+     {
+      "display_url": "pic.x.com/JticUhHqHS",
+      "end": 248,
+      "expanded_url": "https://x.com/HouseForeignGOP/status/2026397990647181457/video/1",
+      "media_key": "13_2026395671360671745",
+      "start": 225,
+      "url": "https://t.co/JticUhHqHS"
+     }
+    ]
+   },
+   "id": "2026397990647181457",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 9,
+    "impression_count": 24471,
+    "like_count": 126,
+    "quote_count": 6,
+    "reply_count": 12,
+    "retweet_count": 24
+   },
+   "text": ".@RepHuizenga: It’s no secret that Beijing is resorting to theft in order to compete with the United States on AI chips.\n\nWe must scale up our best security practices to keep Beijing’s hands off our technological innovation. https://t.co/JticUhHqHS"
+  },
+  {
+   "author_id": "75367781",
+   "conversation_id": "2026337753286197640",
+   "created_at": "2026-02-24T16:45:43.000Z",
+   "edit_history_tweet_ids": [
+    "2026337755093995675"
+   ],
+   "id": "2026337755093995675",
+   "in_reply_to_user_id": "75367781",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 1,
+    "impression_count": 1494,
+    "like_count": 6,
+    "quote_count": 0,
+    "reply_count": 2,
+    "retweet_count": 3
+   },
+   "referenced_tweets": [
+    {
+     "id": "2026337753286197640",
+     "type": "replied_to"
+    }
+   ],
+   "text": "We’ll hear from the official in charge of export control enforcement, Assistant Secretary of Commerce for Export Enforcement David Peters, at today at 2 PM.\n\nTune in!"
+  },
+  {
+   "author_id": "75367781",
+   "conversation_id": "2026337753286197640",
+   "created_at": "2026-02-24T16:45:42.000Z",
+   "edit_history_tweet_ids": [
+    "2026337753286197640"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "description": "Chinese AI startup DeepSeek's latest AI model, set to be released as soon as next week, was trained on Nvidia's most advanced AI chip, the Blackwell, a senior Trump administration official said on Monday, in what could represent a violation of U.S. export controls.",
+      "display_url": "reuters.com/world/china/ch…",
+      "end": 197,
+      "expanded_url": "https://www.reuters.com/world/china/chinas-deepseek-trained-ai-model-nvidias-best-chip-despite-us-ban-official-says-2026-02-24/",
+      "images": [
+       {
+        "height": 1005,
+        "url": "https://pbs.twimg.com/news_img/2123831482988818432/6dXzhebo?format=jpg&name=orig",
+        "width": 1920
+       },
+       {
+        "height": 150,
+        "url": "https://pbs.twimg.com/news_img/2123831482988818432/6dXzhebo?format=jpg&name=150x150",
+        "width": 150
+       }
+      ],
+      "start": 174,
+      "status": 200,
+      "title": "EXCLUSIVE: China's DeepSeek trained AI model on Nvidia's best chip despite US ban, official says",
+      "unwound_url": "https://www.reuters.com/world/china/chinas-deepseek-trained-ai-model-nvidias-best-chip-despite-us-ban-official-says-2026-02-24/",
+      "url": "https://t.co/198WJvUcyK"
+     }
+    ]
+   },
+   "id": "2026337753286197640",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 21,
+    "impression_count": 7319,
+    "like_count": 177,
+    "quote_count": 5,
+    "reply_count": 17,
+    "retweet_count": 45
+   },
+   "text": "China’s AI chips can’t compete with America’s, so Beijing resorts to theft instead.\n\nWe support the Trump Administration’s efforts to crack down on these smuggling networks.\nhttps://t.co/198WJvUcyK"
+  },
+  {
+   "author_id": "1619059471484948480",
+   "conversation_id": "2024210877461762554",
+   "created_at": "2026-02-18T19:54:15.000Z",
+   "edit_history_tweet_ids": [
+    "2024210877461762554"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "reuters.com/technology/chi…",
+      "end": 277,
+      "expanded_url": "https://www.reuters.com/technology/chinas-ai-startup-zhipu-releases-new-flagship-model-glm-5-2026-02-11/",
+      "start": 254,
+      "status": 200,
+      "unwound_url": "https://www.reuters.com/technology/chinas-ai-startup-zhipu-releases-new-flagship-model-glm-5-2026-02-11/",
+      "url": "https://t.co/7JQTT5PEkN"
+     }
+    ]
+   },
+   "id": "2024210877461762554",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 19,
+    "impression_count": 19162,
+    "like_count": 119,
+    "quote_count": 9,
+    "reply_count": 17,
+    "retweet_count": 34
+   },
+   "text": "This new Chinese AI model was built on PRC-made chips. \n\nChina will never be addicted to an American tech stack. Selling advanced U.S. chips only helps the PLA catch up. \n\nOnce China can achieve independence from U.S. chips, it will dump U.S. companies.\nhttps://t.co/7JQTT5PEkN"
+  },
+  {
+   "author_id": "1619059471484948480",
+   "conversation_id": "2021225642419741157",
+   "created_at": "2026-02-10T14:12:00.000Z",
+   "edit_history_tweet_ids": [
+    "2021225642419741157"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 215,
+      "id": "1619059471484948480",
+      "start": 203,
+      "username": "ChinaSelect"
+     }
+    ]
+   },
+   "id": "2021225642419741157",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 14,
+    "impression_count": 6019,
+    "like_count": 118,
+    "quote_count": 6,
+    "reply_count": 7,
+    "retweet_count": 37
+   },
+   "text": "Gallium powers advanced semiconductors, satellites, and defense systems, and China has used its dominance of gallium supplies to distort prices and coerce trading partners.\n\nOur November 2025 bipartisan @ChinaSelect investigation showed how the CCP manipulates markets, undercuts"
+  },
+  {
+   "author_id": "1619059471484948480",
+   "conversation_id": "2019537943443173446",
+   "created_at": "2026-02-05T22:25:41.000Z",
+   "edit_history_tweet_ids": [
+    "2019537943443173446"
+   ],
+   "id": "2019537943443173446",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 35,
+    "impression_count": 13171,
+    "like_count": 320,
+    "quote_count": 14,
+    "reply_count": 28,
+    "retweet_count": 111
+   },
+   "text": "It would be a mistake for U.S. companies to source memory chips from Pentagon-blacklisted Chinese military companies, including CXMT. China cannot be allowed to dominate the memory market by flooding it with state-subsidized alternatives as it has in so many other sectors."
+  },
+  {
+   "author_id": "1619059471484948480",
+   "conversation_id": "2017337665733947606",
+   "created_at": "2026-01-30T20:42:34.000Z",
+   "edit_history_tweet_ids": [
+    "2017337427723976946",
+    "2017337665733947606"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 10,
+      "id": "61559439",
+      "start": 3,
+      "username": "nvidia"
+     },
+     {
+      "end": 87,
+      "id": "1714580962569588736",
+      "start": 75,
+      "username": "deepseek_ai"
+     }
+    ],
+    "urls": [
+     {
+      "display_url": "pic.x.com/pCwvburfg0",
+      "end": 302,
+      "expanded_url": "https://x.com/ChinaSelect/status/2017337665733947606/video/1",
+      "media_key": "13_2017337368399761408",
+      "start": 279,
+      "url": "https://t.co/pCwvburfg0"
+     }
+    ]
+   },
+   "id": "2017337665733947606",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 29,
+    "impression_count": 15782,
+    "like_count": 252,
+    "quote_count": 16,
+    "reply_count": 13,
+    "retweet_count": 87
+   },
+   "text": "As @nvidia ships millions of advanced H200 chips to Chinese companies like @deepseek_ai, American companies are reporting supply constraints of critical advanced chips thanks to shortages of key AI chip components like high-bandwidth memory. \n\nWe should not be supplying the CCP https://t.co/pCwvburfg0"
+  },
+  {
+   "author_id": "1619059471484948480",
+   "conversation_id": "2017337427723976946",
+   "created_at": "2026-01-30T20:41:37.000Z",
+   "edit_history_tweet_ids": [
+    "2017337427723976946",
+    "2017337665733947606"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 10,
+      "id": "61559439",
+      "start": 3,
+      "username": "nvidia"
+     },
+     {
+      "end": 87,
+      "id": "1714580962569588736",
+      "start": 75,
+      "username": "deepseek_ai"
+     }
+    ],
+    "urls": [
+     {
+      "display_url": "pic.x.com/xAya22VOAE",
+      "end": 302,
+      "expanded_url": "https://x.com/ChinaSelect/status/2017337427723976946/video/1",
+      "media_key": "13_2017337368399761408",
+      "start": 279,
+      "url": "https://t.co/xAya22VOAE"
+     }
+    ]
+   },
+   "id": "2017337427723976946",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 151,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "As @nvidia ships millions of advanced H200 chips to Chinese companies like @deepseek_ai, American companies are reporting supply constraints of critical advanced chips thanks to shortages of key AI chip components like high bandwidth memory. \n\nWe should not be supplying the CCP https://t.co/xAya22VOAE"
+  },
+  {
+   "author_id": "1619059471484948480",
+   "conversation_id": "2017295489406816694",
+   "created_at": "2026-01-30T17:54:58.000Z",
+   "edit_history_tweet_ids": [
+    "2017295489406816694"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 53,
+      "id": "61559439",
+      "start": 46,
+      "username": "nvidia"
+     },
+     {
+      "end": 165,
+      "id": "2696643955",
+      "start": 152,
+      "username": "RepMoolenaar"
+     },
+     {
+      "end": 235,
+      "id": "1393335583834091521",
+      "start": 221,
+      "username": "howardlutnick"
+     },
+     {
+      "end": 269,
+      "id": "1714580962569588736",
+      "start": 257,
+      "username": "deepseek_ai"
+     }
+    ]
+   },
+   "id": "2017295489406816694",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 9,
+    "impression_count": 4455,
+    "like_count": 102,
+    "quote_count": 3,
+    "reply_count": 5,
+    "retweet_count": 42
+   },
+   "text": "China's move to greenlight major purchases of @nvidia's advanced H200 AI chips, including by DeepSeek—raises real national security concerns.\n\nChairman @RepMoolenaar has highlighted this risk in a letter to Commerce Sec. @howardlutnick, citing reports that @deepseek_ai used"
+  },
+  {
+   "author_id": "1619059471484948480",
+   "conversation_id": "2016967267129417902",
+   "created_at": "2026-01-29T20:10:44.000Z",
+   "edit_history_tweet_ids": [
+    "2016967267129417902"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 12,
+      "id": "61559439",
+      "start": 5,
+      "username": "nvidia"
+     },
+     {
+      "end": 134,
+      "id": "110541296",
+      "start": 122,
+      "username": "CommerceGov"
+     },
+     {
+      "end": 154,
+      "id": "1393335583834091521",
+      "start": 140,
+      "username": "howardlutnick"
+     },
+     {
+      "end": 276,
+      "id": "1714580962569588736",
+      "start": 264,
+      "username": "deepseek_ai"
+     }
+    ],
+    "urls": [
+     {
+      "display_url": "pic.x.com/uPzkurRmoa",
+      "end": 304,
+      "expanded_url": "https://x.com/ChinaSelect/status/2016967267129417902/photo/1",
+      "media_key": "3_2016966326670016512",
+      "start": 281,
+      "url": "https://t.co/uPzkurRmoa"
+     },
+     {
+      "display_url": "pic.x.com/uPzkurRmoa",
+      "end": 304,
+      "expanded_url": "https://x.com/ChinaSelect/status/2016967267129417902/photo/2",
+      "media_key": "3_2016966358546735104",
+      "start": 281,
+      "url": "https://t.co/uPzkurRmoa"
+     },
+     {
+      "display_url": "pic.x.com/uPzkurRmoa",
+      "end": 304,
+      "expanded_url": "https://x.com/ChinaSelect/status/2016967267129417902/photo/3",
+      "media_key": "3_2016966358869651456",
+      "start": 281,
+      "url": "https://t.co/uPzkurRmoa"
+     },
+     {
+      "display_url": "pic.x.com/uPzkurRmoa",
+      "end": 304,
+      "expanded_url": "https://x.com/ChinaSelect/status/2016967267129417902/photo/4",
+      "media_key": "3_2016966358873833472",
+      "start": 281,
+      "url": "https://t.co/uPzkurRmoa"
+     }
+    ]
+   },
+   "id": "2016967267129417902",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 82,
+    "impression_count": 101001,
+    "like_count": 577,
+    "quote_count": 23,
+    "reply_count": 24,
+    "retweet_count": 196
+   },
+   "text": "When @nvidia technology ends up powering China's military, that’s not innovation; it's a security failure.\n\nOur letter to @CommerceGov Sec. @howardlutnick makes clear there’s no such thing as a “purely civilian” AI company in China. NVIDIA's products were used by @deepseek_ai and https://t.co/uPzkurRmoa"
+  },
+  {
+   "author_id": "75367781",
+   "conversation_id": "2014096882235040229",
+   "created_at": "2026-01-21T22:04:51.000Z",
+   "edit_history_tweet_ids": [
+    "2014096882235040229"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 15,
+      "id": "1619059471484948480",
+      "start": 3,
+      "username": "ChinaSelect"
+     }
+    ]
+   },
+   "id": "2014096882235040229",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 0,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 26
+   },
+   "referenced_tweets": [
+    {
+     "id": "2014096455506571429",
+     "type": "retweeted"
+    }
+   ],
+   "text": "RT @ChinaSelect: Advanced semiconductors are a strategic chokepoint in U.S.-China competition. The AI OVERWATCH Act will ensure American AI…"
+  },
+  {
+   "author_id": "1619059471484948480",
+   "conversation_id": "2014096455506571429",
+   "created_at": "2026-01-21T22:03:09.000Z",
+   "edit_history_tweet_ids": [
+    "2014096455506571429"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 239,
+      "id": "2696643955",
+      "start": 226,
+      "username": "RepMoolenaar"
+     }
+    ],
+    "urls": [
+     {
+      "display_url": "pic.x.com/jXp5X2P0Br",
+      "end": 297,
+      "expanded_url": "https://x.com/ChinaSelect/status/2014096455506571429/photo/1",
+      "media_key": "3_2014096330096873472",
+      "start": 274,
+      "url": "https://t.co/jXp5X2P0Br"
+     }
+    ]
+   },
+   "id": "2014096455506571429",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 5,
+    "impression_count": 4575,
+    "like_count": 66,
+    "quote_count": 4,
+    "reply_count": 5,
+    "retweet_count": 26
+   },
+   "text": "Advanced semiconductors are a strategic chokepoint in U.S.-China competition. The AI OVERWATCH Act will ensure American AI innovation strengthens the U.S. and its allies, not China’s military or economic ambitions. \n\nChairman @RepMoolenaar's statement on its passage out of https://t.co/jXp5X2P0Br"
+  },
+  {
+   "author_id": "1501588745103060993",
+   "conversation_id": "2014085552165863633",
+   "created_at": "2026-01-21T21:19:50.000Z",
+   "edit_history_tweet_ids": [
+    "2014085552165863633"
+   ],
+   "id": "2014085552165863633",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 3385,
+    "like_count": 11,
+    "quote_count": 2,
+    "reply_count": 0,
+    "retweet_count": 2
+   },
+   "text": "The AI Overwatch Act is vital to the future stability and security of not just the United States but the globe, and codifies President Trump’s own call for stronger national security measures when dealing with China. The model laid out in this bill is not new. The advanced"
+  },
+  {
+   "author_id": "75367781",
+   "conversation_id": "2014064051039457326",
+   "created_at": "2026-01-21T19:54:23.000Z",
+   "edit_history_tweet_ids": [
+    "2014064014360269056",
+    "2014064051039457326"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 14,
+      "id": "814103950404239360",
+      "start": 1,
+      "username": "RepBrianMast"
+     }
+    ],
+    "urls": [
+     {
+      "display_url": "pic.x.com/gq1DRlKdXf",
+      "end": 301,
+      "expanded_url": "https://x.com/HouseForeignGOP/status/2014064051039457326/video/1",
+      "media_key": "13_2014062937766334464",
+      "start": 278,
+      "url": "https://t.co/gq1DRlKdXf"
+     }
+    ]
+   },
+   "id": "2014064051039457326",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 15,
+    "impression_count": 90805,
+    "like_count": 167,
+    "quote_count": 7,
+    "reply_count": 50,
+    "retweet_count": 49
+   },
+   "text": ".@RepBrianMast: We are in an AI Arms Race with China—Any 🇺🇸 advanced AI chip exported to China can and will be used against us and our allies.\n\nMy bill will keep our advanced AI chips out of the hands of Chinese commies and further boost President Trump’s America First agenda. https://t.co/gq1DRlKdXf"
+  },
+  {
+   "author_id": "75367781",
+   "conversation_id": "2014064014360269056",
+   "created_at": "2026-01-21T19:54:15.000Z",
+   "edit_history_tweet_ids": [
+    "2014064014360269056",
+    "2014064051039457326"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 14,
+      "id": "814103950404239360",
+      "start": 1,
+      "username": "RepBrianMast"
+     }
+    ],
+    "urls": [
+     {
+      "display_url": "pic.x.com/CB8fr9wC5v",
+      "end": 303,
+      "expanded_url": "https://x.com/HouseForeignGOP/status/2014064014360269056/video/1",
+      "media_key": "13_2014062937766334464",
+      "start": 280,
+      "url": "https://t.co/CB8fr9wC5v"
+     }
+    ]
+   },
+   "id": "2014064014360269056",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 90,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": ".@RepBrianMast: We are in an AI Arms Race with China—Any 🇺🇸 advanced AI chip exported to China can and will be used against us and our allies.\n\nThis bill will keep our advanced AI chips out of the hands of Chinese commies and further boost President Trump’s America First agenda. https://t.co/CB8fr9wC5v"
+  },
+  {
+   "author_id": "1619059471484948480",
+   "conversation_id": "2013729217775591561",
+   "created_at": "2026-01-20T21:43:53.000Z",
+   "edit_history_tweet_ids": [
+    "2013729217775591561"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "nextgov.com/cybersecurity/…",
+      "end": 141,
+      "expanded_url": "https://www.nextgov.com/cybersecurity/2026/01/lawmaker-worries-nsf-program-loophole-enables-chinese-institutions-access-us-backed-computing-resources/410759/?oref=ng-author-river",
+      "start": 118,
+      "status": 200,
+      "unwound_url": "https://www.nextgov.com/cybersecurity/2026/01/lawmaker-worries-nsf-program-loophole-enables-chinese-institutions-access-us-backed-computing-resources/410759/?oref=ng-author-river",
+      "url": "https://t.co/e7reFMcMrU"
+     }
+    ]
+   },
+   "id": "2013729217775591561",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 6,
+    "impression_count": 3359,
+    "like_count": 54,
+    "quote_count": 2,
+    "reply_count": 3,
+    "retweet_count": 17
+   },
+   "text": "China is accessing some of the best chips in the world through U.S. supercomputers. \n\nWe're calling on NSF to fix it.\nhttps://t.co/e7reFMcMrU"
+  },
+  {
+   "author_id": "75367781",
+   "conversation_id": "2013621335671402938",
+   "created_at": "2026-01-20T14:35:12.000Z",
+   "edit_history_tweet_ids": [
+    "2013621335671402938"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 15,
+      "id": "1344677401465397249",
+      "start": 3,
+      "username": "RepYoungKim"
+     }
+    ]
+   },
+   "id": "2013621335671402938",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 0,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 21
+   },
+   "referenced_tweets": [
+    {
+     "id": "2013459944394080274",
+     "type": "retweeted"
+    }
+   ],
+   "text": "RT @RepYoungKim: Xi Jinping’s export controls were a wake-up call. Now we’re wide awake &amp; answering with action. The DOMINANCE Act is our a…"
+  },
+  {
+   "author_id": "1619059471484948480",
+   "conversation_id": "2012283309502410957",
+   "created_at": "2026-01-16T21:58:22.000Z",
+   "edit_history_tweet_ids": [
+    "2012283309502410957"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 13,
+      "id": "815966620300480514",
+      "start": 3,
+      "username": "ChairmanG"
+     }
+    ]
+   },
+   "id": "2012283309502410957",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 0,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 52
+   },
+   "referenced_tweets": [
+    {
+     "id": "2011944720730145077",
+     "type": "retweeted"
+    }
+   ],
+   "text": "RT @ChairmanG: Great news. This is a massive announcement that will help reshore America’s semiconductor industry and strengthen our econom…"
+  },
+  {
+   "author_id": "75367781",
+   "conversation_id": "2011820980159529277",
+   "created_at": "2026-01-15T15:21:14.000Z",
+   "edit_history_tweet_ids": [
+    "2011820980159529277"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 13,
+      "id": "233949261",
+      "start": 1,
+      "username": "RepHuizenga"
+     }
+    ],
+    "urls": [
+     {
+      "display_url": "pic.x.com/Uoi1FXDwY0",
+      "end": 237,
+      "expanded_url": "https://x.com/HouseForeignGOP/status/2011820980159529277/video/1",
+      "media_key": "13_2011819930291728384",
+      "start": 214,
+      "url": "https://t.co/Uoi1FXDwY0"
+     }
+    ]
+   },
+   "id": "2011820980159529277",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 2,
+    "impression_count": 4330,
+    "like_count": 65,
+    "quote_count": 1,
+    "reply_count": 15,
+    "retweet_count": 21
+   },
+   "text": ".@RepHuizenga: China may need advanced chips from the United States currently, but they may soon use that technology to build their own advanced chips.\n\nTheir goal is to drive American companies out of the market. https://t.co/Uoi1FXDwY0"
+  },
+  {
+   "author_id": "75367781",
+   "conversation_id": "2011461282583478272",
+   "created_at": "2026-01-14T15:31:55.000Z",
+   "edit_history_tweet_ids": [
+    "2011461175624839424",
+    "2011461282583478272"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 22,
+      "id": "814103950404239360",
+      "start": 9,
+      "username": "RepBrianMast"
+     }
+    ],
+    "urls": [
+     {
+      "display_url": "pic.x.com/h2GweimHo1",
+      "end": 289,
+      "expanded_url": "https://x.com/HouseForeignGOP/status/2011461282583478272/video/1",
+      "media_key": "13_2011458531262971904",
+      "start": 266,
+      "url": "https://t.co/h2GweimHo1"
+     }
+    ]
+   },
+   "id": "2011461282583478272",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 6,
+    "impression_count": 21327,
+    "like_count": 145,
+    "quote_count": 6,
+    "reply_count": 24,
+    "retweet_count": 22
+   },
+   "text": "Chairman @RepBrianMast: Just as Congress provides oversight when selling missiles to foreign militaries, there should be congressional oversight when we sell advanced chips abroad.\n\nWe want to enable the greatest AI capabilities for the United States—not for China. https://t.co/h2GweimHo1"
+  },
+  {
+   "author_id": "75367781",
+   "conversation_id": "2011461175624839424",
+   "created_at": "2026-01-14T15:31:30.000Z",
+   "edit_history_tweet_ids": [
+    "2011461175624839424",
+    "2011461282583478272"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "pic.x.com/POGjwP4yiW",
+      "end": 265,
+      "expanded_url": "https://x.com/HouseForeignGOP/status/2011461175624839424/video/1",
+      "media_key": "13_2011458531262971904",
+      "start": 242,
+      "url": "https://t.co/POGjwP4yiW"
+     }
+    ]
+   },
+   "id": "2011461175624839424",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 119,
+    "like_count": 1,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "Just as Congress provides oversight when selling missiles to foreign militaries, there should be congressional oversight when we sell advanced chips abroad.\n\nWe want to enable the greatest AI capabilities for the United States—not for China. https://t.co/POGjwP4yiW"
+  },
+  {
+   "author_id": "1619059471484948480",
+   "conversation_id": "2011136165756453030",
+   "created_at": "2026-01-13T18:00:01.000Z",
+   "edit_history_tweet_ids": [
+    "2011136165756453030"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "pic.x.com/wTzwgKi4KE",
+      "end": 298,
+      "expanded_url": "https://x.com/ChinaSelect/status/2011136165756453030/photo/1",
+      "media_key": "3_2011133449847947266",
+      "start": 275,
+      "url": "https://t.co/wTzwgKi4KE"
+     }
+    ]
+   },
+   "id": "2011136165756453030",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 12,
+    "impression_count": 3773,
+    "like_count": 81,
+    "quote_count": 2,
+    "reply_count": 5,
+    "retweet_count": 34
+   },
+   "text": "Republicans and Democrats on the Select Committee on China are leading efforts to protect our technology from China. The Chip Security Act is bipartisan legislation aimed at preventing U.S.-made advanced AI chips from being diverted to China.\n\nThis cross-party effort closes https://t.co/wTzwgKi4KE"
+  },
+  {
+   "author_id": "1619059471484948480",
+   "conversation_id": "2011101102435917853",
+   "created_at": "2026-01-13T15:40:41.000Z",
+   "edit_history_tweet_ids": [
+    "2011101102435917853"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 103,
+      "id": "2696643955",
+      "start": 90,
+      "username": "RepMoolenaar"
+     },
+     {
+      "end": 146,
+      "id": "814179031956488192",
+      "start": 130,
+      "username": "CongressmanRaja"
+     }
+    ]
+   },
+   "id": "2011101102435917853",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 6,
+    "impression_count": 3868,
+    "like_count": 76,
+    "quote_count": 1,
+    "reply_count": 4,
+    "retweet_count": 24
+   },
+   "text": "Bipartisanship has been crucial to the success of the Select Committee. \n\nLed by Chairman @RepMoolenaar (R-MI) and Ranking Member @CongressmanRaja Krishnamoorthi (D-IL), the Committee demanded transparency from Futurewei Technologies, a Chinese tech firm with ties to Huawei"
+  },
+  {
+   "author_id": "75367781",
+   "conversation_id": "2010881608765866326",
+   "created_at": "2026-01-13T01:08:30.000Z",
+   "edit_history_tweet_ids": [
+    "2010881608765866326"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "x.com/RepMikeLawler/…",
+      "end": 233,
+      "expanded_url": "https://twitter.com/RepMikeLawler/status/2010877136228200741",
+      "start": 210,
+      "url": "https://t.co/YKDVuRFLQe"
+     }
+    ]
+   },
+   "id": "2010881608765866326",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 2,
+    "impression_count": 7849,
+    "like_count": 78,
+    "quote_count": 1,
+    "reply_count": 5,
+    "retweet_count": 12
+   },
+   "referenced_tweets": [
+    {
+     "id": "2010877136228200741",
+     "type": "quoted"
+    }
+   ],
+   "text": "Proud to see the overwhelming support for this bill. We cannot allow China to exploit export control loopholes to gain the upper hand in AI. This is how we maintain American dominance and win the AI Arms Race. https://t.co/YKDVuRFLQe"
+  },
+  {
+   "author_id": "1619059471484948480",
+   "conversation_id": "2009401952963088512",
+   "created_at": "2026-01-08T23:08:53.000Z",
+   "edit_history_tweet_ids": [
+    "2009401952963088512"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 140,
+      "id": "2696643955",
+      "start": 127,
+      "username": "RepMoolenaar"
+     }
+    ],
+    "urls": [
+     {
+      "display_url": "pic.x.com/zZYOmd9eLT",
+      "end": 291,
+      "expanded_url": "https://x.com/ChinaSelect/status/2009401952963088512/photo/1",
+      "media_key": "3_2009400322779717633",
+      "start": 268,
+      "url": "https://t.co/zZYOmd9eLT"
+     }
+    ]
+   },
+   "id": "2009401952963088512",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 5,
+    "impression_count": 4256,
+    "like_count": 75,
+    "quote_count": 3,
+    "reply_count": 7,
+    "retweet_count": 34
+   },
+   "text": "Today, the House passed a bipartisan funding package which included critical national security policies championed by Chairman @RepMoolenaar and this Select Committee. \n\nKey Select Committee Wins Include:\n- $44 million increase for the Bureau of Industry and Security https://t.co/zZYOmd9eLT"
+  },
+  {
+   "author_id": "1619059471484948480",
+   "conversation_id": "2009049491190763594",
+   "created_at": "2026-01-07T23:48:19.000Z",
+   "edit_history_tweet_ids": [
+    "2009049491190763594"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "pic.x.com/GT6PZRJ14l",
+      "end": 291,
+      "expanded_url": "https://x.com/ChinaSelect/status/2009049491190763594/photo/1",
+      "media_key": "3_2009049267822833664",
+      "start": 268,
+      "url": "https://t.co/GT6PZRJ14l"
+     }
+    ]
+   },
+   "id": "2009049491190763594",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 17,
+    "impression_count": 25952,
+    "like_count": 179,
+    "quote_count": 13,
+    "reply_count": 9,
+    "retweet_count": 68
+   },
+   "text": "The Select Committee on China has delivered major bipartisan victories—advancing outbound capital reform, passing BIOSECURE, standing firmly with Taiwan, and exposing how U.S. semiconductor sales have fueled China’s military.\n\nThat’s bipartisan oversight with impact. https://t.co/GT6PZRJ14l"
+  },
+  {
+   "author_id": "1619059471484948480",
+   "conversation_id": "2008569894896333052",
+   "created_at": "2026-01-06T16:02:35.000Z",
+   "edit_history_tweet_ids": [
+    "2008569894896333052"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 22,
+      "id": "2696643955",
+      "start": 9,
+      "username": "RepMoolenaar"
+     },
+     {
+      "end": 46,
+      "id": "1017379941095223296",
+      "start": 30,
+      "username": "ReaganInstitute"
+     },
+     {
+      "end": 62,
+      "id": "26598353",
+      "start": 49,
+      "username": "RogerZakheim"
+     }
+    ]
+   },
+   "id": "2008569894896333052",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 3,
+    "impression_count": 4194,
+    "like_count": 49,
+    "quote_count": 1,
+    "reply_count": 5,
+    "retweet_count": 22
+   },
+   "text": "Chairman @RepMoolenaar joined @ReaganInstitute's @RogerZakheim to discuss the Select Committee’s work confronting the CCP's efforts to exploit advanced chips and AI to expand control at home and project power abroad.\n\nFrom AI to advanced chips, the CCP is racing to steal, scale,"
+  },
+  {
+   "author_id": "1619059471484948480",
+   "conversation_id": "2005725507367690378",
+   "created_at": "2025-12-29T19:40:00.000Z",
+   "edit_history_tweet_ids": [
+    "2005725507367690378"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "x.com/ChinaSelect/st…",
+      "end": 259,
+      "expanded_url": "https://x.com/ChinaSelect/status/1998498693968965855?s=20",
+      "start": 236,
+      "url": "https://t.co/twnmKmYsaE"
+     },
+     {
+      "display_url": "pic.x.com/rml5XcCPel",
+      "end": 283,
+      "expanded_url": "https://x.com/ChinaSelect/status/2005725507367690378/photo/1",
+      "media_key": "3_2002113391897223169",
+      "start": 260,
+      "url": "https://t.co/rml5XcCPel"
+     }
+    ]
+   },
+   "id": "2005725507367690378",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 6,
+    "impression_count": 4854,
+    "like_count": 75,
+    "quote_count": 3,
+    "reply_count": 8,
+    "retweet_count": 22
+   },
+   "referenced_tweets": [
+    {
+     "id": "1998498693968965855",
+     "type": "quoted"
+    }
+   ],
+   "text": "This year, we thanked federal law enforcement for stopping a major China-linked chip smuggling network. \n\nWe must remain vigilant in fighting the smuggling and theft of American advanced AI technologies to China and other adversaries.\n\nhttps://t.co/twnmKmYsaE https://t.co/rml5XcCPel"
+  },
+  {
+   "author_id": "1619059471484948480",
+   "conversation_id": "2005720097235833138",
+   "created_at": "2025-12-29T19:18:30.000Z",
+   "edit_history_tweet_ids": [
+    "2005720097235833138"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "x.com/ChinaSelect/st…",
+      "end": 267,
+      "expanded_url": "https://x.com/ChinaSelect/status/1998398247656706429?s=20",
+      "start": 244,
+      "url": "https://t.co/TTz39sK3XG"
+     },
+     {
+      "display_url": "pic.x.com/Mcy7cnkjPX",
+      "end": 291,
+      "expanded_url": "https://x.com/ChinaSelect/status/2005720097235833138/photo/1",
+      "media_key": "3_2002110670733529088",
+      "start": 268,
+      "url": "https://t.co/Mcy7cnkjPX"
+     }
+    ]
+   },
+   "id": "2005720097235833138",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 8,
+    "impression_count": 8977,
+    "like_count": 69,
+    "quote_count": 3,
+    "reply_count": 5,
+    "retweet_count": 23
+   },
+   "referenced_tweets": [
+    {
+     "id": "1998398247656706429",
+     "type": "quoted"
+    }
+   ],
+   "text": "Next in our ‘Select Committee Wrapped’ series, AI and the chip race.  \n\nAI was at the top of the agenda this year and will continue to be a critical issue moving forwards. This was highlighted by the recent news regarding Nvidia’s H200 chips.\n\nhttps://t.co/TTz39sK3XG https://t.co/Mcy7cnkjPX"
+  },
+  {
+   "author_id": "1619059471484948480",
+   "conversation_id": "2005420498155373055",
+   "created_at": "2025-12-28T23:28:00.000Z",
+   "edit_history_tweet_ids": [
+    "2005420498155373055"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "pic.x.com/7SSywyUXRp",
+      "end": 301,
+      "expanded_url": "https://x.com/ChinaSelect/status/2005420498155373055/photo/1",
+      "media_key": "3_2002093491480850432",
+      "start": 278,
+      "url": "https://t.co/7SSywyUXRp"
+     }
+    ]
+   },
+   "id": "2005420498155373055",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 52,
+    "impression_count": 26534,
+    "like_count": 262,
+    "quote_count": 19,
+    "reply_count": 31,
+    "retweet_count": 137
+   },
+   "text": "U.S. Congress Investigates How Western Tech Is Helping China\n\nIn October 2025, the Select Committee on China’s groundbreaking report Selling the Forges of the Future uncovered troubling evidence that major American and allied semiconductor manufacturers have:\n\n➡️ Sold critical https://t.co/7SSywyUXRp"
+  },
+  {
+   "author_id": "1619059471484948480",
+   "conversation_id": "2003140196833911078",
+   "created_at": "2025-12-22T16:26:54.000Z",
+   "edit_history_tweet_ids": [
+    "2003140196833911078"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 225,
+      "id": "61559439",
+      "start": 218,
+      "username": "nvidia"
+     }
+    ]
+   },
+   "id": "2003140196833911078",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 58,
+    "impression_count": 41683,
+    "like_count": 506,
+    "quote_count": 13,
+    "reply_count": 58,
+    "retweet_count": 125
+   },
+   "text": "Nvidia’s H200s are far better than what China can produce domestically, both in capability and scale. China will use these highly advanced chips to strengthen its military capabilities and totalitarian surveillance. \n\n@nvidia should be under no illusions – China will rip off its"
+  },
+  {
+   "author_id": "1619059471484948480",
+   "conversation_id": "2003111533979836620",
+   "created_at": "2025-12-22T14:33:00.000Z",
+   "edit_history_tweet_ids": [
+    "2003111533979836620"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "pic.x.com/ZFXDrgB6hw",
+      "end": 301,
+      "expanded_url": "https://x.com/ChinaSelect/status/2003111533979836620/photo/1",
+      "media_key": "3_2002081318859862016",
+      "start": 278,
+      "url": "https://t.co/ZFXDrgB6hw"
+     }
+    ]
+   },
+   "id": "2003111533979836620",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 40,
+    "impression_count": 14639,
+    "like_count": 199,
+    "quote_count": 8,
+    "reply_count": 18,
+    "retweet_count": 90
+   },
+   "text": "Year in Review: U.S.–China AI Competition\n\nIn April 2025, the Select Committee released a bipartisan investigation titled “DeepSeek Unmasked: Exposing the CCP’s Latest Tool for Spying, Stealing, and Subverting U.S. Export Control Restrictions.” \n\nThis investigation underscored https://t.co/ZFXDrgB6hw"
+  },
+  {
+   "author_id": "1619059471484948480",
+   "conversation_id": "2002114214127886424",
+   "created_at": "2025-12-19T20:30:00.000Z",
+   "edit_history_tweet_ids": [
+    "2002114214127886424"
+   ],
+   "id": "2002114214127886424",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 76,
+    "impression_count": 55336,
+    "like_count": 660,
+    "quote_count": 28,
+    "reply_count": 116,
+    "retweet_count": 231
+   },
+   "text": "\"It is no surprise that the CCP is doing everything in its power to steal the technology that makes advanced AI chips possible. The U.S. and its allies must cut off the CCPs methods. That means controlling not just the end products, but the critical components and supply chains"
+  },
+  {
+   "author_id": "1619059471484948480",
+   "conversation_id": "2002063346590425550",
+   "created_at": "2025-12-19T17:07:53.000Z",
+   "edit_history_tweet_ids": [
+    "2002063346590425550"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 22,
+      "id": "2696643955",
+      "start": 9,
+      "username": "RepMoolenaar"
+     },
+     {
+      "end": 92,
+      "id": "814103950404239360",
+      "start": 79,
+      "username": "RepBrianMast"
+     }
+    ],
+    "urls": [
+     {
+      "display_url": "pic.x.com/AqFLLbOlCM",
+      "end": 117,
+      "expanded_url": "https://x.com/ChinaSelect/status/2002063346590425550/photo/1",
+      "media_key": "3_2002062939453284353",
+      "start": 94,
+      "url": "https://t.co/AqFLLbOlCM"
+     },
+     {
+      "display_url": "x.com/HouseForeignGO…",
+      "end": 141,
+      "expanded_url": "https://twitter.com/HouseForeignGOP/status/2002059420579348569",
+      "start": 118,
+      "url": "https://t.co/uNMpDHYPXu"
+     }
+    ]
+   },
+   "id": "2002063346590425550",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 6,
+    "impression_count": 4130,
+    "like_count": 43,
+    "quote_count": 0,
+    "reply_count": 3,
+    "retweet_count": 12
+   },
+   "referenced_tweets": [
+    {
+     "id": "2002059420579348569",
+     "type": "quoted"
+    }
+   ],
+   "text": "Chairman @RepMoolenaar on the introduction of the AI OVERWATCH Act by Chairman @RepBrianMast: https://t.co/AqFLLbOlCM https://t.co/uNMpDHYPXu"
+  },
+  {
+   "author_id": "75367781",
+   "conversation_id": "2002059420579348569",
+   "created_at": "2025-12-19T16:52:16.000Z",
+   "edit_history_tweet_ids": [
+    "2002059420579348569"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "description": "Washington D.C. - Today, House Foreign Affairs Committee Chairman Brian Mast introduced the AI OVERWATCH Act. This bill ensures congressional oversight keeps pace with advancing technology, blocks adversary militaries from accessing weapon-enabling AI, and accelerates American AI exports to allies and partners around the world.",
+      "display_url": "foreignaffairs.house.gov/news/press-rel…",
+      "end": 267,
+      "expanded_url": "https://foreignaffairs.house.gov/news/press-releases/chairman-mast-introduces-ai-overwatch-act-to-secure-america-s-technological-dominance",
+      "images": [
+       {
+        "height": 2084,
+        "url": "https://pbs.twimg.com/news_img/2126477484510044160/211a5WKg?format=jpg&name=orig",
+        "width": 2084
+       },
+       {
+        "height": 150,
+        "url": "https://pbs.twimg.com/news_img/2126477484510044160/211a5WKg?format=jpg&name=150x150",
+        "width": 150
+       }
+      ],
+      "start": 244,
+      "status": 200,
+      "title": "Chairman Mast Introduces AI OVERWATCH Act to Secure America’s Technological Dominance | Republican Foreign Affairs Committee",
+      "unwound_url": "https://foreignaffairs.house.gov/news/press-releases/chairman-mast-introduces-ai-overwatch-act-to-secure-america-s-technological-dominance",
+      "url": "https://t.co/JGlI56Xy7t"
+     }
+    ]
+   },
+   "id": "2002059420579348569",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 7,
+    "impression_count": 31225,
+    "like_count": 38,
+    "quote_count": 13,
+    "reply_count": 6,
+    "retweet_count": 11
+   },
+   "text": "The AI OVERWATCH Act ensures Congress has oversight over the sale of advanced AI chips to adversary nations, just as it does with arms sales. It also accelerates exports of American AI to allies and partners. America must win the AI arms race.\nhttps://t.co/JGlI56Xy7t"
+  },
+  {
+   "author_id": "75367781",
+   "conversation_id": "2002040923941744916",
+   "created_at": "2025-12-19T15:38:47.000Z",
+   "edit_history_tweet_ids": [
+    "2002040923941744916"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 18,
+      "id": "1011617831069372420",
+      "start": 3,
+      "username": "ConnorPfeiffer"
+     }
+    ]
+   },
+   "id": "2002040923941744916",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 0,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 6
+   },
+   "referenced_tweets": [
+    {
+     "id": "2002032337236725879",
+     "type": "retweeted"
+    }
+   ],
+   "text": "RT @ConnorPfeiffer: America's cutting-edge chips and advanced technology must never be used to power the AI systems that support China's mi…"
+  },
+  {
+   "author_id": "1619059471484948480",
+   "conversation_id": "2001653679066107965",
+   "created_at": "2025-12-18T14:00:00.000Z",
+   "edit_history_tweet_ids": [
+    "2001653679066107965"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 22,
+      "id": "2696643955",
+      "start": 9,
+      "username": "RepMoolenaar"
+     },
+     {
+      "end": 63,
+      "id": "1613459636",
+      "start": 51,
+      "username": "emoctezumab"
+     }
+    ],
+    "urls": [
+     {
+      "display_url": "pic.x.com/IQ9o67jLqc",
+      "end": 259,
+      "expanded_url": "https://x.com/ChinaSelect/status/2001653679066107965/photo/1",
+      "media_key": "3_2001426817517789185",
+      "start": 236,
+      "url": "https://t.co/IQ9o67jLqc"
+     }
+    ]
+   },
+   "id": "2001653679066107965",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 1,
+    "impression_count": 1988,
+    "like_count": 50,
+    "quote_count": 0,
+    "reply_count": 2,
+    "retweet_count": 12
+   },
+   "text": "Chairman @RepMoolenaar met with Mexican Ambassador @emoctezumab to discuss moving critical automotive and semiconductor supply chains away from China, while strengthening cooperation with Mexico on security and counter-narcotics. 🇺🇸🤝🇲🇽 https://t.co/IQ9o67jLqc"
+  },
+  {
+   "author_id": "1619059471484948480",
+   "conversation_id": "1999170489529348198",
+   "created_at": "2025-12-11T17:32:42.000Z",
+   "edit_history_tweet_ids": [
+    "1999170489529348198"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 16,
+      "id": "1603470469608374272",
+      "start": 3,
+      "username": "RepNateMoran"
+     }
+    ]
+   },
+   "id": "1999170489529348198",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 0,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 14
+   },
+   "referenced_tweets": [
+    {
+     "id": "1999170032878690553",
+     "type": "retweeted"
+    }
+   ],
+   "text": "RT @RepNateMoran: China’s expanding power grid is now an AI weapon. America leads in chips, but we need the energy infrastructure to match…"
+  },
+  {
+   "author_id": "1619059471484948480",
+   "conversation_id": "1998423087532945852",
+   "created_at": "2025-12-09T21:03:32.000Z",
+   "edit_history_tweet_ids": [
+    "1998498772666429950"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 4,
+      "id": "17629860",
+      "start": 0,
+      "username": "FBI"
+     },
+     {
+      "end": 16,
+      "id": "211635204",
+      "start": 5,
+      "username": "NewYorkFBI"
+     },
+     {
+      "end": 116,
+      "id": "17629860",
+      "start": 112,
+      "username": "FBI"
+     },
+     {
+      "end": 136,
+      "id": "73181712",
+      "start": 121,
+      "username": "TheJusticeDept"
+     }
+    ]
+   },
+   "id": "1998498772666429950",
+   "in_reply_to_user_id": "17629860",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 21,
+    "impression_count": 40343,
+    "like_count": 314,
+    "quote_count": 10,
+    "reply_count": 9,
+    "retweet_count": 77
+   },
+   "referenced_tweets": [
+    {
+     "id": "1998423087532945852",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@FBI @NewYorkFBI China’s proxies were caught trying to funnel world-leading U.S. AI chips to the CCP. Thanks to @FBI and @TheJusticeDept, this dangerous scheme has been stopped. The Select Committee will keep pushing for tougher enforcement to ensure the CCP can’t steal the innovations American"
+  },
+  {
+   "author_id": "1619059471484948480",
+   "conversation_id": "1998498693968965855",
+   "created_at": "2025-12-09T21:03:13.000Z",
+   "edit_history_tweet_ids": [
+    "1998498693968965855"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 99,
+      "id": "17629860",
+      "start": 95,
+      "username": "FBI"
+     },
+     {
+      "end": 119,
+      "id": "73181712",
+      "start": 104,
+      "username": "TheJusticeDept"
+     }
+    ],
+    "urls": [
+     {
+      "display_url": "x.com/FBI/status/199…",
+      "end": 302,
+      "expanded_url": "https://twitter.com/FBI/status/1998423087532945852",
+      "start": 279,
+      "url": "https://t.co/8Agluebv5x"
+     }
+    ]
+   },
+   "id": "1998498693968965855",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 79,
+    "impression_count": 94239,
+    "like_count": 1171,
+    "quote_count": 28,
+    "reply_count": 52,
+    "retweet_count": 400
+   },
+   "referenced_tweets": [
+    {
+     "id": "1998423087532945852",
+     "type": "quoted"
+    }
+   ],
+   "text": "China’s proxies were caught trying to funnel world-leading U.S. AI chips to the CCP. Thanks to @FBI and @TheJusticeDept, this dangerous scheme has been stopped. The Select Committee will keep pushing for tougher enforcement to ensure the CCP can’t steal the innovations American https://t.co/8Agluebv5x"
+  },
+  {
+   "author_id": "1619059471484948480",
+   "conversation_id": "1998398247656706429",
+   "created_at": "2025-12-09T14:24:05.000Z",
+   "edit_history_tweet_ids": [
+    "1998398247656706429"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 196,
+      "id": "61559439",
+      "start": 189,
+      "username": "nvidia"
+     }
+    ]
+   },
+   "id": "1998398247656706429",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 116,
+    "impression_count": 191963,
+    "like_count": 1172,
+    "quote_count": 62,
+    "reply_count": 124,
+    "retweet_count": 351
+   },
+   "text": "Right now, China is far behind the United States in chips that power the AI race. \n\nBecause the H200s are far better than what China can produce domestically, both in capability and scale, @nvidia selling these chips to China could help it catch up to America in total compute."
+  },
+  {
+   "author_id": "1619059471484948480",
+   "conversation_id": "1998217339201085911",
+   "created_at": "2025-12-09T02:25:13.000Z",
+   "edit_history_tweet_ids": [
+    "1998217339201085911"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 17,
+      "id": "1960171581847547904",
+      "start": 3,
+      "username": "ChrisRMcGuire"
+     }
+    ]
+   },
+   "id": "1998217339201085911",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 0,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 164
+   },
+   "referenced_tweets": [
+    {
+     "id": "1998203019033489820",
+     "type": "retweeted"
+    }
+   ],
+   "text": "RT @ChrisRMcGuire: Incredible quote from DOJ's press release earlier today, describing the operation that DOJ disrupted to smuggle H100/H20…"
+  },
+  {
+   "author_id": "1619059471484948480",
+   "conversation_id": "1996345533896826918",
+   "created_at": "2025-12-03T22:27:20.000Z",
+   "edit_history_tweet_ids": [
+    "1996345533896826918"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "pic.x.com/dYVRtVZKLj",
+      "end": 302,
+      "expanded_url": "https://x.com/ChinaSelect/status/1996345533896826918/photo/1",
+      "media_key": "3_1996345139413880833",
+      "start": 279,
+      "url": "https://t.co/dYVRtVZKLj"
+     }
+    ]
+   },
+   "id": "1996345533896826918",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 21,
+    "impression_count": 19397,
+    "like_count": 187,
+    "quote_count": 4,
+    "reply_count": 15,
+    "retweet_count": 85
+   },
+   "text": "Today, the Select Committee is proud to support the bipartisan Stop Stealing Our Chips Act. \n\nThis legislation strengthens America’s defenses against the illegal smuggling of advanced U.S. AI chips and sensitive technologies into China.\n\nAmerica leads the world in semiconductor https://t.co/dYVRtVZKLj"
+  },
+  {
+   "author_id": "1619059471484948480",
+   "conversation_id": "1996279548732952664",
+   "created_at": "2025-12-03T18:05:08.000Z",
+   "edit_history_tweet_ids": [
+    "1996279548732952664"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 19,
+      "id": "1607422757670641665",
+      "start": 3,
+      "username": "CongressmanKean"
+     }
+    ]
+   },
+   "id": "1996279548732952664",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 2,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 16
+   },
+   "referenced_tweets": [
+    {
+     "id": "1996279215621046661",
+     "type": "retweeted"
+    }
+   ],
+   "text": "RT @CongressmanKean: China is actively working to circumvent U.S. export control laws and illegally obtain American-made AI chips. \n\nI intr…"
+  },
+  {
+   "author_id": "75367781",
+   "conversation_id": "1993344769905356891",
+   "created_at": "2025-11-25T15:43:22.000Z",
+   "edit_history_tweet_ids": [
+    "1993344769905356891"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "x.com/HouseForeignGO…",
+      "end": 237,
+      "expanded_url": "https://twitter.com/HouseForeignGOP/status/1991949953736806740",
+      "start": 214,
+      "url": "https://t.co/Qlh3hp5ZNh"
+     }
+    ]
+   },
+   "id": "1993344769905356891",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 2,
+    "impression_count": 2244,
+    "like_count": 11,
+    "quote_count": 0,
+    "reply_count": 1,
+    "retweet_count": 3
+   },
+   "referenced_tweets": [
+    {
+     "id": "1991949953736806740",
+     "type": "quoted"
+    }
+   ],
+   "text": "How did 🇨🇳 China take advantage of export control loopholes in the United States? Because the United States under Biden opened the door for the communist regime to exploit our technology.\n\nCheck out this 🧵 thread: https://t.co/Qlh3hp5ZNh"
+  },
+  {
+   "author_id": "75367781",
+   "conversation_id": "1992984005327913088",
+   "created_at": "2025-11-24T15:49:49.000Z",
+   "edit_history_tweet_ids": [
+    "1992984005327913088"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "wired.com/story/smugglin…",
+      "end": 230,
+      "expanded_url": "https://www.wired.com/story/smuggling-supercomputers-china-nvidia-indictment/",
+      "start": 207,
+      "status": 200,
+      "unwound_url": "https://www.wired.com/story/smuggling-supercomputers-china-nvidia-indictment/",
+      "url": "https://t.co/ANRtVe9MHY"
+     }
+    ]
+   },
+   "id": "1992984005327913088",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 1989,
+    "like_count": 15,
+    "quote_count": 1,
+    "reply_count": 3,
+    "retweet_count": 7
+   },
+   "text": "China’s plan is to steal U.S. technology to win the AI arms race. We can’t let that happen. The Chip Security Act will increase visibility of the location of advanced chips worldwide to prevent smuggling. \n\nhttps://t.co/ANRtVe9MHY"
+  },
+  {
+   "author_id": "75367781",
+   "conversation_id": "1991949953736806740",
+   "created_at": "2025-11-21T19:20:54.000Z",
+   "edit_history_tweet_ids": [
+    "1991949962737803379"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "pic.x.com/b8BdNuX1Rb",
+      "end": 302,
+      "expanded_url": "https://x.com/HouseForeignGOP/status/1991949962737803379/video/1",
+      "media_key": "13_1991946416416038913",
+      "start": 279,
+      "url": "https://t.co/b8BdNuX1Rb"
+     }
+    ]
+   },
+   "id": "1991949962737803379",
+   "in_reply_to_user_id": "75367781",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 2075,
+    "like_count": 13,
+    "quote_count": 1,
+    "reply_count": 2,
+    "retweet_count": 7
+   },
+   "referenced_tweets": [
+    {
+     "id": "1991949961089450402",
+     "type": "replied_to"
+    }
+   ],
+   "text": "We did put up a fight: During his first term, President Trump successfully persuaded the Netherlands to block sales of vital machines to China.\n\nLikewise, we can apply important technological chokepoints on the CCP to prevent them from manufacturing leading-edge semiconductors. https://t.co/b8BdNuX1Rb"
+  },
+  {
+   "author_id": "75367781",
+   "conversation_id": "1991949953736806740",
+   "created_at": "2025-11-21T19:20:54.000Z",
+   "edit_history_tweet_ids": [
+    "1991949961089450402"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "pic.x.com/Jg1snNuA23",
+      "end": 300,
+      "expanded_url": "https://x.com/HouseForeignGOP/status/1991949961089450402/video/1",
+      "media_key": "13_1991946480454660096",
+      "start": 277,
+      "url": "https://t.co/Jg1snNuA23"
+     }
+    ]
+   },
+   "id": "1991949961089450402",
+   "in_reply_to_user_id": "75367781",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 341,
+    "like_count": 2,
+    "quote_count": 0,
+    "reply_count": 2,
+    "retweet_count": 2
+   },
+   "referenced_tweets": [
+    {
+     "id": "1991949959449419903",
+     "type": "replied_to"
+    }
+   ],
+   "text": "We trail in legacy chip production as well. 60% of all legacy fabrication plants built WORLDWIDE over the last two years were constructed in China.\n\nIn fact, China’s global share of legacy chip capacity is projected to rise from 34% in 2023 to 47% (!!) in 2027. Ours is at 4%. https://t.co/Jg1snNuA23"
+  },
+  {
+   "author_id": "75367781",
+   "conversation_id": "1991949953736806740",
+   "created_at": "2025-11-21T19:20:52.000Z",
+   "edit_history_tweet_ids": [
+    "1991949956177973465"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "pic.x.com/HndYgvhtZu",
+      "end": 304,
+      "expanded_url": "https://x.com/HouseForeignGOP/status/1991949956177973465/video/1",
+      "media_key": "13_1991946109778825216",
+      "start": 281,
+      "url": "https://t.co/HndYgvhtZu"
+     }
+    ]
+   },
+   "id": "1991949956177973465",
+   "in_reply_to_user_id": "75367781",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 680,
+    "like_count": 4,
+    "quote_count": 0,
+    "reply_count": 3,
+    "retweet_count": 4
+   },
+   "referenced_tweets": [
+    {
+     "id": "1991949953736806740",
+     "type": "replied_to"
+    }
+   ],
+   "text": "We—along with our allies—have the DEFINING technology capable of etching features in chips that are smaller than the width of human DNA.\n\nBut under Biden, we gave a free pass to key allies who continue to provide the Chinese Communist Party with chip-making equipment to this day. https://t.co/HndYgvhtZu"
+  },
+  {
+   "author_id": "75367781",
+   "conversation_id": "1991949953736806740",
+   "created_at": "2025-11-21T19:20:52.000Z",
+   "edit_history_tweet_ids": [
+    "1991949953736806740"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "pic.x.com/T9mPSaYEhB",
+      "end": 298,
+      "expanded_url": "https://x.com/HouseForeignGOP/status/1991949953736806740/photo/1",
+      "media_key": "3_1991945718982963200",
+      "start": 275,
+      "url": "https://t.co/T9mPSaYEhB"
+     },
+     {
+      "display_url": "pic.x.com/T9mPSaYEhB",
+      "end": 298,
+      "expanded_url": "https://x.com/HouseForeignGOP/status/1991949953736806740/photo/2",
+      "media_key": "3_1991945822548721664",
+      "start": 275,
+      "url": "https://t.co/T9mPSaYEhB"
+     },
+     {
+      "display_url": "pic.x.com/T9mPSaYEhB",
+      "end": 298,
+      "expanded_url": "https://x.com/HouseForeignGOP/status/1991949953736806740/photo/3",
+      "media_key": "3_1991945879373103104",
+      "start": 275,
+      "url": "https://t.co/T9mPSaYEhB"
+     },
+     {
+      "display_url": "pic.x.com/T9mPSaYEhB",
+      "end": 298,
+      "expanded_url": "https://x.com/HouseForeignGOP/status/1991949953736806740/photo/4",
+      "media_key": "3_1991945968019709952",
+      "start": 275,
+      "url": "https://t.co/T9mPSaYEhB"
+     }
+    ]
+   },
+   "id": "1991949953736806740",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 5,
+    "impression_count": 5944,
+    "like_count": 31,
+    "quote_count": 3,
+    "reply_count": 9,
+    "retweet_count": 15
+   },
+   "text": "🚨 Under Biden, the United States opened the door for 🇨🇳 China’s communist regime to exploit our technology.\n \nListen to the highlights from this week’s hearing on the major loopholes in U.S. export controls allowing the CCP to ramp up its semiconductor production.\n \n🧵THREAD https://t.co/T9mPSaYEhB"
+  },
+  {
+   "author_id": "1619059471484948480",
+   "conversation_id": "1991927137540989426",
+   "created_at": "2025-11-21T17:50:12.000Z",
+   "edit_history_tweet_ids": [
+    "1991927137540989426"
+   ],
+   "id": "1991927137540989426",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 17,
+    "impression_count": 14747,
+    "like_count": 222,
+    "quote_count": 13,
+    "reply_count": 21,
+    "retweet_count": 100
+   },
+   "text": "The DOJ’s latest indictment makes it clear: the CCP will stop at nothing to obtain advanced U.S. AI chips. \n\nWe cannot allow American innovation to fuel Beijing’s military ambitions. Congress must pass the bipartisan Chip Security Act to track and stop diversion before it’s too"
+  },
+  {
+   "author_id": "75367781",
+   "conversation_id": "1991521251572215865",
+   "created_at": "2025-11-20T14:57:21.000Z",
+   "edit_history_tweet_ids": [
+    "1991521251572215865"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "x.com/i/broadcasts/1…",
+      "end": 181,
+      "expanded_url": "https://x.com/i/broadcasts/1gqxvrOOlPAxB",
+      "start": 158,
+      "status": 404,
+      "unwound_url": "https://twitter.com/i/broadcasts/1gqxvrOOlPAxB",
+      "url": "https://t.co/Ddu9ylbGcP"
+     }
+    ]
+   },
+   "id": "1991521251572215865",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 1,
+    "impression_count": 5806,
+    "like_count": 18,
+    "quote_count": 0,
+    "reply_count": 2,
+    "retweet_count": 3
+   },
+   "text": "The House Foreign Affairs South and Central Asia Subcommittee holds a hearing titled, ''Export Control Loopholes: Chipmaking Tools and their Subcomponents.'' https://t.co/Ddu9ylbGcP"
+  },
+  {
+   "author_id": "1619059471484948480",
+   "conversation_id": "1990486609226236181",
+   "created_at": "2025-11-17T18:26:03.000Z",
+   "edit_history_tweet_ids": [
+    "1990486609226236181"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 16,
+      "id": "495192622",
+      "start": 3,
+      "username": "RyanFedasiuk"
+     }
+    ]
+   },
+   "id": "1990486609226236181",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 0,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 28
+   },
+   "referenced_tweets": [
+    {
+     "id": "1989398093360709899",
+     "type": "retweeted"
+    }
+   ],
+   "text": "RT @RyanFedasiuk: A little bit louder, for the people in the back: \n\nSelling chips to China is still a terrible idea.\n\nMy latest for @AEIfd…"
+  },
+  {
+   "author_id": "1619059471484948480",
+   "conversation_id": "1989404318328656270",
+   "created_at": "2025-11-14T18:45:25.000Z",
+   "edit_history_tweet_ids": [
+    "1989404318328656270"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 25,
+      "id": "816131319033950208",
+      "start": 12,
+      "username": "SenatorBanks"
+     },
+     {
+      "end": 52,
+      "id": "2696643955",
+      "start": 39,
+      "username": "RepMoolenaar"
+     },
+     {
+      "end": 109,
+      "id": "20793816",
+      "start": 102,
+      "username": "amazon"
+     },
+     {
+      "end": 124,
+      "id": "74286565",
+      "start": 114,
+      "username": "Microsoft"
+     }
+    ]
+   },
+   "id": "1989404318328656270",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 4,
+    "impression_count": 5981,
+    "like_count": 61,
+    "quote_count": 1,
+    "reply_count": 11,
+    "retweet_count": 24
+   },
+   "text": "Support for @SenatorBanks and Chairman @RepMoolenaar's bipartisan GAIN AI legislation is growing with @amazon and @Microsoft backing our America First policy to protect America’s most advanced chips. This is pro-American innovation, and our AI future depends on staying ahead of"
+  },
+  {
+   "author_id": "75367781",
+   "conversation_id": "1988644074489025022",
+   "created_at": "2025-11-12T16:24:29.000Z",
+   "edit_history_tweet_ids": [
+    "1988644074489025022"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "pic.x.com/qqY0NSO0pM",
+      "end": 243,
+      "expanded_url": "https://x.com/HouseForeignGOP/status/1988644074489025022/photo/1",
+      "media_key": "3_1988644069656981504",
+      "start": 220,
+      "url": "https://t.co/qqY0NSO0pM"
+     }
+    ]
+   },
+   "id": "1988644074489025022",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 4,
+    "impression_count": 15724,
+    "like_count": 56,
+    "quote_count": 4,
+    "reply_count": 6,
+    "retweet_count": 13
+   },
+   "text": "U.S. export controls on the CCP’s advanced chip industry are essential for winning the AI Arms Race.\n\nWe support the Trump Administration’s AI Action Plan recommendations to maintain and expand export controls on China. https://t.co/qqY0NSO0pM"
+  },
+  {
+   "author_id": "1619059471484948480",
+   "conversation_id": "1986302580952019022",
+   "created_at": "2025-11-06T05:20:13.000Z",
+   "edit_history_tweet_ids": [
+    "1986302580952019022"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "selectcommitteeontheccp.house.gov/media/press-re…",
+      "end": 249,
+      "expanded_url": "http://selectcommitteeontheccp.house.gov/media/press-releases/moolenaar-krishnamoorthi-send-bipartisan-investigatory-letter-demanding-transparency-from-futurewei-technologies",
+      "start": 226,
+      "status": 200,
+      "unwound_url": "https://chinaselectcommittee.house.gov/media/press-releases/moolenaar-krishnamoorthi-send-bipartisan-investigatory-letter-demanding-transparency-from-futurewei-technologies",
+      "url": "https://t.co/81dkMsjvbL"
+     },
+     {
+      "display_url": "pic.x.com/QBUBq9f8HN",
+      "end": 273,
+      "expanded_url": "https://x.com/ChinaSelect/status/1986302580952019022/photo/1",
+      "media_key": "3_1986302577743421440",
+      "start": 250,
+      "url": "https://t.co/QBUBq9f8HN"
+     },
+     {
+      "display_url": "x.com/nvidianewsroom…",
+      "end": 297,
+      "expanded_url": "https://twitter.com/nvidianewsroom/status/1986221177099194484",
+      "start": 274,
+      "url": "https://t.co/OVjBXxDQGe"
+     }
+    ]
+   },
+   "id": "1986302580952019022",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 39,
+    "impression_count": 33256,
+    "like_count": 266,
+    "quote_count": 15,
+    "reply_count": 19,
+    "retweet_count": 110
+   },
+   "referenced_tweets": [
+    {
+     "id": "1986221177099194484",
+     "type": "quoted"
+    }
+   ],
+   "text": "Reminder: Our Select Committee letter earlier this year documented how Nvidia shared a campus with Futurewei, a blacklisted Huawei affiliate. China may be “nanoseconds behind” in AI but for years it was in Nvidia’s backyard.\n\nhttps://t.co/81dkMsjvbL https://t.co/QBUBq9f8HN https://t.co/OVjBXxDQGe"
+  },
+  {
+   "author_id": "1619059471484948480",
+   "conversation_id": "1986168149390094831",
+   "created_at": "2025-11-05T20:26:02.000Z",
+   "edit_history_tweet_ids": [
+    "1986168149390094831"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "wsj.com/world/china/ho…",
+      "end": 245,
+      "expanded_url": "https://www.wsj.com/world/china/how-chinas-chokehold-on-drugs-chips-and-more-threatens-the-u-s-8b3f6b2e?mod=china_news_article_pos1",
+      "start": 222,
+      "status": 200,
+      "unwound_url": "https://www.wsj.com/world/china/how-chinas-chokehold-on-drugs-chips-and-more-threatens-the-u-s-8b3f6b2e?mod=china_news_article_pos1",
+      "url": "https://t.co/6RgVlGdVf6"
+     }
+    ]
+   },
+   "id": "1986168149390094831",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 62,
+    "impression_count": 60148,
+    "like_count": 668,
+    "quote_count": 42,
+    "reply_count": 188,
+    "retweet_count": 266
+   },
+   "text": "Xi Jinping’s plan is simple: make the world dependent on China, then use that dependence as a weapon. \n\nRare earths. Chips. Batteries. Medicine. \n\nIf we don’t act now, the CCP will decide what and when America can build.\n\nhttps://t.co/6RgVlGdVf6"
+  },
+  {
+   "author_id": "1619059471484948480",
+   "conversation_id": "1986124313439646015",
+   "created_at": "2025-11-05T17:31:51.000Z",
+   "edit_history_tweet_ids": [
+    "1986124313439646015"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 156,
+      "id": "98047213",
+      "start": 149,
+      "username": "Huawei"
+     }
+    ]
+   },
+   "id": "1986124313439646015",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 24,
+    "impression_count": 12945,
+    "like_count": 159,
+    "quote_count": 11,
+    "reply_count": 42,
+    "retweet_count": 77
+   },
+   "text": "China’s police are using AI to build an all-seeing surveillance state which tracks the speech, habits, and movements of its citizens. Companies like @Huawei and iFlytek are helping make it happen.\n\nU.S. export controls must ensure that American innovation never enables this kind"
+  },
+  {
+   "author_id": "1619059471484948480",
+   "conversation_id": "1985446187307012338",
+   "created_at": "2025-11-03T20:37:13.000Z",
+   "edit_history_tweet_ids": [
+    "1985446187307012338"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "wsj.com/world/china/tr…",
+      "end": 260,
+      "expanded_url": "https://www.wsj.com/world/china/trump-nvidia-china-chip-exports-51e00415?mod=mhp",
+      "start": 237,
+      "status": 200,
+      "unwound_url": "https://www.wsj.com/world/china/trump-nvidia-china-chip-exports-51e00415?mod=mhp",
+      "url": "https://t.co/UcayiRmwOu"
+     }
+    ]
+   },
+   "id": "1985446187307012338",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 22,
+    "impression_count": 41942,
+    "like_count": 435,
+    "quote_count": 13,
+    "reply_count": 73,
+    "retweet_count": 139
+   },
+   "text": "The U.S. cannot out-innovate China by arming its tech sector with American breakthroughs.\n\nRestricting exports of Nvidia’s most advanced AI chips isn’t protectionism, it’s common sense. The CCP uses technology for control, not freedom.\n\nhttps://t.co/UcayiRmwOu"
+  },
+  {
+   "author_id": "1619059471484948480",
+   "conversation_id": "1984278724561555571",
+   "created_at": "2025-10-31T15:18:08.000Z",
+   "edit_history_tweet_ids": [
+    "1984278724561555571"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 16,
+      "id": "1750249293770825728",
+      "start": 3,
+      "username": "americans4ri"
+     }
+    ]
+   },
+   "id": "1984278724561555571",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 0,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 11
+   },
+   "referenced_tweets": [
+    {
+     "id": "1984230264772723140",
+     "type": "retweeted"
+    }
+   ],
+   "text": "RT @americans4ri: This week, national security experts including former officials are calling on Congress to pass the GAIN AI Act.\n\nGAIN en…"
+  },
+  {
+   "author_id": "1619059471484948480",
+   "conversation_id": "1983919080542196011",
+   "created_at": "2025-10-30T15:29:02.000Z",
+   "edit_history_tweet_ids": [
+    "1983919080542196011"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 22,
+      "id": "2696643955",
+      "start": 9,
+      "username": "RepMoolenaar"
+     }
+    ]
+   },
+   "id": "1983919080542196011",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 5,
+    "impression_count": 4785,
+    "like_count": 90,
+    "quote_count": 1,
+    "reply_count": 5,
+    "retweet_count": 26
+   },
+   "text": "Chairman @RepMoolenaar on the GAIN AI Act:\n\"The GAIN AI Act will guarantee that no American company is ever put behind a foreign adversary buyer for advanced AI chips. This is an America First Chip Policy in action that will build sustained American AI dominance.”"
+  },
+  {
+   "author_id": "1619059471484948480",
+   "conversation_id": "1983738572785021349",
+   "created_at": "2025-10-30T03:31:46.000Z",
+   "edit_history_tweet_ids": [
+    "1983729849593159753",
+    "1983729907600368010",
+    "1983730027356127615",
+    "1983738572785021349"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "pic.x.com/Tdju53lNxL",
+      "end": 301,
+      "expanded_url": "https://x.com/ChinaSelect/status/1983738572785021349/video/1",
+      "media_key": "13_1983738311622483968",
+      "start": 278,
+      "url": "https://t.co/Tdju53lNxL"
+     }
+    ]
+   },
+   "id": "1983738572785021349",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 88,
+    "impression_count": 91960,
+    "like_count": 550,
+    "quote_count": 37,
+    "reply_count": 113,
+    "retweet_count": 161
+   },
+   "text": "Saying it “doesn’t matter” whether America or China wins the AI race is dangerously naïve.\n \nThis is like arguing that it would not have mattered if the Soviets beat the US to a nuclear weapon. American nuclear superiority kept the Cold War cold. If we want to do the same with https://t.co/Tdju53lNxL"
+  },
+  {
+   "author_id": "1619059471484948480",
+   "conversation_id": "1983730027356127615",
+   "created_at": "2025-10-30T02:57:49.000Z",
+   "edit_history_tweet_ids": [
+    "1983729849593159753",
+    "1983729907600368010",
+    "1983730027356127615",
+    "1983738572785021349"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "pic.x.com/fd4fmNc7Zs",
+      "end": 301,
+      "expanded_url": "https://x.com/ChinaSelect/status/1983730027356127615/video/1",
+      "media_key": "13_1983729730386825216",
+      "start": 278,
+      "url": "https://t.co/fd4fmNc7Zs"
+     }
+    ]
+   },
+   "id": "1983730027356127615",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 5,
+    "impression_count": 5325,
+    "like_count": 79,
+    "quote_count": 1,
+    "reply_count": 6,
+    "retweet_count": 19
+   },
+   "text": "Saying it “doesn’t matter” whether America or China wins the AI race is dangerously naïve.\n \nThis is like arguing that it would not have mattered if the Soviets beat the US to a nuclear weapon. American nuclear superiority kept the Cold War cold. If we want to do the same with https://t.co/fd4fmNc7Zs"
+  },
+  {
+   "author_id": "1619059471484948480",
+   "conversation_id": "1983729907600368010",
+   "created_at": "2025-10-30T02:57:20.000Z",
+   "edit_history_tweet_ids": [
+    "1983729849593159753",
+    "1983729907600368010",
+    "1983730027356127615",
+    "1983738572785021349"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "pic.x.com/alaile6oBN",
+      "end": 302,
+      "expanded_url": "https://x.com/ChinaSelect/status/1983729907600368010/video/1",
+      "media_key": "13_1983729730386825216",
+      "start": 279,
+      "url": "https://t.co/alaile6oBN"
+     }
+    ]
+   },
+   "id": "1983729907600368010",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 168,
+    "like_count": 1,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "Saying it “doesn’t matter” whether America or China wins the AI race  is dangerously naïve.\n \nThis is like arguing that it would not have mattered if the Soviets beat the US to a nuclear weapon. American nuclear superiority kept the Cold War cold. If we want to do the same with https://t.co/alaile6oBN"
+  },
+  {
+   "author_id": "1619059471484948480",
+   "conversation_id": "1983729849593159753",
+   "created_at": "2025-10-30T02:57:06.000Z",
+   "edit_history_tweet_ids": [
+    "1983729849593159753",
+    "1983729907600368010",
+    "1983730027356127615",
+    "1983738572785021349"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "pic.x.com/4ptj2IiZPu",
+      "end": 302,
+      "expanded_url": "https://x.com/ChinaSelect/status/1983729849593159753/video/1",
+      "media_key": "13_1983729730386825216",
+      "start": 279,
+      "url": "https://t.co/4ptj2IiZPu"
+     }
+    ]
+   },
+   "id": "1983729849593159753",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 113,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "Saying it “doesn’t matter” whether America or China wins the AI race  is dangerously naïve.\n \nThis is like arguing that it would not have mattered if the Soviets beat the US to a nuclear weapon. American nuclear superiority kept the Cold War cold. If we want to do the same with https://t.co/4ptj2IiZPu"
+  },
+  {
+   "author_id": "1619059471484948480",
+   "conversation_id": "1983655675268907220",
+   "created_at": "2025-10-29T22:02:22.000Z",
+   "edit_history_tweet_ids": [
+    "1983652885696033179",
+    "1983655675268907220"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 25,
+      "id": "2696643955",
+      "start": 12,
+      "username": "RepMoolenaar"
+     }
+    ]
+   },
+   "id": "1983655675268907220",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 25,
+    "impression_count": 65677,
+    "like_count": 274,
+    "quote_count": 15,
+    "reply_count": 39,
+    "retweet_count": 87
+   },
+   "text": "As Chairman @RepMoolenaar has communicated to the Administration, we cannot sell the latest advanced AI chips to our country’s primary adversary. Providing China with access to these chips would be akin to giving Iran weapons grade uranium.\n\nTo put America First, these chips"
+  },
+  {
+   "author_id": "1619059471484948480",
+   "conversation_id": "1983652885696033179",
+   "created_at": "2025-10-29T21:51:17.000Z",
+   "edit_history_tweet_ids": [
+    "1983652885696033179",
+    "1983655675268907220"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 25,
+      "id": "2696643955",
+      "start": 12,
+      "username": "RepMoolenaar"
+     }
+    ]
+   },
+   "id": "1983652885696033179",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 8091,
+    "like_count": 30,
+    "quote_count": 1,
+    "reply_count": 3,
+    "retweet_count": 3
+   },
+   "text": "As Chairman @RepMoolenaar has communicated to the Administration, we cannot sell the latest advanced AI chips to our country’s primary adversary. Providing China with access to these chips would be akin giving Iran weapons grade uranium.\n\nTo put America First, these chips should"
+  },
+  {
+   "author_id": "1619059471484948480",
+   "conversation_id": "1983649995799851011",
+   "created_at": "2025-10-29T21:39:48.000Z",
+   "edit_history_tweet_ids": [
+    "1983649995799851011"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 18,
+      "id": "64047409",
+      "start": 3,
+      "username": "michaelsobolik"
+     }
+    ]
+   },
+   "id": "1983649995799851011",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 2,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 90
+   },
+   "referenced_tweets": [
+    {
+     "id": "1983637932280778886",
+     "type": "retweeted"
+    }
+   ],
+   "text": "RT @michaelsobolik: 🚨 The breaking news going into the Trump-Xi meeting:\n\nJensen Huang, CEO of Nvidia, is trying to convince Donald Trump t…"
+  },
+  {
+   "author_id": "1619059471484948480",
+   "conversation_id": "1981037450349703424",
+   "created_at": "2025-10-22T16:38:28.000Z",
+   "edit_history_tweet_ids": [
+    "1981037450349703424"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 16,
+      "id": "1603470469608374272",
+      "start": 3,
+      "username": "RepNateMoran"
+     },
+     {
+      "end": 30,
+      "id": "1354219017721032709",
+      "start": 19,
+      "username": "USTradeRep"
+     }
+    ]
+   },
+   "id": "1981037450349703424",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 0,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 20
+   },
+   "referenced_tweets": [
+    {
+     "id": "1981013347962392620",
+     "type": "retweeted"
+    }
+   ],
+   "text": "RT @RepNateMoran: .@USTradeRep is spot-on. The CCP’s export controls are economic warfare, and America must fight back with strength and re…"
+  },
+  {
+   "author_id": "1619059471484948480",
+   "conversation_id": "1978518430736064629",
+   "created_at": "2025-10-15T17:48:47.000Z",
+   "edit_history_tweet_ids": [
+    "1978518313408798822",
+    "1978518430736064629"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 20,
+      "id": "153650566",
+      "start": 4,
+      "username": "USChinaBusiness"
+     }
+    ],
+    "urls": [
+     {
+      "display_url": "x.com/thecfhk/status…",
+      "end": 304,
+      "expanded_url": "https://twitter.com/thecfhk/status/1978134879222063361",
+      "start": 281,
+      "url": "https://t.co/waGCVXfijD"
+     }
+    ]
+   },
+   "id": "1978518430736064629",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 4,
+    "impression_count": 12641,
+    "like_count": 83,
+    "quote_count": 4,
+    "reply_count": 4,
+    "retweet_count": 33
+   },
+   "referenced_tweets": [
+    {
+     "id": "1978134879222063361",
+     "type": "quoted"
+    }
+   ],
+   "text": "The @USChinaBusiness is hosting an event with Hong Kong Finance Secretary Paul Chan and the Hong Kong Economic and Trade Office (HKETO). \n\nWill it cozy up to him or demand real reforms?\n\nIt should demand: the release of Jimmy Lai and other political prisoners, the end to bounties https://t.co/waGCVXfijD"
+  },
+  {
+   "author_id": "1619059471484948480",
+   "conversation_id": "1978518313408798822",
+   "created_at": "2025-10-15T17:48:19.000Z",
+   "edit_history_tweet_ids": [
+    "1978518313408798822",
+    "1978518430736064629"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 20,
+      "id": "153650566",
+      "start": 4,
+      "username": "USChinaBusiness"
+     }
+    ],
+    "urls": [
+     {
+      "display_url": "x.com/thecfhk/status…",
+      "end": 303,
+      "expanded_url": "https://twitter.com/thecfhk/status/1978134879222063361",
+      "start": 280,
+      "url": "https://t.co/waGCVXfijD"
+     }
+    ]
+   },
+   "id": "1978518313408798822",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 182,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "referenced_tweets": [
+    {
+     "id": "1978134879222063361",
+     "type": "quoted"
+    }
+   ],
+   "text": "The @USChinaBusiness is hosting an event with Hong Kong Finance Secretary Paul Chan and officials from the Hong Kong Economic and Trade Office (HKETO). \n\nWill it cozy up to him or demand real reforms?\n\nIt should demand: the release of Jimmy Lai and other political prisoners, the https://t.co/waGCVXfijD"
+  },
+  {
+   "author_id": "1619059471484948480",
+   "conversation_id": "1976755665809891762",
+   "created_at": "2025-10-10T21:04:11.000Z",
+   "edit_history_tweet_ids": [
+    "1976755665809891762"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "x.com/SASCGOP/status…",
+      "end": 298,
+      "expanded_url": "https://twitter.com/SASCGOP/status/1976692295534510394",
+      "start": 275,
+      "url": "https://t.co/bf2AtMQ0oh"
+     }
+    ]
+   },
+   "id": "1976755665809891762",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 11,
+    "impression_count": 13900,
+    "like_count": 119,
+    "quote_count": 5,
+    "reply_count": 8,
+    "retweet_count": 43
+   },
+   "referenced_tweets": [
+    {
+     "id": "1976692295534510394",
+     "type": "quoted"
+    }
+   ],
+   "text": "The Senate’s passage of the FY '26 NDAA includes outbound capital controls, the Biosecure Act, and AI export restrictions —all pillars championed by this Select Committee.\n • Our push to block American capital from fueling CCP expansion is now movig forward. • The Biosecure https://t.co/bf2AtMQ0oh"
+  },
+  {
+   "author_id": "1619059471484948480",
+   "conversation_id": "1976382144898596963",
+   "created_at": "2025-10-09T20:19:58.000Z",
+   "edit_history_tweet_ids": [
+    "1976382148988023251"
+   ],
+   "id": "1976382148988023251",
+   "in_reply_to_user_id": "1619059471484948480",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 3,
+    "impression_count": 5501,
+    "like_count": 69,
+    "quote_count": 3,
+    "reply_count": 4,
+    "retweet_count": 11
+   },
+   "referenced_tweets": [
+    {
+     "id": "1976382147066986551",
+     "type": "replied_to"
+    }
+   ],
+   "text": "Also:\n📉 Ban advanced chip sales to China (≤14nm logic / ≥256-layer memory)\n💸 Tighten inbound &amp; outbound investment screening\n📊 De-list PRC companies from U.S. exchanges\n🛑 Block U.S. capital markets access for CCP-linked firms"
+  },
+  {
+   "author_id": "1619059471484948480",
+   "conversation_id": "1976382144898596963",
+   "created_at": "2025-10-09T20:19:57.000Z",
+   "edit_history_tweet_ids": [
+    "1976382147066986551"
+   ],
+   "id": "1976382147066986551",
+   "in_reply_to_user_id": "1619059471484948480",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 4,
+    "impression_count": 27120,
+    "like_count": 74,
+    "quote_count": 18,
+    "reply_count": 12,
+    "retweet_count": 11
+   },
+   "referenced_tweets": [
+    {
+     "id": "1976382144898596963",
+     "type": "replied_to"
+    }
+   ],
+   "text": "Immediate term: Throttle the PRC tech sector.\n\nTo stop Beijing from achieving dominance in critical tech, we must:\n⚙️ Cut off U.S. high-purity quartz exports\n🚫 Expand SME export controls\n🤝 Align allies like Japan &amp; the Netherlands with U.S. policy"
+  },
+  {
+   "author_id": "1619059471484948480",
+   "conversation_id": "1976382144898596963",
+   "created_at": "2025-10-09T20:19:57.000Z",
+   "edit_history_tweet_ids": [
+    "1976382144898596963"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "description": "China has leveraged its control of the sector in trade talks with the U.S. by threatening a disruptive global shortage of the critically-needed minerals.",
+      "display_url": "cnbc.com/2025/10/09/chi…",
+      "end": 259,
+      "expanded_url": "https://www.cnbc.com/2025/10/09/china-expands-rare-earth-export-restrictions-ahead-of-possible-trump-xi-meeting.html",
+      "images": [
+       {
+        "height": 1080,
+        "url": "https://pbs.twimg.com/news_img/2093873510502535169/St8LGU6q?format=jpg&name=orig",
+        "width": 1920
+       },
+       {
+        "height": 150,
+        "url": "https://pbs.twimg.com/news_img/2093873510502535169/St8LGU6q?format=jpg&name=150x150",
+        "width": 150
+       }
+      ],
+      "start": 236,
+      "status": 200,
+      "title": "China expands rare earth export restrictions ahead of possible Trump-Xi meeting",
+      "unwound_url": "https://www.cnbc.com/2025/10/09/china-expands-rare-earth-export-restrictions-ahead-of-possible-trump-xi-meeting.html",
+      "url": "https://t.co/gkDIPwPKg1"
+     }
+    ]
+   },
+   "id": "1976382144898596963",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 96,
+    "impression_count": 89253,
+    "like_count": 706,
+    "quote_count": 58,
+    "reply_count": 232,
+    "retweet_count": 220
+   },
+   "text": "China’s new rare earth export controls prove one thing: Beijing will weaponize any leverage it has. \n\nAmerica needs a new normal—not tit-for-tat. \n\nWe must strategically decouple and throttle the PRC tech sector before it’s too late. 🧵\nhttps://t.co/gkDIPwPKg1"
+  }
+ ],
+ "meta": {
+  "newest_id": "2044880654584689042",
+  "next_token": "b26v89c19zqg8o3fsch7i4m1y18bn248owdycyarcsewt",
+  "oldest_id": "1976382144898596963",
+  "result_count": 100
+ }
+}

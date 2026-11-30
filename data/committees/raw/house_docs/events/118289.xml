@@ -1,0 +1,87 @@
+<?xml-stylesheet type='text/xsl' href='/xslt/cr-public.xslt'?>
+<committee-meeting congress-num="119" session-num="1" meeting-id="HHRG118289" meeting-type="HHRG" create-date="2025-05-14T20:26:55.973" orig-publish-date="2025-05-15T09:54:53.170" update-date="2025-05-22T12:36:02.347">
+  <current-status>S</current-status>
+  <language>en-us</language>
+  <copyright>Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain.</copyright>
+  <publish-dates>
+    <publish-date date="2025-05-15T09:54:53.170" />
+    <publish-date date="2025-05-15T11:13:52.217" />
+    <publish-date date="2025-05-15T23:39:22.757" />
+    <publish-date date="2025-05-19T16:46:14.117" />
+    <publish-date date="2025-05-19T16:46:25.003" />
+    <publish-date date="2025-05-20T09:32:49.523" />
+    <publish-date date="2025-05-20T09:38:09.233" />
+    <publish-date date="2025-05-20T09:38:11.513" />
+    <publish-date date="2025-05-20T09:38:16.370" />
+    <publish-date date="2025-05-20T09:38:16.743" />
+    <publish-date date="2025-05-20T09:38:17.470" />
+    <publish-date date="2025-05-20T09:38:33.087" />
+    <publish-date date="2025-05-20T09:38:33.707" />
+    <publish-date date="2025-05-20T09:38:45.097" />
+    <publish-date date="2025-05-20T09:43:05.497" />
+    <publish-date date="2025-05-20T17:57:15.893" />
+    <publish-date date="2025-05-20T21:07:37.280" />
+    <publish-date date="2025-05-20T21:08:53.803" />
+    <publish-date date="2025-05-21T08:48:56.750" />
+    <publish-date date="2025-05-22T12:36:02.347" />
+  </publish-dates>
+  <meeting-details>
+    <updates>
+      <update-date date="2025-05-19T16:45:38.683" publish-date="2025-05-19T16:46:14.117">
+        <explanatory-notes doc-modified="False" />
+      </update-date>
+      <update-date date="2025-05-19T16:46:19.810" publish-date="2025-05-19T16:46:25.003">
+        <explanatory-notes doc-modified="False" />
+      </update-date>
+    </updates>
+    <subcommittees>
+      <committee-name id="FA16" parent-id="FA00" parent-name="Committee on Foreign Affairs">Africa Subcommittee</committee-name>
+    </subcommittees>
+    <meeting-date>
+      <calendar-date>2025-05-22</calendar-date>
+      <start-time>10:30:00</start-time>
+    </meeting-date>
+    <meeting-location>
+      <capitol-complex>
+        <room>2200</room>
+        <building>RHOB</building>
+      </capitol-complex>
+    </meeting-location>
+    <meeting-title>A Dire Crisis in Sudan: A Global Call to Action</meeting-title>
+  </meeting-details>
+  <meeting-documents>
+    <meeting-document type="SD" add-date="2025-05-14T20:27:36.090" remove-date="" publish-date="2025-05-15T09:54:53.170">
+      <description>Hearing Notice</description>
+      <updates>
+        <update-date date="2025-05-15T11:13:48.353" publish-date="2025-05-15T11:13:52.217">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2025-05-15T23:38:27.183" publish-date="2025-05-15T23:39:22.757">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2025-05-19T16:45:56.167" publish-date="2025-05-19T16:46:14.117">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>SD</doc-type>
+        <version-num>1</version-num>
+        <update-num>3</update-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA16/20250522/118289/HHRG-119-FA16-20250522-SD001-U3.pdf" doc-type="PDF" add-date="2025-05-19T16:45:56.180" publish-date="2025-05-15T09:54:53.170" />
+      </files>
+    </meeting-document>
+    <meeting-document type="HM" add-date="2025-05-22T12:35:47.743" remove-date="" publish-date="2025-05-22T12:36:02.347">
+      <description>Member Attendance</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>HM</doc-type>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA16/20250522/118289/HHRG-119-FA16-20250522-MbrRoster.pdf" doc-type="PDF" add-date="2025-05-22T12:35:47.760" publish-date="2025-05-22T12:36:02.347" />
+      </files>
+    </meeting-document>
+  </meeting-documents>
+</committee-meeting>

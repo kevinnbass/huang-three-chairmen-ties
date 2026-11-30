@@ -1,0 +1,85 @@
+<?xml-stylesheet type='text/xsl' href='/xslt/cr-public.xslt'?>
+<committee-meeting congress-num="119" session-num="2" meeting-id="HHRG118946" meeting-type="HHRG" create-date="2026-02-03T13:11:19.377" orig-publish-date="2026-02-03T18:01:21.687" update-date="2026-02-10T16:18:59.570">
+  <current-status>S</current-status>
+  <language>en-us</language>
+  <copyright>Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain.</copyright>
+  <publish-dates>
+    <publish-date date="2026-02-03T18:01:21.687" />
+    <publish-date date="2026-02-06T12:24:02.877" />
+    <publish-date date="2026-02-06T13:06:16.887" />
+    <publish-date date="2026-02-06T15:48:10.983" />
+    <publish-date date="2026-02-06T16:33:36.687" />
+    <publish-date date="2026-02-09T10:21:29.823" />
+    <publish-date date="2026-02-09T10:28:57.013" />
+    <publish-date date="2026-02-09T10:29:05.120" />
+    <publish-date date="2026-02-09T10:30:09.100" />
+    <publish-date date="2026-02-09T10:30:09.973" />
+    <publish-date date="2026-02-09T10:31:11.650" />
+    <publish-date date="2026-02-09T10:40:07.350" />
+    <publish-date date="2026-02-09T17:00:40.673" />
+    <publish-date date="2026-02-10T14:26:06.480" />
+    <publish-date date="2026-02-10T14:26:15.570" />
+    <publish-date date="2026-02-10T16:18:59.570" />
+  </publish-dates>
+  <meeting-details>
+    <updates>
+      <update-date date="2026-02-06T13:06:08.937" publish-date="2026-02-06T13:06:16.887">
+        <explanatory-notes doc-modified="False" />
+      </update-date>
+    </updates>
+    <subcommittees>
+      <committee-name id="FA16" parent-id="FA00" parent-name="Committee on Foreign Affairs">Africa Subcommittee</committee-name>
+    </subcommittees>
+    <meeting-date>
+      <calendar-date>2026-02-10</calendar-date>
+      <start-time>14:00:00</start-time>
+    </meeting-date>
+    <meeting-location>
+      <capitol-complex>
+        <room>2200</room>
+        <building>RHOB</building>
+      </capitol-complex>
+    </meeting-location>
+    <meeting-title>Advancing Peace in DRC and Rwanda through President Trump’s Washington Accords – Part II</meeting-title>
+  </meeting-details>
+  <meeting-documents>
+    <meeting-document type="SD" add-date="2026-02-03T13:11:40.693" remove-date="" publish-date="2026-02-03T18:01:21.687">
+      <description>Hearing Notice</description>
+      <updates>
+        <update-date date="2026-02-03T18:00:57.217" publish-date="2026-02-03T18:01:21.687">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2026-02-09T10:21:22.977" publish-date="2026-02-09T10:21:29.823">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>SD</doc-type>
+        <version-num>1</version-num>
+        <update-num>2</update-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA16/20260210/118946/HHRG-119-FA16-20260210-SD001-U2.pdf" doc-type="PDF" add-date="2026-02-09T10:21:22.993" publish-date="2026-02-03T18:01:21.687" />
+      </files>
+    </meeting-document>
+    <meeting-document type="HM" add-date="2026-02-10T16:17:16.087" remove-date="" publish-date="2026-02-10T16:18:59.570">
+      <description>Member Attendance</description>
+      <updates>
+        <update-date date="2026-02-10T16:17:27.837" publish-date="2026-02-10T16:18:59.570">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2026-02-10T16:18:44.277" publish-date="2026-02-10T16:18:59.570">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>HM</doc-type>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA16/20260210/118946/HHRG-119-FA16-20260210-MbrRoster.pdf" doc-type="PDF" add-date="2026-02-10T16:18:44.300" publish-date="2026-02-10T16:18:59.570" />
+      </files>
+    </meeting-document>
+  </meeting-documents>
+</committee-meeting>

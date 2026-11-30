@@ -1,0 +1,34 @@
+<?xml-stylesheet type='text/xsl' href='/xslt/cr-public.xslt'?>
+<committee-meeting congress-num="119" session-num="2" meeting-id="HHRG119178" meeting-type="HHRG" create-date="2026-04-10T12:44:30.283" orig-publish-date="2026-04-10T14:22:15.130" update-date="2026-04-21T17:08:58.240">
+  <current-status>S</current-status>
+  <language>en-us</language>
+  <copyright>Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain.</copyright>
+  <publish-dates>
+    <publish-date date="2026-04-10T14:22:15.130" />
+    <publish-date date="2026-04-21T17:08:58.240" />
+  </publish-dates>
+  <meeting-details>
+    <updates>
+      <update-date date="2026-04-10T13:21:05.820" publish-date="2026-04-10T14:22:15.130">
+        <explanatory-notes doc-modified="False" />
+      </update-date>
+      <update-date date="2026-04-10T14:21:55.953" publish-date="2026-04-10T14:22:15.130">
+        <explanatory-notes doc-modified="False" />
+      </update-date>
+    </updates>
+    <subcommittees>
+      <committee-name id="IG01" parent-id="IG00" parent-name="Permanent Select Committee on Intelligence">Subcommittee on the Central Intelligence Agency</committee-name>
+    </subcommittees>
+    <meeting-date>
+      <calendar-date>2026-04-21</calendar-date>
+      <start-time>14:00:00</start-time>
+    </meeting-date>
+    <meeting-location>
+      <capitol-complex>
+        <room>HVC-304</room>
+        <building>CAPITOL</building>
+      </capitol-complex>
+    </meeting-location>
+    <meeting-title>Fiscal Year 2027 Budget Request for the Central Intelligence Agency (CLOSED)</meeting-title>
+  </meeting-details>
+</committee-meeting>

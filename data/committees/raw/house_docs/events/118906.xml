@@ -1,0 +1,75 @@
+<?xml-stylesheet type='text/xsl' href='/xslt/cr-public.xslt'?>
+<committee-meeting congress-num="119" session-num="2" meeting-id="HHRG118906" meeting-type="HHRG" create-date="2026-01-23T15:29:48.560" orig-publish-date="2026-02-04T10:28:19.953" update-date="2026-03-18T12:27:38.080">
+  <current-status>R</current-status>
+  <language>en-us</language>
+  <copyright>Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain.</copyright>
+  <publish-dates>
+    <publish-date date="2026-02-04T10:28:19.953" />
+    <publish-date date="2026-02-06T13:01:48.943" />
+    <publish-date date="2026-03-11T15:32:24.077" />
+    <publish-date date="2026-03-11T15:32:38.810" />
+    <publish-date date="2026-03-17T17:25:43.143" />
+    <publish-date date="2026-03-17T17:26:39.407" />
+    <publish-date date="2026-03-18T12:27:38.080" />
+  </publish-dates>
+  <meeting-details>
+    <updates>
+      <update-date date="2026-02-06T13:01:43.780" publish-date="2026-02-06T13:01:48.943">
+        <explanatory-notes doc-modified="False" />
+      </update-date>
+      <update-date date="2026-03-11T15:32:08.073" publish-date="2026-03-11T15:32:24.077">
+        <explanatory-notes doc-modified="False" />
+      </update-date>
+    </updates>
+    <committees>
+      <committee-name id="FA00">Committee on Foreign Affairs</committee-name>
+    </committees>
+    <meeting-date>
+      <calendar-date>2026-03-18</calendar-date>
+      <start-time>10:00:00</start-time>
+    </meeting-date>
+    <rescheduled-dates>
+      <meeting-dates>
+        <calendar-date>2026-02-11</calendar-date>
+        <start-time>10:00:00</start-time>
+        <end-time>00:00:00</end-time>
+      </meeting-dates>
+    </rescheduled-dates>
+    <meeting-location>
+      <capitol-complex>
+        <room>2172</room>
+        <building>RHOB</building>
+      </capitol-complex>
+    </meeting-location>
+    <meeting-title>Restoring Mission Focus at the State Department: Authority, Accountability, and the Role of the Foreign Service</meeting-title>
+  </meeting-details>
+  <meeting-documents>
+    <meeting-document type="SD" add-date="2026-02-04T10:28:00.417" remove-date="" publish-date="2026-02-04T10:28:19.953">
+      <description>Hearing Notice</description>
+      <updates>
+        <update-date date="2026-03-11T15:32:00.760" publish-date="2026-03-17T17:25:43.143">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>SD</doc-type>
+        <version-num>1</version-num>
+        <update-num>1</update-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260318/118906/HHRG-119-FA00-20260318-SD001-U1.pdf" doc-type="PDF" add-date="2026-03-11T15:32:00.780" publish-date="2026-02-04T10:28:19.953" />
+      </files>
+    </meeting-document>
+    <meeting-document type="HM" add-date="2026-03-18T12:25:25.203" remove-date="" publish-date="2026-03-18T12:27:38.080">
+      <description>Member Attendance</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>HM</doc-type>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260318/118906/HHRG-119-FA00-20260318-MbrRoster.pdf" doc-type="PDF" add-date="2026-03-18T12:25:25.220" publish-date="2026-03-18T12:27:38.080" />
+      </files>
+    </meeting-document>
+  </meeting-documents>
+</committee-meeting>

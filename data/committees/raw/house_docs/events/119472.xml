@@ -1,0 +1,53 @@
+<?xml-stylesheet type='text/xsl' href='/xslt/cr-public.xslt'?>
+<committee-meeting congress-num="119" session-num="2" meeting-id="HHRG119472" meeting-type="HHRG" create-date="2026-07-14T07:46:59.157" orig-publish-date="2026-07-14T15:45:30.570" update-date="2026-07-22T13:15:46.340">
+  <current-status>S</current-status>
+  <language>en-us</language>
+  <copyright>Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain.</copyright>
+  <publish-dates>
+    <publish-date date="2026-07-14T15:45:30.570" />
+    <publish-date date="2026-07-16T10:51:45.420" />
+    <publish-date date="2026-07-19T12:07:28.920" />
+    <publish-date date="2026-07-19T12:07:29.867" />
+    <publish-date date="2026-07-19T12:22:28.590" />
+    <publish-date date="2026-07-19T12:32:06.733" />
+    <publish-date date="2026-07-19T18:16:33.183" />
+    <publish-date date="2026-07-20T10:31:53.400" />
+    <publish-date date="2026-07-20T10:31:54.397" />
+    <publish-date date="2026-07-21T08:20:54.527" />
+    <publish-date date="2026-07-22T13:15:33.557" />
+    <publish-date date="2026-07-22T13:15:46.340" />
+  </publish-dates>
+  <meeting-details>
+    <updates>
+      <update-date date="2026-07-14T07:50:05.673" publish-date="2026-07-14T15:45:30.570">
+        <explanatory-notes doc-modified="False" />
+      </update-date>
+      <update-date date="2026-07-14T07:50:09.003" publish-date="2026-07-14T15:45:30.570">
+        <explanatory-notes doc-modified="False" />
+      </update-date>
+      <update-date date="2026-07-14T07:51:40.733" publish-date="2026-07-14T15:45:30.570">
+        <explanatory-notes doc-modified="False" />
+      </update-date>
+      <update-date date="2026-07-14T09:50:40.700" publish-date="2026-07-14T15:45:30.570">
+        <explanatory-notes doc-modified="False" />
+      </update-date>
+      <update-date date="2026-07-16T10:49:10.553" publish-date="2026-07-16T10:51:45.420">
+        <explanatory-notes doc-modified="False" />
+      </update-date>
+    </updates>
+    <committees>
+      <committee-name id="IG00">Permanent Select Committee on Intelligence</committee-name>
+    </committees>
+    <meeting-date>
+      <calendar-date>2026-07-21</calendar-date>
+      <start-time>10:00:00</start-time>
+    </meeting-date>
+    <meeting-location>
+      <capitol-complex>
+        <room>1334</room>
+        <building>LHOB</building>
+      </capitol-complex>
+    </meeting-location>
+    <meeting-title>25 Years After 9/11: Confronting the Next Generation of Threats</meeting-title>
+  </meeting-details>
+</committee-meeting>

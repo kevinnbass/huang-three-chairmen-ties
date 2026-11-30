@@ -1,0 +1,12 @@
+pfa_filings	https://api.open.fec.gov/v1/filings/?committee_id=C30003586&per_page=100&sort=-receipt_date	0	65ec4ad1781b7923172e835b95af61ffa4a00631b86f852e2b72a3b6dbb814bc	2026-11-30T01:47:39Z
+pfa_committee	https://api.open.fec.gov/v1/committee/C30003586/	0	888c5aef49895d3539251f9dde2c7737bc5bf0b6b3d7216edff195819a7ce0af	2026-11-30T01:48:41Z
+pfa_schedule_e	https://api.open.fec.gov/v1/schedules/schedule_e/?committee_id=C30003586&per_page=100&sort=-expenditure_date	0	c7f160310b1182f0c28376cae1b172d85c834cd342e8887a0c067ecc557d284a	2026-11-30T01:49:42Z
+pfa_electioneering	https://api.open.fec.gov/v1/electioneering/?committee_id=C30003586&per_page=100&sort=-disbursement_date	0	53ab72c17924edb343007c023a2dd7a7b5396e5611b4807e7a007aceb1d264a9	2026-11-30T01:50:43Z
+names_public_first	https://api.open.fec.gov/v1/names/committees/?q=public%20first%20action	0	1b005b1dbf870926bf19e67fbcf47b27c7807024183d2b0bfef6a5ee3a3ed9e9	2026-11-30T01:51:44Z
+ie_mast	https://api.open.fec.gov/v1/schedules/schedule_e/?candidate_id=H6FL18097&cycle=2026&per_page=100&sort=-expenditure_date	0	a04aa6d2437936f2814df53cf55d8137b55263d2c27106a7ab8210308b3e4b51	2026-11-30T01:52:46Z
+ie_moolenaar	https://api.open.fec.gov/v1/schedules/schedule_e/?candidate_id=H4MI04126&cycle=2026&per_page=100&sort=-expenditure_date	0	7c041f6298584ef88efec151158c8ccd2d5b898c80643eb9a74944451864aaf1	2026-11-30T01:53:47Z
+ie_crawford	https://api.open.fec.gov/v1/schedules/schedule_e/?candidate_id=H0AR01083&cycle=2026&per_page=100&sort=-expenditure_date	0	c7f160310b1182f0c28376cae1b172d85c834cd342e8887a0c067ecc557d284a	2026-11-30T01:54:48Z
+ec_mast	https://api.open.fec.gov/v1/electioneering/?candidate_id=H6FL18097&per_page=100&sort=-disbursement_date	0	5e300128c3d13556350ccdaaa6fe8ee7d2ee532074175dc95bb9d45cd848e03e	2026-11-30T01:55:49Z
+ec_moolenaar	https://api.open.fec.gov/v1/electioneering/?candidate_id=H4MI04126&per_page=100&sort=-disbursement_date	0	5e300128c3d13556350ccdaaa6fe8ee7d2ee532074175dc95bb9d45cd848e03e	2026-11-30T01:56:50Z
+ec_crawford	https://api.open.fec.gov/v1/electioneering/?candidate_id=H0AR01083&per_page=100&sort=-disbursement_date	0	110c8ffd63130bc12077efc124b3d6290475f880c89ee0e3f87d50ff392f60bf	2026-11-30T01:57:51Z
+nvidia_names	https://api.open.fec.gov/v1/names/committees/?q=nvidia	0	c7073dabdd1b8077f113600634e2faa4e667c06ba7ef23bd2f5b50908b067914	2026-11-30T01:58:52Z

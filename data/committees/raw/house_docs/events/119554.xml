@@ -1,0 +1,50 @@
+<?xml-stylesheet type='text/xsl' href='/xslt/cr-public.xslt'?>
+<committee-meeting congress-num="119" session-num="2" meeting-id="HHRG119554" meeting-type="HHRG" create-date="2026-09-08T15:54:10.333" orig-publish-date="2026-09-08T15:56:39.880" update-date="2026-09-15T11:15:44.463">
+  <current-status>S</current-status>
+  <language>en-us</language>
+  <copyright>Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain.</copyright>
+  <publish-dates>
+    <publish-date date="2026-09-08T15:56:39.880" />
+    <publish-date date="2026-09-14T17:14:03.240" />
+    <publish-date date="2026-09-15T11:15:44.463" />
+  </publish-dates>
+  <meeting-details>
+    <subcommittees>
+      <committee-name id="FA14" parent-id="FA00" parent-name="Committee on Foreign Affairs">Europe Subcommittee</committee-name>
+    </subcommittees>
+    <meeting-date>
+      <calendar-date>2026-09-15</calendar-date>
+      <start-time>10:00:00</start-time>
+    </meeting-date>
+    <meeting-location>
+      <capitol-complex>
+        <room>2172</room>
+        <building>RHOB</building>
+      </capitol-complex>
+    </meeting-location>
+    <meeting-title>U.S. Policy and Regional Security Challenges in the Western Balkans</meeting-title>
+  </meeting-details>
+  <meeting-documents>
+    <meeting-document type="SD" add-date="2026-09-08T15:56:13.233" remove-date="" publish-date="2026-09-08T15:56:39.880">
+      <description>Hearing Notice</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>SD</doc-type>
+        <version-num>1</version-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA14/20260915/119554/HHRG-119-FA14-20260915-SD001.pdf" doc-type="PDF" add-date="2026-09-08T15:56:13.257" publish-date="2026-09-08T15:56:39.880" />
+      </files>
+    </meeting-document>
+    <meeting-document type="HM" add-date="2026-09-15T11:15:23.513" remove-date="" publish-date="2026-09-15T11:15:44.463">
+      <description>Member Attendance</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>HM</doc-type>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA14/20260915/119554/HHRG-119-FA14-20260915-MbrRoster.pdf" doc-type="PDF" add-date="2026-09-15T11:15:23.527" publish-date="2026-09-15T11:15:44.463" />
+      </files>
+    </meeting-document>
+  </meeting-documents>
+</committee-meeting>

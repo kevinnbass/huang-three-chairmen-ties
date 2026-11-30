@@ -1,0 +1,43 @@
+{
+ "data": [
+  {
+   "author_id": "1366565625401909249",
+   "conversation_id": "2011941538859749644",
+   "created_at": "2026-01-15T23:20:17.000Z",
+   "edit_history_tweet_ids": [
+    "2011941538859749644"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "pic.x.com/QkRaJow8Ez",
+      "end": 304,
+      "expanded_url": "https://x.com/WallStreetMav/status/2011941538859749644/photo/1",
+      "media_key": "3_2011940219243929600",
+      "start": 281,
+      "url": "https://t.co/QkRaJow8Ez"
+     }
+    ]
+   },
+   "id": "2011941538859749644",
+   "lang": "en",
+   "note_tweet": {
+    "text": "The AI Overwatch Act is being proposed to take away President Trump's authority as Commander in Chief and undermine his America First strategy.\n\nThis would restrict the President's ability to restrict AI chip export controls. It handicaps Trump's ability to strategically position the USA favorably against China.\n\nThis is being orchestrated by a several notable Never Trumpers and Obama/Biden former staffers. The bill was filed by Republican Brian Mast of Florida.\n\nThe CEO of Anthropics, Dario Amodei, has donated massive amounts of money to Democrats and has been hiring many Biden staffers to push this issue."
+   },
+   "public_metrics": {
+    "bookmark_count": 53,
+    "impression_count": 185380,
+    "like_count": 529,
+    "quote_count": 18,
+    "reply_count": 50,
+    "retweet_count": 152
+   },
+   "text": "The AI Overwatch Act is being proposed to take away President Trump's authority as Commander in Chief and undermine his America First strategy.\n\nThis would restrict the President's ability to restrict AI chip export controls. It handicaps Trump's ability to strategically position https://t.co/QkRaJow8Ez"
+  }
+ ],
+ "meta": {
+  "ids_asked": 1,
+  "result_count": 1,
+  "not_returned": []
+ }
+}

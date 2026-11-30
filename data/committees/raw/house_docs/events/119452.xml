@@ -1,0 +1,69 @@
+<?xml-stylesheet type='text/xsl' href='/xslt/cr-public.xslt'?>
+<committee-meeting congress-num="119" session-num="2" meeting-id="HHRG119452" meeting-type="HHRG" create-date="2026-07-07T17:09:11.377" orig-publish-date="2026-07-08T13:59:57.203" update-date="2026-07-15T15:45:21.960">
+  <current-status>S</current-status>
+  <language>en-us</language>
+  <copyright>Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain.</copyright>
+  <publish-dates>
+    <publish-date date="2026-07-08T13:59:57.203" />
+    <publish-date date="2026-07-13T18:59:38.760" />
+    <publish-date date="2026-07-14T09:49:16.080" />
+    <publish-date date="2026-07-14T14:58:19.707" />
+    <publish-date date="2026-07-15T15:45:21.960" />
+  </publish-dates>
+  <meeting-details>
+    <updates>
+      <update-date date="2026-07-13T18:58:52.753" publish-date="2026-07-13T18:59:38.760">
+        <explanatory-notes doc-modified="False" />
+      </update-date>
+    </updates>
+    <subcommittees>
+      <committee-name id="FA07" parent-id="FA00" parent-name="Committee on Foreign Affairs">Western Hemisphere Subcommittee</committee-name>
+    </subcommittees>
+    <meeting-date>
+      <calendar-date>2026-07-15</calendar-date>
+      <start-time>14:00:00</start-time>
+    </meeting-date>
+    <meeting-location>
+      <capitol-complex>
+        <room>2172</room>
+        <building>RHOB</building>
+      </capitol-complex>
+    </meeting-location>
+    <meeting-title>A New Beginning for Colombia</meeting-title>
+  </meeting-details>
+  <meeting-documents>
+    <meeting-document type="SD" add-date="2026-07-07T17:09:44.833" remove-date="" publish-date="2026-07-08T13:59:57.203">
+      <description>Hearing Notice</description>
+      <updates>
+        <update-date date="2026-07-13T18:59:25.863" publish-date="">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2026-07-13T19:03:06.310" publish-date="">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2026-07-13T19:03:40.903" publish-date="">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>SD</doc-type>
+        <version-num>1</version-num>
+        <update-num>1</update-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA07/20260715/119452/HHRG-119-FA07-20260715-SD001-U1.pdf" doc-type="PDF" add-date="2026-07-13T19:03:40.920" publish-date="2026-07-08T13:59:57.203" />
+      </files>
+    </meeting-document>
+    <meeting-document type="HM" add-date="2026-07-15T15:35:06.013" remove-date="" publish-date="2026-07-15T15:45:21.960">
+      <description>Member Attendance</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>HM</doc-type>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA07/20260715/119452/HHRG-119-FA07-20260715-MbrRoster.pdf" doc-type="PDF" add-date="2026-07-15T15:35:06.047" publish-date="2026-07-15T15:45:21.960" />
+      </files>
+    </meeting-document>
+  </meeting-documents>
+</committee-meeting>

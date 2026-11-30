@@ -1,0 +1,91 @@
+<?xml-stylesheet type='text/xsl' href='/xslt/cr-public.xslt'?>
+<committee-meeting congress-num="119" session-num="1" meeting-id="HHRG118745" meeting-type="HHRG" create-date="2025-12-04T14:03:05.110" orig-publish-date="2025-12-04T14:04:08.590" update-date="2025-12-11T17:33:32.043">
+  <current-status>R</current-status>
+  <language>en-us</language>
+  <copyright>Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain.</copyright>
+  <publish-dates>
+    <publish-date date="2025-12-04T14:04:08.590" />
+    <publish-date date="2025-12-05T14:59:32.810" />
+    <publish-date date="2025-12-08T20:19:27.920" />
+    <publish-date date="2025-12-09T00:18:59.577" />
+    <publish-date date="2025-12-09T00:31:14.487" />
+    <publish-date date="2025-12-09T13:48:38.940" />
+    <publish-date date="2025-12-09T14:32:00.527" />
+    <publish-date date="2025-12-09T22:20:54.680" />
+    <publish-date date="2025-12-09T22:20:56.040" />
+    <publish-date date="2025-12-09T23:50:54.043" />
+    <publish-date date="2025-12-10T12:09:56.160" />
+    <publish-date date="2025-12-10T12:38:30.727" />
+    <publish-date date="2025-12-10T17:50:35.650" />
+    <publish-date date="2025-12-10T17:55:31.133" />
+    <publish-date date="2025-12-10T17:55:36.280" />
+    <publish-date date="2025-12-10T17:55:42.693" />
+    <publish-date date="2025-12-10T17:56:06.837" />
+    <publish-date date="2025-12-10T17:56:08.487" />
+    <publish-date date="2025-12-10T17:56:15.730" />
+    <publish-date date="2025-12-10T17:56:17.107" />
+    <publish-date date="2025-12-10T17:57:02.080" />
+    <publish-date date="2025-12-11T11:02:53.370" />
+    <publish-date date="2025-12-11T11:11:43.417" />
+    <publish-date date="2025-12-11T17:33:32.043" />
+  </publish-dates>
+  <meeting-details>
+    <updates>
+      <update-date date="2025-12-11T11:02:10.920" publish-date="2025-12-11T11:02:53.370">
+        <explanatory-notes doc-modified="False" />
+      </update-date>
+    </updates>
+    <subcommittees>
+      <committee-name id="FA16" parent-id="FA00" parent-name="Committee on Foreign Affairs">Africa Subcommittee</committee-name>
+    </subcommittees>
+    <meeting-date>
+      <calendar-date>2025-12-11</calendar-date>
+      <start-time>12:30:00</start-time>
+    </meeting-date>
+    <meeting-location>
+      <capitol-complex>
+        <room>2172</room>
+        <building>RHOB</building>
+      </capitol-complex>
+    </meeting-location>
+    <meeting-title>Stopping the Bloodshed: U.S. Response to Crimes Against Humanity in Sudan</meeting-title>
+  </meeting-details>
+  <meeting-documents>
+    <meeting-document type="SD" add-date="2025-12-04T14:03:28.107" remove-date="" publish-date="2025-12-04T14:04:08.590">
+      <description>Hearing Notice</description>
+      <updates>
+        <update-date date="2025-12-05T14:58:56.207" publish-date="2025-12-05T14:59:32.810">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2025-12-08T20:16:45.863" publish-date="2025-12-08T20:19:27.920">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2025-12-09T00:30:56.333" publish-date="2025-12-09T00:31:14.487">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2025-12-11T11:02:42.840" publish-date="2025-12-11T11:02:53.370">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>SD</doc-type>
+        <version-num>1</version-num>
+        <update-num>3</update-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA16/20251211/118745/HHRG-119-FA16-20251211-SD001-U3.pdf" doc-type="PDF" add-date="2025-12-11T11:02:42.870" publish-date="2025-12-04T14:04:08.590" />
+      </files>
+    </meeting-document>
+    <meeting-document type="HM" add-date="2025-12-11T17:33:07.460" remove-date="" publish-date="2025-12-11T17:33:32.043">
+      <description>Member Attendance</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>HM</doc-type>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA16/20251211/118745/HHRG-119-FA16-20251211-MbrRoster.pdf" doc-type="PDF" add-date="2025-12-11T17:33:07.477" publish-date="2025-12-11T17:33:32.043" />
+      </files>
+    </meeting-document>
+  </meeting-documents>
+</committee-meeting>

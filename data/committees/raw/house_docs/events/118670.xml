@@ -1,0 +1,511 @@
+<?xml-stylesheet type='text/xsl' href='/xslt/cr-public.xslt'?>
+<committee-meeting congress-num="119" session-num="1" meeting-id="HMKP118670" meeting-type="HMKP" create-date="2025-11-12T12:43:16.443" orig-publish-date="2025-11-26T15:32:02.800" update-date="2025-12-03T16:30:15.597">
+  <current-status>S</current-status>
+  <language>en-us</language>
+  <copyright>Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain.</copyright>
+  <publish-dates>
+    <publish-date date="2025-11-26T15:32:02.800" />
+    <publish-date date="2025-11-30T13:23:10.997" />
+    <publish-date date="2025-12-01T09:36:10.810" />
+    <publish-date date="2025-12-01T09:53:32.307" />
+    <publish-date date="2025-12-01T09:53:34.703" />
+    <publish-date date="2025-12-01T09:53:47.473" />
+    <publish-date date="2025-12-01T11:48:32.680" />
+    <publish-date date="2025-12-01T17:46:27.313" />
+    <publish-date date="2025-12-01T18:49:10.060" />
+    <publish-date date="2025-12-01T20:59:26.083" />
+    <publish-date date="2025-12-01T21:24:41.467" />
+    <publish-date date="2025-12-02T09:29:42.717" />
+    <publish-date date="2025-12-02T09:29:44.640" />
+    <publish-date date="2025-12-02T09:45:22.780" />
+    <publish-date date="2025-12-02T09:59:55.027" />
+    <publish-date date="2025-12-02T10:28:23.087" />
+    <publish-date date="2025-12-02T10:28:50.187" />
+    <publish-date date="2025-12-02T10:28:51.850" />
+    <publish-date date="2025-12-02T12:01:04.763" />
+    <publish-date date="2025-12-02T12:08:21.647" />
+    <publish-date date="2025-12-02T12:10:15.720" />
+    <publish-date date="2025-12-02T14:02:35.937" />
+    <publish-date date="2025-12-02T16:31:23.663" />
+    <publish-date date="2025-12-03T07:46:41.547" />
+    <publish-date date="2025-12-03T07:46:43.250" />
+    <publish-date date="2025-12-03T07:46:45.130" />
+    <publish-date date="2025-12-03T12:11:01.417" />
+    <publish-date date="2025-12-03T12:14:51.783" />
+    <publish-date date="2025-12-03T12:14:54.613" />
+    <publish-date date="2025-12-03T12:14:57.323" />
+    <publish-date date="2025-12-03T12:14:58.903" />
+    <publish-date date="2025-12-03T12:15:08.833" />
+    <publish-date date="2025-12-03T12:15:10.480" />
+    <publish-date date="2025-12-03T12:20:20.687" />
+    <publish-date date="2025-12-03T16:30:15.597" />
+  </publish-dates>
+  <meeting-details>
+    <updates>
+      <update-date date="2025-11-26T15:10:22.327" publish-date="2025-11-26T15:32:02.800">
+        <explanatory-notes doc-modified="False" />
+      </update-date>
+    </updates>
+    <committees>
+      <committee-name id="FA00">Committee on Foreign Affairs</committee-name>
+    </committees>
+    <meeting-date>
+      <calendar-date>2025-12-03</calendar-date>
+      <start-time>10:00:00</start-time>
+      <end-time>14:00:00</end-time>
+    </meeting-date>
+    <meeting-location>
+      <capitol-complex>
+        <room>2172</room>
+        <building>RHOB</building>
+      </capitol-complex>
+    </meeting-location>
+    <meeting-title>Various Measures</meeting-title>
+  </meeting-details>
+  <meeting-documents>
+    <meeting-document type="BR" add-date="2025-11-26T15:11:14.883" remove-date="" publish-date="2025-11-26T15:32:02.800">
+      <description>H.R. 5490, To establish an interagency Task Force to dismantle and shut down transnational criminal syndicates perpetuating mass online scam operations against Americans.</description>
+      <legis-num>5490</legis-num>
+      <filename-metadata>
+        <legis-num>5490</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>BR</doc-type>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20251203/118670/BILLS-1195490ih.pdf" doc-type="PDF" add-date="2025-11-26T15:11:14.897" publish-date="2025-11-26T15:32:02.800" />
+      </files>
+    </meeting-document>
+    <meeting-document type="BR" add-date="2025-11-26T15:12:32.740" remove-date="" publish-date="2025-11-26T15:32:02.800">
+      <description>H.R. 6297, To require the Department of State to provide briefings on antisemitism in Europe.</description>
+      <legis-num>6297</legis-num>
+      <updates>
+        <update-date date="2025-11-26T15:18:35.997" publish-date="2025-11-26T15:32:02.800">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2025-11-30T13:23:01.030" publish-date="2025-11-30T13:23:10.997">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-num>6297</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>BR</doc-type>
+        <update-num>1</update-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20251203/118670/BILLS-1196297ih-U1.pdf" doc-type="PDF" add-date="2025-11-30T13:23:01.060" publish-date="2025-11-26T15:32:02.800" />
+      </files>
+    </meeting-document>
+    <meeting-document type="BR" add-date="2025-11-26T15:12:56.340" remove-date="" publish-date="2025-11-26T15:32:02.800">
+      <description>H.R. 4291, To require a review of whether individuals or entities subject to the imposition of certain sanctions through inclusion on certain sanctions lists should also be subject to the imposition of other sanctions and included on other sanctions lists.</description>
+      <legis-num>4291</legis-num>
+      <filename-metadata>
+        <legis-num>4291</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>BR</doc-type>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20251203/118670/BILLS-1194291ih.pdf" doc-type="PDF" add-date="2025-11-26T15:12:56.357" publish-date="2025-11-26T15:32:02.800" />
+      </files>
+    </meeting-document>
+    <meeting-document type="BR" add-date="2025-11-26T15:13:20.983" remove-date="" publish-date="2025-11-26T15:32:02.800">
+      <description>H.R. 1848, To authorize the imposition of sanctions with respect to the Houthis, and for other purposes.</description>
+      <legis-num>1848</legis-num>
+      <updates>
+        <update-date date="2025-11-26T15:18:17.247" publish-date="2025-11-26T15:32:02.800">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-num>1848</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>BR</doc-type>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20251203/118670/BILLS-1191848ih.pdf" doc-type="PDF" add-date="2025-11-26T15:13:21.017" publish-date="2025-11-26T15:32:02.800" />
+      </files>
+    </meeting-document>
+    <meeting-document type="BR" add-date="2025-11-26T15:13:50.340" remove-date="" publish-date="2025-11-26T15:32:02.800">
+      <description>H.R. 6347, To reauthorize the Global Child Thrive Act of 2020, and for other purposes.</description>
+      <legis-num>6347</legis-num>
+      <updates>
+        <update-date date="2025-11-26T15:18:24.117" publish-date="2025-11-26T15:32:02.800">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2025-12-01T09:36:04.027" publish-date="2025-12-01T09:53:32.307">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2025-12-01T11:48:27.063" publish-date="2025-12-01T20:59:26.083">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2025-12-02T10:28:17.643" publish-date="2025-12-02T12:08:21.647">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-num>6347</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>BR</doc-type>
+        <update-num>2</update-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20251203/118670/BILLS-119-ih-U2.pdf" doc-type="PDF" add-date="2025-12-01T11:48:27.080" publish-date="2025-11-26T15:32:02.800" />
+      </files>
+    </meeting-document>
+    <meeting-document type="BR" add-date="2025-11-26T15:14:19.990" remove-date="" publish-date="2025-11-26T15:32:02.800">
+      <description>H.R. 5021, To require a sports diplomacy strategy to strategically leverage the major sporting events being hosted in the United States in the next decade to enhance United States soft power, diplomatic relationships, and global leadership, and for other purposes.</description>
+      <legis-num>5021</legis-num>
+      <filename-metadata>
+        <legis-num>5021</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>BR</doc-type>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20251203/118670/BILLS-1195021ih.pdf" doc-type="PDF" add-date="2025-11-26T15:14:20.007" publish-date="2025-11-26T15:32:02.800" />
+      </files>
+    </meeting-document>
+    <meeting-document type="BR" add-date="2025-11-26T15:14:44.653" remove-date="" publish-date="2025-11-26T15:32:02.800">
+      <description>H.R. 4413, To provide for nonapplicability of a policy of denial for exports, re-exports, or transfers of defense articles and defense services destined for or originating in the Republic of Cyprus.</description>
+      <legis-num>4413</legis-num>
+      <filename-metadata>
+        <legis-num>4413</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>BR</doc-type>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20251203/118670/BILLS-1194413ih.pdf" doc-type="PDF" add-date="2025-11-26T15:14:44.670" publish-date="2025-11-26T15:32:02.800" />
+      </files>
+    </meeting-document>
+    <meeting-document type="BR" add-date="2025-11-26T15:15:34.480" remove-date="" publish-date="2025-11-26T15:32:02.800">
+      <description>H.R. 6230, To designate certain individuals as specially designated global terrorists.</description>
+      <legis-num>6230</legis-num>
+      <updates>
+        <update-date date="2025-12-01T18:49:01.230" publish-date="2025-12-01T20:59:26.083">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-num>6230</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>BR</doc-type>
+        <update-num>1</update-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20251203/118670/BILLS-1196230ih-U1.pdf" doc-type="PDF" add-date="2025-12-01T18:49:01.260" publish-date="2025-11-26T15:32:02.800" />
+      </files>
+    </meeting-document>
+    <meeting-document type="BR" add-date="2025-11-26T15:16:00.140" remove-date="" publish-date="2025-11-26T15:32:02.800">
+      <description>H.R. 4397, To require the President to designate the Muslim Brotherhood as a foreign terrorist organization, to direct the Secretary of State to submit a report to Congress regarding such designation, and for other purposes.</description>
+      <legis-num>4397</legis-num>
+      <filename-metadata>
+        <legis-num>4397</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>BR</doc-type>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20251203/118670/BILLS-1194397ih.pdf" doc-type="PDF" add-date="2025-11-26T15:16:00.153" publish-date="2025-11-26T15:32:02.800" />
+      </files>
+    </meeting-document>
+    <meeting-document type="BR" add-date="2025-11-26T15:16:22.690" remove-date="" publish-date="2025-11-26T15:32:02.800">
+      <description>H.R. 6338, To authorize the imposition of sanctions with respect to foreign persons or vessels that engage in illegal, unreported, and unregulated fishing.</description>
+      <legis-num>--</legis-num>
+      <updates>
+        <update-date date="2025-12-01T09:35:46.813" publish-date="2025-12-01T09:53:32.307">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2025-12-02T12:00:29.367" publish-date="2025-12-02T12:08:21.647">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-num>--</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>BR</doc-type>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20251203/118670/BILLS-119--ih.pdf" doc-type="PDF" add-date="2025-12-01T09:35:46.847" publish-date="2025-11-26T15:32:02.800" />
+      </files>
+    </meeting-document>
+    <meeting-document type="SD" add-date="2025-11-26T15:19:56.333" remove-date="" publish-date="2025-11-26T15:32:02.800">
+      <description>Markup Notice</description>
+      <updates>
+        <update-date date="2025-12-01T17:44:31.887" publish-date="2025-12-01T20:59:26.083">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2025-12-01T17:46:15.903" publish-date="2025-12-01T20:59:26.083">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2025-12-02T12:08:10.927" publish-date="2025-12-02T12:08:21.647">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>SD</doc-type>
+        <version-num>1</version-num>
+        <update-num>2</update-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20251203/118670/HMKP-119-FA00-20251203-SD001-U2.pdf" doc-type="PDF" add-date="2025-12-02T12:08:10.940" publish-date="2025-11-26T15:32:02.800" />
+      </files>
+    </meeting-document>
+    <meeting-document type="BR" add-date="2025-12-01T09:53:21.933" remove-date="" publish-date="2025-12-01T09:53:32.307">
+      <description>H.R. 6297 ANS, To require the Department of State to provide briefings on antisemitism in Europe.</description>
+      <legis-num>6297 ANS</legis-num>
+      <filename-metadata>
+        <legis-num>6297 ANS</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>BR</doc-type>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20251203/118670/BILLS-1196297ANSih.pdf" doc-type="PDF" add-date="2025-12-01T09:53:21.933" publish-date="2025-12-01T09:53:32.307" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2025-12-01T20:59:03.883" remove-date="" publish-date="2025-12-01T20:59:26.083">
+      <description>Issa Amendment in the Nature of a Substitute #99 to H.R. 1848</description>
+      <legis-num>1848</legis-num>
+      <updates>
+        <update-date date="2025-12-01T21:23:31.540" publish-date="2025-12-02T09:29:42.717">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-num>1848</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>I000056</bioguideID>
+        <amdt-num>99</amdt-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20251203/118670/BILLS-119-1848-S001224-Amdt-99.pdf" doc-type="PDF" add-date="2025-12-01T20:59:03.900" publish-date="2025-12-01T20:59:26.083" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2025-12-02T09:29:27.880" remove-date="" publish-date="2025-12-02T09:29:42.717">
+      <description>Self Amendment in the Nature of a Substitute #110 to H.R. 6230</description>
+      <legis-num>6230</legis-num>
+      <updates>
+        <update-date date="2025-12-03T07:46:30.670" publish-date="2025-12-03T07:46:41.547">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-num>6230</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>S001224</bioguideID>
+        <amdt-num>110</amdt-num>
+        <update-num>1</update-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20251203/118670/BILLS-119-6230-S001224-Amdt-110-U1.pdf" doc-type="PDF" add-date="2025-12-03T07:46:30.687" publish-date="2025-12-02T09:29:42.717" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2025-12-02T09:44:55.657" remove-date="" publish-date="2025-12-02T09:45:22.780">
+      <description>Self Amendment in the Nature of a Substitute to H.R. 4397</description>
+      <legis-num>4397</legis-num>
+      <updates>
+        <update-date date="2025-12-02T11:57:15.807" publish-date="2025-12-02T12:08:21.647">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-num>4397</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>S001224</bioguideID>
+        <amdt-num>1</amdt-num>
+        <update-num>1</update-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20251203/118670/BILLS-119-4397-S001224-Amdt-1-U1.pdf" doc-type="PDF" add-date="2025-12-02T11:57:16.007" publish-date="2025-12-02T09:45:22.780" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2025-12-02T09:59:29.547" remove-date="" publish-date="2025-12-02T09:59:55.027">
+      <description>Shreve Amendment in the Nature of a Substitute to H.R. 5490</description>
+      <legis-num>5490</legis-num>
+      <filename-metadata>
+        <legis-num>5490</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>S001229</bioguideID>
+        <amdt-num>1</amdt-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20251203/118670/BILLS-119-5490-S001229-Amdt-1.pdf" doc-type="PDF" add-date="2025-12-02T09:59:29.563" publish-date="2025-12-02T09:59:55.027" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2025-12-02T14:02:16.597" remove-date="" publish-date="2025-12-02T14:02:35.937">
+      <description>Huizenga Amendment #70 to H.R. 5021</description>
+      <legis-num>5021</legis-num>
+      <filename-metadata>
+        <legis-num>5021</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>H001058</bioguideID>
+        <amdt-num>70</amdt-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20251203/118670/BILLS-119-5021-H001058-Amdt-70.pdf" doc-type="PDF" add-date="2025-12-02T14:02:16.620" publish-date="2025-12-02T14:02:35.937" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2025-12-02T16:31:14.307" remove-date="" publish-date="2025-12-02T16:31:23.663">
+      <description>Castro Amendment #75 to the ANS to H.R. 5490</description>
+      <legis-num>5490</legis-num>
+      <filename-metadata>
+        <legis-num>5490</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>C001091</bioguideID>
+        <amdt-num>75</amdt-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20251203/118670/BILLS-119-5490-C001091-Amdt-75.pdf" doc-type="PDF" add-date="2025-12-02T16:31:14.327" publish-date="2025-12-02T16:31:23.663" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2025-12-03T12:09:02.953" remove-date="" publish-date="2025-12-03T12:14:51.783">
+      <description>Castro Amendment #81 to the ANS to H.R. 6230</description>
+      <legis-num>6230</legis-num>
+      <filename-metadata>
+        <legis-num>6230</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>C001091</bioguideID>
+        <amdt-num>81</amdt-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20251203/118670/BILLS-119-6230-C001091-Amdt-81.pdf" doc-type="PDF" add-date="2025-12-03T12:09:02.970" publish-date="2025-12-03T12:14:51.783" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2025-12-03T16:24:18.630" remove-date="" publish-date="2025-12-03T16:30:15.597">
+      <description>To report H.R. 5490 as amended</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>1</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20251203/118670/CRPT-119-FA00-Vote001-20251203.pdf" doc-type="PDF" add-date="2025-12-03T16:24:18.647" publish-date="2025-12-03T16:30:15.597" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2025-12-03T16:24:49.340" remove-date="" publish-date="2025-12-03T16:30:15.597">
+      <description>To report H.R. 6297 as amended</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>2</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20251203/118670/CRPT-119-FA00-Vote002-20251203.pdf" doc-type="PDF" add-date="2025-12-03T16:24:49.340" publish-date="2025-12-03T16:30:15.597" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2025-12-03T16:25:08.317" remove-date="" publish-date="2025-12-03T16:30:15.597">
+      <description>To report H.R. 4291</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>3</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20251203/118670/CRPT-119-FA00-Vote003-20251203.pdf" doc-type="PDF" add-date="2025-12-03T16:25:08.327" publish-date="2025-12-03T16:30:15.597" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2025-12-03T16:25:22.587" remove-date="" publish-date="2025-12-03T16:30:15.597">
+      <description>To report H.R. 1848 as amended</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>4</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20251203/118670/CRPT-119-FA00-Vote004-20251203.pdf" doc-type="PDF" add-date="2025-12-03T16:25:22.603" publish-date="2025-12-03T16:30:15.597" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2025-12-03T16:25:42.023" remove-date="" publish-date="2025-12-03T16:30:15.597">
+      <description>To report H.R. 6347</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>5</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20251203/118670/CRPT-119-FA00-Vote005-20251203.pdf" doc-type="PDF" add-date="2025-12-03T16:25:42.023" publish-date="2025-12-03T16:30:15.597" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2025-12-03T16:26:02.083" remove-date="" publish-date="2025-12-03T16:30:15.597">
+      <description>To report H.R. 5021 as amended</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>6</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20251203/118670/CRPT-119-FA00-Vote006-20251203.pdf" doc-type="PDF" add-date="2025-12-03T16:26:02.100" publish-date="2025-12-03T16:30:15.597" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2025-12-03T16:26:24.443" remove-date="" publish-date="2025-12-03T16:30:15.597">
+      <description>To report H.R. 4413</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>7</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20251203/118670/CRPT-119-FA00-Vote007-20251203.pdf" doc-type="PDF" add-date="2025-12-03T16:26:24.460" publish-date="2025-12-03T16:30:15.597" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2025-12-03T16:26:48.247" remove-date="" publish-date="2025-12-03T16:30:15.597">
+      <description>To report H.R. 6230 as amended</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>9</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20251203/118670/CRPT-119-FA00-Vote009-20251203.pdf" doc-type="PDF" add-date="2025-12-03T16:26:48.263" publish-date="2025-12-03T16:30:15.597" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2025-12-03T16:27:07.980" remove-date="" publish-date="2025-12-03T16:30:15.597">
+      <description>To report H.R. 4397 as amended</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>10</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20251203/118670/CRPT-119-FA00-Vote010-20251203.pdf" doc-type="PDF" add-date="2025-12-03T16:27:07.993" publish-date="2025-12-03T16:30:15.597" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2025-12-03T16:27:26.660" remove-date="" publish-date="2025-12-03T16:30:15.597">
+      <description>To report H.R. 6338</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>11</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20251203/118670/CRPT-119-FA00-Vote011-20251203.pdf" doc-type="PDF" add-date="2025-12-03T16:27:26.680" publish-date="2025-12-03T16:30:15.597" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2025-12-03T16:27:50.027" remove-date="" publish-date="2025-12-03T16:30:15.597">
+      <description>Castro Amendment #81 to H.R. 6230</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>8</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20251203/118670/CRPT-119-FA00-Vote008-20251203.pdf" doc-type="PDF" add-date="2025-12-03T16:27:50.040" publish-date="2025-12-03T16:30:15.597" />
+      </files>
+    </meeting-document>
+    <meeting-document type="HM" add-date="2025-12-03T16:29:49.450" remove-date="" publish-date="2025-12-03T16:30:15.597">
+      <description>Member Attendance</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>HM</doc-type>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20251203/118670/HMKP-119-FA00-20251203-MbrRoster.pdf" doc-type="PDF" add-date="2025-12-03T16:29:49.480" publish-date="2025-12-03T16:30:15.597" />
+      </files>
+    </meeting-document>
+  </meeting-documents>
+</committee-meeting>

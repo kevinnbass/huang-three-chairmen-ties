@@ -1,0 +1,281 @@
+                                                                       Advertiser
+                                          REMIT TO Sinclair Broadcast Group                     Public First Action (169346)
+                                                                                                                                                      Invoice        11735013
+                                          c/o KATV                     Agency                   Total Video Placements (22635)                        Inv Date       7/19/2026
+                                          PO Box 206270                Buyer                    Skyler,Durbin,
+                                                                                                                                                      Terms          CIA
+                                          Dallas, TX 75320-6270        Salesperson              Katz/DC, Washington DC (4022)
+                                                                                                                                                      Contract       7053203
+                                          ph: (855) 746-2729                                    ph: (202) 955-5342 , fx: (202) 955-5348x
+                                                                                                                                                      Bill Type      Weekly/Irregular
+                                                                          Special Handling      None                                                  Period         7/13/2026 - 7/19/2026
+                                                                          Product               POLITICAL ISSUE (ns) (1187)
+                                                                                                                                                     CO-OP/Order Type        No/Normal
+                                                                          Brand                 1002/1382/9039 (2358435)
+                                                                                                                                                     Package
+      Total Video Placements                                              Acct Types            National/Political Issue Agency BRD
+                                                                                                                                                     Gen. Date    7/22/2026 1:34:27PM
+      PO BOX 1051                                                         Est/External #        9039/ECR28701401
+                                                                          Demo
+      NEW ALBANY, OH 43054-1051
+                                                                          Revision
+                                                            AgM           Comments              bob cain
+
+Little Rock (KATV)                                                    OFFICIAL BILLING INVOICE
+ Line   Type          Scheduled                Schedule Days to Run           Air Time         Length            Program                 Copy/ISCI         Amount              Remarks
+
+
+1.0     Contract Line Remarks:            Channel 7 Daybreak 4:30AM Index: 85
+        SPOT       4:30:00AM- 5:00:00AM
+                                      Day,M-1                          07/13/26 4:51AM (Mo)     00:30 News-Channel 7 Daybreak 430a    PFAARTV01H           $200.00
+
+2.0     Contract Line Remarks:            Channel 7 Daybreak 4:30AM Index: 85
+        SPOT       4:30:00AM- 5:00:00AM
+                                      Day,Tu-1                         07/14/26 4:38AM (Tu)     00:30 News-Channel 7 Daybreak 430a    PFAARTV01H           $200.00
+
+3.0     Contract Line Remarks:            Channel 7 Daybreak 4:30AM Index: 85
+        SPOT       4:30:00AM- 5:00:00AM
+                                      Day,W-1                          07/15/26 4:52AM (We)     00:30 News-Channel 7 Daybreak 430a    PFAARTV01H           $200.00
+
+4.0     Contract Line Remarks:            Channel 7 Daybreak 4:30AM Index: 85
+        SPOT       4:30:00AM- 5:00:00AM
+                                      Day,Th-1                         07/16/26 4:52AM (Th)     00:30 News-Channel 7 Daybreak 430a    PFAARTV01H           $200.00
+
+5.0     Contract Line Remarks:            Channel 7 Daybreak 4:30AM Index: 85
+        SPOT       4:30:00AM- 5:00:00AM
+                                      Day,F-1                          07/17/26 4:52AM (Fr)     00:30 News-Channel 7 Daybreak 430a    PFAARTV01H           $200.00
+
+11.0    Contract Line Remarks:            Channel 7 Daybreak Early Index: 93
+        SPOT       5:00:00AM- 6:00:00AM
+                                      Day,M-1                          07/13/26 5:27AM (Mo)     00:30 News-Channel 7 Daybreak Early   PFAARTV01H           $500.00
+
+12.0    Contract Line Remarks:            Channel 7 Daybreak Early Index: 93
+        SPOT       5:00:00AM- 6:00:00AM
+                                      Day,Tu-1                         07/14/26 5:27AM (Tu)     00:30 News-Channel 7 Daybreak Early   PFAARTV01H           $500.00
+
+13.0    Contract Line Remarks:            Channel 7 Daybreak Early Index: 93
+        SPOT       5:00:00AM- 6:00:00AM
+                                      Day,W-1                          07/15/26 5:13AM (We)     00:30 News-Channel 7 Daybreak Early   PFAARTV01H           $500.00
+
+14.0    Contract Line Remarks:            Channel 7 Daybreak Early Index: 93
+        SPOT       5:00:00AM- 6:00:00AM
+                                      Day,Th-1                         07/16/26 5:13AM (Th)     00:30 News-Channel 7 Daybreak Early   PFAARTV01H           $500.00
+
+15.0    Contract Line Remarks:            Channel 7 Daybreak Early Index: 93
+        SPOT       5:00:00AM- 6:00:00AM
+                                      Day,F-1                          07/17/26 5:13AM (Fr)     00:30 News-Channel 7 Daybreak Early   PFAARTV01H           $500.00
+
+21.0    Contract Line Remarks:            Good Morning Arkansas Index: 94
+        SPOT       9:00:00AM-10:00:00AM
+                                     Day,M-1                           07/13/26 9:06AM (Mo)     00:30 News-Good Morning Arkansas      PFAARTV01H           $550.00
+
+22.0    Contract Line Remarks:            Good Morning Arkansas Index: 94
+        SPOT       9:00:00AM-10:00:00AM
+                                     Day,Tu-1                          07/14/26 9:15AM (Tu)     00:30 News-Good Morning Arkansas      PFAARTV01H           $550.00
+
+23.0    Contract Line Remarks:            Good Morning Arkansas Index: 94
+        SPOT       9:00:00AM-10:00:00AM
+                                     Day,W-1                           07/15/26 9:06AM (We)     00:30 News-Good Morning Arkansas      PFAARTV01H           $550.00
+
+24.0    Contract Line Remarks:            Good Morning Arkansas Index: 94
+        SPOT       9:00:00AM-10:00:00AM
+                                     Day,Th-1                          07/16/26 9:31AM (Th)     00:30 News-Good Morning Arkansas      PFAARTV01H           $550.00
+
+25.0    Contract Line Remarks:            Good Morning Arkansas Index: 94
+        SPOT       9:00:00AM-10:00:00AM
+                                     Day,F-1                           07/17/26 9:08AM (Fr)     00:30 News-Good Morning Arkansas      PFAARTV01H           $550.00
+
+32.0    Contract Line Remarks:            Good Morning America Saturday Index: 93
+        SPOT       7:00:00AM- 8:00:00AM
+                                      Day,Sa-1                         07/18/26 7:27AM (Sa)     00:30 ABC-Good Morning America        PFAARTV01H          $1000.00
+                                                                                                      Saturday
+34.0    Contract Line Remarks:            Saturday Daybreak Index: 96
+        SPOT       8:00:00AM-10:00:00AM
+                                     Day,Sa-2                          07/18/26 8:23AM (Sa)     00:30 News-Saturday Daybreak          PFAARTV01H          $1000.00
+        SPOT       8:00:00AM-10:00:00AM
+                                     Day,Sa-2                          07/18/26 9:08AM (Sa)     00:30 News-Saturday Daybreak          PFAARTV01H          $1000.00
+
+36.0    Contract Line Remarks:            Good Morning America Saturday Index: 100
+        SPOT       10:00:00AM-11:00:00AM
+                                      Day,Sa-1                         07/18/26 10:26AM (Sa)    00:30 ABC-Good Morning America        PFAARTV01H           $750.00
+                                                                                                      Saturday 2
+38.0    Contract Line Remarks:            Good Morning America Sunday Index: 93
+        SPOT       7:00:00AM- 8:00:00AM
+                                      Day,Su-1                         07/19/26 7:27AM (Su)     00:30 ABC-Good Morning America        PFAARTV01H           $750.00
+                                                                                                      Sunday
+40.0    Contract Line Remarks:            This Week Index: 93
+        SPOT       8:00:00AM- 9:00:00AM
+                                      Day,Su-2                         07/19/26 8:33AM (Su)     00:30 ABC-This Week                   PFAARTV01H           $500.00
+
+Officially printed on 08/06/26 11:02 AM                                                                                                                                  Page: 1
+                                                                       Advertiser
+                                          REMIT TO Sinclair Broadcast Group                      Public First Action (169346)
+                                                                                                                                                    Invoice        11735013
+                                          c/o KATV                     Agency                    Total Video Placements (22635)                     Inv Date       7/19/2026
+                                          PO Box 206270                Buyer                     Skyler,Durbin,
+                                                                                                                                                    Terms          CIA
+                                          Dallas, TX 75320-6270        Salesperson               Katz/DC, Washington DC (4022)
+                                                                                                                                                    Contract       7053203
+                                          ph: (855) 746-2729                                     ph: (202) 955-5342 , fx: (202) 955-5348x
+                                                                                                                                                    Bill Type      Weekly/Irregular
+                                                                           Special Handling      None                                               Period         7/13/2026 - 7/19/2026
+                                                                           Product               POLITICAL ISSUE (ns) (1187)
+                                                                                                                                                   CO-OP/Order Type        No/Normal
+                                                                           Brand                 1002/1382/9039 (2358435)
+                                                                                                                                                   Package
+   Total Video Placements                                                  Acct Types            National/Political Issue Agency BRD
+                                                                                                                                                   Gen. Date    7/22/2026 1:34:27PM
+   PO BOX 1051                                                             Est/External #        9039/ECR28701401
+                                                                           Demo
+   NEW ALBANY, OH 43054-1051
+                                                                           Revision
+                                                             AgM           Comments              bob cain
+
+Little Rock (KATV)                                                     OFFICIAL BILLING INVOICE
+ Line   Type          Scheduled                 Schedule Days to Run           Air Time         Length              Program            Copy/ISCI         Amount              Remarks
+
+        SPOT       8:00:00AM- 9:00:00AM
+                                      Day,Su-2                          07/19/26 8:59AM (Su)     00:30 ABC-This Week               PFAARTV01H            $500.00
+42.0    SPOT                                                            07/19/26                                                   1 preempt              $0.00        Program Change
+                                                                                                                                   @$500.00
+43.0    Contract Line Remarks:            Mid-Day Arkansas Index: 106
+        SPOT       11:30:00AM-12:00:00PM
+                                      Day,M-1                           07/13/26 11:43AM (Mo)    00:30 News-Mid Day Arkansas       PFAARTV01H            $550.00
+
+44.0    Contract Line Remarks:            Mid-Day Arkansas Index: 106
+        SPOT       11:30:00AM-12:00:00PM
+                                      Day,Tu-1                          07/14/26 11:42AM (Tu)    00:30 News-Mid Day Arkansas       PFAARTV01H            $550.00
+
+45.0    Contract Line Remarks:            Mid-Day Arkansas Index: 106
+        SPOT       11:30:00AM-12:00:00PM
+                                      Day,W-1                           07/15/26 11:37AM (We)    00:30 News-Mid Day Arkansas       PFAARTV01H            $550.00
+
+46.0    Contract Line Remarks:            Mid-Day Arkansas Index: 106
+        SPOT       11:30:00AM-12:00:00PM
+                                      Day,Th-1                          07/16/26 11:42AM (Th)    00:30 News-Mid Day Arkansas       PFAARTV01H            $550.00
+
+47.0    Contract Line Remarks:            Mid-Day Arkansas Index: 106
+        SPOT       11:30:00AM-12:00:00PM
+                                      Day,F-1                           07/17/26 11:43AM (Fr)    00:30 News-Mid Day Arkansas       PFAARTV01H            $550.00
+
+53.0    Contract Line Remarks:            News-Little Rock ARC Index: 100
+        SPOT       3:00:00PM- 4:00:00PM
+                                      Day,M-1                           07/13/26 3:47PM (Mo)     00:30 News-Little Rock ARC        PFAARTV01H            $300.00
+
+54.0    Contract Line Remarks:            News-Little Rock ARC Index: 100
+        SPOT       3:00:00PM- 4:00:00PM
+                                      Day,Tu-1                          07/14/26 3:28PM (Tu)     00:30 News-Little Rock ARC        PFAARTV01H            $300.00
+
+55.0    Contract Line Remarks:            News-Little Rock ARC Index: 100
+        SPOT       3:00:00PM- 4:00:00PM
+                                      Day,W-1                           07/15/26 3:41PM (We)     00:30 News-Little Rock ARC        PFAARTV01H            $300.00
+
+56.0    Contract Line Remarks:            News-Little Rock ARC Index: 100
+        SPOT       3:00:00PM- 4:00:00PM
+                                      Day,Th-1                          07/16/26 3:43PM (Th)     00:30 News-Little Rock ARC        PFAARTV01H            $300.00
+
+57.0    Contract Line Remarks:            News-Little Rock ARC Index: 100
+        SPOT       3:00:00PM- 4:00:00PM
+                                      Day,F-1                           07/17/26 3:27PM (Fr)     00:30 News-Little Rock ARC        PFAARTV01H            $300.00
+
+63.0    Contract Line Remarks:            Inside Edition Index: 114
+        SPOT       4:00:00PM- 4:30:00PM
+                                      Day,M-1                           07/13/26 4:22PM (Mo)     00:30 Inside Edition              PFAARTV01H           $1200.00
+
+64.0    Contract Line Remarks:            Inside Edition Index: 114
+        SPOT       4:00:00PM- 4:30:00PM
+                                      Day,Tu-1                          07/14/26 4:25PM (Tu)     00:30 Inside Edition              PFAARTV01H           $1200.00
+
+65.0    Contract Line Remarks:            Inside Edition Index: 114
+        SPOT       4:00:00PM- 4:30:00PM
+                                      Day,W-1                           07/15/26 4:22PM (We)     00:30 Inside Edition              PFAARTV01H           $1200.00
+
+66.0    Contract Line Remarks:            Inside Edition Index: 114
+        SPOT       4:00:00PM- 4:30:00PM
+                                      Day,Th-1                          07/16/26 4:25PM (Th)     00:30 Inside Edition              PFAARTV01H           $1200.00
+
+67.0    Contract Line Remarks:            Inside Edition Index: 114
+        SPOT       4:00:00PM- 4:30:00PM
+                                      Day,F-1                           07/17/26 4:22PM (Fr)     00:30 Inside Edition              PFAARTV01H           $1200.00
+
+73.0    Contract Line Remarks:            Channel 7 News at 5PM Index: 104
+        SPOT       5:00:00PM- 5:30:00PM
+                                      Day,M-1                           07/13/26 5:07PM (Mo)     00:30 News-Channel 7 News at 5p   PFAARTV01H           $7500.00
+
+74.0    Contract Line Remarks:            Channel 7 News at 5PM Index: 104
+        SPOT       5:00:00PM- 5:30:00PM
+                                      Day,Tu-1                          07/14/26 5:09PM (Tu)     00:30 News-Channel 7 News at 5p   PFAARTV01H           $7500.00
+
+75.0    Contract Line Remarks:            Channel 7 News at 5PM Index: 104
+        SPOT       5:00:00PM- 5:30:00PM
+                                      Day,W-1                           07/15/26 5:08PM (We)     00:30 News-Channel 7 News at 5p   PFAARTV01H           $7500.00
+
+
+
+
+Officially printed on 08/06/26 11:02 AM                                                                                                                                Page: 2
+                                                                       Advertiser
+                                          REMIT TO Sinclair Broadcast Group                    Public First Action (169346)
+                                                                                                                                                       Invoice         11735013
+                                          c/o KATV                     Agency                  Total Video Placements (22635)                          Inv Date        7/19/2026
+                                          PO Box 206270                Buyer                   Skyler,Durbin,
+                                                                                                                                                       Terms           CIA
+                                          Dallas, TX 75320-6270        Salesperson             Katz/DC, Washington DC (4022)
+                                                                                                                                                       Contract        7053203
+                                          ph: (855) 746-2729                                   ph: (202) 955-5342 , fx: (202) 955-5348x
+                                                                                                                                                       Bill Type       Weekly/Irregular
+                                                                         Special Handling      None                                                    Period          7/13/2026 - 7/19/2026
+                                                                         Product               POLITICAL ISSUE (ns) (1187)
+                                                                                                                                                      CO-OP/Order Type          No/Normal
+                                                                         Brand                 1002/1382/9039 (2358435)
+                                                                                                                                                      Package
+   Total Video Placements                                                Acct Types            National/Political Issue Agency BRD
+                                                                                                                                                      Gen. Date    7/22/2026 1:34:27PM
+   PO BOX 1051                                                           Est/External #        9039/ECR28701401
+                                                                         Demo
+   NEW ALBANY, OH 43054-1051
+                                                                         Revision
+                                                           AgM           Comments              bob cain
+
+Little Rock (KATV)                                                   OFFICIAL BILLING INVOICE
+ Line   Type          Scheduled               Schedule Days to Run           Air Time         Length            Program                   Copy/ISCI         Amount                Remarks
+
+
+76.0    Contract Line Remarks:            Channel 7 News at 5PM Index: 104
+        SPOT       5:00:00PM- 5:30:00PM
+                                      Day,Th-1                        07/16/26 5:14PM (Th)     00:30 News-Channel 7 News at 5p       PFAARTV01H             $7500.00
+
+77.0    Contract Line Remarks:            Channel 7 News at 5PM Index: 104
+        SPOT       5:00:00PM- 5:30:00PM
+                                      Day,F-1                         07/17/26 5:14PM (Fr)     00:30 News-Channel 7 News at 5p       PFAARTV01H             $7500.00
+
+84.0    Contract Line Remarks:            Wheel of Fortune Index: 100
+        SPOT       6:30:00PM- 7:00:00PM
+                                      Day,Sa-1                        07/18/26 6:35PM (Sa)     00:30 Wheel of Fortune Wknd           PFAARTV01H             $4000.00
+
+86.0    Contract Line Remarks:            Channel 7 News Nightside Index: 97
+        SPOT       10:00:00PM-10:35:00PM
+                                      Day,Sa-1                        07/18/26 10:08PM (Sa)    00:30 News-Channel 7 News Nightside   PFAARTV01H             $2500.00
+                                                                                                     Saturday
+88.0    Contract Line Remarks:            WNBA Basketball: Los Angeles @ Dallas Index: 90
+        Basketball 839016-Sports-ABC WNBA
+                                      Day,Su-1                        07/19/26 12:28PM (Su)    00:30 Sports-ABC WNBA                 PFAARTV01H             $500.00
+
+89.0    Contract Line Remarks:            news
+        SPOT       5:00:00AM- 6:00:00AM
+                                      Day,Tu-1                        07/14/26 5:09AM (Tu)     00:30 News-Channel 7 Daybreak Early   PFAARTV01H             $500.00        M/G For 41.0.1
+
+
+
+
+                                                                                                                                     Gross Total           $67,000.00        Total Spots    46
+ Payment is due 30 days from receipt of invoice. All                                                                                 Commission           $10,050.00
+                                                                                                                                                         ($10,050.00)
+ advertising is subject to the Standard Advertiser Terms
+ and Conditions available at http://sbgi.net/?p=1224                                                                                 Net Total             $56,950.00
+
+
+
+
+Officially printed on 08/06/26 11:02 AM                                                                                                                                    Page: 3
+

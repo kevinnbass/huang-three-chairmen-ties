@@ -1,0 +1,49 @@
+<?xml-stylesheet type='text/xsl' href='/xslt/cr-public.xslt'?>
+<committee-meeting congress-num="119" session-num="1" meeting-id="HMTG117885" meeting-type="HMTG" create-date="2025-02-05T15:42:00.707" orig-publish-date="2025-02-05T15:42:11.833" update-date="2025-02-10T12:26:33.247">
+  <current-status>S</current-status>
+  <language>en-us</language>
+  <copyright>Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain.</copyright>
+  <publish-dates>
+    <publish-date date="2025-02-05T15:42:11.833" />
+    <publish-date date="2025-02-10T12:26:33.247" />
+  </publish-dates>
+  <meeting-details>
+    <committees>
+      <committee-name id="ZS00">Select Committee on the Strategic Competition Between the United States and the Chinese Communist Party</committee-name>
+    </committees>
+    <meeting-date>
+      <calendar-date>2025-02-07</calendar-date>
+      <start-time>09:30:00</start-time>
+    </meeting-date>
+    <meeting-location>
+      <capitol-complex>
+        <room>2175</room>
+        <building>RHOB</building>
+        <zip-suffix>515</zip-suffix>
+      </capitol-complex>
+    </meeting-location>
+    <meeting-title>Select Committee on the CCP Organizing Meeting</meeting-title>
+  </meeting-details>
+  <meeting-documents>
+    <meeting-document type="SD" add-date="2025-02-07T16:50:14.430" remove-date="" publish-date="2025-02-10T12:26:33.247">
+      <description>Select Committee on the CCP Rules Package</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>SD</doc-type>
+        <version-num>1</version-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/ZS/ZS00/20250207/117885/HMTG-119-ZS00-20250207-SD001.pdf" doc-type="PDF" add-date="2025-02-07T16:50:14.447" publish-date="2025-02-10T12:26:33.247" />
+      </files>
+    </meeting-document>
+    <meeting-document type="HT" add-date="2025-02-10T12:26:27.153" remove-date="" publish-date="2025-02-10T12:26:33.247">
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>HT</doc-type>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/ZS/ZS00/20250207/117885/HMTG-119-ZS00-Transcript-20250207.pdf" doc-type="PDF" add-date="2025-02-10T12:26:27.183" publish-date="2025-02-10T12:26:33.247" />
+      </files>
+    </meeting-document>
+  </meeting-documents>
+</committee-meeting>

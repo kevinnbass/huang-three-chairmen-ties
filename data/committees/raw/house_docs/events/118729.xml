@@ -1,0 +1,96 @@
+<?xml-stylesheet type='text/xsl' href='/xslt/cr-public.xslt'?>
+<committee-meeting congress-num="119" session-num="1" meeting-id="HHRG118729" meeting-type="HHRG" create-date="2025-12-02T14:38:56.480" orig-publish-date="2025-12-02T15:07:38.740" update-date="2026-02-11T13:28:51.310">
+  <current-status>S</current-status>
+  <language>en-us</language>
+  <copyright>Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain.</copyright>
+  <publish-dates>
+    <publish-date date="2025-12-02T15:07:38.740" />
+    <publish-date date="2025-12-02T15:45:53.977" />
+    <publish-date date="2025-12-02T15:46:07.950" />
+    <publish-date date="2025-12-08T15:51:06.687" />
+    <publish-date date="2025-12-11T12:41:23.667" />
+    <publish-date date="2025-12-11T12:41:31.040" />
+    <publish-date date="2025-12-11T12:57:16.567" />
+    <publish-date date="2025-12-15T11:53:25.300" />
+    <publish-date date="2026-01-08T16:42:38.680" />
+    <publish-date date="2026-02-11T13:28:51.310" />
+  </publish-dates>
+  <meeting-details>
+    <committees>
+      <committee-name id="ZS00">Select Committee on the Strategic Competition Between the United States and the Chinese Communist Party</committee-name>
+    </committees>
+    <meeting-date>
+      <calendar-date>2025-12-11</calendar-date>
+      <start-time>10:00:00</start-time>
+    </meeting-date>
+    <meeting-location>
+      <capitol-complex>
+        <room>390</room>
+        <building>CHOB</building>
+        <zip-suffix>515</zip-suffix>
+      </capitol-complex>
+    </meeting-location>
+    <meeting-title>Trojan Horse: China's Auto Threat to America</meeting-title>
+  </meeting-details>
+  <meeting-documents>
+    <meeting-document type="MS" add-date="2025-12-11T12:39:00.563" remove-date="" publish-date="2025-12-11T12:41:23.667">
+      <description>Goldman Sachs Report</description>
+      <updates>
+        <update-date date="2025-12-11T12:56:52.137" publish-date="">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>MS</doc-type>
+        <bioguideID>K000397</bioguideID>
+        <update-num>1</update-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/ZS/ZS00/20251211/118729/HHRG-119-ZS00-MState-K000397-20251211.pdf" doc-type="PDF" add-date="2025-12-11T12:39:00.580" publish-date="2025-12-11T12:41:23.667" />
+      </files>
+    </meeting-document>
+    <meeting-document type="MS" add-date="2025-12-11T12:57:10.667" remove-date="" publish-date="2025-12-11T12:57:16.567">
+      <description>The Honorable Young Kim</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>MS</doc-type>
+        <bioguideID>K000397</bioguideID>
+        <update-num>2</update-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/ZS/ZS00/20251211/118729/HHRG-119-ZS00-MState-K000397-20251211-U2.pdf" doc-type="PDF" add-date="2025-12-11T12:57:10.687" publish-date="2025-12-11T12:57:16.567" />
+      </files>
+    </meeting-document>
+    <meeting-document type="HT" add-date="2025-12-15T11:53:17.150" remove-date="" publish-date="2025-12-15T11:53:25.300">
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>HT</doc-type>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/ZS/ZS00/20251211/118729/HHRG-119-ZS00-Transcript-20251211.pdf" doc-type="PDF" add-date="2025-12-15T11:53:17.163" publish-date="2025-12-15T11:53:25.300" />
+      </files>
+    </meeting-document>
+    <meeting-document type="HQ" add-date="2026-01-08T16:42:32.880" remove-date="" publish-date="2026-01-08T16:42:38.680">
+      <description>Peter Ludwig QFR's</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>HQ</doc-type>
+        <version-num>1</version-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/ZS/ZS00/20251211/118729/HHRG-119-ZS00-20251211-QFR001.pdf" doc-type="PDF" add-date="2026-01-08T16:42:32.910" publish-date="2026-01-08T16:42:38.680" />
+      </files>
+    </meeting-document>
+    <meeting-document type="HQ" add-date="2026-02-11T13:28:45.163" remove-date="" publish-date="2026-02-11T13:28:51.310">
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>HQ</doc-type>
+        <version-num>3</version-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/ZS/ZS00/20251211/118729/HHRG-119-ZS00-20251211-QFR003.pdf" doc-type="PDF" add-date="2026-02-11T13:28:45.180" publish-date="2026-02-11T13:28:51.310" />
+      </files>
+    </meeting-document>
+  </meeting-documents>
+</committee-meeting>

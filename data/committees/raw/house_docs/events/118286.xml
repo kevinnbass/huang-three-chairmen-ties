@@ -1,0 +1,52 @@
+<?xml-stylesheet type='text/xsl' href='/xslt/cr-public.xslt'?>
+<committee-meeting congress-num="119" session-num="1" meeting-id="HHRG118286" meeting-type="HHRG" create-date="2025-05-14T10:04:39.060" orig-publish-date="2025-05-14T10:05:34.183" update-date="2025-05-21T13:43:03.017">
+  <current-status>S</current-status>
+  <language>en-us</language>
+  <copyright>Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain.</copyright>
+  <publish-dates>
+    <publish-date date="2025-05-14T10:05:34.183" />
+    <publish-date date="2025-05-19T17:14:25.187" />
+    <publish-date date="2025-05-19T17:15:32.093" />
+    <publish-date date="2025-05-19T22:06:01.810" />
+    <publish-date date="2025-05-21T13:43:03.017" />
+  </publish-dates>
+  <meeting-details>
+    <committees>
+      <committee-name id="FA00">Committee on Foreign Affairs</committee-name>
+    </committees>
+    <meeting-date>
+      <calendar-date>2025-05-21</calendar-date>
+      <start-time>10:00:00</start-time>
+    </meeting-date>
+    <meeting-location>
+      <capitol-complex>
+        <room>2172</room>
+        <building>RHOB</building>
+      </capitol-complex>
+    </meeting-location>
+    <meeting-title>FY26 State Department Posture: Protecting American Interests</meeting-title>
+  </meeting-details>
+  <meeting-documents>
+    <meeting-document type="SD" add-date="2025-05-14T10:05:04.323" remove-date="" publish-date="2025-05-14T10:05:34.183">
+      <description>Hearing Notice</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>SD</doc-type>
+        <version-num>1</version-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20250521/118286/HHRG-119-FA00-20250521-SD001.pdf" doc-type="PDF" add-date="2025-05-14T10:05:04.340" publish-date="2025-05-14T10:05:34.183" />
+      </files>
+    </meeting-document>
+    <meeting-document type="HM" add-date="2025-05-21T12:42:45.907" remove-date="" publish-date="2025-05-21T13:43:03.017">
+      <description>Member Attendance</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>HM</doc-type>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20250521/118286/HHRG-119-FA00-20250521-MbrRoster.pdf" doc-type="PDF" add-date="2025-05-21T12:42:45.910" publish-date="2025-05-21T13:43:03.017" />
+      </files>
+    </meeting-document>
+  </meeting-documents>
+</committee-meeting>

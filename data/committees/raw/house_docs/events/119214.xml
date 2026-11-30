@@ -1,0 +1,71 @@
+<?xml-stylesheet type='text/xsl' href='/xslt/cr-public.xslt'?>
+<committee-meeting congress-num="119" session-num="2" meeting-id="HHRG119214" meeting-type="HHRG" create-date="2026-04-17T12:29:30.567" orig-publish-date="2026-04-22T14:15:56.280" update-date="2026-04-29T16:00:54.790">
+  <current-status>S</current-status>
+  <language>en-us</language>
+  <copyright>Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain.</copyright>
+  <publish-dates>
+    <publish-date date="2026-04-22T14:15:56.280" />
+    <publish-date date="2026-04-22T18:08:19.087" />
+    <publish-date date="2026-04-23T11:04:19.980" />
+    <publish-date date="2026-04-23T11:05:15.123" />
+    <publish-date date="2026-04-24T11:54:50.203" />
+    <publish-date date="2026-04-27T11:14:56.847" />
+    <publish-date date="2026-04-27T12:08:05.727" />
+    <publish-date date="2026-04-27T13:30:32.600" />
+    <publish-date date="2026-04-29T16:00:54.790" />
+  </publish-dates>
+  <meeting-details>
+    <subcommittees>
+      <committee-name id="FA17" parent-id="FA00" parent-name="Committee on Foreign Affairs">Oversight and Intelligence Subcommittee</committee-name>
+    </subcommittees>
+    <meeting-date>
+      <calendar-date>2026-04-29</calendar-date>
+      <start-time>14:00:00</start-time>
+    </meeting-date>
+    <meeting-location>
+      <capitol-complex>
+        <room>2172</room>
+        <building>RHOB</building>
+      </capitol-complex>
+    </meeting-location>
+    <meeting-title>U.S. Accountability at the United Nations:
+Challenges and Opportunities for Reform</meeting-title>
+  </meeting-details>
+  <meeting-documents>
+    <meeting-document type="SD" add-date="2026-04-21T18:08:34.843" remove-date="" publish-date="2026-04-22T14:15:56.280">
+      <description>Hearing Notice</description>
+      <updates>
+        <update-date date="2026-04-22T12:03:38.487" publish-date="2026-04-22T14:15:56.280">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2026-04-22T12:11:19.800" publish-date="2026-04-22T14:15:56.280">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2026-04-22T18:08:12.700" publish-date="2026-04-23T11:04:19.980">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2026-04-23T11:04:13.200" publish-date="2026-04-23T11:04:19.980">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>SD</doc-type>
+        <version-num>1</version-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA17/20260429/119214/HHRG-119-FA17-20260429-SD001.pdf" doc-type="PDF" add-date="2026-04-23T11:04:13.227" publish-date="2026-04-22T14:15:56.280" />
+      </files>
+    </meeting-document>
+    <meeting-document type="HM" add-date="2026-04-29T16:00:42.343" remove-date="" publish-date="2026-04-29T16:00:54.790">
+      <description>Member Attendance</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>HM</doc-type>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA17/20260429/119214/HHRG-119-FA17-20260429-MbrRoster.pdf" doc-type="PDF" add-date="2026-04-29T16:00:42.377" publish-date="2026-04-29T16:00:54.790" />
+      </files>
+    </meeting-document>
+  </meeting-documents>
+</committee-meeting>

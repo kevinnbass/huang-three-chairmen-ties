@@ -1,0 +1,76 @@
+<?xml-stylesheet type='text/xsl' href='/xslt/cr-public.xslt'?>
+<committee-meeting congress-num="119" session-num="2" meeting-id="HHRG119114" meeting-type="HHRG" create-date="2026-03-20T10:40:58.580" orig-publish-date="2026-03-20T11:03:08.180" update-date="2026-04-16T16:29:26.937">
+  <current-status>R</current-status>
+  <language>en-us</language>
+  <copyright>Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain.</copyright>
+  <publish-dates>
+    <publish-date date="2026-03-20T11:03:08.180" />
+    <publish-date date="2026-03-27T07:44:03.733" />
+    <publish-date date="2026-04-09T16:40:13.320" />
+    <publish-date date="2026-04-13T09:56:43.930" />
+    <publish-date date="2026-04-16T16:29:26.937" />
+  </publish-dates>
+  <meeting-details>
+    <updates>
+      <update-date date="2026-03-20T10:46:15.697" publish-date="2026-03-20T11:03:08.180">
+        <explanatory-notes doc-modified="False" />
+      </update-date>
+      <update-date date="2026-03-27T07:43:43.067" publish-date="2026-03-27T07:44:03.733">
+        <explanatory-notes doc-modified="False" />
+      </update-date>
+      <update-date date="2026-04-09T16:35:37.703" publish-date="2026-04-09T16:40:13.320">
+        <explanatory-notes doc-modified="False" />
+      </update-date>
+    </updates>
+    <subcommittees>
+      <committee-name id="FA07" parent-id="FA00" parent-name="Committee on Foreign Affairs">Western Hemisphere Subcommittee</committee-name>
+    </subcommittees>
+    <meeting-date>
+      <calendar-date>2026-04-16</calendar-date>
+      <start-time>14:00:00</start-time>
+    </meeting-date>
+    <rescheduled-dates>
+      <meeting-dates>
+        <calendar-date>2026-03-27</calendar-date>
+        <start-time>11:00:00</start-time>
+        <end-time>00:00:00</end-time>
+      </meeting-dates>
+    </rescheduled-dates>
+    <meeting-location>
+      <capitol-complex>
+        <room>2172</room>
+        <building>RHOB</building>
+      </capitol-complex>
+    </meeting-location>
+    <meeting-title>Latin America After the Fall of Maduro</meeting-title>
+  </meeting-details>
+  <meeting-documents>
+    <meeting-document type="SD" add-date="2026-03-20T10:46:04.877" remove-date="" publish-date="2026-03-20T11:03:08.180">
+      <description>Hearing Notice</description>
+      <updates>
+        <update-date date="2026-04-09T16:40:03.660" publish-date="">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>SD</doc-type>
+        <version-num>1</version-num>
+        <update-num>1</update-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA07/20260416/119114/HHRG-119-FA07-20260416-SD001.pdf" doc-type="PDF" add-date="2026-04-09T16:40:03.700" publish-date="2026-03-20T11:03:08.180" />
+      </files>
+    </meeting-document>
+    <meeting-document type="HM" add-date="2026-04-16T16:21:16.100" remove-date="" publish-date="2026-04-16T16:29:26.937">
+      <description>Member Attendance</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>HM</doc-type>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA07/20260416/119114/HHRG-119-FA07-20260416-MbrRoster.pdf" doc-type="PDF" add-date="2026-04-16T16:21:16.120" publish-date="2026-04-16T16:29:26.937" />
+      </files>
+    </meeting-document>
+  </meeting-documents>
+</committee-meeting>

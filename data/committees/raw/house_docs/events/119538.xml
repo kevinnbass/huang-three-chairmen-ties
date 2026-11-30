@@ -1,0 +1,98 @@
+<?xml-stylesheet type='text/xsl' href='/xslt/cr-public.xslt'?>
+<committee-meeting congress-num="119" session-num="2" meeting-id="HHRG119538" meeting-type="HHRG" create-date="2026-09-03T12:56:11.430" orig-publish-date="2026-09-03T12:56:52.553" update-date="2026-10-13T11:35:11.367">
+  <current-status>S</current-status>
+  <language>en-us</language>
+  <copyright>Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain.</copyright>
+  <publish-dates>
+    <publish-date date="2026-09-03T12:56:52.553" />
+    <publish-date date="2026-09-09T16:37:20.787" />
+    <publish-date date="2026-09-09T16:37:38.917" />
+    <publish-date date="2026-09-09T16:38:31.147" />
+    <publish-date date="2026-09-15T14:02:01.347" />
+    <publish-date date="2026-09-15T14:02:10.937" />
+    <publish-date date="2026-09-15T14:03:37.720" />
+    <publish-date date="2026-09-15T14:06:10.143" />
+    <publish-date date="2026-09-17T13:20:51.270" />
+    <publish-date date="2026-09-18T13:39:48.073" />
+    <publish-date date="2026-10-13T11:35:11.367" />
+  </publish-dates>
+  <meeting-details>
+    <updates>
+      <update-date date="2026-09-03T12:56:44.937" publish-date="2026-09-03T12:56:52.553">
+        <explanatory-notes doc-modified="False" />
+      </update-date>
+      <update-date date="2026-09-03T12:56:46.933" publish-date="2026-09-03T12:56:52.553">
+        <explanatory-notes doc-modified="False" />
+      </update-date>
+      <update-date date="2026-09-09T16:37:31.970" publish-date="2026-09-09T16:37:38.917">
+        <explanatory-notes doc-modified="False" />
+      </update-date>
+      <update-date date="2026-09-09T16:38:21.517" publish-date="2026-09-09T16:38:31.147">
+        <explanatory-notes doc-modified="False" />
+      </update-date>
+      <update-date date="2026-09-15T14:03:42.847" publish-date="2026-09-15T14:06:10.143">
+        <explanatory-notes doc-modified="False" />
+      </update-date>
+      <update-date date="2026-09-15T14:06:13.417" publish-date="2026-09-17T13:20:51.270">
+        <explanatory-notes doc-modified="False" />
+      </update-date>
+    </updates>
+    <committees>
+      <committee-name id="ZS00">Select Committee on the Strategic Competition Between the United States and the Chinese Communist Pa</committee-name>
+    </committees>
+    <meeting-date>
+      <calendar-date>2026-09-16</calendar-date>
+      <start-time>10:00:00</start-time>
+      <end-time>12:00:00</end-time>
+    </meeting-date>
+    <meeting-location>
+      <capitol-complex>
+        <room>390</room>
+        <building>CHOB</building>
+      </capitol-complex>
+    </meeting-location>
+    <meeting-title>Import Controls: Tools to Counter the CCP’s Industrial Policy and Supply Chain Threats</meeting-title>
+  </meeting-details>
+  <meeting-documents>
+    <meeting-document type="MS" add-date="2026-09-17T13:20:32.130" remove-date="" publish-date="2026-09-17T13:20:51.270">
+      <description>The Honorable Zachary Nunn</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>MS</doc-type>
+        <bioguideID>N000193</bioguideID>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/ZS/ZS00/20260916/119538/HHRG-119-ZS00-MState-N000193-20260916.pdf" doc-type="PDF" add-date="2026-09-17T13:20:32.147" publish-date="2026-09-17T13:20:51.270" />
+      </files>
+    </meeting-document>
+    <meeting-document type="HT" add-date="2026-09-18T13:39:30.527" remove-date="" publish-date="2026-09-18T13:39:48.073">
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>HT</doc-type>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/ZS/ZS00/20260916/119538/HHRG-119-ZS00-Transcript-20260916.pdf" doc-type="PDF" add-date="2026-09-18T13:39:30.547" publish-date="2026-09-18T13:39:48.073" />
+      </files>
+    </meeting-document>
+    <meeting-document type="HQ" add-date="2026-10-13T11:34:31.007" remove-date="" publish-date="2026-10-13T11:35:11.367">
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>HQ</doc-type>
+        <version-num>1</version-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/ZS/ZS00/20260916/119538/HHRG-119-ZS00-20260916-QFR001.pdf" doc-type="PDF" add-date="2026-10-13T11:34:31.037" publish-date="2026-10-13T11:35:11.367" />
+      </files>
+    </meeting-document>
+    <meeting-document type="HQ" add-date="2026-10-13T11:34:56.543" remove-date="" publish-date="2026-10-13T11:35:11.367">
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>HQ</doc-type>
+        <version-num>2</version-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/ZS/ZS00/20260916/119538/HHRG-119-ZS00-20260916-QFR002.pdf" doc-type="PDF" add-date="2026-10-13T11:34:56.563" publish-date="2026-10-13T11:35:11.367" />
+      </files>
+    </meeting-document>
+  </meeting-documents>
+</committee-meeting>

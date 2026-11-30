@@ -1,0 +1,74 @@
+<?xml-stylesheet type='text/xsl' href='/xslt/cr-public.xslt'?>
+<committee-meeting congress-num="119" session-num="1" meeting-id="HHRG118470" meeting-type="HHRG" create-date="2025-07-02T10:16:43.287" orig-publish-date="2025-07-02T10:30:43.373" update-date="2025-07-15T17:21:25.550">
+  <current-status>R</current-status>
+  <language>en-us</language>
+  <copyright>Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain.</copyright>
+  <publish-dates>
+    <publish-date date="2025-07-02T10:30:43.373" />
+    <publish-date date="2025-07-03T16:34:26.520" />
+    <publish-date date="2025-07-08T14:02:14.907" />
+    <publish-date date="2025-07-14T12:02:02.937" />
+    <publish-date date="2025-07-15T17:21:17.340" />
+    <publish-date date="2025-07-15T17:21:25.550" />
+  </publish-dates>
+  <meeting-details>
+    <updates>
+      <update-date date="2025-07-02T18:36:08.210" publish-date="2025-07-03T16:34:26.520">
+        <explanatory-notes doc-modified="False" />
+      </update-date>
+      <update-date date="2025-07-08T14:01:37.363" publish-date="2025-07-08T14:02:14.907">
+        <explanatory-notes doc-modified="False" />
+      </update-date>
+    </updates>
+    <committees>
+      <committee-name id="FA00">Committee on Foreign Affairs</committee-name>
+    </committees>
+    <meeting-date>
+      <calendar-date>2025-07-15</calendar-date>
+      <start-time>14:00:00</start-time>
+    </meeting-date>
+    <rescheduled-dates>
+      <meeting-dates>
+        <calendar-date>2025-07-09</calendar-date>
+        <start-time>10:00:00</start-time>
+        <end-time>00:00:00</end-time>
+      </meeting-dates>
+    </rescheduled-dates>
+    <meeting-location>
+      <capitol-complex>
+        <room>2172</room>
+        <building>RHOB</building>
+      </capitol-complex>
+    </meeting-location>
+    <meeting-title>FY26 State Department Posture: Management and Resources</meeting-title>
+  </meeting-details>
+  <meeting-documents>
+    <meeting-document type="SD" add-date="2025-07-02T10:17:11.193" remove-date="" publish-date="2025-07-02T10:30:43.373">
+      <description>Hearing Notice</description>
+      <updates>
+        <update-date date="2025-07-08T14:01:57.550" publish-date="2025-07-08T14:02:14.907">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>SD</doc-type>
+        <version-num>1</version-num>
+        <update-num>2</update-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20250715/118470/HHRG-119-FA00-20250715-SD001-U2.pdf" doc-type="PDF" add-date="2025-07-08T14:01:57.563" publish-date="2025-07-02T10:30:43.373" />
+      </files>
+    </meeting-document>
+    <meeting-document type="HM" add-date="2025-07-15T17:21:07.280" remove-date="" publish-date="2025-07-15T17:21:17.340">
+      <description>Member Attendance</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>HM</doc-type>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20250715/118470/HHRG-119-FA00-20250715-MbrRoster.pdf" doc-type="PDF" add-date="2025-07-15T17:21:07.293" publish-date="2025-07-15T17:21:17.340" />
+      </files>
+    </meeting-document>
+  </meeting-documents>
+</committee-meeting>

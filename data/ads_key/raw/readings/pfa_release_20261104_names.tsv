@@ -1,0 +1,7 @@
+name	in_full_text	role	read_from
+Mast	no	searched	research/primary/nv13v4-ak-pfa-election/text.txt
+Moolenaar	no	searched	research/primary/nv13v4-ak-pfa-election/text.txt
+Crawford	no	searched	research/primary/nv13v4-ak-pfa-election/text.txt
+Markey	yes	control (the release names him)	research/primary/nv13v4-ak-pfa-election/text.txt
+Wiener	yes	control	research/primary/nv13v4-ak-pfa-election/text.txt
+Foushee	yes	control	research/primary/nv13v4-ak-pfa-election/text.txt

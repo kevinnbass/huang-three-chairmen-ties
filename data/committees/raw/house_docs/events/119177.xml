@@ -1,0 +1,39 @@
+<?xml-stylesheet type='text/xsl' href='/xslt/cr-public.xslt'?>
+<committee-meeting congress-num="119" session-num="2" meeting-id="HHRG119177" meeting-type="HHRG" create-date="2026-04-10T12:39:55.643" orig-publish-date="2026-04-10T13:17:12.163" update-date="2026-04-10T13:17:12.163">
+  <current-status>S</current-status>
+  <language>en-us</language>
+  <copyright>Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain.</copyright>
+  <publish-dates>
+    <publish-date date="2026-04-10T13:17:12.163" />
+  </publish-dates>
+  <meeting-details>
+    <updates>
+      <update-date date="2026-04-10T12:40:25.057" publish-date="2026-04-10T13:17:12.163">
+        <explanatory-notes doc-modified="False" />
+      </update-date>
+      <update-date date="2026-04-10T12:42:45.143" publish-date="2026-04-10T13:17:12.163">
+        <explanatory-notes doc-modified="False" />
+      </update-date>
+      <update-date date="2026-04-10T13:16:52.030" publish-date="2026-04-10T13:17:12.163">
+        <explanatory-notes doc-modified="False" />
+      </update-date>
+      <update-date date="2026-04-10T13:17:04.953" publish-date="2026-04-10T13:17:12.163">
+        <explanatory-notes doc-modified="False" />
+      </update-date>
+    </updates>
+    <subcommittees>
+      <committee-name id="IG06" parent-id="IG00" parent-name="Permanent Select Committee on Intelligence">Subcommittee on the National Intelligence Enterprise</committee-name>
+    </subcommittees>
+    <meeting-date>
+      <calendar-date>2026-04-21</calendar-date>
+      <start-time>10:00:00</start-time>
+    </meeting-date>
+    <meeting-location>
+      <capitol-complex>
+        <room>HVC-304</room>
+        <building>CAPITOL</building>
+      </capitol-complex>
+    </meeting-location>
+    <meeting-title>Fiscal Year 2027 Budget Hearing for the Department of Energy (CLOSED)</meeting-title>
+  </meeting-details>
+</committee-meeting>

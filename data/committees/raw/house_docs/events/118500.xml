@@ -1,0 +1,50 @@
+<?xml-stylesheet type='text/xsl' href='/xslt/cr-public.xslt'?>
+<committee-meeting congress-num="119" session-num="1" meeting-id="HHRG118500" meeting-type="HHRG" create-date="2025-07-09T15:21:00.020" orig-publish-date="2025-07-09T15:22:07.537" update-date="2025-07-16T16:07:14.470">
+  <current-status>S</current-status>
+  <language>en-us</language>
+  <copyright>Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain.</copyright>
+  <publish-dates>
+    <publish-date date="2025-07-09T15:22:07.537" />
+    <publish-date date="2025-07-14T16:51:05.200" />
+    <publish-date date="2025-07-16T16:07:14.470" />
+  </publish-dates>
+  <meeting-details>
+    <subcommittees>
+      <committee-name id="FA13" parent-id="FA00" parent-name="Committee on Foreign Affairs">Middle East and North Africa Subcommittee</committee-name>
+    </subcommittees>
+    <meeting-date>
+      <calendar-date>2025-07-16</calendar-date>
+      <start-time>14:00:00</start-time>
+    </meeting-date>
+    <meeting-location>
+      <capitol-complex>
+        <room>2172</room>
+        <building>RHOB</building>
+      </capitol-complex>
+    </meeting-location>
+    <meeting-title>Management Family FY26 Budget Posture Hearing</meeting-title>
+  </meeting-details>
+  <meeting-documents>
+    <meeting-document type="SD" add-date="2025-07-09T15:21:22.550" remove-date="" publish-date="2025-07-09T15:22:07.537">
+      <description>Hearing Notice</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>SD</doc-type>
+        <version-num>1</version-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA13/20250716/118500/HHRG-119-FA13-20250716-SD001.pdf" doc-type="PDF" add-date="2025-07-09T15:21:22.567" publish-date="2025-07-09T15:22:07.537" />
+      </files>
+    </meeting-document>
+    <meeting-document type="HM" add-date="2025-07-16T16:07:04.010" remove-date="" publish-date="2025-07-16T16:07:14.470">
+      <description>Member Attendance</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>HM</doc-type>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA13/20250716/118500/HHRG-119-FA13-20250716-MbrRoster.pdf" doc-type="PDF" add-date="2025-07-16T16:07:04.010" publish-date="2025-07-16T16:07:14.470" />
+      </files>
+    </meeting-document>
+  </meeting-documents>
+</committee-meeting>

@@ -1,0 +1,55 @@
+<?xml-stylesheet type='text/xsl' href='/xslt/cr-public.xslt'?>
+<committee-meeting congress-num="119" session-num="2" meeting-id="HHRG119165" meeting-type="HHRG" create-date="2026-04-09T12:20:19.057" orig-publish-date="2026-04-09T12:20:36.173" update-date="2026-04-20T17:48:31.920">
+  <current-status>S</current-status>
+  <language>en-us</language>
+  <copyright>Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain.</copyright>
+  <publish-dates>
+    <publish-date date="2026-04-09T12:20:36.173" />
+    <publish-date date="2026-04-14T18:13:20.237" />
+    <publish-date date="2026-04-14T18:16:23.763" />
+    <publish-date date="2026-04-14T18:16:26.503" />
+    <publish-date date="2026-04-14T18:16:28.757" />
+    <publish-date date="2026-04-14T18:16:30.180" />
+    <publish-date date="2026-04-14T18:16:31.030" />
+    <publish-date date="2026-04-14T18:16:33.650" />
+    <publish-date date="2026-04-14T18:16:34.130" />
+    <publish-date date="2026-04-14T18:16:42.610" />
+    <publish-date date="2026-04-15T12:37:05.413" />
+    <publish-date date="2026-04-20T17:48:31.920" />
+  </publish-dates>
+  <meeting-details>
+    <updates>
+      <update-date date="2026-04-09T12:20:23.477" publish-date="2026-04-09T12:20:36.173">
+        <explanatory-notes doc-modified="False" />
+      </update-date>
+    </updates>
+    <committees>
+      <committee-name id="ZS00">Select Committee on the Strategic Competition Between the United States and the Chinese Communist Pa</committee-name>
+    </committees>
+    <meeting-date>
+      <calendar-date>2026-04-16</calendar-date>
+      <start-time>11:00:00</start-time>
+      <end-time>13:00:00</end-time>
+    </meeting-date>
+    <meeting-location>
+      <capitol-complex>
+        <room>390</room>
+        <building>CHOB</building>
+      </capitol-complex>
+    </meeting-location>
+    <meeting-title>Hearing:
+China’s Campaign to Steal America’s AI Edge</meeting-title>
+  </meeting-details>
+  <meeting-documents>
+    <meeting-document type="HT" add-date="2026-04-20T17:48:19.300" remove-date="" publish-date="2026-04-20T17:48:31.920">
+      <description>Hearing Transcript</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>HT</doc-type>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/ZS/ZS00/20260416/119165/HHRG-119-ZS00-Transcript-20260416.pdf" doc-type="PDF" add-date="2026-04-20T17:48:19.320" publish-date="2026-04-20T17:48:31.920" />
+      </files>
+    </meeting-document>
+  </meeting-documents>
+</committee-meeting>

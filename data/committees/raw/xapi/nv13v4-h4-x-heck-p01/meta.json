@@ -1,0 +1,13 @@
+{
+ "id": "nv13v4-h4-x-heck-p01",
+ "url": "https://api.twitter.com/2/tweets",
+ "route": "X's own API, v2, app token",
+ "ids_asked": 1,
+ "fetched_utc": "2026-11-30T02:20:17Z",
+ "status": 200,
+ "posts": 1,
+ "held_owner": 0,
+ "not_returned": [],
+ "body": "body.json",
+ "sha256": "ee28da1b5b2b59ed1838e13e539d1c661d9afc3e929ad4f7773d3d938b3be643"
+}

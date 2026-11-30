@@ -1,0 +1,68 @@
+<?xml-stylesheet type='text/xsl' href='/xslt/cr-public.xslt'?>
+<committee-meeting congress-num="119" session-num="2" meeting-id="HHRG119385" meeting-type="HHRG" create-date="2026-06-09T16:04:16.303" orig-publish-date="2026-06-09T16:04:24.483" update-date="2026-07-15T13:44:32.047">
+  <current-status>S</current-status>
+  <language>en-us</language>
+  <copyright>Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain.</copyright>
+  <publish-dates>
+    <publish-date date="2026-06-09T16:04:24.483" />
+    <publish-date date="2026-06-18T13:52:46.913" />
+    <publish-date date="2026-06-18T15:09:30.747" />
+    <publish-date date="2026-06-18T17:53:53.663" />
+    <publish-date date="2026-06-22T11:54:14.130" />
+    <publish-date date="2026-06-25T13:32:19.597" />
+    <publish-date date="2026-06-25T14:07:37.863" />
+    <publish-date date="2026-06-25T14:08:39.260" />
+    <publish-date date="2026-06-29T16:52:40.123" />
+    <publish-date date="2026-07-13T12:04:20.940" />
+    <publish-date date="2026-07-15T13:44:32.047" />
+  </publish-dates>
+  <meeting-details>
+    <updates>
+      <update-date date="2026-06-18T13:52:33.280" publish-date="2026-06-18T13:52:46.913">
+        <explanatory-notes doc-modified="False" />
+      </update-date>
+      <update-date date="2026-06-18T15:09:21.793" publish-date="2026-06-18T15:09:30.747">
+        <explanatory-notes doc-modified="False" />
+      </update-date>
+      <update-date date="2026-06-18T15:09:25.090" publish-date="2026-06-18T15:09:30.747">
+        <explanatory-notes doc-modified="False" />
+      </update-date>
+    </updates>
+    <committees>
+      <committee-name id="ZS00">Select Committee on the Strategic Competition Between the United States and the Chinese Communist Pa</committee-name>
+    </committees>
+    <meeting-date>
+      <calendar-date>2026-06-25</calendar-date>
+      <start-time>10:30:00</start-time>
+      <end-time>12:30:00</end-time>
+    </meeting-date>
+    <meeting-location>
+      <capitol-complex>
+        <room>390</room>
+        <building>CHOB</building>
+      </capitol-complex>
+    </meeting-location>
+    <meeting-title>China’s Economic Espionage and Subnational Influence in the United States</meeting-title>
+  </meeting-details>
+  <meeting-documents>
+    <meeting-document type="HT" add-date="2026-06-29T16:52:24.933" remove-date="" publish-date="2026-06-29T16:52:40.123">
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>HT</doc-type>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/ZS/ZS00/20260625/119385/HHRG-119-ZS00-Transcript-20260625.pdf" doc-type="PDF" add-date="2026-06-29T16:52:24.960" publish-date="2026-06-29T16:52:40.123" />
+      </files>
+    </meeting-document>
+    <meeting-document type="HQ" add-date="2026-07-13T12:04:00.820" remove-date="" publish-date="2026-07-13T12:04:20.940">
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>HQ</doc-type>
+        <version-num>1</version-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/ZS/ZS00/20260625/119385/HHRG-119-ZS00-20260625-QFR001.pdf" doc-type="PDF" add-date="2026-07-13T12:04:00.833" publish-date="2026-07-13T12:04:20.940" />
+      </files>
+    </meeting-document>
+  </meeting-documents>
+</committee-meeting>

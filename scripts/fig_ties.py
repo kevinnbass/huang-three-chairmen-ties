@@ -1,8 +1,8 @@
-"""nv13, third version: the three House chairmen who signed the letters to Jensen Huang.
+"""nv13, fourth version: the three House chairmen who signed the letters to Jensen Huang.
 What is at stake between Anthropic and Nvidia; who is who; an at-a-glance table; one shared timeline; then one panel per
 chairman listing every record found that ties him to Anthropic or a group linked to it, and the same records for Nvidia.
-Everything drawn comes from the tables build_chairmen.py writes (rows_chairmen.py) and research/employee_gifts.csv.
-A tie is a dated record, not a motive. Donors and lobbyists are counted, never named."""
+Everything drawn comes from the tables scripts/derive_research.py writes into research/ from data/*/rows/ (rows_chairmen.py,
+rows_ties.py). A tie is a dated record, not a motive. Givers are counted, never named."""
 import base64, datetime, io, math
 from collections import defaultdict
 
@@ -21,7 +21,7 @@ THREE = ['mast', 'moolenaar', 'crawford']
 LAYOUT = 'wide'; WIDE = 2 * PAGE
 SECT = [('anthropic', 'Anthropic itself', '', A_COL), ('pfa', 'Public First Action', 'Anthropic gave it $40 million', A_COL),
         ('network', 'Groups Open Philanthropy, or its related foundation, has funded', '', W_COL),
-        ('said', 'Said in public about his bill', '', AXIS), ('nvidia', 'The same records for Nvidia', '', N_COL), ('searched', 'Looked for, none found', '', AXIS)]
+        ('said', 'Said in public', '', AXIS), ('nvidia', 'The same records for Nvidia', '', N_COL), ('searched', 'Looked for, none found', '', AXIS)]
 GROUPS = {'anthropic': ('Anthropic itself', A_COL), 'pfa': ('Public First Action · Anthropic gave it $40 million', A_COL),
           'network': ('Groups Open Philanthropy, or its related foundation, has funded', W_COL), 'nvidia': ('Nvidia · the same records', N_COL)}
 FRAME_BOX = {'mast': (0, 10, 583, 370), 'moolenaar': (0, 10, 640, 370)}      # the video inside each saved frame (the Florida page shows its own controls to the right)
@@ -47,7 +47,9 @@ def timeline(gifts, lob, trade, ties, events, who, N, nvidia=True):
     """One shared timeline. A lane for events that concern everyone, then a lane per chairman with three rows:
     money from Anthropic's side, money from Nvidia's side, and dated public events. Area follows the amount."""
     W = PAGE - 120; LAB = 262; x0 = LAB; ww = W - LAB - 34
-    TOP = 34; ALL_H = 164; LH = 318 if nvidia else 264
+    ALL_ROWS = 8                                                   # label rows of the lane for events that concern everyone (Nov 2026 holds six)
+    LANE_ROWS = 5                                                  # label rows of each chairman's lane (Mast's Aug 2026 holds three ranged events)
+    TOP = 34; ALL_H = 164 + 21 * (ALL_ROWS - 5); LH = (318 if nvidia else 264) + 21 * (LANE_ROWS - 3)
     H = TOP + ALL_H + LH * 3 + 6
     R_ = lambda usd: 3.6 * math.sqrt(float(usd) / 500)                 # no smallest size: a $125 gift is a quarter of the area of a $500 one
     s = f'<svg width="{W}" height="{H}" viewBox="0 0 {W} {H}">'
@@ -92,7 +94,10 @@ def timeline(gifts, lob, trade, ties, events, who, N, nvidia=True):
             out += f'<line x1="{x:.1f}" y1="{base}" x2="{x:.1f}" y2="{ty - 5}" stroke="{INK}" stroke-width="1.2" opacity="0.5"/>'
             if e['end']:
                 x2 = xd(e['end'], x0, ww)
-                out += f'<rect x="{x:.1f}" y="{base - 6}" width="{x2 - x:.1f}" height="12" rx="3" fill="{A_COL}"/>'
+                if e.get('kind') == 'tv':
+                    out += f'<rect x="{x:.1f}" y="{base - 17}" width="{x2 - x:.1f}" height="7" rx="2" fill="{A_COL}" fill-opacity="0.55"/>'
+                else:
+                    out += f'<rect x="{x:.1f}" y="{base - 6}" width="{x2 - x:.1f}" height="12" rx="3" fill="{A_COL}"/>'
             else:
                 out += f'<circle cx="{x:.1f}" cy="{base}" r="4.2" fill="{INK}"/>'
             p = txt.split(' · ', 1)
@@ -100,7 +105,7 @@ def timeline(gifts, lob, trade, ties, events, who, N, nvidia=True):
                      f'<tspan fill="{MUTED}">{esc(p[0])}</tspan> · {esc(p[1])}</text>')
         return out + txts
     s += f'<text x="0" y="{TOP + 36}" font-size="19" font-weight="bold" fill="{INK}">Both companies,</text><text x="0" y="{TOP + 58}" font-size="19" font-weight="bold" fill="{INK}">and all three</text>'
-    s += labels([e for e in events if e['lane'] == 'all'], TOP + 30, 5)
+    s += labels([e for e in events if e['lane'] == 'all'], TOP + 30, ALL_ROWS)
     for m in THREE:
         Y = lane_y[m]; ya, yn, ye = Y + 96, Y + 186, (Y + 236 if nvidia else Y + 182)
         s += f'<line x1="0" y1="{Y + 8}" x2="{W}" y2="{Y + 8}" stroke="{AXIS}" stroke-width="1.5"/>'
@@ -116,12 +121,13 @@ def timeline(gifts, lob, trade, ties, events, who, N, nvidia=True):
             if t['member'] == m and t['type'] in ('company_pac', 'ari_pac') and t['usd']:
                 marks['a'].append((t['first'], t['usd'], 'square', A_COL if t['type'] == 'company_pac' else W_COL, t['words']))
         for r in lob:
-            if r['member'] != m or r['measure'] == 'own_pac':
+            if r['member'] != m:
                 continue
             col = {'anthropic': A_COL, 'network': W_COL, 'nvidia': N_COL}[r['side']]
-            committee = r['measure'] != 'firm_pac' and r['own_money'] == 'no'          # a committee's contribution that a lobbyist's report lists: a square, like a PAC's gift
-            marks['n' if r['side'] == 'nvidia' else 'a'].append((r['date'], r['amount_usd'], 'square' if r['measure'] == 'firm_pac' or committee else 'diamond', col,
-                                                                 f'{day(r["date"], True)}: {money(float(r["amount_usd"]))}, {"the firm\'s PAC" if r["measure"] == "firm_pac" else "a campaign committee a lobbyist reports" if committee else "a lobbyist"} at {r["registrant"].title()}'))
+            pac = r['filer_type'] == 'organization'                                     # the firm's own PAC
+            committee = r['filer_type'] == 'lobbyist' and r['own_money'] == 'no'       # a contribution a lobbyist's report lists under another contributor's name: a square, like a PAC's gift
+            marks['n' if r['side'] == 'nvidia' else 'a'].append((r['date'], r['amount_usd'], 'square' if pac or committee else 'diamond', col,
+                                                                 f'{day(r["date"], True)}: {money(float(r["amount_usd"]))}, {"the firm\'s PAC" if pac else "another contributor a lobbyist reports" if committee else "a lobbyist"} at {r["registrant"].title()}'))
         for x_ in trade:
             if x_['member'] == m and x_['lists_nvidia'] == 'yes' and x_['lists_anthropic'] == 'no':
                 marks['n'].append((x_['date'], x_['usd'], 'square', N_COL, f'{day(x_["date"], True)}: {money(float(x_["usd"]))}, the PAC of {x_["group_name"]}'))
@@ -154,7 +160,7 @@ def timeline(gifts, lob, trade, ties, events, who, N, nvidia=True):
                     s += f'<path d="M{x:.2f},{cy - q:.2f} L{x + q:.2f},{cy:.2f} L{x:.2f},{cy + q:.2f} L{x - q:.2f},{cy:.2f} Z" fill="{col}" fill-opacity="0.9" stroke="{BG}" stroke-width="1.5" paint-order="stroke"><title>{esc(tip)}</title></path>'
             if not marks[row]:
                 s += f'<text x="{x0 + 8}" y="{y - 8}" font-size="14" fill="{MUTED}">none found</text>'
-        s += labels([e for e in events if e['lane'] == m], ye, 3)
+        s += labels([e for e in events if e['lane'] == m], ye, LANE_ROWS)
     return s + '</svg>'
 
 
@@ -209,7 +215,7 @@ def glance_table(glance, who, N, nvidia=True):
     last_name = lambda m: who[m]['name'].split()[-1]
     assert [last_name(m) for m in THREE] == ['Mast', 'Moolenaar', 'Crawford'] and h('aside', 'crawford') < min(h('aside', 'mast'), h('aside', 'moolenaar'))
     count = (f'<div style="font-size:17px;line-height:1.4;margin:10px 0 0"><b>Counting the lines that hold a record:</b> on the side of Anthropic and the groups in the key, '
-             f'Mast has {h("aside", "mast")} of {N["glance:lines:aside"]["value"]}, Moolenaar {h("aside", "moolenaar")} and Crawford {h("aside", "crawford")}, the fewest, all of them gifts of money. '
+             f'Mast has {h("aside", "mast")} of {N["glance:lines:aside"]["value"]}, Moolenaar {h("aside", "moolenaar")} and Crawford {h("aside", "crawford")}, the fewest. '
              + (f'On Nvidia\'s side Mast has {h("nvidia", "mast")} of {N["glance:lines:nvidia"]["value"]}, Moolenaar {h("nvidia", "moolenaar")} and Crawford {h("nvidia", "crawford")}. ' if nvidia else '') +
              f'<span style="color:{MUTED}">A count of kinds of record, not of their weight.</span></div>')
     return (f'<div class="h2">At a glance: what the records hold for each chairman</div>'
@@ -223,7 +229,7 @@ def fig_ties(KICKER, DRAFT, partial=False, scope='both', stem=None):
     NV = scope == 'both'; assert scope in ('both', 'anthropic')
     ties = C.ties(); links = C.key(); stake = C.stake(); events = C.events(); N = C.numbers(); glance = C.glance(); lob = C.lobbyist_gifts()
     gifts = [g for g in T.gifts() if g['member'] in THREE]
-    who = T.members(); assert list(who) == THREE, 'run build_member_ties.py first: research/nv13_members.csv is missing or stale'
+    who = T.members(); assert list(who) == THREE, 'run scripts/derive_research.py first: research/nv13_members.csv is missing or stale'
     n = lambda k: N[k]['value']
     css = (f'.pn{{background:{CARD};border-radius:12px;padding:20px 22px 16px}}.nm{{font-size:30px;font-weight:bold;letter-spacing:-.6px}}.rl{{font-size:16.5px;color:{MUTED};margin:2px 0 6px;line-height:1.35}}'
            f'.h2{{font-size:24px;font-weight:bold;margin:26px 0 10px}}'
@@ -270,15 +276,15 @@ def fig_ties(KICKER, DRAFT, partial=False, scope='both', stem=None):
             secs += f'<div class="sec" style="border-top-color:{col}">{esc(title)}{" <span>· " + esc(tail) + "</span>" if tail else ""}</div>{out}'
         panels += (f'<div class="pn"><div class="nm">{esc(a["name"])}</div><div class="rl">{esc(a["role"])} · his campaign reported raising {esc(money(float(n(f"receipts:{m}"))))} from Jan 2025 to Oct 14, 2026 · '
                    f'named on {int(a["pages_naming"])} of the {int(a["pages_total"]):,} news pages saved for this project on the Huang affair</div>{secs}</div>')
-    tiles = [(f'{n("rate:anthropic:members")} of 535', f'sitting members received a gift from someone who gave Anthropic as employer since Jan 2025 ({money(float(n("rate:anthropic:usd")))}; {n("rate:anthropic:parties")}). '
-              f'By dollars Mast ranks {ordinal(n("rank:mast"))}, Moolenaar {ordinal(n("rank:moolenaar"))}, Crawford {ordinal(n("rank:crawford"))}.'),
-             (f'{n("rate:nvidia:members")} of 535', f'received a gift from someone who gave Nvidia as employer, counted by the same rule ({money(float(n("rate:nvidia:usd")))}; {n("rate:nvidia:parties")}). None of the three chairmen did.'),
-             (f'{n("pac:anthropic:members")} of 535', f'received money from AnthroPAC, Anthropic\'s political committee ({money(float(n("pac:anthropic:usd")))}, through {day(n("pac:anthropic:through"), True)}).'),
-             (f'{n("pac:nvidia:members")} of 535', 'received money from Nvidia\'s employee PAC.'),
-             (n('ari_pac_candidates'), f'candidates\' campaigns received money from ARI\'s PACs ({money(float(n("ari_pac_usd")))}, Feb 2025 to Sep 2026).'),
+    S_ = n('rate:anthropic:serving')
+    tiles = [(f'{n("rate:anthropic:members")} of {S_}', f'serving members have received a gift from someone who gave Anthropic as employer or occupation ({money(float(n("rate:anthropic:usd")))} in {int(n("rate:anthropic:lines")):,} lines; '
+              f'{n("rate:anthropic:parties")}). Among the {n("house_members")} House members, counting those with none, Mast ranks {ordinal(n("rank:mast"))} by dollars, Crawford {ordinal(n("rank:crawford"))}, Moolenaar {ordinal(n("rank:moolenaar"))}.'),
+             (f'{n("pac:anthropic:members")} of {S_}', f'received money from AnthroPAC, Anthropic\'s political committee ({money(float(n("pac:anthropic:usd")))}, its reports through {day(n("pac:anthropic:through"), True)}).'),
+             (f'{n("pac:nvidia:members")} of {S_}', 'received money from Nvidia\'s employee PAC.'),
+             (n('ari_pac_candidates'), f'candidates\' campaigns received money from ARI\'s PACs ({money(float(n("ari_pac_usd")))}, {day(n("ari_pac_first")[:7])} to {day(n("ari_pac_through"), True)}).'),
              (n('pfa_page_members'), 'House Republicans are on the list Public First Action published on Jul 17, 2026 of members whose records its ads would highlight; Mast and Moolenaar are two of them.')]
     if not NV:
-        tiles = [tiles[0], tiles[2], tiles[4], tiles[5]]
+        tiles = [tiles[0], tiles[1], tiles[3], tiles[4]]
     key_ = legend([(A_COL, 'Anthropic itself, or a group it funds'), (W_COL, 'A group Open Philanthropy, or its related foundation, has funded')]
                   + ([(N_COL, 'Nvidia, or a firm registered to lobby for it'), (GRAY, 'Second-hand, none found, or another company')] if NV else [(GRAY, 'Second-hand, or none found')]))
     shapes = (f'<div class="legend" style="margin:0 0 8px"><span><svg width="20" height="20"><circle cx="10" cy="10" r="8" fill="{MUTED}"/></svg>an employee\'s own gift</span>'
@@ -296,58 +302,49 @@ def fig_ties(KICKER, DRAFT, partial=False, scope='both', stem=None):
     assert float(n('emp:nvidia:mast')) + float(n('emp:nvidia:moolenaar')) + float(n('emp:nvidia:crawford')) == 0
     title = (f'The three chairmen who summoned Huang: an Anthropic-funded group ran ads praising two of them on chip export controls. '
              f'Anthropic\'s employees gave their committees {emp_a}, Nvidia\'s $0; lobbyists and PACs at Nvidia\'s lobbying firms gave {lob_n}, at Anthropic\'s {lob_a}')
-    assert any(r['side'] == 'nvidia' and r['measure'] == 'firm_pac' for r in lob) and not any(r['side'] == 'anthropic' and r['measure'] == 'firm_pac' for r in lob)
+    assert any(r['side'] == 'nvidia' and r['filer_type'] == 'organization' for r in lob) and not any(r['side'] == 'anthropic' and r['filer_type'] == 'organization' for r in lob)
     if not NV:                                         # the cut names no Nvidia sum in its title: neither the $0 nor the larger one
         title = (f'The three chairmen who summoned Huang: an Anthropic-funded group ran ads praising two of them on chip export controls, '
                  f'and Anthropic\'s employees gave their committees {emp_a}')
     art = next(k for k in links if k['id'] == 'article'); times = next(k for k in links if k['id'] == 'times'); times_more = next(k for k in links if k['id'] == 'times_more')
-    letter = next(e for e in events if e['lane'] == 'all' and e['date'] == '2026-11-12'); talk = 'conversation with NVIDIA staff yesterday'
-    assert any(talk in q for q in letter['q'])
     sub = ('Reps. Brian Mast, John Moolenaar and Rick Crawford signed the letters of Nov 5 and Nov 12, 2026 calling Nvidia\'s founder, Jensen Huang, before their committees. '
            + esc(times['words']) + ' ' + esc(art['words']) + ' This figure lists every tie found, in the records searched, between each chairman and Anthropic or a group linked to it' + (', with the same records for Nvidia. ' if NV else '. ') +
            'A tie is a record with a date: the date of a gift, filing, hearing or page, not of when any relationship began or ended. None shows why anyone acted, and nothing here shows that any overlap caused or coordinated the coverage.')
-    basis = T.basis_words(); old = 'No earlier copy exists for Nvidia, so a Nvidia line blanked that way is missed.'
-    assert old in basis
-    basis = basis.replace(old, 'This project holds no earlier copy of a Nvidia line, so a Nvidia line blanked that way would be missed; that is the one place the two counts differ.')
-    if not NV:
-        import re as _re
-        m_ = _re.search(r': (\d+) for Anthropic, \d+ for Nvidia\.', basis); assert m_, 'the basis sentence no longer gives the two counts of API lines'
-        for a_, b_ in (('Both companies\' lines come from', 'The employees\' gift lines come from'), (m_.group(0), f': {m_.group(1)} of them.'),
-                       (' This project holds no earlier copy of a Nvidia line, so a Nvidia line blanked that way would be missed; that is the one place the two counts differ.', '')):
-            assert basis.count(a_) == 1, a_
-            basis = basis.replace(a_, b_)
     left_out = ('' if NV else
                 '<b>What this figure leaves out:</b> the same search for Nvidia. Nvidia\'s employees and its PAC gave the three chairmen nothing; lobbyists and PACs at firms registered to lobby for Nvidia gave them '
-                f'{lob_n}, and the PACs of two trade groups that list Nvidia gave Mast {money(float(n("trade:nvidia:three")))}. Those records are in the repository\'s tables, not drawn here. ')
+                f'{lob_n}, and the PACs of two trade groups that list Nvidia gave Mast {money(float(n("trade:nvidia:three")))}. Reports filed for Nvidia name bills of theirs ({n("lobby:nvidia:mast:any")} Mast\'s, '
+                f'{n("lobby:nvidia:moolenaar:any")} Moolenaar\'s, {n("lobby:nvidia:crawford:any")} Crawford\'s). Those records are in the repository\'s tables, not drawn here. ')
     where = ('On the left, the' if LAYOUT == 'wide' else 'The', 'On the right, each panel lists' if LAYOUT == 'wide' else 'Each panel then lists')
-    # a line of the lobbyists' reports that is a committee's contribution, on a side this version draws (corrected Nov 16, 2026: one such line had been worded as a lobbyist's own gift)
-    com_ = [r for r in lob if r['measure'] not in ('firm_pac', 'own_pac') and r['own_money'] == 'no' and (NV or r['side'] != 'nvidia')]
+    # a lobbyist's report that lists a contribution under another contributor's name, on a side this version draws (the panel says so)
+    com_ = [r for r in lob if r['filer_type'] == 'lobbyist' and r['own_money'] == 'no' and (NV or r['side'] != 'nvidia')]
     W_ = {1: 'one line is', 2: 'two lines are'}
-    COMMITTEE_NOTE = f"; {W_[len(com_)]} a campaign committee's contribution that a lobbyist's report lists, and the panel says so" if com_ else ''
-    foot = (f'<b>Reading it:</b> {where[0]} first band says what each company makes and where the two have clashed; the key says once how each group connects to Anthropic; the table and the timeline put the three chairmen side by side. '
+    COMMITTEE_NOTE = f"; {W_[len(com_)]} a contribution that a lobbyist's report lists under another contributor's name, and the panel says so" if com_ else ''
+    foot = (f'<b>Reading it:</b> {where[0]} first band says what each company makes and where the two have clashed and joined; the key says once how each group connects to Anthropic; the table and the timeline put the three chairmen side by side. '
             f'{where[1]} its records by that link{", with the same records for Nvidia under them" if NV else ""}. '
-            'An employee\'s gift is that person\'s own money: the FEC line shows the employer the donor wrote down. A lobbyist\'s gift is reported by the lobbyist as his or her own' + COMMITTEE_NOTE + '. Donors and lobbyists are counted here, not named; the one exception is Anthropic\'s chief executive, whose gift to a super PAC is in the key. '
-            '<b>How it was made:</b> ' + esc(basis) + ' A line counts if an individual gave the company as employer to a committee tied to a sitting member, not as a memo line; a joint committee\'s later allocation is not counted again. '
-            'Committees tied to a member are his campaign committee, plus joint and leadership committees an earlier evidence set keyed to him; a gift to a committee not so keyed is missed. '
+            'An employee\'s gift is that person\'s own money: the FEC line shows the employer and occupation the donor wrote down. A lobbyist\'s gift is reported by the lobbyist as his or her own' + COMMITTEE_NOTE + '. '
+            'Givers are counted here, not named; the one exception is Anthropic\'s chief executive, whose gift to a super PAC is in the key. Other people are named as their own records name them. '
+            '<b>How it was made:</b> An employee\'s gift is a line on the committees\' own FEC reports and 48-hour notices (the latest version of each report, through Oct 14, 2026) from an individual whose employer or occupation names the company '
+            '(a misspelling counts), to his campaign committee, his leadership PAC or his own joint fundraising committee, not as a memo line; refunds to the same person are netted, and there is no date cutoff. '
+            'A person is one person across lines only on the same name and ZIP code, or where a committee\'s own aggregate ties two addresses. '
+            f'Ranks are within the House, over all {n("house_members")} serving members, those with nothing included. The share is the part his campaign committee itself reported, over its receipts. '
+            f'Across Congress the same rule was applied to all {n("rate:anthropic:serving")} serving members, through a ledger of every line read again from its filing. '
             'Lobbyists\' gifts are from the contribution reports lobbyists and their firms file with the Senate (gifts dated Jan 2024 to Jun 2026): a gift counts if it names the chairman and the firm had a lobbying registration for the client on that day. '
-            'A lobbyist is "listed" for a client from the first quarter a filing names him or her for it to 90 days after the last. The same rule is applied to ' + ('Nvidia\'s firms, ' if NV else '') + 'Anthropic\'s firms and the firms of the groups in the key. '
-            'Trade groups\' PACs are from the FEC\'s file of committees\' gifts to candidates, and each group\'s members from its own page. Campaign totals are from the FEC\'s summary file; PAC money from the committees\' FEC filings through Sep 30, 2026; lobbying reports through the third quarter of 2026; '
-            'grant totals are sums of the awards Open Philanthropy lists, and for Horizon a foundation\'s tax filing; directors are from tax returns; fellows, staff and witnesses are from the programme\'s, the groups\' and Congress\'s own pages. '
-            'The ads are from Google\'s political-ads report and the ad pages it links to; the words on screen were read from frames of each video, and the Census Bureau\'s table matches the Florida ad\'s zip codes to the district. '
+            'A lobbyist is "listed" for a client when a filing of that firm for the client names him or her for the quarter of the gift. The same rule is applied to ' + ('Nvidia\'s firms, ' if NV else '') + 'Anthropic\'s firms and the firms of the groups in the key. '
+            'Lobbying reports are every quarterly report filed for Anthropic, Nvidia or one of the groups in the key, 2024 to the third quarter of 2026, from the Senate\'s lobbying-disclosure records, read against every bill the three sponsored or cosponsored: '
+            'a report names a bill by its number, by its Senate companion\'s number, by a Senate amendment that carries its title, or by its title alone. '
+            'AnthroPAC, Nvidia\'s PAC, ARI\'s PACs and the trade groups\' PACs are from the committees\' own FEC reports; each trade group\'s members from its own page. Campaign receipts are the campaigns\' own reports, Jan 1, 2025 to Oct 14, 2026, which equal the FEC\'s summary file. '
+            'Grant totals are the awards the funder\'s grants index lists (read Nov 30, 2026), and payments from tax returns; directors are from tax returns; fellows, staff and witnesses are from the programme\'s, the groups\' and the House\'s own pages and pay records. '
+            'The ads are from Google\'s political-ads report and the ad pages it links to, and from the political files of 71 TV stations; the words on screen were read from frames of each video, the voice-over from two machine transcriptions, '
+            'and the Census Bureau\'s table matches the Florida ad\'s zip codes to the district. Posts on X are from X\'s own search, with its responses saved. '
             '<b>The Times report:</b> ' + esc(times_more['words']) + ' '
-            '<b>What the record does not show:</b> any contact between these members and Anthropic about Huang; any contact between the members themselves and Nvidia beyond the letters '
-            f'(the Nov 12 letter mentions a "{talk}", and does not say who took part); why any donor or lobbyist gave, or whether a client asked a lobbyist to give; '
-            'which offices a lobbying report\'s lobbyists visited or what they asked; which of Public First Action\'s donors paid for the ads; that a grant came with any instruction, or that a past award means money still flows; '
-            'who on a witness list appeared, except where a transcript is cited. Not finding a record is not proof that nothing happened. '
-            '<b>Not searched:</b> trade groups other than the three whose member lists were read (the Semiconductor Industry Association, the Information Technology Industry Council, TechNet); ads outside Google\'s report; '
-            + ('ads by other groups that Nvidia may fund (the Google search was for an advertiser named Nvidia); ' if NV else '') + 'lobbyists\' gifts after Jun 2026, whose reports are not yet due; lobbying registrations that ended before 2024; '
-            'gifts on which the employer field does not begin "Anthropic"' + (' or "Nvidia"' if NV else '') + ', and committees not keyed to a member; bills other than the two chip bills; posts on X were searched only for Anthropic-side terms, up to Sep 16, 2026. '
+            '<b>What the record does not show:</b> any contact between these members and Anthropic about Huang; what was said at the closed roundtable with Anthropic\'s chief executive or at Huang\'s 2025 meeting with Mast\'s committee; '
+            'why any donor or lobbyist gave, or whether a client asked a lobbyist to give; which offices a lobbying report\'s lobbyists visited or what they asked; which of Public First Action\'s donors paid for the ads; '
+            'that a grant came with any instruction, or that a past award means money still flows; who on a witness list appeared, except where a transcript is cited. Not finding a record is not proof that nothing happened. '
+            '<b>Not yet public:</b> the FEC\'s post-general reports (Oct 15 to Nov 23, 2026; public Dec 4, 2026), lobbyists\' contribution reports for Jul to Dec 2026 (due Jan 30, 2027) and lobbying reports for Oct to Dec 2026. '
+            '<b>Not searched:</b> trade groups other than the three whose member lists were read (the Semiconductor Industry Association, the Information Technology Industry Council, TechNet); cable systems and radio. '
             'These ties are common: the tiles count them across Congress. ' + left_out +
-            '<b>Source:</b> FEC receipts, filings and summary files; Senate lobbying and contribution reports; bill records; hearing records; tax returns; grant records; Google\'s ad report; the saved pages named above. '
-            'New sources were fetched Nov 12 to 14, 2026; records reused from earlier evidence sets were captured there in Sep and Oct 2026; '
-            'two grant totals, the Institute for Progress\'s and the Carnegie Endowment\'s, follow the funder\'s grants index as saved Nov 24, 2026. ' + DRAFT)
-    # Nov 24, 2026: the Source note above says that two key lines follow a later reading of the funder's index; the key must say so too, and no other line
-    assert [k['id'] for k in links if 'by the funder\'s grants index as read Nov 24, 2026' in k['words']] == ['ifp', 'carnegie'], 'the key lines that give the reading of Nov 24 are not the two the note names'
+            '<b>Source:</b> FEC filings and summary files; Senate lobbying and contribution reports; bill-status records; House hearing records, releases and pay records; tax returns; grant records; Google\'s ad report; TV stations\' political files; the saved pages named above. '
+            'Every record was read again or fetched on Nov 29 to 30, 2026; the official ones are saved whole in the repository\'s data/ folder with their sha256, and news reports and organisations\' pages are linked and quoted. ' + DRAFT)
     STEM = stem or ('nv13-three-chairmen-full' if NV else 'nv13-three-chairmen')
     if LAYOUT == 'wide':
         col = PAGE - 120                                           # a column is exactly as wide as the tall page's content, so every part is drawn as before

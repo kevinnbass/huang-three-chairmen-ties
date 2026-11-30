@@ -1,0 +1,6 @@
+URL: https://api.twitter.com/2/tweets (ids given)
+FETCHED: 2026-11-30T02:15:53Z
+STATUS: 200
+TITLE: X API v2 post lookup by id, 1 ids asked, 1 posts saved
+
+2026-01-15T23:20:17.000Z | 2011941538859749644 | author 1366565625401909249 | https://x.com/i/status/2011941538859749644 | likes 529 reposts 152 | The AI Overwatch Act is being proposed to take away President Trump's authority as Commander in Chief and undermine his America First strategy. This would restrict the President's ability to restrict AI chip export controls. It handicaps Trump's ability to strategically position the USA favorably against China. This is being orchestrated by a several notable Never Trumpers and Obama/Biden former staffers. The bill was filed by Republican Brian Mast of Florida. The CEO of Anthropics, Dario Amodei, has donated massive amounts of money to Democrats and has been hiring many Biden staffers to push this issue.

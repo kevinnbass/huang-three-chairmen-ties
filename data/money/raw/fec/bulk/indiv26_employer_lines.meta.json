@@ -1,0 +1,18 @@
+{
+ "id": "fec-bulk-indiv26-employers-20261113",
+ "kind": "FEC bulk file, filtered",
+ "url": "https://www.fec.gov/files/bulk-downloads/2026/indiv26.zip",
+ "zip_sha256": "436528f8563dbafaa6dd2e21f885d923fe67097e6adf0d2b517cafb92b83ab7c",
+ "zip_bytes": 2498258422,
+ "zip_saved_utc": "2026-11-13T21:09:14Z",
+ "member_read": "itcont.txt",
+ "rule": "lines whose EMPLOYER field begins with one of: NVIDIA, ANTHROPIC (letter case ignored)",
+ "lines_in_itcont": 36691128,
+ "lines_kept": 4927,
+ "lines_with_another_field_count": 0,
+ "by_word": {
+  "NVIDIA": 2165,
+  "ANTHROPIC": 2762
+ },
+ "latest_transaction_date_kept": "2026-10-14"
+}

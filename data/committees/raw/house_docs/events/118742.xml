@@ -1,0 +1,62 @@
+<?xml-stylesheet type='text/xsl' href='/xslt/cr-public.xslt'?>
+<committee-meeting congress-num="119" session-num="1" meeting-id="HHRG118742" meeting-type="HHRG" create-date="2025-12-04T11:12:30.823" orig-publish-date="2025-12-04T11:13:07.267" update-date="2025-12-11T12:04:37.410">
+  <current-status>S</current-status>
+  <language>en-us</language>
+  <copyright>Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain.</copyright>
+  <publish-dates>
+    <publish-date date="2025-12-04T11:13:07.267" />
+    <publish-date date="2025-12-10T17:57:55.847" />
+    <publish-date date="2025-12-10T21:45:38.597" />
+    <publish-date date="2025-12-11T12:04:37.410" />
+  </publish-dates>
+  <meeting-details>
+    <committees>
+      <committee-name id="FA00">Committee on Foreign Affairs</committee-name>
+    </committees>
+    <meeting-date>
+      <calendar-date>2025-12-11</calendar-date>
+      <start-time>10:00:00</start-time>
+    </meeting-date>
+    <meeting-location>
+      <capitol-complex>
+        <room>2172</room>
+        <building>RHOB</building>
+      </capitol-complex>
+    </meeting-location>
+    <meeting-title>Member Day</meeting-title>
+  </meeting-details>
+  <meeting-documents>
+    <meeting-document type="SD" add-date="2025-12-04T11:12:57.910" remove-date="" publish-date="2025-12-04T11:13:07.267">
+      <description>Hearing Notice</description>
+      <updates>
+        <update-date date="2025-12-10T17:51:43.527" publish-date="2025-12-10T17:57:55.847">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>SD</doc-type>
+        <version-num>1</version-num>
+        <update-num>1</update-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20251211/118742/HHRG-119-FA00-20251211-SD001-U1.pdf" doc-type="PDF" add-date="2025-12-10T17:51:43.543" publish-date="2025-12-04T11:13:07.267" />
+      </files>
+    </meeting-document>
+    <meeting-document type="HM" add-date="2025-12-11T12:04:08.653" remove-date="" publish-date="2025-12-11T12:04:37.410">
+      <description>Member Attendance</description>
+      <updates>
+        <update-date date="2025-12-11T12:04:26.957" publish-date="2025-12-11T12:04:37.410">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>HM</doc-type>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20251211/118742/HHRG-119-FA00-20251211-MbrRoster.pdf" doc-type="PDF" add-date="2025-12-11T12:04:26.970" publish-date="2025-12-11T12:04:37.410" />
+      </files>
+    </meeting-document>
+  </meeting-documents>
+</committee-meeting>

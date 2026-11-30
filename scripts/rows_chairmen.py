@@ -1,7 +1,7 @@
-"""Rows behind the third version of the three-chairmen figure (nv13): the tables build_chairmen.py writes.
-Each row cites the records it rests on and a passage the checker must find in each. Ids: CT (a record in a chairman's panel),
-CK (a line of the who-is-who key), CS (a line on what is at stake), CE (a dated event on the timeline), CN (a computed number).
-A tie is a dated record. It is not a statement of why anyone acted. Donors and lobbyists are counted, never named."""
+"""Rows behind the three-chairmen figure (nv13, v4): the tables scripts/derive_research.py writes from data/*/rows/.
+Each row names the data rows it rests on (column rows), their sources (src) and passages (q), joined by ' || '. Ids: CT (a record in a
+chairman's panel), CK (a line of the who-is-who key), CS (a line on what is at stake), CE (a dated event on the timeline), CN (a computed
+number). A tie is a dated record. It is not a statement of why anyone acted."""
 import csv
 from pathlib import Path
 R = Path(__file__).resolve().parents[1] / 'research'
@@ -15,7 +15,7 @@ def table(name):
     for r in (csv.DictReader(open(p, newline='')) if p.exists() else []):
         r = dict(r)
         if 'src' in r:
-            r['src'] = r['src'].split(' || '); r['q'] = r['q'].split(' || ')
+            r['src'] = r['src'].split(' || '); r['q'] = r['q'].split(' || '); r['rows'] = r['rows'].split(' || ') if r.get('rows') else []
         out.append(r)
     return out
 
@@ -57,5 +57,6 @@ def rows():
     out = []
     for name in TABLES:
         for r in table(name):
-            out.append({'row_id': r['row_id'], 'table': name, 'src': r['src'], 'q': r['q']})
+            if r['rows']:                                  # a number computed from the at-a-glance table itself rests on no data row
+                out.append({'row_id': r['row_id'], 'table': name, 'src': r['src'], 'q': r['q'], 'rows': r['rows']})
     return out

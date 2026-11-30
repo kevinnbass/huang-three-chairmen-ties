@@ -1,0 +1,56 @@
+<?xml-stylesheet type='text/xsl' href='/xslt/cr-public.xslt'?>
+<committee-meeting congress-num="119" session-num="1" meeting-id="HHRG118514" meeting-type="HHRG" create-date="2025-07-15T11:29:38.060" orig-publish-date="2025-07-17T11:28:25.653" update-date="2025-07-23T15:34:34.047">
+  <current-status>S</current-status>
+  <language>en-us</language>
+  <copyright>Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain.</copyright>
+  <publish-dates>
+    <publish-date date="2025-07-17T11:28:25.653" />
+    <publish-date date="2025-07-18T14:08:00.963" />
+    <publish-date date="2025-07-22T16:24:29.007" />
+    <publish-date date="2025-07-23T15:34:34.047" />
+  </publish-dates>
+  <meeting-details>
+    <updates>
+      <update-date date="2025-07-15T11:46:42.673" publish-date="2025-07-17T11:28:25.653">
+        <explanatory-notes doc-modified="False" />
+      </update-date>
+    </updates>
+    <subcommittees>
+      <committee-name id="FA13" parent-id="FA00" parent-name="Committee on Foreign Affairs">Middle East and North Africa Subcommittee</committee-name>
+    </subcommittees>
+    <meeting-date>
+      <calendar-date>2025-07-23</calendar-date>
+      <start-time>14:00:00</start-time>
+    </meeting-date>
+    <meeting-location>
+      <capitol-complex>
+        <room>2172</room>
+        <building>RHOB</building>
+      </capitol-complex>
+    </meeting-location>
+    <meeting-title>Bureau of Counterterrorism FY26 Budget Posture Hearing</meeting-title>
+  </meeting-details>
+  <meeting-documents>
+    <meeting-document type="SD" add-date="2025-07-15T11:30:01.847" remove-date="" publish-date="2025-07-17T11:28:25.653">
+      <description>Hearing Notice</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>SD</doc-type>
+        <version-num>1</version-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA13/20250723/118514/HHRG-119-FA13-20250723-SD001.pdf" doc-type="PDF" add-date="2025-07-15T11:30:01.860" publish-date="2025-07-17T11:28:25.653" />
+      </files>
+    </meeting-document>
+    <meeting-document type="HM" add-date="2025-07-23T15:34:24.440" remove-date="" publish-date="2025-07-23T15:34:34.047">
+      <description>Member Attendance</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>HM</doc-type>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA13/20250723/118514/HHRG-119-FA13-20250723-MbrRoster.pdf" doc-type="PDF" add-date="2025-07-23T15:34:24.453" publish-date="2025-07-23T15:34:34.047" />
+      </files>
+    </meeting-document>
+  </meeting-documents>
+</committee-meeting>

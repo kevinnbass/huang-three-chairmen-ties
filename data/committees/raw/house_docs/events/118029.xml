@@ -1,0 +1,33 @@
+<?xml-stylesheet type='text/xsl' href='/xslt/cr-public.xslt'?>
+<committee-meeting congress-num="119" session-num="1" meeting-id="HHRG118029" meeting-type="HHRG" create-date="2025-03-13T15:03:37.633" orig-publish-date="2025-03-13T15:54:36.723" update-date="2025-03-13T15:54:36.723">
+  <current-status>S</current-status>
+  <language>en-us</language>
+  <copyright>Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain.</copyright>
+  <publish-dates>
+    <publish-date date="2025-03-13T15:54:36.723" />
+  </publish-dates>
+  <meeting-details>
+    <updates>
+      <update-date date="2025-03-13T15:04:50.697" publish-date="2025-03-13T15:54:36.723">
+        <explanatory-notes doc-modified="False" />
+      </update-date>
+      <update-date date="2025-03-13T15:51:09.133" publish-date="2025-03-13T15:54:36.723">
+        <explanatory-notes doc-modified="False" />
+      </update-date>
+    </updates>
+    <committees>
+      <committee-name id="IG00">Permanent Select Committee on Intelligence</committee-name>
+    </committees>
+    <meeting-date>
+      <calendar-date>2025-03-26</calendar-date>
+      <start-time>14:00:00</start-time>
+    </meeting-date>
+    <meeting-location>
+      <capitol-complex>
+        <room>HVC-304</room>
+        <building>CAPITOL</building>
+      </capitol-complex>
+    </meeting-location>
+    <meeting-title>Annual Worldwide Threats Assessment Hearing (Closed)</meeting-title>
+  </meeting-details>
+</committee-meeting>

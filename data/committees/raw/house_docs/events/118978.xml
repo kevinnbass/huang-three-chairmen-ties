@@ -1,0 +1,80 @@
+<?xml-stylesheet type='text/xsl' href='/xslt/cr-public.xslt'?>
+<committee-meeting congress-num="119" session-num="2" meeting-id="HHRG118978" meeting-type="HHRG" create-date="2026-02-13T16:52:47.180" orig-publish-date="2026-02-26T15:28:29.910" update-date="2026-03-05T15:37:21.857">
+  <current-status>S</current-status>
+  <language>en-us</language>
+  <copyright>Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain.</copyright>
+  <publish-dates>
+    <publish-date date="2026-02-26T15:28:29.910" />
+    <publish-date date="2026-03-03T16:46:52.680" />
+    <publish-date date="2026-03-05T15:17:52.427" />
+    <publish-date date="2026-03-05T15:18:11.983" />
+    <publish-date date="2026-03-05T15:18:58.603" />
+    <publish-date date="2026-03-05T15:22:08.103" />
+    <publish-date date="2026-03-05T15:23:29.700" />
+    <publish-date date="2026-03-05T15:32:58.703" />
+    <publish-date date="2026-03-05T15:33:11.037" />
+    <publish-date date="2026-03-05T15:33:12.737" />
+    <publish-date date="2026-03-05T15:33:30.550" />
+    <publish-date date="2026-03-05T15:36:21.847" />
+    <publish-date date="2026-03-05T15:36:22.950" />
+    <publish-date date="2026-03-05T15:36:58.530" />
+    <publish-date date="2026-03-05T15:37:21.857" />
+  </publish-dates>
+  <meeting-details>
+    <updates>
+      <update-date date="2026-02-13T16:55:07.890" publish-date="2026-02-26T15:28:29.910">
+        <explanatory-notes doc-modified="False" />
+      </update-date>
+      <update-date date="2026-03-05T15:18:02.367" publish-date="2026-03-05T15:18:11.983">
+        <explanatory-notes doc-modified="False" />
+      </update-date>
+    </updates>
+    <subcommittees>
+      <committee-name id="FA13" parent-id="FA00" parent-name="Committee on Foreign Affairs">Middle East and North Africa Subcommittee</committee-name>
+    </subcommittees>
+    <meeting-date>
+      <calendar-date>2026-03-05</calendar-date>
+      <start-time>14:00:00</start-time>
+    </meeting-date>
+    <meeting-location>
+      <capitol-complex>
+        <room>2200</room>
+        <building>RHOB</building>
+      </capitol-complex>
+    </meeting-location>
+    <meeting-title>Merit, Accountability, and Performance at State: Evaluating Promotion and Placement</meeting-title>
+  </meeting-details>
+  <meeting-documents>
+    <meeting-document type="SD" add-date="2026-02-13T16:54:56.220" remove-date="" publish-date="2026-02-26T15:28:29.910">
+      <description>Hearing Notice</description>
+      <updates>
+        <update-date date="2026-02-24T17:41:14.100" publish-date="2026-02-26T15:28:29.910">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>SD</doc-type>
+        <version-num>1</version-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA13/20260305/118978/HHRG-119-FA13-20260305-SD001.pdf" doc-type="PDF" add-date="2026-02-24T17:41:14.130" publish-date="2026-02-26T15:28:29.910" />
+      </files>
+    </meeting-document>
+    <meeting-document type="HM" add-date="2026-03-05T15:18:51.390" remove-date="" publish-date="2026-03-05T15:18:58.603">
+      <description>Member Attendance</description>
+      <updates>
+        <update-date date="2026-03-05T15:22:02.793" publish-date="">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>HM</doc-type>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA13/20260305/118978/HHRG-119-FA13-20260305-MbrRoster.pdf" doc-type="PDF" add-date="2026-03-05T15:22:02.817" publish-date="2026-03-05T15:18:58.603" />
+      </files>
+    </meeting-document>
+  </meeting-documents>
+</committee-meeting>

@@ -1,0 +1,534 @@
+key	bioguide	name	chamber	pack_total	card_total	basis	people	has_any	rank	with_more	rank_final	moves_if_gain_over
+figures	F000481	Shomari Figures	H	0.00	10111.12	ledger	3	yes	94	93	yes	
+sewell	S001185	Terri A. Sewell	H	0.00	0.00	ledger	0	no	151	150	yes	
+grijalva	G000606	Adelita S. Grijalva	H	0.00	0.00	ledger	0	no	151	150	yes	
+stanton	S001211	Greg Stanton	H	2500.00	2500.00	ledger	1	yes	139	138	yes	
+kelly	K000377	Mark Kelly	S	19000.00	19160.00	ledger	7	yes	40	39	yes	
+gallego	G000574	Ruben Gallego	S	0.00	320.00	ledger	2	yes	60	59	yes	
+ansari	A000381	Yassamin Ansari	H	0.00	14000.00	ledger	4	yes	86	85	yes	
+schiff	S001150	Adam B. Schiff	S	94500.00	99500.00	ledger	12	yes	13	12	yes	
+gray	G000605	Adam Gray	H	3000.00	6725.00	ledger	6	yes	106	105	yes	
+wahab	W000832	Aisha Wahab	H	7500.00	7000.00	ledger	2	yes	99	98	yes	
+padilla	P000145	Alex Padilla	S	65000.00	67950.00	ledger	8	yes	21	20	yes	
+bera	B001287	Ami Bera	H	0.00	0.00	ledger	0	no	151	150	yes	
+sherman	S000344	Brad Sherman	H	0.00	0.00	ledger	0	no	151	150	yes	
+min	M001241	Dave Min	H	0.00	25.00	ledger	1	yes	149	148	yes	
+tran	T000491	Derek Tran	H	28000.00	31675.00	ledger	8	yes	52	51	yes	
+matsui	M001163	Doris O. Matsui	H	44500.00	62000.00	ledger	5	yes	7	6	yes	
+whitesides	W000830	George Whitesides	H	25000.00	28800.00	ledger	5	yes	65	64	yes	
+cisneros	C001123	Gilbert Ray Cisneros, Jr.	H	0.00	0.00	ledger	0	no	151	150	yes	
+correa	C001110	J. Luis Correa	H	250.00	250.00	ledger	1	yes	147	146	yes	
+huffman	H001068	Jared Huffman	H	0.00	0.00	ledger	0	no	151	150	yes	
+costa	C001059	Jim Costa	H	0.00	0.00	ledger	0	no	151	150	yes	
+gomez	G000585	Jimmy Gomez	H	0.00	0.00	ledger	0	no	151	150	yes	
+panetta	P000613	Jimmy Panetta	H	3500.00	3500.00	ledger	1	yes	122	121	yes	
+garamendi	G000559	John Garamendi	H	0.00	0.00	ledger	0	no	151	150	yes	
+harder	H001090	Josh Harder	H	0.00	0.00	ledger	0	no	151	150	yes	
+vargas	V000130	Juan Vargas	H	0.00	0.00	ledger	0	no	151	150	yes	
+chu	C001080	Judy Chu	H	0.00	0.00	ledger	0	no	151	150	yes	
+brownley	B001285	Julia Brownley	H	0.00	0.00	ledger	0	no	151	150	yes	
+mullin	M001225	Kevin Mullin	H	39000.00	39000.00	ledger	6	yes	33	32	yes	
+simon	S001231	Lateefah Simon	H	3500.00	8500.00	ledger	1	yes	96	95	yes	
+friedman	F000483	Laura Friedman	H	0.00	0.00	ledger	0	no	151	150	yes	
+sanchez	S001156	Linda T. Sánchez	H	0.00	0.00	ledger	0	no	151	150	yes	
+rivas	R000620	Luz M. Rivas	H	0.00	0.00	ledger	0	no	151	150	yes	
+desaulnier	D000623	Mark DeSaulnier	H	0.00	0.00	ledger	0	no	151	150	yes	
+takano	T000472	Mark Takano	H	0.00	0.00	ledger	0	no	151	150	yes	
+waters	W000187	Maxine Waters	H	0.00	0.00	ledger	0	no	151	150	yes	
+levin	L000593	Mike Levin	H	0.00	0.00	ledger	0	no	151	150	yes	
+thompson-ca	T000460	Mike Thompson	H	0.00	0.00	ledger	0	no	151	150	yes	
+pelosi	P000197	Nancy Pelosi	H	0.00	0.00	ledger	0	no	151	150	yes	
+barragan	B001300	Nanette Diaz Barragán	H	0.00	0.00	ledger	0	no	151	150	yes	
+torres	T000474	Norma J. Torres	H	0.00	0.00	ledger	0	no	151	150	yes	
+aguilar	A000371	Pete Aguilar	H	30000.00	30000.00	ledger	3	yes	56	55	yes	
+ruiz	R000599	Raul Ruiz	H	0.00	0.00	ledger	0	no	151	150	yes	
+khanna	K000389	Ro Khanna	H	48750.00	48800.00	ledger	12	yes	17	16	yes	
+garcia-ca	G000598	Robert Garcia	H	0.00	0.00	ledger	0	no	151	150	yes	
+carbajal	C001112	Salud O. Carbajal	H	0.00	0.00	ledger	0	no	151	150	yes	
+liccardo	L000607	Sam T. Liccardo	H	44000.00	43500.00	ledger	5	yes	27	26	yes	
+jacobs	J000305	Sara Jacobs	H	0.00	0.00	ledger	0	no	151	150	yes	
+peters	P000608	Scott H. Peters	H	4500.00	4500.00	ledger	1	yes	117	116	yes	
+kamlagerdove	K000400	Sydney Kamlager-Dove	H	0.00	0.00	ledger	0	no	151	150	yes	
+lieu	L000582	Ted Lieu	H	77000.00	84000.00	ledger	12	yes	3	2	yes	
+lofgren	L000397	Zoe Lofgren	H	30500.00	30500.00	ledger	4	yes	54	53	yes	
+pettersen	P000620	Brittany Pettersen	H	0.00	0.00	ledger	0	no	151	150	yes	
+degette	D000197	Diana DeGette	H	19000.00	12000.00	ledger	2	yes	89	88	yes	
+crow	C001121	Jason Crow	H	0.00	0.00	ledger	0	no	151	150	yes	
+neguse	N000191	Joe Neguse	H	0.00	0.00	ledger	0	no	151	150	yes	
+hickenlooper	H000273	John W. Hickenlooper	S	91000.00	91000.00	ledger	11	yes	14	13	yes	
+bennet	B001267	Michael F. Bennet	S	0.00	0.00	ledger	0	no	63	62	yes	
+murphy	M001169	Christopher Murphy	S	0.00	0.00	ledger	0	no	63	62	yes	
+hayes	H001081	Jahana Hayes	H	0.00	3500.00	ledger	1	yes	122	121	yes	
+himes	H001047	James A. Himes	H	29000.00	29000.00	ledger	3	yes	63	62	yes	
+courtney	C001069	Joe Courtney	H	0.00	0.00	ledger	0	no	151	150	yes	
+larson	L000557	John B. Larson	H	0.00	0.00	ledger	0	no	151	150	yes	
+blumenthal	B001277	Richard Blumenthal	S	95000.00	107000.00	ledger	11	yes	10	9	yes	
+delauro	D000216	Rosa L. DeLauro	H	0.00	0.00	ledger	0	no	151	150	yes	
+coons	C001088	Christopher A. Coons	S	33000.00	33000.00	ledger	4	yes	38	37	yes	
+bluntrochester	B001303	Lisa Blunt Rochester	S	40000.00	12000.00	ledger	2	yes	43	42	yes	
+mcbride	M001238	Sarah McBride	H	21000.00	21000.00	ledger	3	yes	76	75	yes	
+soto	S001200	Darren Soto	H	35000.00	38500.00	ledger	8	yes	35	34	yes	
+schultz	W000797	Debbie Wasserman Schultz	H	0.00	0.00	ledger	0	no	151	150	yes	
+wilson	W000808	Frederica S. Wilson	H	0.00	0.00	ledger	0	no	151	150	yes	
+moskowitz	M001217	Jared Moskowitz	H	3500.00	7000.00	ledger	2	yes	99	98	yes	
+castor	C001066	Kathy Castor	H	12000.00	15111.11	ledger	4	yes	85	84	yes	
+frankel	F000462	Lois Frankel	H	0.00	0.00	ledger	0	no	151	150	yes	
+frost	F000476	Maxwell Frost	H	17500.00	17500.00	ledger	5	yes	80	79	yes	
+blair	B001328	Everton Blair Jr.	H	0.00	0.00	ledger	0	no	151	150	yes	
+johnson-ga	J000288	"Henry C. ""Hank"" Johnson, Jr."	H	0.00	0.00	ledger	0	no	151	150	yes	
+ossoff	O000174	Jon Ossoff	S	218499.00	218639.00	ledger	20	yes	2	1	yes	
+mcbath	M001208	Lucy McBath	H	0.00	0.00	ledger	0	no	151	150	yes	
+williams	W000788	Nikema Williams	H	0.00	0.00	ledger	0	no	151	150	yes	
+warnock	W000790	Raphael G. Warnock	S	0.00	40000.00	ledger	8	yes	36	35	yes	
+bishop	B000490	Sanford D. Bishop, Jr.	H	0.00	0.00	ledger	0	no	151	150	yes	
+schatz	S001194	Brian Schatz	S	62500.00	62500.00	ledger	10	yes	25	24	yes	
+case	C001055	Ed Case	H	0.00	0.00	ledger	0	no	151	150	yes	
+tokuda	T000487	Jill N. Tokuda	H	44500.00	44500.00	ledger	5	yes	25	24	yes	
+hirono	H001042	Mazie K. Hirono	S	0.00	0.00	ledger	0	no	63	62	yes	
+foster	F000454	Bill Foster	H	14000.00	36500.00	ledger	7	yes	38	37	yes	
+schneider	S001190	Bradley Scott Schneider	H	0.00	0.00	ledger	0	no	151	150	yes	
+davis-il	D000096	Danny K. Davis	H	0.00	0.00	ledger	0	no	151	150	yes	
+ramirez	R000617	Delia C. Ramirez	H	0.00	3500.00	ledger	1	yes	122	121	yes	
+sorensen	S001225	Eric Sorensen	H	0.00	0.00	ledger	0	no	151	150	yes	
+schakowsky	S001145	Janice D. Schakowsky	H	0.00	0.00	ledger	0	no	151	150	yes	
+garcia	G000586	"Jesús G. ""Chuy"" García"	H	0.00	0.00	ledger	0	no	151	150	yes	
+jackson	J000309	Jonathan L. Jackson	H	0.00	0.00	ledger	0	no	151	150	yes	
+underwood	U000040	Lauren Underwood	H	0.00	0.00	ledger	0	no	151	150	yes	
+quigley	Q000023	Mike Quigley	H	0.00	0.00	ledger	0	no	151	150	yes	
+budzinski	B001315	Nikki Budzinski	H	0.00	1000.00	ledger	1	yes	145	144	yes	
+krishnamoorthi	K000391	Raja Krishnamoorthi	H	37000.00	37035.00	ledger	6	yes	37	36	yes	
+durbin	D000563	Richard J. Durbin	S	0.00	0.00	ledger	0	no	63	62	yes	
+kelly-il	K000385	Robin L. Kelly	H	0.00	0.00	ledger	0	no	151	150	yes	
+casten	C001117	Sean Casten	H	0.00	0.00	ledger	0	no	151	150	yes	
+duckworth	D000622	Tammy Duckworth	S	5000.00	5000.00	ledger	1	yes	54	53	yes	
+carson	C001072	André Carson	H	0.00	0.00	ledger	0	no	151	150	yes	
+mrvan	M001214	Frank J. Mrvan	H	0.00	3500.00	ledger	1	yes	122	121	yes	
+davids	D000629	Sharice Davids	H	0.00	0.00	ledger	0	no	151	150	yes	
+mcgarvey	M001220	Morgan McGarvey	H	0.00	0.00	ledger	0	no	151	150	yes	
+fields	F000110	Cleo Fields	H	0.00	0.00	ledger	0	no	151	150	yes	
+carter	C001125	Troy A. Carter	H	49500.00	44500.00	ledger	7	yes	25	24	yes	
+pressley	P000617	Ayanna Pressley	H	0.00	3500.00	ledger	1	yes	122	121	yes	
+markey	M000133	Edward J. Markey	S	24000.00	37500.00	ledger	4	yes	37	36	yes	
+warren	W000817	Elizabeth Warren	S	0.00	0.00	ledger	0	no	63	62	yes	
+auchincloss	A000148	Jake Auchincloss	H	46250.00	46250.00	ledger	7	yes	22	21	yes	
+mcgovern	M000312	James P. McGovern	H	0.00	0.00	ledger	0	no	151	150	yes	
+clark	C001101	Katherine M. Clark	H	24000.00	42500.00	ledger	8	yes	29	28	yes	
+trahan	T000482	Lori Trahan	H	35000.00	43500.00	ledger	8	yes	27	26	yes	
+neal	N000015	Richard E. Neal	H	0.00	0.00	ledger	0	no	151	150	yes	
+moulton	M001196	Seth Moulton	H	250.00	316.67	ledger	2	yes	146	145	yes	
+lynch	L000562	Stephen F. Lynch	H	0.00	0.00	ledger	0	no	151	150	yes	
+keating	K000375	William R. Keating	H	0.00	0.00	ledger	0	no	151	150	yes	
+alsobrooks	A000382	Angela D. Alsobrooks	S	0.00	20.00	ledger	1	yes	61	60	yes	
+delaney	M001232	April McClain Delaney	H	14000.00	14000.00	ledger	4	yes	86	85	yes	
+vanhollen	V000128	Chris Van Hollen	S	84000.00	84000.00	ledger	7	yes	18	17	yes	
+ivey	I000058	Glenn Ivey	H	0.00	0.00	ledger	0	no	151	150	yes	
+raskin	R000606	Jamie Raskin	H	0.00	0.00	ledger	0	no	151	150	yes	
+olszewski	O000176	Johnny Olszewski, Jr.	H	0.00	0.00	ledger	0	no	151	150	yes	
+mfume	M000687	Kweisi Mfume	H	0.00	0.00	ledger	0	no	151	150	yes	
+elfreth	E000301	Sarah Elfreth	H	0.00	0.00	ledger	0	no	151	150	yes	
+hoyer	H000874	Steny H. Hoyer	H	0.00	0.00	ledger	0	no	151	150	yes	
+pingree	P000597	Chellie Pingree	H	0.00	0.00	ledger	0	no	151	150	yes	
+golden	G000592	Jared F. Golden	H	0.00	0.00	ledger	0	no	151	150	yes	
+dingell	D000624	Debbie Dingell	H	34000.00	34000.00	ledger	4	yes	46	45	yes	
+slotkin	S001208	Elissa Slotkin	S	5000.00	5020.00	ledger	2	yes	53	52	yes	
+peters-mi	P000595	Gary C. Peters	S	0.00	0.00	ledger	0	no	63	62	yes	
+stevens	S001215	Haley M. Stevens	H	0.00	0.00	ledger	0	no	151	150	yes	
+scholten	S001221	Hillary J. Scholten	H	0.00	0.00	ledger	0	no	151	150	yes	
+rivet	M001237	Kristen McDonald Rivet	H	20500.00	24000.00	ledger	8	yes	69	68	yes	
+tlaib	T000481	Rashida Tlaib	H	0.00	3500.00	ledger	1	yes	122	121	yes	
+thanedar	T000488	Shri Thanedar	H	0.00	0.00	ledger	0	no	151	150	yes	
+klobuchar	K000367	Amy Klobuchar	S	0.00	0.00	ledger	0	no	63	62	yes	
+craig	C001119	Angie Craig	H	53500.00	29000.00	ledger	9	yes	63	62	yes	
+mccollum	M001143	Betty McCollum	H	0.00	0.00	ledger	0	no	151	150	yes	
+omar	O000173	Ilhan Omar	H	0.00	3550.00	ledger	2	yes	121	120	yes	
+morrison	M001234	Kelly Morrison	H	0.00	0.00	ledger	0	no	151	150	yes	
+smith-mn	S001203	Tina Smith	S	0.00	0.00	ledger	0	no	63	62	yes	
+cleaver	C001061	Emanuel Cleaver	H	3500.00	3500.00	ledger	1	yes	122	121	yes	
+bell	B001324	Wesley Bell	H	0.00	0.00	ledger	0	no	151	150	yes	
+thompson	T000193	Bennie G. Thompson	H	0.00	0.00	ledger	0	no	151	150	yes	
+adams	A000370	Alma S. Adams	H	0.00	0.00	ledger	0	no	151	150	yes	
+ross	R000305	Deborah K. Ross	H	35000.00	35000.00	ledger	7	yes	42	41	yes	
+davis	D000230	Donald G. Davis	H	10500.00	10900.00	ledger	5	yes	93	92	yes	
+foushee	F000477	Valerie P. Foushee	H	22500.00	22500.00	ledger	3	yes	73	72	yes	
+pappas	P000614	Chris Pappas	H	74150.00	70650.00	ledger	15	yes	4	3	yes	
+shaheen	S001181	Jeanne Shaheen	S	0.00	0.00	ledger	0	no	63	62	yes	
+goodlander	G000604	Maggie Goodlander	H	39500.00	47350.00	ledger	8	yes	18	17	yes	
+hassan	H001076	Margaret Wood Hassan	S	64500.00	64500.00	ledger	9	yes	23	22	yes	
+mejia	M001246	Analilia Mejia	H	0.00	0.00	ledger	0	no	151	150	yes	
+kim	K000394	Andy Kim	S	500.00	500.00	ledger	1	yes	59	58	yes	
+coleman	W000822	Bonnie Watson Coleman	H	0.00	0.00	ledger	0	no	151	150	yes	
+booker	B001288	Cory A. Booker	S	33000.00	43550.00	ledger	9	yes	34	33	yes	
+norcross	N000188	Donald Norcross	H	0.00	0.00	ledger	0	no	151	150	yes	
+pallone	P000034	Frank Pallone, Jr.	H	58000.00	68300.00	ledger	10	yes	6	5	yes	
+conaway	C001136	Herbert C. Conaway, Jr.	H	0.00	0.00	ledger	0	no	151	150	yes	
+gottheimer	G000583	Josh Gottheimer	H	29000.00	24000.00	ledger	2	yes	69	68	yes	
+mciver	M001229	LaMonica McIver	H	0.00	0.00	ledger	0	no	151	150	yes	
+pou	P000621	Nellie Pou	H	0.00	3500.00	ledger	1	yes	122	121	yes	
+menendez	M001226	Robert Menendez	H	0.00	0.00	ledger	0	no	151	150	yes	
+lujan	L000570	Ben Ray Luján	S	58500.00	84500.00	ledger	12	yes	17	16	yes	
+vasquez	V000136	Gabe Vasquez	H	20000.00	23500.00	ledger	7	yes	72	71	yes	
+heinrich	H001046	Martin Heinrich	S	7500.00	7500.00	ledger	2	yes	47	46	yes	
+stansbury	S001218	Melanie A. Stansbury	H	0.00	0.00	ledger	0	no	151	150	yes	
+fernandez	L000273	Teresa Leger Fernandez	H	0.00	0.00	ledger	0	no	151	150	yes	
+masto	C001113	Catherine Cortez Masto	S	10000.00	10000.00	ledger	1	yes	45	44	yes	
+titus	T000468	Dina Titus	H	0.00	0.00	ledger	0	no	151	150	yes	
+rosen	R000608	Jacky Rosen	S	12000.00	15600.00	ledger	2	yes	41	40	yes	
+horsford	H001066	Steven Horsford	H	16500.00	34000.00	ledger	10	yes	46	45	yes	
+lee	L000590	Susie Lee	H	29000.00	29100.00	ledger	10	yes	62	61	yes	
+espaillat	E000297	Adriano Espaillat	H	0.00	0.00	ledger	0	no	151	150	yes	
+ocasiocortez	O000172	Alexandria Ocasio-Cortez	H	0.00	3737.00	ledger	5	yes	120	119	yes	
+schumer	S000148	Charles E. Schumer	S	0.00	0.00	ledger	0	no	63	62	yes	
+goldman-ny	G000599	Daniel S. Goldman	H	0.00	5.00	ledger	1	yes	150	149	yes	
+latimer	L000606	George Latimer	H	0.00	0.00	ledger	0	no	151	150	yes	
+meng	M001188	Grace Meng	H	17000.00	17000.00	ledger	3	yes	82	81	yes	
+meeks	M001137	Gregory W. Meeks	H	53000.00	53000.00	ledger	7	yes	12	11	yes	
+jeffries	J000294	Hakeem S. Jeffries	H	3500.00	3500.00	ledger	1	yes	122	121	yes	
+nadler	N000002	Jerrold Nadler	H	0.00	0.00	ledger	0	no	151	150	yes	
+mannion	M001231	John W. Mannion	H	0.00	0.00	ledger	0	no	151	150	yes	
+morelle	M001206	Joseph D. Morelle	H	12000.00	12000.00	ledger	1	yes	89	88	yes	
+riley	R000622	Josh Riley	H	2500.00	6000.00	ledger	2	yes	108	107	yes	
+gillibrand	G000555	Kirsten E. Gillibrand	S	55000.00	55000.00	ledger	5	yes	30	29	yes	
+gillen	G000602	Laura Gillen	H	2500.00	6000.00	ledger	2	yes	108	107	yes	
+velazquez	V000081	Nydia M. Velázquez	H	0.00	0.00	ledger	0	no	151	150	yes	
+ryan	R000579	Patrick Ryan	H	39000.00	39000.00	ledger	6	yes	33	32	yes	
+tonko	T000469	Paul Tonko	H	5000.00	5000.00	ledger	1	yes	112	111	yes	
+torres-ny	T000486	Ritchie Torres	H	0.00	0.00	ledger	0	no	151	150	yes	
+suozzi	S001201	Thomas R. Suozzi	H	0.00	3800.00	ledger	2	yes	119	118	yes	
+kennedy-ny	K000402	Timothy M. Kennedy	H	0.00	0.00	ledger	0	no	151	150	yes	
+clarke	C001067	Yvette D. Clarke	H	14000.00	14000.00	ledger	2	yes	86	85	yes	
+sykes	S001223	Emilia Strong Sykes	H	1500.00	5000.00	ledger	2	yes	112	111	yes	
+landsman	L000601	Greg Landsman	H	32111.11	35611.11	ledger	7	yes	40	39	yes	
+beatty	B001281	Joyce Beatty	H	0.00	0.00	ledger	0	no	151	150	yes	
+kaptur	K000009	Marcy Kaptur	H	4500.00	4500.00	ledger	2	yes	117	116	yes	
+brown	B001313	Shontel M. Brown	H	0.00	0.00	ledger	0	no	151	150	yes	
+salinas	S001226	Andrea Salinas	H	25500.00	25500.00	ledger	3	yes	66	65	yes	
+bynum	B001326	Janelle S. Bynum	H	0.00	3500.00	ledger	1	yes	122	121	yes	
+merkley	M001176	Jeff Merkley	S	0.00	0.00	ledger	0	no	63	62	yes	
+dexter	D000635	Maxine Dexter	H	0.00	0.00	ledger	0	no	151	150	yes	
+wyden	W000779	Ron Wyden	S	19000.00	43000.00	ledger	5	yes	35	34	yes	
+bonamici	B001278	Suzanne Bonamici	H	0.00	0.00	ledger	0	no	151	150	yes	
+hoyle	H001094	Val T. Hoyle	H	0.00	0.00	ledger	0	no	151	150	yes	
+boyle	B001296	Brendan F. Boyle	H	0.00	0.00	ledger	0	no	151	150	yes	
+houlahan	H001085	Chrissy Houlahan	H	5000.00	0.00	ledger	0	no	151	150	yes	
+deluzio	D000530	Christopher R. Deluzio	H	5000.00	5000.00	ledger	1	yes	112	111	yes	
+evans	E000296	Dwight Evans	H	0.00	0.00	ledger	0	no	151	150	yes	
+fetterman	F000479	John Fetterman	S	0.00	0.00	ledger	0	no	63	62	yes	
+dean	D000631	Madeleine Dean	H	17000.00	20500.00	ledger	3	yes	77	76	yes	
+scanlon	S001205	Mary Gay Scanlon	H	0.00	0.00	ledger	0	no	151	150	yes	
+lee-pa	L000602	Summer L. Lee	H	0.00	3500.00	ledger	1	yes	122	121	yes	
+amo	A000380	Gabe Amo	H	29250.00	29500.00	ledger	5	yes	61	60	yes	
+reed	R000122	Jack Reed	S	52000.00	58500.00	ledger	8	yes	28	27	yes	
+magaziner	M001223	Seth Magaziner	H	27500.00	24000.00	ledger	3	yes	69	68	yes	
+whitehouse	W000802	Sheldon Whitehouse	S	0.00	0.00	ledger	0	no	63	62	yes	
+clyburn	C000537	James E. Clyburn	H	0.00	17500.00	ledger	5	yes	80	79	yes	
+cohen	C001068	Steve Cohen	H	0.00	0.00	ledger	0	no	151	150	yes	
+green	G000553	Al Green	H	0.00	0.00	ledger	0	no	151	150	yes	
+menefee	M001245	Christian D. Menefee	H	0.00	0.00	ledger	0	no	151	150	yes	
+casar	C001131	Greg Casar	H	28000.00	31500.00	ledger	9	yes	53	52	yes	
+cuellar	C001063	Henry Cuellar	H	6000.00	41000.00	ledger	12	yes	30	29	yes	
+crockett	C001130	Jasmine Crockett	H	0.00	175.00	ledger	1	yes	148	147	yes	
+castro	C001091	Joaquin Castro	H	0.00	0.00	ledger	0	no	151	150	yes	
+johnson-tx	J000310	Julie Johnson	H	0.00	0.00	ledger	0	no	151	150	yes	
+fletcher	F000468	Lizzie Fletcher	H	5000.00	5000.00	ledger	1	yes	112	111	yes	
+doggett	D000399	Lloyd Doggett	H	0.00	0.00	ledger	0	no	151	150	yes	
+veasey	V000131	Marc A. Veasey	H	0.00	0.00	ledger	0	no	151	150	yes	
+garcia-tx	G000587	Sylvia R. Garcia	H	0.00	0.00	ledger	0	no	151	150	yes	
+escobar	E000299	Veronica Escobar	H	0.00	0.00	ledger	0	no	151	150	yes	
+gonzalez	G000581	Vicente Gonzalez	H	3500.00	7000.00	ledger	2	yes	99	98	yes	
+beyer	B001292	Donald S. Beyer, Jr.	H	47000.00	40000.00	ledger	5	yes	31	30	yes	
+vindman	V000138	Eugene Simon Vindman	H	2500.00	6500.00	ledger	3	yes	107	106	yes	
+walkinshaw	W000831	James R. Walkinshaw	H	0.00	0.00	ledger	0	no	151	150	yes	
+mcclellan	M001227	Jennifer L. McClellan	H	51000.00	54500.00	ledger	9	yes	11	10	yes	
+warner	W000805	Mark R. Warner	S	114500.00	133000.00	ledger	15	yes	4	3	yes	
+scott-va	S000185	"Robert C. ""Bobby"" Scott"	H	0.00	0.00	ledger	0	no	151	150	yes	
+subramanyam	S001230	Suhas Subramanyam	H	0.00	0.00	ledger	0	no	151	150	yes	
+kaine	K000384	Tim Kaine	S	0.00	0.00	ledger	0	no	63	62	yes	
+balint	B001318	Becca Balint	H	20500.00	20500.00	ledger	2	yes	77	76	yes	
+welch	W000800	Peter Welch	S	5000.00	5000.00	ledger	1	yes	54	53	yes	
+smith	S000510	Adam Smith	H	70000.00	70000.00	ledger	8	yes	5	4	yes	
+randall	R000621	Emily Randall	H	0.00	0.00	ledger	0	no	151	150	yes	
+schrier	S001216	Kim Schrier	H	0.00	34000.00	ledger	4	yes	46	45	yes	
+cantwell	C000127	Maria Cantwell	S	0.00	0.00	ledger	0	no	63	62	yes	
+perez	G000600	Marie Gluesenkamp Perez	H	9510.00	9560.00	ledger	5	yes	95	94	yes	
+strickland	S001159	Marilyn Strickland	H	29000.00	32500.00	ledger	6	yes	50	49	yes	
+murray	M001111	Patty Murray	S	49500.00	49500.00	ledger	8	yes	32	31	yes	
+jayapal	J000298	Pramila Jayapal	H	21500.00	21500.00	ledger	4	yes	75	74	yes	
+larsen	L000560	Rick Larsen	H	0.00	0.00	ledger	0	no	151	150	yes	
+delbene	D000617	Suzan K. DelBene	H	26500.00	30000.00	ledger	9	yes	56	55	yes	
+moore-wi	M001160	Gwen Moore	H	0.00	0.00	ledger	0	no	151	150	yes	
+pocan	P000607	Mark Pocan	H	0.00	0.00	ledger	0	no	151	150	yes	
+baldwin	B001230	Tammy Baldwin	S	7500.00	7500.00	ledger	2	yes	47	46	yes	
+kiley	K000401	Kevin Kiley	H	0.00	0.00	ledger	0	no	151	150	yes	
+king	K000383	Angus S. King, Jr.	S	5000.00	5000.00	ledger	1	yes	54	53	yes	
+sanders	S000033	Bernard Sanders	S	0.00	10.00	ledger	1	yes	62	61	yes	
+sullivan	S001198	Dan Sullivan	S	72000.00	127000.00	ledger	10	yes	5	4	yes	
+murkowski	M001153	Lisa Murkowski	S	0.00	0.00	ledger	0	no	63	62	yes	
+begich	B001323	Nicholas J. Begich III	H	0.00	0.00	ledger	0	no	151	150	yes	
+moore	M001212	Barry Moore	H	0.00	35000.00	ledger	2	yes	42	41	yes	
+strong	S001220	Dale W. Strong	H	0.00	0.00	ledger	0	no	151	150	yes	
+palmer	P000609	Gary J. Palmer	H	0.00	0.00	ledger	0	no	151	150	yes	
+britt	B001319	Katie Boyd Britt	S	69500.00	69500.00	ledger	9	yes	20	19	yes	
+rogers	R000575	Mike Rogers	H	45000.00	45000.00	ledger	9	yes	24	23	yes	
+aderholt	A000055	Robert B. Aderholt	H	0.00	0.00	ledger	0	no	151	150	yes	
+tuberville	T000278	Tommy Tuberville	S	0.00	0.00	ledger	0	no	63	62	yes	
+westerman	W000821	Bruce Westerman	H	0.00	0.00	ledger	0	no	151	150	yes	
+crawford	C001087	"Eric A. ""Rick"" Crawford"	H	42000.00	45500.00	ledger	3	yes	23	22	yes	
+hill	H001072	J. French Hill	H	34000.00	34000.00	ledger	4	yes	46	45	yes	
+boozman	B001236	John Boozman	S	0.00	0.00	ledger	0	no	63	62	yes	
+womack	W000809	Steve Womack	H	0.00	0.00	ledger	0	no	151	150	yes	
+cotton	C001095	Tom Cotton	S	102500.00	106000.00	ledger	16	yes	11	10	yes	
+hamadeh	H001098	Abraham J. Hamadeh	H	0.00	0.00	ledger	0	no	151	150	yes	
+biggs	B001302	Andy Biggs	H	0.00	0.00	ledger	0	no	151	150	yes	
+schweikert	S001183	David Schweikert	H	0.00	0.00	ledger	0	no	151	150	yes	
+crane	C001132	Elijah Crane	H	0.00	0.00	ledger	0	no	151	150	yes	
+ciscomani	C001133	Juan Ciscomani	H	0.00	0.00	ledger	0	no	151	150	yes	
+gosar	G000565	Paul A. Gosar	H	0.00	0.00	ledger	0	no	151	150	yes	
+issa	I000056	Darrell Issa	H	0.00	0.00	ledger	0	no	151	150	yes	
+valadao	V000129	David G. Valadao	H	0.00	0.00	ledger	0	no	151	150	yes	
+gallagher	G000607	James Gallagher	H	0.00	0.00	ledger	0	no	151	150	yes	
+obernolte	O000019	Jay Obernolte	H	99044.29	102257.18	ledger	19	yes	2	1	yes	
+calvert	C000059	Ken Calvert	H	0.00	0.00	ledger	0	no	151	150	yes	
+mcclintock	M001177	Tom McClintock	H	0.00	0.00	ledger	0	no	151	150	yes	
+fong	F000480	Vince Fong	H	14000.00	7000.00	ledger	2	yes	99	98	yes	
+kim-ca	K000397	Young Kim	H	0.00	1857.15	ledger	1	yes	141	140	yes	
+evans-co	E000300	Gabe Evans	H	0.00	0.00	ledger	0	no	151	150	yes	
+crank	C001137	Jeff Crank	H	0.00	0.00	ledger	0	no	151	150	yes	
+hurd	H001100	Jeff Hurd	H	0.00	0.00	ledger	0	no	151	150	yes	
+boebert	B000825	Lauren Boebert	H	0.00	0.00	ledger	0	no	151	150	yes	
+bean	B001314	Aaron Bean	H	0.00	0.00	ledger	0	no	151	150	yes	
+luna	L000596	Anna Paulina Luna	H	3500.00	5357.14	ledger	2	yes	110	109	yes	
+moody	M001244	Ashley Moody	S	53000.00	125000.00	ledger	10	yes	6	5	yes	
+mast	M001199	Brian J. Mast	H	57000.00	57000.00	ledger	7	yes	10	9	yes	
+donalds	D000032	Byron Donalds	H	0.00	0.00	ledger	0	no	151	150	yes	
+gimenez	G000593	Carlos A. Gimenez	H	0.00	0.00	ledger	0	no	151	150	yes	
+mills	M001216	Cory Mills	H	0.00	0.00	ledger	0	no	151	150	yes	
+webster	W000806	Daniel Webster	H	0.00	0.00	ledger	0	no	151	150	yes	
+bilirakis	B001257	Gus M. Bilirakis	H	0.00	0.00	ledger	0	no	151	150	yes	
+patronis	P000622	Jimmy Patronis	H	0.00	0.00	ledger	0	no	151	150	yes	
+rutherford	R000609	John H. Rutherford	H	0.00	0.00	ledger	0	no	151	150	yes	
+cammack	C001039	Kat Cammack	H	0.00	0.00	ledger	0	no	151	150	yes	
+lee-fl	L000597	Laurel M. Lee	H	47500.00	47000.00	ledger	3	yes	19	18	yes	
+salazar	S000168	Maria Elvira Salazar	H	0.00	1857.14	ledger	1	yes	143	142	yes	
+diazbalart	D000600	Mario Diaz-Balart	H	0.00	0.00	ledger	0	no	151	150	yes	
+haridopolos	H001099	Mike Haridopolos	H	0.00	0.00	ledger	0	no	151	150	yes	
+dunn	D000628	Neal P. Dunn	H	0.00	0.00	ledger	0	no	151	150	yes	
+fine	F000484	Randy Fine	H	0.00	0.00	ledger	0	no	151	150	yes	
+scott-fl	S001217	Rick Scott	S	0.00	0.00	ledger	0	no	63	62	yes	
+franklin	F000472	Scott Franklin	H	0.00	0.00	ledger	0	no	151	150	yes	
+buchanan	B001260	Vern Buchanan	H	0.00	0.00	ledger	0	no	151	150	yes	
+steube	S001214	W. Gregory Steube	H	3500.00	3500.00	ledger	1	yes	122	121	yes	
+clyde	C001116	Andrew S. Clyde	H	0.00	0.00	ledger	0	no	151	150	yes	
+scott-ga	S001189	Austin Scott	H	0.00	0.00	ledger	0	no	151	150	yes	
+loudermilk	L000583	Barry Loudermilk	H	0.00	0.00	ledger	0	no	151	150	yes	
+jack	J000311	Brian Jack	H	0.00	0.00	ledger	0	no	151	150	yes	
+fuller	F000485	Clay Fuller	H	0.00	0.00	ledger	0	no	151	150	yes	
+carter-ga	C001103	"Earl L. ""Buddy"" Carter"	H	0.00	0.00	ledger	0	no	151	150	yes	
+collins-ga	C001129	Mike Collins	H	0.00	0.00	ledger	0	no	151	150	yes	
+mccormick-ga	M001218	Richard McCormick	H	0.00	0.00	ledger	0	no	151	150	yes	
+allen	A000372	Rick W. Allen	H	0.00	0.00	ledger	0	no	151	150	yes	
+hinson	H001091	Ashley Hinson	H	3500.00	7000.00	ledger	2	yes	99	98	yes	
+grassley	G000386	Chuck Grassley	S	10000.00	10000.00	ledger	2	yes	45	44	yes	
+ernst	E000295	Joni Ernst	S	0.00	0.00	ledger	0	no	63	62	yes	
+millermeeks	M001215	Mariannette Miller-Meeks	H	11000.00	11000.00	ledger	2	yes	92	91	yes	
+feenstra	F000446	Randy Feenstra	H	0.00	0.00	ledger	0	no	151	150	yes	
+nunn	N000193	Zachary Nunn	H	0.00	0.00	ledger	0	no	151	150	yes	
+risch	R000584	James E. Risch	S	54500.00	63000.00	ledger	8	yes	24	23	yes	
+simpson	S001148	Michael K. Simpson	H	0.00	0.00	ledger	0	no	151	150	yes	
+crapo	C000880	Mike Crapo	S	0.00	0.00	ledger	0	no	63	62	yes	
+fulcher	F000469	Russ Fulcher	H	0.00	0.00	ledger	0	no	151	150	yes	
+lahood	L000585	Darin LaHood	H	30500.00	30500.00	ledger	4	yes	54	53	yes	
+miller-il	M001211	Mary E. Miller	H	0.00	0.00	ledger	0	no	151	150	yes	
+bost	B001295	Mike Bost	H	0.00	0.00	ledger	0	no	151	150	yes	
+houchin	H001093	Erin Houchin	H	18400.00	18400.00	ledger	2	yes	79	78	yes	
+baird	B001307	James R. Baird	H	0.00	0.00	ledger	0	no	151	150	yes	
+shreve	S001229	Jefferson Shreve	H	3500.00	3500.00	ledger	1	yes	122	121	yes	
+banks	B001299	Jim Banks	S	7000.00	67000.00	ledger	9	yes	22	21	yes	
+messmer	M001233	Mark B. Messmer	H	0.00	0.00	ledger	0	no	151	150	yes	
+stutzman	S001188	Marlin A. Stutzman	H	0.00	0.00	ledger	0	no	151	150	yes	
+yakym	Y000067	Rudy Yakym III	H	25000.00	25000.00	ledger	1	yes	68	67	yes	
+young	Y000064	Todd Young	S	0.00	0.00	ledger	0	no	63	62	yes	
+spartz	S000929	Victoria Spartz	H	0.00	0.00	ledger	0	no	151	150	yes	
+schmidt	S001228	Derek Schmidt	H	0.00	0.00	ledger	0	no	151	150	yes	
+moran-ks	M000934	Jerry Moran	S	30000.00	30000.00	ledger	3	yes	39	38	yes	
+marshall	M001198	Roger Marshall	S	0.00	14000.00	ledger	4	yes	42	41	yes	
+estes	E000298	Ron Estes	H	0.00	0.00	ledger	0	no	151	150	yes	
+mann	M000871	Tracey Mann	H	0.00	0.00	ledger	0	no	151	150	yes	
+barr	B001282	Andy Barr	H	0.00	0.00	ledger	0	no	151	150	yes	
+guthrie	G000558	Brett Guthrie	H	147413.22	147413.22	ledger	14	yes	1	0	yes	
+rogers-ky	R000395	Harold Rogers	H	0.00	0.00	ledger	0	no	151	150	yes	
+comer	C001108	James Comer	H	0.00	0.00	ledger	0	no	151	150	yes	
+mcconnell	M000355	Mitch McConnell	S	0.00	0.00	ledger	0	no	63	62	yes	
+paul	P000603	Rand Paul	S	0.00	0.00	ledger	0	no	63	62	yes	
+massie	M001184	Thomas Massie	H	8500.00	8500.00	ledger	1	yes	96	95	yes	
+cassidy	C001075	Bill Cassidy	S	3500.00	3500.00	ledger	1	yes	57	56	yes	
+higgins	H001077	Clay Higgins	H	0.00	0.00	ledger	0	no	151	150	yes	
+kennedy	K000393	John Kennedy	S	0.00	0.00	ledger	0	no	63	62	yes	
+letlow	L000595	Julia Letlow	H	0.00	36000.00	ledger	3	yes	39	38	yes	
+johnson-la	J000299	Mike Johnson	H	0.00	22000.00	ledger	2	yes	74	73	yes	
+scalise	S001176	Steve Scalise	H	0.00	0.00	ledger	0	no	151	150	yes	
+harris	H001052	Andy Harris	H	17000.00	17000.00	ledger	2	yes	82	81	yes	
+collins	C001035	Susan M. Collins	S	0.00	0.00	ledger	0	no	63	62	yes	
+huizenga	H001058	Bill Huizenga	H	30000.00	30000.00	ledger	4	yes	56	55	yes	
+bergman	B001301	Jack Bergman	H	0.00	0.00	ledger	0	no	151	150	yes	
+james	J000307	John James	H	0.00	0.00	ledger	0	no	151	150	yes	
+moolenaar	M001194	John R. Moolenaar	H	28000.00	31750.00	ledger	6	yes	51	50	yes	
+mcclain	M001136	Lisa C. McClain	H	47000.00	47000.00	ledger	3	yes	19	18	yes	
+walberg	W000798	Tim Walberg	H	0.00	0.00	ledger	0	no	151	150	yes	
+barrett	B001321	Tom Barrett	H	50000.00	50000.00	ledger	3	yes	14	13	yes	
+finstad	F000475	Brad Finstad	H	0.00	0.00	ledger	0	no	151	150	yes	
+fischbach	F000470	Michelle Fischbach	H	0.00	0.00	ledger	0	no	151	150	yes	
+stauber	S001212	Pete Stauber	H	0.00	0.00	ledger	0	no	151	150	yes	
+emmer	E000294	Tom Emmer	H	0.00	50330.58	ledger	5	yes	13	12	yes	
+wagner	W000812	Ann Wagner	H	0.00	0.00	ledger	0	no	151	150	yes	
+burlison	B001316	Eric Burlison	H	0.00	0.00	ledger	0	no	151	150	yes	
+schmitt	S001227	Eric Schmitt	S	60123.00	60123.00	ledger	1	yes	26	25	yes	
+smith-mo	S001195	Jason Smith	H	0.00	0.00	ledger	0	no	151	150	yes	
+hawley	H001089	Josh Hawley	S	7000.00	7000.00	ledger	1	yes	49	48	yes	
+alford	A000379	Mark Alford	H	0.00	0.00	ledger	0	no	151	150	yes	
+onder	O000177	Robert F. Onder, Jr.	H	0.00	0.00	ledger	0	no	151	150	yes	
+graves	G000546	Sam Graves	H	0.00	0.00	ledger	0	no	151	150	yes	
+hydesmith	H001079	Cindy Hyde-Smith	S	0.00	0.00	ledger	0	no	63	62	yes	
+guest	G000591	Michael Guest	H	0.00	0.00	ledger	0	no	151	150	yes	
+ezell	E000235	Mike Ezell	H	0.00	0.00	ledger	0	no	151	150	yes	
+wicker	W000437	Roger F. Wicker	S	112000.00	112000.00	ledger	5	yes	7	6	yes	
+kelly-ms	K000388	Trent Kelly	H	0.00	0.00	ledger	0	no	151	150	yes	
+zinke	Z000018	Ryan K. Zinke	H	0.00	0.00	ledger	0	no	151	150	yes	
+daines	D000618	Steve Daines	S	0.00	0.00	ledger	0	no	63	62	yes	
+sheehy	S001232	Tim Sheehy	S	52000.00	52000.00	ledger	2	yes	31	30	yes	
+downing	D000634	Troy Downing	H	0.00	0.00	ledger	0	no	151	150	yes	
+mcdowell	M001240	Addison P. McDowell	H	0.00	0.00	ledger	0	no	151	150	yes	
+knott	K000405	Brad Knott	H	25500.00	25500.00	ledger	3	yes	66	65	yes	
+edwards	E000246	Chuck Edwards	H	0.00	0.00	ledger	0	no	151	150	yes	
+rouzer	R000603	David Rouzer	H	0.00	0.00	ledger	0	no	151	150	yes	
+murphy-nc	M001210	Gregory F. Murphy	H	0.00	0.00	ledger	0	no	151	150	yes	
+harris-nc	H001102	Mark Harris	H	0.00	0.00	ledger	0	no	151	150	yes	
+harrigan	H001101	Pat Harrigan	H	10000.00	7000.00	ledger	2	yes	99	98	yes	
+hudson	H001067	Richard Hudson	H	0.00	50000.00	ledger	1	yes	14	13	yes	
+budd	B001305	Ted Budd	S	86000.00	86000.00	ledger	6	yes	16	15	yes	
+tillis	T000476	Thom Tillis	S	0.00	0.00	ledger	0	no	63	62	yes	
+moore-nc	M001236	Tim Moore	H	0.00	0.00	ledger	0	no	151	150	yes	
+foxx	F000450	Virginia Foxx	H	0.00	0.00	ledger	0	no	151	150	yes	
+hoeven	H001061	John Hoeven	S	0.00	0.00	ledger	0	no	63	62	yes	
+fedorchak	F000482	Julie Fedorchak	H	0.00	0.00	ledger	0	no	151	150	yes	
+cramer	C001096	Kevin Cramer	S	57000.00	57000.00	ledger	6	yes	29	28	yes	
+smith-ne	S001172	Adrian Smith	H	0.00	0.00	ledger	0	no	151	150	yes	
+fischer	F000463	Deb Fischer	S	60000.00	60000.00	ledger	5	yes	27	26	yes	
+bacon	B001298	Don Bacon	H	0.00	0.00	ledger	0	no	151	150	yes	
+flood	F000474	Mike Flood	H	0.00	0.00	ledger	0	no	151	150	yes	
+ricketts	R000618	Pete Ricketts	S	100000.00	234500.00	ledger	14	yes	1	0	yes	
+smith-nj	S000522	Christopher H. Smith	H	0.00	0.00	ledger	0	no	151	150	yes	
+vandrew	V000133	Jefferson Van Drew	H	0.00	0.00	ledger	0	no	151	150	yes	
+kean	K000398	Thomas H. Kean, Jr.	H	1500.00	1857.15	ledger	1	yes	141	140	yes	
+amodei	A000369	Mark E. Amodei	H	0.00	0.00	ledger	0	no	151	150	yes	
+garbarino	G000597	Andrew R. Garbarino	H	47000.00	47000.00	ledger	6	yes	19	18	yes	
+tenney	T000478	Claudia Tenney	H	0.00	0.00	ledger	0	no	151	150	yes	
+stefanik	S001196	Elise M. Stefanik	H	0.00	0.00	ledger	0	no	151	150	yes	
+lawler	L000599	Michael Lawler	H	25500.00	60357.14	ledger	7	yes	9	8	yes	
+langworthy	L000600	Nicholas A. Langworthy	H	0.00	0.00	ledger	0	no	151	150	yes	
+lalota	L000598	Nick LaLota	H	7000.00	7000.00	ledger	1	yes	99	98	yes	
+malliotakis	M000317	Nicole Malliotakis	H	0.00	0.00	ledger	0	no	151	150	yes	
+moreno	M001242	Bernie Moreno	S	0.00	0.00	ledger	0	no	63	62	yes	
+taylor	T000490	David J. Taylor	H	0.00	0.00	ledger	0	no	151	150	yes	
+joyce	J000295	David P. Joyce	H	0.00	0.00	ledger	0	no	151	150	yes	
+jordan	J000289	Jim Jordan	H	12000.00	12000.00	ledger	2	yes	89	88	yes	
+husted	H001104	Jon Husted	S	49000.00	108500.00	ledger	10	yes	8	7	yes	
+miller-oh	M001222	Max L. Miller	H	0.00	0.00	ledger	0	no	151	150	yes	
+rulli	R000619	Michael A. Rulli	H	0.00	0.00	ledger	0	no	151	150	yes	
+turner	T000463	Michael R. Turner	H	0.00	0.00	ledger	0	no	151	150	yes	
+carey	C001126	Mike Carey	H	0.00	0.00	ledger	0	no	151	150	yes	
+latta	L000566	Robert E. Latta	H	0.00	0.00	ledger	0	no	151	150	yes	
+balderson	B001306	Troy Balderson	H	30000.00	30000.00	ledger	1	yes	56	55	yes	
+davidson	D000626	Warren Davidson	H	0.00	0.00	ledger	0	no	151	150	yes	
+armstrong	A000383	Alan Armstrong	S	0.00	0.00	ledger	0	no	63	62	yes	
+lucas	L000491	Frank D. Lucas	H	0.00	0.00	ledger	0	no	151	150	yes	
+lankford	L000575	James Lankford	S	0.00	3000.00	ledger	1	yes	58	57	yes	
+brecheen	B001317	Josh Brecheen	H	0.00	0.00	ledger	0	no	151	150	yes	
+hern	H001082	Kevin Hern	H	50000.00	50000.00	ledger	1	yes	14	13	yes	
+bice	B000740	Stephanie I. Bice	H	0.00	0.00	ledger	0	no	151	150	yes	
+cole	C001053	Tom Cole	H	0.00	0.00	ledger	0	no	151	150	yes	
+bentz	B000668	Cliff Bentz	H	0.00	0.00	ledger	0	no	151	150	yes	
+fitzpatrick	F000466	Brian K. Fitzpatrick	H	3500.00	3500.00	ledger	1	yes	122	121	yes	
+meuser	M001204	Daniel Meuser	H	0.00	0.00	ledger	0	no	151	150	yes	
+mccormick	M001243	David McCormick	S	91000.00	91000.00	ledger	7	yes	14	13	yes	
+thompson-pa	T000467	Glenn Thompson	H	0.00	0.00	ledger	0	no	151	150	yes	
+reschenthaler	R000610	Guy Reschenthaler	H	30000.00	30000.00	ledger	2	yes	56	55	yes	
+joyce-pa	J000302	John Joyce	H	0.00	0.00	ledger	0	no	151	150	yes	
+smucker	S001199	Lloyd Smucker	H	0.00	0.00	ledger	0	no	151	150	yes	
+kelly-pa	K000376	Mike Kelly	H	0.00	0.00	ledger	0	no	151	150	yes	
+bresnahan	B001327	Robert P. Bresnahan, Jr.	H	0.00	0.00	ledger	0	no	151	150	yes	
+mackenzie	M001230	Ryan Mackenzie	H	0.00	1857.14	ledger	1	yes	143	142	yes	
+perry	P000605	Scott Perry	H	3500.00	5357.14	ledger	1	yes	110	109	yes	
+graham	G000608	Darline Graham	S	47800.00	47800.00	ledger	1	yes	33	32	yes	
+wilson-sc	W000795	Joe Wilson	H	0.00	0.00	ledger	0	no	151	150	yes	
+mace	M000194	Nancy Mace	H	0.00	0.00	ledger	0	no	151	150	yes	
+norman	N000190	Ralph Norman	H	0.00	0.00	ledger	0	no	151	150	yes	
+fry	F000478	Russell Fry	H	35000.00	35000.00	ledger	5	yes	42	41	yes	
+biggs-sc	B001325	Sheri Biggs	H	0.00	0.00	ledger	0	no	151	150	yes	
+scott	S001184	Tim Scott	S	75000.00	75000.00	ledger	9	yes	19	18	yes	
+timmons	T000480	William R. Timmons IV	H	0.00	0.00	ledger	0	no	151	150	yes	
+johnson-sd	J000301	Dusty Johnson	H	0.00	0.00	ledger	0	no	151	150	yes	
+thune	T000250	John Thune	S	108000.00	108000.00	ledger	3	yes	9	8	yes	
+rounds	R000605	Mike Rounds	S	103100.00	161600.00	ledger	20	yes	3	2	yes	
+ogles	O000175	Andrew Ogles	H	0.00	0.00	ledger	0	no	151	150	yes	
+hagerty	H000601	Bill Hagerty	S	7000.00	7000.00	ledger	1	yes	49	48	yes	
+fleischmann	F000459	"Charles J. ""Chuck"" Fleischmann"	H	3500.00	3500.00	ledger	1	yes	122	121	yes	
+kustoff	K000392	David Kustoff	H	0.00	0.00	ledger	0	no	151	150	yes	
+harshbarger	H001086	Diana Harshbarger	H	0.00	0.00	ledger	0	no	151	150	yes	
+rose	R000612	John W. Rose	H	0.00	0.00	ledger	0	no	151	150	yes	
+blackburn	B001243	Marsha Blackburn	S	0.00	0.00	ledger	0	no	63	62	yes	
+vanepps	V000139	Matt Van Epps	H	0.00	0.00	ledger	0	no	151	150	yes	
+desjarlais	D000616	Scott DesJarlais	H	0.00	0.00	ledger	0	no	151	150	yes	
+burchett	B001309	Tim Burchett	H	0.00	0.00	ledger	0	no	151	150	yes	
+pfluger	P000048	August Pfluger	H	5000.00	5000.00	ledger	1	yes	112	111	yes	
+vanduyne	V000134	Beth Van Duyne	H	0.00	0.00	ledger	0	no	151	150	yes	
+gill	G000603	Brandon Gill	H	0.00	0.00	ledger	0	no	151	150	yes	
+babin	B001291	Brian Babin	H	0.00	0.00	ledger	0	no	151	150	yes	
+roy	R000614	Chip Roy	H	0.00	0.00	ledger	0	no	151	150	yes	
+goldman	G000601	Craig A. Goldman	H	0.00	0.00	ledger	0	no	151	150	yes	
+crenshaw	C001120	Dan Crenshaw	H	3500.00	3500.00	ledger	1	yes	122	121	yes	
+ellzey	E000071	Jake Ellzey	H	0.00	0.00	ledger	0	no	151	150	yes	
+arrington	A000375	Jodey C. Arrington	H	0.00	0.00	ledger	0	no	151	150	yes	
+cornyn	C001056	John Cornyn	S	7000.00	7000.00	ledger	1	yes	49	48	yes	
+carter-tx	C001051	John R. Carter	H	0.00	0.00	ledger	0	no	151	150	yes	
+self	S001224	Keith Self	H	0.00	0.00	ledger	0	no	151	150	yes	
+gooden	G000589	Lance Gooden	H	17000.00	17000.00	ledger	2	yes	82	81	yes	
+cloud	C001115	Michael Cloud	H	0.00	0.00	ledger	0	no	151	150	yes	
+mccaul	M001157	Michael T. McCaul	H	0.00	0.00	ledger	0	no	151	150	yes	
+lacruz	D000594	Monica De La Cruz	H	0.00	0.00	ledger	0	no	151	150	yes	
+luttrell	L000603	Morgan Luttrell	H	0.00	0.00	ledger	0	no	151	150	yes	
+moran	M001224	Nathaniel Moran	H	60500.00	60500.00	ledger	11	yes	8	7	yes	
+fallon	F000246	Pat Fallon	H	11500.00	8500.00	ledger	2	yes	96	95	yes	
+sessions	S000250	Pete Sessions	H	0.00	0.00	ledger	0	no	151	150	yes	
+weber	W000814	Randy K. Weber, Sr.	H	0.00	0.00	ledger	0	no	151	150	yes	
+williams-tx	W000816	Roger Williams	H	0.00	0.00	ledger	0	no	151	150	yes	
+jackson-tx	J000304	Ronny Jackson	H	0.00	0.00	ledger	0	no	151	150	yes	
+cruz	C001098	Ted Cruz	S	12000.00	12000.00	ledger	1	yes	43	42	yes	
+nehls	N000026	Troy E. Nehls	H	0.00	0.00	ledger	0	no	151	150	yes	
+hunt	H001095	Wesley Hunt	H	0.00	0.00	ledger	0	no	151	150	yes	
+moore-ut	M001213	Blake D. Moore	H	0.00	0.00	ledger	0	no	151	150	yes	
+owens	O000086	Burgess Owens	H	0.00	0.00	ledger	0	no	151	150	yes	
+maloy	M001228	Celeste Maloy	H	35000.00	35000.00	ledger	10	yes	42	41	yes	
+curtis	C001114	John R. Curtis	S	0.00	0.00	ledger	0	no	63	62	yes	
+kennedy-ut	K000403	Mike Kennedy	H	2500.00	2500.00	ledger	1	yes	139	138	yes	
+lee-ut	L000577	Mike Lee	S	0.00	0.00	ledger	0	no	63	62	yes	
+cline	C001118	Ben Cline	H	37500.00	37500.00	ledger	5	yes	36	35	yes	
+griffith	G000568	H. Morgan Griffith	H	3500.00	3500.00	ledger	1	yes	122	121	yes	
+kiggans	K000399	Jennifer A. Kiggans	H	0.00	0.00	ledger	0	no	151	150	yes	
+mcguire	M001239	John J. McGuire III	H	0.00	0.00	ledger	0	no	151	150	yes	
+wittman	W000804	Robert J. Wittman	H	32000.00	39287.00	ledger	4	yes	32	31	yes	
+newhouse	N000189	Dan Newhouse	H	0.00	0.00	ledger	0	no	151	150	yes	
+baumgartner	B001322	Michael Baumgartner	H	0.00	0.00	ledger	0	no	151	150	yes	
+steil	S001213	Bryan Steil	H	0.00	0.00	ledger	0	no	151	150	yes	
+vanorden	V000135	Derrick Van Orden	H	0.00	0.00	ledger	0	no	151	150	yes	
+grothman	G000576	Glenn Grothman	H	0.00	0.00	ledger	0	no	151	150	yes	
+johnson	J000293	Ron Johnson	S	0.00	0.00	ledger	0	no	63	62	yes	
+fitzgerald	F000471	Scott Fitzgerald	H	35280.99	35280.99	ledger	5	yes	41	40	yes	
+tiffany	T000165	Thomas P. Tiffany	H	0.00	0.00	ledger	0	no	151	150	yes	
+wied	W000829	Tony Wied	H	0.00	0.00	ledger	0	no	151	150	yes	
+miller	M001205	Carol D. Miller	H	0.00	0.00	ledger	0	no	151	150	yes	
+justice	J000312	James C. Justice	S	0.00	0.00	ledger	0	no	63	62	yes	
+moore-wv	M001235	Riley M. Moore	H	0.00	0.00	ledger	0	no	151	150	yes	
+capito	C001047	Shelley Moore Capito	S	104000.00	104000.00	ledger	9	yes	12	11	yes	
+lummis	L000571	Cynthia M. Lummis	S	0.00	0.00	ledger	0	no	63	62	yes	
+hageman	H001096	Harriet M. Hageman	H	0.00	0.00	ledger	0	no	151	150	yes	
+barrasso	B001261	John Barrasso	S	7000.00	7000.00	ledger	1	yes	49	48	yes	

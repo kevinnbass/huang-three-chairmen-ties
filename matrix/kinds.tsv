@@ -1,0 +1,123 @@
+kind	group	rule	evidence	member_col	value_col	filter	gate	population	control	covers	date	tally	note
+congress:ledger-from-filings	congress:money	congress	ledger-from-filings										the congress pack's own status for this chairman
+congress:research-lane	congress:tie	congress	research-lane										the congress pack's own status for this chairman
+congress:ties-card-decision	congress:tie	congress	ties-card-decision										the congress pack's own status for this chairman
+congress:jfc-share	congress:money	congress	jfc-share										the congress pack's own status for this chairman
+congress:jfc-any	congress:money	congress	jfc-any										the congress pack's own status for this chairman
+congress:shared-jfc-share-counted	congress:money	congress	shared-jfc-share-counted										the congress pack's own status for this chairman
+congress:refunds-and-filings-only	congress:defect	congress	refunds-and-filings-only										the congress pack's own status for this chairman
+congress:pack-gift-later-reversed	congress:defect	congress	pack-gift-later-reversed										the congress pack's own status for this chairman
+congress:refund-memo-on-line	congress:defect	congress	refund-memo-on-line										the congress pack's own status for this chairman
+congress:gift-after-pack-window	congress:money	congress	gift-after-pack-window										the congress pack's own status for this chairman
+congress:notice-48h	congress:money	congress	notice-48h										the congress pack's own status for this chairman
+congress:conduit-only-gift	congress:money	congress	conduit-only-gift										the congress pack's own status for this chairman
+congress:conduit-only-line	congress:money	congress	conduit-only-line										the congress pack's own status for this chairman
+congress:network-outside-ads	congress:money	congress	network-outside-ads										the congress pack's own status for this chairman
+congress:anthropac-other-committees	congress:money	congress	anthropac-other-committees										the congress pack's own status for this chairman
+congress:campaign-payments	congress:tie	congress	campaign-payments										the congress pack's own status for this chairman
+congress:employer-misspelt	congress:defect	congress	employer-misspelt										the congress pack's own status for this chairman
+congress:one-person-two-name-forms	congress:defect	congress	one-person-two-name-forms										the congress pack's own status for this chairman
+congress:board-member-gifts	congress:money	congress	board-member-gifts										the congress pack's own status for this chairman
+congress:receipt-amended-away	congress:defect	congress	receipt-amended-away										the congress pack's own status for this chairman
+congress:lobbyist-item-unlinked-honoree	congress:defect	congress	lobbyist-item-unlinked-honoree										the congress pack's own status for this chairman
+congress:in-house-lobbyist-is-employee	congress:defect	congress	in-house-lobbyist-is-employee										the congress pack's own status for this chairman
+congress:ld203-items	congress:money	congress	ld203-items										the congress pack's own status for this chairman
+congress:leadership-pac-under-old-candidate-id	congress:defect	congress	leadership-pac-under-old-candidate-id										the congress pack's own status for this chairman
+congress:one-payment-two-sides	congress:defect	congress	one-payment-two-sides										the congress pack's own status for this chairman
+congress:letters	congress:tie	congress	letters										the congress pack's own status for this chairman
+congress:hearings	congress:tie	congress	hearings										the congress pack's own status for this chairman
+congress:revolving	congress:tie	congress	revolving										the congress pack's own status for this chairman
+congress:travel	congress:tie	congress	travel										the congress pack's own status for this chairman
+congress:office-payments	congress:tie	congress	office-payments										the congress pack's own status for this chairman
+congress:disclosures	congress:tie	congress	disclosures										the congress pack's own status for this chairman
+congress:court	congress:tie	congress	court										the congress pack's own status for this chairman
+congress:congrec	congress:tie	congress	congrec										the congress pack's own status for this chairman
+congress:endorsed-bills	congress:tie	congress	endorsed-bills										the congress pack's own status for this chairman
+congress:sites	congress:tie	congress	sites										the congress pack's own status for this chairman
+congress:events	congress:tie	congress	events										the congress pack's own status for this chairman
+congress:state-money	congress:money	congress	state-money										the congress pack's own status for this chairman
+congress:issue-ads	congress:money	congress	issue-ads										the congress pack's own status for this chairman
+congress:principals	congress:money	congress	principals										the congress pack's own status for this chairman
+congress:state-registers	congress:money	congress	state-registers										the congress pack's own status for this chairman
+congress:state-candidate-gifts	congress:money	congress	state-candidate-gifts										the congress pack's own status for this chairman
+congress:state-company-gifts	congress:money	congress	state-company-gifts										the congress pack's own status for this chairman
+congress:irs-527	congress:money	congress	irs-527										the congress pack's own status for this chairman
+congress:party-accounts	congress:money	congress	party-accounts										the congress pack's own status for this chairman
+congress:household	congress:money	congress	household										the congress pack's own status for this chairman
+congress:roster-unlabelled	congress:money	congress	roster-unlabelled										the congress pack's own status for this chairman
+congress:cogivers	congress:money	congress	cogivers										the congress pack's own status for this chairman
+congress:giver-side-filings	congress:money	congress	giver-side-filings										the congress pack's own status for this chairman
+congress:behested-and-inaugural	congress:money	congress	behested-and-inaugural										the congress pack's own status for this chairman
+congress:legal-expense-funds	congress:money	congress	legal-expense-funds										the congress pack's own status for this chairman
+congress:shared-jfc-donor-lists	congress:money	congress	shared-jfc-donor-lists										the congress pack's own status for this chairman
+congress:where-it-went	congress:money	congress	where-it-went										the congress pack's own status for this chairman
+congress:race-spender-donor-lists	congress:money	congress	race-spender-donor-lists										the congress pack's own status for this chairman
+congress:giver-side-noncandidate	congress:money	congress	giver-side-noncandidate										the congress pack's own status for this chairman
+congress:household-cogiver-identity	congress:money	congress	household-cogiver-identity										the congress pack's own status for this chairman
+congress:investors	congress:tie	congress	investors										the congress pack's own status for this chairman
+congress:post-election-reports	congress:money	congress	post-election-reports										the congress pack's own status for this chairman
+congress:ld203-second-half-2026	congress:money	congress	ld203-second-half-2026										the congress pack's own status for this chairman
+congress:employees-money-in-outside-spenders	congress:money	congress	employees-money-in-outside-spenders										the congress pack's own status for this chairman
+congress:employee-gifts-before-2025	congress:money	congress	employee-gifts-before-2025										the congress pack's own status for this chairman
+congress:state-outside-spenders	congress:money	congress	state-outside-spenders										the congress pack's own status for this chairman
+congress:lobbyist-gifts-before-2025	congress:money	congress	lobbyist-gifts-before-2025										the congress pack's own status for this chairman
+congress:lobbyist-payee-is-filer	congress:defect	congress	lobbyist-payee-is-filer										the congress pack's own status for this chairman
+congress:director-filed-as-employee	congress:defect	congress	director-filed-as-employee										the congress pack's own status for this chairman
+congress:counted-jfc-gift-onward-reach	congress:money	congress	counted-jfc-gift-onward-reach										the congress pack's own status for this chairman
+congress:state-support-committee	congress:money	congress	state-support-committee										the congress pack's own status for this chairman
+congress:fcc-file-ads-by-funded-committee	congress:money	congress	fcc-file-ads-by-funded-committee										the congress pack's own status for this chairman
+congress:name-forms-swapped-or-quoted	congress:defect	congress	name-forms-swapped-or-quoted										the congress pack's own status for this chairman
+congress:same-giver-other-employer	congress:money	congress	same-giver-other-employer										the congress pack's own status for this chairman
+congress:one-name-several-addresses	congress:defect	congress	one-name-several-addresses										the congress pack's own status for this chairman
+congress:posts-card-decision	congress:tie	posts_card	posts-card-decision										the congress pack's own decision, or this post's: its card 'said' shows his posts
+congress:lobbyist-gift-on-recipient-report	congress:money	congress	lobbyist-gift-on-recipient-report										the congress pack's own status for this chairman
+congress:lobbyist-gift-before-registration-effective	congress:defect	congress	lobbyist-gift-before-registration-effective										the congress pack's own status for this chairman
+congress:lobbyist-item-bound-to-wrong-member	congress:defect	congress	lobbyist-item-bound-to-wrong-member										the congress pack's own status for this chairman
+congress:lobbyist-gift-to-shared-jfc	congress:money	congress	lobbyist-gift-to-shared-jfc										the congress pack's own status for this chairman
+congress:own-committee-missing-from-list	congress:defect	congress	own-committee-missing-from-list										the congress pack's own status for this chairman
+congress:lobbyist-gift-refunded	congress:money	congress	lobbyist-gift-refunded										the congress pack's own status for this chairman
+congress:lobbyist-gift-receipt-side-check	congress:money	congress	lobbyist-gift-receipt-side-check										the congress pack's own status for this chairman
+congress:lobbyist-pack-row-standing	congress:defect	congress	lobbyist-pack-row-standing										the congress pack's own status for this chairman
+congress:anthropic-named-bills	congress:tie	congress	anthropic-named-bills										the congress pack's own status for this chairman
+nv13:employee-gifts	nv13:money	table	money/rows/employee_gifts.tsv	unit	usd	kind=employee_gift; side=anthropic; status=found	money/DONE	money/rows/employee_gifts.tsv	every Schedule A line of the member's committees read; the same reader finds Anthropic lines for 212 members				Anthropic-employer gifts, every spelling and field swap, no date cutoff
+nv13:employee-identity	nv13:money	table	money/rows/employee_people.tsv	unit		status=found	money/DONE	money/rows/employee_people.tsv	name + city/ZIP + employer per person; merges proved by aggregate fields				one row per person per chairman
+nv13:employee-refunds	nv13:money	table	money/rows/employee_gifts.tsv	unit	usd	kind=employee_refund; status=found	money/DONE	money/rows/employee_gifts.tsv	the same read finds refund lines (SB28A) the reports do hold				
+nv13:employee-before-2025	nv13:money	table	money/rows/employee_gifts.tsv	unit	usd	kind=employee_gift_before_2025; status=found	money/DONE	money/rows/employee_gifts.tsv	lake FEC 2020-2024 tables: the query finds 130 Anthropic lines for other committees				
+nv13:nvidia-employee-gifts	nv13:money	table	money/rows/employee_gifts.tsv	unit	usd	kind=employee_gift; side=nvidia; status=found	money/DONE	money/rows/employee_gifts.tsv	the same reader finds Anthropic's lines in the same files				Nvidia's side, same search
+nv13:employee-total-rank	nv13:money	table	money/rows/employee_totals.tsv	unit	usd	kind=employee_total; status=found	money/DONE	money/rows/employee_totals.tsv					total, people, gifts, House rank over 433 incl. zeros
+nv13:where-it-went	nv13:money	table	money/rows/where_it_went.tsv	unit	usd	kind=jfc_reach; status=found	money/DONE	money/rows/where_it_went.tsv	joint committees' Schedule B transfers read; Mast Victory's found				
+nv13:anthropac	nv13:money	table	money/rows/anthropac.tsv	unit	usd	kind=anthropac_gift; status=found	money/DONE	money/rows/anthropac.tsv	AnthroPAC's reports read line by line: 81 members found				
+nv13:nvidia-pac	nv13:money	table	money/rows/anthropac.tsv	unit	usd	kind=company_pac:nvidia; status=found	money/DONE	money/rows/anthropac.tsv	Nvidia's PAC reports read; the same reader finds AnthroPAC's gifts				Nvidia's side
+nv13:ari-pac	nv13:money	table	money/rows/ari_pac.tsv	unit	usd	kind=ari_pac_gift; status=found	money/DONE	money/rows/ari_pac.tsv	ARI's PAC reports read: 117 candidates found				
+nv13:lobbyists-anthropic-firms	nv13:money	table	money/rows/lobbyist_gifts.tsv	unit	usd	kind=lobbyist_gift; side=anthropic; status=found	money/DONE	money/rows/lobbyist_gifts.tsv	LD-203 items naming the chairman, Jan 2024 to Jun 2026; the same pull finds Nvidia firms' items				firm rule and listed rule
+nv13:lobbyists-network-firms	nv13:money	table	money/rows/lobbyist_gifts.tsv	unit	usd	kind=lobbyist_gift; side=network; status=found	money/DONE	money/rows/lobbyist_gifts.tsv	as above				
+nv13:lobbyists-nvidia-firms	nv13:money	table	money/rows/lobbyist_gifts.tsv	unit	usd	kind=lobbyist_gift; side=nvidia; status=found	money/DONE	money/rows/lobbyist_gifts.tsv	as above				Nvidia's side
+nv13:trade-pacs	nv13:money	table	money/rows/trade_pacs.tsv	unit	usd	kind=trade_pac_gift.*; status=found	money/DONE	money/rows/trade_pacs.tsv	SIA, ITI, TechNet PACs' own reports read				
+nv13:campaign-receipts	nv13:money	table	money/rows/campaign_receipts.tsv	unit	usd	kind=campaign_receipts; status=found	money/DONE	money/rows/campaign_receipts.tsv					report sums equal the FEC candidate summary
+nv13:fec-post-general	nv13:money	not_public	money/rows/post_general.tsv	unit							2026-12-04		post-general reports due 2026-12-03 (incl. where Crawford Victory sent the $35,000)
+nv13:ld203-h2-2026	nv13:money	not_public	money/rows/ld203_h2_2026.tsv	unit							2027-02-02		LD-203 for Jul-Dec 2026
+nv13:bills-of-the-member	nv13:lobbying	table	lobbying/rows/bills.tsv	unit		kind=bill_role; status=found	lobbying/DONE	lobbying/rows/bills.tsv	all 645 bills of the three from Congress.gov bulk bill status; the congress pack holds the same set				every bill sponsored or cosponsored, 119th Congress
+nv13:anthropic-reports-name-his-bills	nv13:lobbying	table	lobbying/rows/reports_naming_bills.tsv	unit		side=anthropic; status=found	lobbying/DONE	lobbying/rows/bills.tsv	every Anthropic LD-2 2024-2026 Q3 read: 70 filings; the same read finds Nvidia's reports naming the same bills				
+nv13:nvidia-reports-name-his-bills	nv13:lobbying	table	lobbying/rows/reports_naming_bills.tsv	unit		side=nvidia; status=found	lobbying/DONE	lobbying/rows/bills.tsv	as above				Nvidia's side
+nv13:network-reports-name-his-bills	nv13:lobbying	table	lobbying/rows/reports_naming_bills.tsv	unit		side=network; status=found	lobbying/DONE	lobbying/rows/bills.tsv	104 filings for the groups in the key read				
+nv13:committee-votes	nv13:lobbying	table	lobbying/rows/committee_actions.tsv	unit		kind=committee_vote_record; status=found	lobbying/DONE	lobbying/rows/bills.tsv	markup records of his committee read; tallies matched to bill status				
+nv13:ld2-q4-2026	nv13:lobbying	not_public	lobbying/rows/q4_2026.tsv	unit							2027-01-20		LD-2 for Oct-Dec 2026 due 2027-01-20
+nv13:pfa-ad-naming-him	nv13:ads	table	ties/ads_key/rows/pfa_ads.tsv	unit	usd	kind=^(google_ad|google_ad_target|tv_buy|tv_forms|ad_voiceover)$; status=found	ties/ads_key/DONE	ties/ads_key/rows/pfa_ads.tsv	Google's political-ads report (26 entries of the group read) and the FCC political files of every station in his district read; the same read finds the group's Arkansas buy naming Sen. Cotton				Public First Action ads naming the chairman: Google and TV
+nv13:pfa-announcement	nv13:ads	table	ties/ads_key/rows/pfa_ads.tsv	unit		kind=pfa_announcement; status=found	ties/ads_key/DONE	ties/ads_key/rows/pfa_ads.tsv	the group's own posts and releases read; the same read finds its announcements for Mast and Moolenaar				the group's own announcement of support
+nv13:pfa-fec-outside	nv13:ads	table	ties/ads_key/rows/pfa_ads.tsv	unit	usd	kind=fec_outside; status=found	ties/ads_key/DONE	ties/ads_key/rows/pfa_ads.tsv	FEC independent-expenditure filings of Public First Action and Public First read; the same read finds their filings for other candidates				24/48-hour reports naming him
+nv13:pfa-funding	nv13:ads	unit_file	ties/ads_key/rows/pfa_funding.tsv			status=found	ties/ads_key/DONE						who paid for the group (shared)
+nv13:key-links	nv13:key	unit_file	ties/ads_key/rows/key_links.tsv			status=found	ties/ads_key/DONE						who is who: Open Philanthropy, Anthropic's people, the groups (shared)
+nv13:grants	nv13:key	unit_file	ties/ads_key/rows/grants.tsv			status=found	ties/ads_key/DONE						Open Philanthropy grants to the groups (shared)
+nv13:stakes	nv13:key	unit_file	ties/ads_key/rows/stakes.tsv			status=found	ties/ads_key/DONE						Anthropic and Nvidia: rivals, partners, positions on chips (shared)
+nv13:shared-events	nv13:key	unit_file	ties/ads_key/rows/shared_events.tsv			status=found	ties/ads_key/DONE						dated events common to the three posts
+nv13:summons	nv13:committees	table	ties/committees/rows/summons.tsv	unit		kind=^(letter|report|agreement|statement|post|disclosure)$; status=found	ties/committees/DONE	ties/committees/rows/summons.tsv					the letters to Huang, the agreement, the news of it
+nv13:subpoena	nv13:committees	table	ties/committees/rows/summons.tsv	unit		kind=subpoena; status=found	ties/committees/DONE	ties/committees/rows/summons.tsv	the three committees' releases read to Nov 24, 2026; the same read finds the letters and the Nov 23 confirmation				a subpoena issued to Nvidia or Huang
+nv13:anthropic-before-committee	nv13:committees	table	ties/committees/rows/testimony.tsv	unit		kind=^(testimony|roundtable|witness_anthropic)$; status=found	ties/committees/DONE	ties/committees/rows/testimony.tsv	every hearing and event of his committee 2025-2026 read for Anthropic people and advisers; the same read finds Clark before the China committee				Anthropic's people or advisers before his committee
+nv13:nvidia-before-committee	nv13:committees	table	ties/committees/rows/testimony.tsv	unit		kind=^(witness_nvidia|meeting)$; status=found	ties/committees/DONE	ties/committees/rows/testimony.tsv	the same event read; it finds Nvidia's closed meeting with Foreign Affairs (May 2025)				Nvidia's side
+nv13:witnesses-from-key-groups	nv13:committees	table	ties/committees/rows/testimony.tsv	unit		kind=witnesses_network; status=found	ties/committees/DONE	ties/committees/rows/witnesses.tsv	every witness listing of his committee's events 2025-2026 matched to the key's groups; the same match finds 6 for Foreign Affairs				witnesses from groups in the key
+nv13:witnesses-index-grantees	nv13:committees	table	ties/committees/rows/testimony.tsv	unit		kind=witnesses_index_grantee; status=found	ties/committees/DONE	ties/committees/rows/witnesses.tsv					witnesses from any organisation in the funder's grants index
+nv13:people	nv13:committees	table	ties/committees/rows/people.tsv	unit		status=found	ties/committees/DONE	ties/committees/rows/people.tsv	Horizon fellows lists, House pay records, the groups' staff pages and LD-2 lobbyist lists read; the same read finds Mast's and Moolenaar's people				fellows, advisers, former staff now at the groups
+nv13:posts-nvidia-chips	nv13:committees	table	ties/committees/rows/posts.tsv	unit		kind=^(post|repost|post_about_bill)$; status=found	ties/committees/DONE	ties/committees/rows/posts.tsv	all posts of his accounts since Jan 2025 pulled through X's API (4,279 posts); a control of three other members finds 11 Anthropic-side posts				his posts on Nvidia and chips
+nv13:posts-anthropic-words	nv13:committees	table	ties/committees/rows/posts.tsv	unit		kind=posts_search; words=Anthropic; status=found	ties/committees/DONE	ties/committees/rows/posts.tsv	the same 4,279 posts searched for Anthropic-side words; a control of three other members finds 11				his posts naming Anthropic or the groups
+nv13:statements	nv13:committees	table	ties/committees/rows/statements.tsv	unit		kind=^(release|release_passage|letter|report|hearing_words|post|floor_words)$; status=found	ties/committees/DONE	ties/committees/rows/statements.tsv	his and his committee's releases, letters, reports and hearing remarks read; 132 Congressional Record sections read				what he and his committee said
+nv13:news	nv13:committees	table	ties/committees/rows/news_pages.tsv	unit		status=found	ties/committees/DONE	ties/committees/rows/news_pages.tsv					news pages naming him

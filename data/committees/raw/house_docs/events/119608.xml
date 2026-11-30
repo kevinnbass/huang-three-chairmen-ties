@@ -1,0 +1,109 @@
+<?xml-stylesheet type='text/xsl' href='/xslt/cr-public.xslt'?>
+<committee-meeting congress-num="119" session-num="2" meeting-id="HMTG119608" meeting-type="HMTG" create-date="2026-11-12T15:47:32.210" orig-publish-date="2026-11-12T15:58:21.183" update-date="2026-11-23T20:42:52.497">
+  <current-status>R</current-status>
+  <language>en-us</language>
+  <copyright>Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain.</copyright>
+  <publish-dates>
+    <publish-date date="2026-11-12T15:58:21.183" />
+    <publish-date date="2026-11-18T09:36:39.813" />
+    <publish-date date="2026-11-18T09:39:30.023" />
+    <publish-date date="2026-11-19T15:25:03.637" />
+    <publish-date date="2026-11-23T15:08:18.027" />
+    <publish-date date="2026-11-23T15:08:19.023" />
+    <publish-date date="2026-11-23T15:09:33.370" />
+    <publish-date date="2026-11-23T20:42:52.497" />
+  </publish-dates>
+  <meeting-details>
+    <updates>
+      <update-date date="2026-11-18T09:39:16.307" publish-date="2026-11-18T09:39:30.023">
+        <explanatory-notes doc-modified="False" />
+      </update-date>
+    </updates>
+    <committees>
+      <committee-name id="FA00">Committee on Foreign Affairs</committee-name>
+    </committees>
+    <meeting-date>
+      <calendar-date>2026-11-19</calendar-date>
+      <start-time>15:30:00</start-time>
+    </meeting-date>
+    <meeting-location>
+      <capitol-complex>
+        <room>2172</room>
+        <building>RHOB</building>
+      </capitol-complex>
+    </meeting-location>
+    <meeting-title>Committee Business</meeting-title>
+  </meeting-details>
+  <meeting-documents>
+    <meeting-document type="SD" add-date="2026-11-12T15:48:31.890" remove-date="" publish-date="2026-11-12T15:58:21.183">
+      <description>Meeting Notice</description>
+      <updates>
+        <update-date date="2026-11-12T15:48:40.637" publish-date="2026-11-12T15:58:21.183">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2026-11-18T09:36:34.010" publish-date="2026-11-23T20:42:52.497">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2026-11-23T15:08:54.517" publish-date="2026-11-23T20:42:52.497">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2026-11-23T15:09:05.210" publish-date="2026-11-23T20:42:52.497">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2026-11-23T15:09:24.820" publish-date="2026-11-23T20:42:52.497">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>SD</doc-type>
+        <version-num>1</version-num>
+        <update-num>2</update-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20261119/119608/HMTG-119-FA00-20261119-SD001-U2.pdf" doc-type="PDF" add-date="2026-11-23T15:09:24.847" publish-date="2026-11-12T15:58:21.183" />
+      </files>
+    </meeting-document>
+    <meeting-document type="HM" add-date="2026-11-19T15:24:57.350" remove-date="" publish-date="2026-11-19T15:25:03.637">
+      <description>Member Attendance</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>HM</doc-type>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20261119/119608/HMTG-119-FA00-20261119-MbrRoster.pdf" doc-type="PDF" add-date="2026-11-19T15:24:57.373" publish-date="2026-11-19T15:25:03.637" />
+      </files>
+    </meeting-document>
+    <meeting-document type="SD" add-date="2026-11-23T15:07:04.247" remove-date="" publish-date="2026-11-23T15:08:18.027">
+      <description>Support Doc 1</description>
+      <updates>
+        <update-date date="2026-11-23T15:07:59.240" publish-date="2026-11-23T15:08:18.027">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2026-11-23T20:42:11.540" publish-date="2026-11-23T20:42:52.497">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>SD</doc-type>
+        <version-num>2</version-num>
+        <update-num>1</update-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20261119/119608/HMTG-119-FA00-20261119-SD002-U1.pdf" doc-type="PDF" add-date="2026-11-23T20:42:11.573" publish-date="2026-11-23T15:08:18.027" />
+      </files>
+    </meeting-document>
+    <meeting-document type="SD" add-date="2026-11-23T20:42:29.810" remove-date="" publish-date="2026-11-23T20:42:52.497">
+      <description>Support Doc 2</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>SD</doc-type>
+        <version-num>3</version-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20261119/119608/HMTG-119-FA00-20261119-SD003.pdf" doc-type="PDF" add-date="2026-11-23T20:42:29.833" publish-date="2026-11-23T20:42:52.497" />
+      </files>
+    </meeting-document>
+  </meeting-documents>
+</committee-meeting>

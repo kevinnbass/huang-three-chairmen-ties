@@ -1,0 +1,87 @@
+<?xml-stylesheet type='text/xsl' href='/xslt/cr-public.xslt'?>
+<committee-meeting congress-num="119" session-num="1" meeting-id="HHRG118430" meeting-type="HHRG" create-date="2025-06-18T12:20:38.230" orig-publish-date="2025-06-18T12:21:48.253" update-date="2025-07-15T16:20:29.503">
+  <current-status>S</current-status>
+  <language>en-us</language>
+  <copyright>Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain.</copyright>
+  <publish-dates>
+    <publish-date date="2025-06-18T12:21:48.253" />
+    <publish-date date="2025-06-23T21:52:26.440" />
+    <publish-date date="2025-06-23T21:57:01.857" />
+    <publish-date date="2025-06-23T21:57:04.590" />
+    <publish-date date="2025-06-23T21:57:05.920" />
+    <publish-date date="2025-06-23T21:57:06.593" />
+    <publish-date date="2025-06-23T21:57:43.077" />
+    <publish-date date="2025-06-23T21:57:43.650" />
+    <publish-date date="2025-06-23T21:57:52.533" />
+    <publish-date date="2025-06-23T21:58:07.053" />
+    <publish-date date="2025-06-23T21:58:32.437" />
+    <publish-date date="2025-06-23T21:59:18.350" />
+    <publish-date date="2025-06-23T21:59:19.790" />
+    <publish-date date="2025-06-23T21:59:19.980" />
+    <publish-date date="2025-06-23T21:59:20.200" />
+    <publish-date date="2025-06-23T21:59:20.610" />
+    <publish-date date="2025-06-23T21:59:20.810" />
+    <publish-date date="2025-06-23T21:59:21.483" />
+    <publish-date date="2025-06-23T22:05:15.230" />
+    <publish-date date="2025-06-23T22:05:17.010" />
+    <publish-date date="2025-06-23T22:05:17.650" />
+    <publish-date date="2025-06-23T22:05:21.343" />
+    <publish-date date="2025-06-23T22:05:54.160" />
+    <publish-date date="2025-06-23T22:05:54.397" />
+    <publish-date date="2025-06-23T22:05:54.693" />
+    <publish-date date="2025-06-23T22:05:55.157" />
+    <publish-date date="2025-06-23T22:05:55.473" />
+    <publish-date date="2025-06-23T22:05:56.120" />
+    <publish-date date="2025-06-25T14:24:20.917" />
+    <publish-date date="2025-07-15T15:39:39.477" />
+    <publish-date date="2025-07-15T16:20:29.503" />
+  </publish-dates>
+  <meeting-details>
+    <committees>
+      <committee-name id="FA00">Committee on Foreign Affairs</committee-name>
+    </committees>
+    <meeting-date>
+      <calendar-date>2025-06-25</calendar-date>
+      <start-time>10:00:00</start-time>
+    </meeting-date>
+    <meeting-location>
+      <capitol-complex>
+        <room>2172</room>
+        <building>RHOB</building>
+      </capitol-complex>
+    </meeting-location>
+    <meeting-title>Spies, Lies, and Mismanagement: Examining the U.S. Agency for Global Media’s Downfall</meeting-title>
+  </meeting-details>
+  <meeting-documents>
+    <meeting-document type="SD" add-date="2025-06-18T12:21:15.327" remove-date="" publish-date="2025-06-18T12:21:48.253">
+      <description>Hearing Notice</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>SD</doc-type>
+        <version-num>1</version-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20250625/118430/HHRG-119-FA00-20250625-SD001.pdf" doc-type="PDF" add-date="2025-06-18T12:21:15.340" publish-date="2025-06-18T12:21:48.253" />
+      </files>
+    </meeting-document>
+    <meeting-document type="HM" add-date="2025-06-25T14:24:02.490" remove-date="" publish-date="2025-06-25T14:24:20.917">
+      <description>Member Attendance</description>
+      <updates>
+        <update-date date="2025-07-15T15:39:34.143" publish-date="">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2025-07-15T16:20:18.393" publish-date="">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>HM</doc-type>
+        <update-num>9</update-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20250625/118430/HHRG-119-FA00-20250625-MbrRoster-U9.pdf" doc-type="PDF" add-date="2025-07-15T16:20:18.413" publish-date="2025-06-25T14:24:20.917" />
+      </files>
+    </meeting-document>
+  </meeting-documents>
+</committee-meeting>

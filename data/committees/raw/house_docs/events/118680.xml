@@ -1,0 +1,67 @@
+<?xml-stylesheet type='text/xsl' href='/xslt/cr-public.xslt'?>
+<committee-meeting congress-num="119" session-num="1" meeting-id="HHRG118680" meeting-type="HHRG" create-date="2025-11-13T12:28:21.393" orig-publish-date="2025-11-13T12:29:46.680" update-date="2025-11-20T16:41:24.763">
+  <current-status>S</current-status>
+  <language>en-us</language>
+  <copyright>Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain.</copyright>
+  <publish-dates>
+    <publish-date date="2025-11-13T12:29:46.680" />
+    <publish-date date="2025-11-13T16:42:43.080" />
+    <publish-date date="2025-11-18T10:11:21.750" />
+    <publish-date date="2025-11-18T11:15:31.770" />
+    <publish-date date="2025-11-18T19:04:05.233" />
+    <publish-date date="2025-11-18T19:04:06.267" />
+    <publish-date date="2025-11-18T19:04:07.207" />
+    <publish-date date="2025-11-20T16:41:24.763" />
+  </publish-dates>
+  <meeting-details>
+    <subcommittees>
+      <committee-name id="FA19" parent-id="FA00" parent-name="Committee on Foreign Affairs">South and Central Asia Subcommittee</committee-name>
+    </subcommittees>
+    <meeting-date>
+      <calendar-date>2025-11-20</calendar-date>
+      <start-time>10:00:00</start-time>
+    </meeting-date>
+    <meeting-location>
+      <capitol-complex>
+        <room>2200</room>
+        <building>RHOB</building>
+      </capitol-complex>
+    </meeting-location>
+    <meeting-title>Export Control Loopholes: Chipmaking Tools and their Subcomponents</meeting-title>
+  </meeting-details>
+  <meeting-documents>
+    <meeting-document type="SD" add-date="2025-11-13T12:28:42.363" remove-date="" publish-date="2025-11-13T12:29:46.680">
+      <description>Hearing Notice</description>
+      <updates>
+        <update-date date="2025-11-13T16:42:04.243" publish-date="2025-11-13T16:42:43.080">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>SD</doc-type>
+        <version-num>1</version-num>
+        <update-num>1</update-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA19/20251120/118680/HHRG-119-FA19-20251120-SD001-U1.pdf" doc-type="PDF" add-date="2025-11-13T16:42:04.260" publish-date="2025-11-13T12:29:46.680" />
+      </files>
+    </meeting-document>
+    <meeting-document type="HM" add-date="2025-11-20T16:40:59.593" remove-date="" publish-date="2025-11-20T16:41:24.763">
+      <description>Member Attendance</description>
+      <updates>
+        <update-date date="2025-11-20T16:41:16.347" publish-date="2025-11-20T16:41:24.763">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>HM</doc-type>
+        <update-num>1</update-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA19/20251120/118680/HHRG-119-FA19-20251120-MbrRoster.pdf" doc-type="PDF" add-date="2025-11-20T16:41:16.360" publish-date="2025-11-20T16:41:24.763" />
+      </files>
+    </meeting-document>
+  </meeting-documents>
+</committee-meeting>

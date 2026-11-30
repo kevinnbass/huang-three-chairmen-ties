@@ -1,0 +1,13 @@
+{
+ "id": "lda-gov-anthropic-2026",
+ "url": "https://lda.gov/api/v1/filings/?client_name=anthropic&filing_year=2026&page_size=25",
+ "route": "https://lda.gov/api/v1/filings/?client_name=anthropic&filing_year=2026&page_size=25",
+ "fetched_utc": "2026-11-12T21:18:56Z",
+ "status": 200,
+ "final_url": "https://lda.gov/api/v1/filings/?client_name=anthropic&filing_year=2026&page_size=25",
+ "content_type": "application/json",
+ "bytes": 120756,
+ "sha256": "8dd9e56a6a1b1b47b9da279abb5ff75aa4e9ee95ca046e10a3147738a2a8cb1c",
+ "body": "body.json",
+ "text_chars": 159526
+}

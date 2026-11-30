@@ -1,0 +1,1187 @@
+"""Cards on the ties for the one post on the three chairmen (CARDS lists the forms the post uses):
+
+  circle('all')          who is who: Open Philanthropy, Anthropic, the people with a role on both sides, the groups (node-link
+                         diagram), and where each chairman meets that circle (a small matrix)
+  committee('mast')      what came before Mast's committee (closed meetings with Amodei and Huang, every witness listing as a unit
+                         chart) and the people around it (Horizon fellow, former aide lobbying for Open Philanthropy's action fund,
+                         Nvidia's lobbyist who interned there)
+  committee('moolenaar') Anthropic's co-founder testifying with Moolenaar presiding; every witness listing
+  people('moolenaar')    four people between his committee and the groups, dated from House pay records (bars)
+  said('all')            the three compared: own posts on Nvidia, Huang or chips, none naming Anthropic; Moolenaar's letters and
+                         hearing remarks; the Sacks post
+Also still built, not used by the post: circle(<one chairman>), committee('crawford'), people('mast'), people('crawford'),
+said(<one chairman>).
+
+Every number, date and quotation is read from the rows tables (ties/ads_key/rows, ties/committees/rows, money/rows).
+
+Local helpers (kit.py and data.py are not edited):
+  _crows / _cone  the committees stream writes plain TSV without CSV quoting; data.py's csv reader (default quoting) joins a row
+                  whose field starts with a double quote to the row before it (posts.tsv: 339 records read as 338; the lost
+                  row is PO-nvidia-2003111533979836620). These read the committees tables with csv.QUOTE_NONE.
+  _tw / _wrap     text width from the card fonts (PIL when present, else an estimate), to wrap SVG text inside its box.
+  _m              short money for diagram edge labels ($3M, $14.6M); every other amount uses kit usd().
+"""
+import csv, os, re, collections
+from datetime import date
+import data as D
+import cards_core as C
+from kit import *
+
+# ------------------------------------------------------------------ rows
+_CC = {}
+
+
+def _ctab(name):
+    if name not in _CC:
+        p = os.path.join(D.ROWS_ROOT, D.STREAMS['committees'], name + '.tsv')
+        with open(p, newline='', encoding='utf-8') as f:
+            _CC[name] = list(csv.DictReader(f, delimiter='\t', quoting=csv.QUOTE_NONE))
+    return _CC[name]
+
+
+def _crows(name, **where):
+    out = []
+    for r in _ctab(name):
+        ok = True
+        for k, v in where.items():
+            rv = r.get(k, '')
+            ok = v(rv) if callable(v) else (rv in v if isinstance(v, (list, tuple, set)) else rv == v)
+            if not ok:
+                break
+        if ok:
+            out.append(r)
+    return out
+
+
+def _cone(name, **where):
+    r = _crows(name, **where)
+    if len(r) != 1:
+        raise LookupError('committees/%s %r: %d rows' % (name, where, len(r)))
+    return r[0]
+
+
+def _cunit(name, u, **where):
+    """Committee rows whose unit column names u among several (e.g. 'mast moolenaar')."""
+    return [r for r in _crows(name, **where) if u in (r.get('unit') or '').split()]
+
+
+def _re(pat, s, n=1):
+    m = re.search(pat, s)
+    if not m:
+        raise LookupError('row text changed shape: %r not in %r' % (pat, s[:200]))
+    return m.group(n)
+
+
+# ------------------------------------------------------------------ text
+try:
+    from PIL import ImageFont
+except Exception:      # pragma: no cover
+    ImageFont = None
+_FC = {}
+
+
+def _tw(s, size, w=400):
+    if ImageFont is not None:
+        key = w if ('Inter', w) in FONTS else 400
+        if key not in _FC:
+            try:
+                _FC[key] = ImageFont.truetype(os.path.join(FONT_DIR, FONTS[('Inter', key)]), 100)
+            except Exception:
+                _FC[key] = None
+        if _FC[key] is not None:
+            return _FC[key].getlength(s) * size / 100.0
+    return len(s) * size * (0.56 if w >= 600 else 0.53)
+
+
+def _wrap(s, width, size, w=400):
+    out, cur = [], ''
+    for wd in s.split(' '):
+        t = (cur + ' ' + wd).strip()
+        if not cur or _tw(t, size, w) <= width:
+            cur = t
+        else:
+            out.append(cur)
+            cur = wd
+    if cur:
+        out.append(cur)
+    return out
+
+
+def _mt(x, y, lines, size, w=400, fill=INK2, anchor='start', lh=None, halo=False):
+    lh = lh or size * 1.22
+    return ''.join(T(x, y + i * lh, s, size, w, fill, anchor, halo=halo) for i, s in enumerate(lines))
+
+
+def _m(v):
+    v = float(v)
+    if v >= 1e6:
+        return '$%dM' % round(v / 1e6) if abs(v / 1e6 - round(v / 1e6)) < 1e-9 else '$%.1fM' % (v / 1e6)
+    return usd(v)
+
+
+def _my(iso):
+    y, m = int(iso[:4]), int(iso[5:7])
+    return '%s %d' % (MONTHS[m - 1], y)
+
+
+def _yy(a, b):
+    return '%s–%s' % (a[:4], b[2:4]) if a[:4] != b[:4] else a[:4]
+
+
+NUMW = ['no', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten']
+
+
+def _nw(n, cap=False):
+    s = NUMW[n] if 0 <= n < len(NUMW) else str(n)
+    return s[0].upper() + s[1:] if cap else s
+
+
+def _svg(w, h, body, defs=''):
+    return '<svg width="%d" height="%d" viewBox="0 0 %d %d" xmlns="http://www.w3.org/2000/svg">%s%s</svg>' % (
+        w, h, w, h, ('<defs>%s</defs>' % defs) if defs else '', body)
+
+
+def _arrow(x, y, d, col, s=4.2):
+    if d == 'right':
+        p = (x, y, x - s * 1.3, y - s * .8, x - s * 1.3, y + s * .8)
+    elif d == 'left':
+        p = (x, y, x + s * 1.3, y - s * .8, x + s * 1.3, y + s * .8)
+    elif d == 'up':
+        p = (x, y, x - s * .8, y + s * 1.3, x + s * .8, y + s * 1.3)
+    else:
+        p = (x, y, x - s * .8, y - s * 1.3, x + s * .8, y - s * 1.3)
+    return '<path d="M%.1f,%.1f L%.1f,%.1f L%.1f,%.1f Z" fill="%s"/>' % (p + (col,))
+
+
+def _sw(fill, stroke=None, kind='square', dash=False, size=10):
+    st = ' stroke="%s" stroke-width="1.3"%s' % (stroke, ' stroke-dasharray="2 1.6"' if dash else '') if stroke else ''
+    if kind == 'circle':
+        mk = '<circle cx="%.1f" cy="%.1f" r="%.1f" fill="%s"%s/>' % (size / 2, size / 2, size / 2 - 1, fill, st)
+    elif kind == 'line':
+        mk = '<rect x="0" y="%.1f" width="%d" height="4" rx="1.5" fill="%s"/>' % (size / 2 - 2, size, fill)
+    elif kind == 'hatch':
+        mk = ('<rect x="0.6" y="0.6" width="%.1f" height="%.1f" rx="1.5" fill="%s" stroke="%s" stroke-width="1"/>'
+              '<path d="M0,%d L%d,0 M%d,%d L%d,%d" stroke="%s" stroke-width="1.2"/>') % (
+            size - 1.2, size - 1.2, NET_T, NET, size, size, size / 2, size, size, size / 2, NET)
+    else:
+        mk = '<rect x="0.7" y="0.7" width="%.1f" height="%.1f" rx="1.5" fill="%s"%s/>' % (size - 1.4, size - 1.4, fill, st)
+    return '<svg width="%d" height="%d" style="display:inline-block;vertical-align:-1.5px;flex:none">%s</svg>' % (size, size, mk)
+
+
+def _keyrows(items, size=10.2):
+    """items: [(swatch_html, html_text)] as a vertical key, one per line."""
+    return ''.join('<div style="display:flex;gap:6px;align-items:flex-start;font-size:%.1fpx;line-height:1.36;color:#4A4843;margin-top:4px">'
+                   '<span style="padding-top:2px">%s</span><span>%s</span></div>' % (size, sw, tx) for sw, tx in items)
+
+
+
+
+def _floor_note(u):
+    a = D.WHO[u]['short']
+    ra = _cone('statements', row_id='CR-%s-anthropic-none' % u)
+    rn = _cone('statements', row_id='CR-%s-nvidia-none' % u)
+    assert ra['status'] == 'none' and rn['status'] == 'none' and 'Control' in ra['words']
+    n = _re(r'In the (\d+) Congressional Record sections', ra['words'])
+    return 'No floor passage of %s’s in the Congressional Record names Anthropic or Nvidia (%s sections searched; a control search finds another member’s).' % (a, n)
+
+
+def _search_line():
+    r = _cone('posts', row_id='PO-mast-anthropic-none')
+    assert r['status'] == 'none'
+    tot = '{:,}'.format(int(_re(r'posted (\d+) times in that window', r['words'])))
+    ctl = _re(r'the same words find (\d+) posts from three other members', r['words'])
+    return tot, ctl
+
+
+def _iso_from_words(s):
+    m = re.match(r'(\w+) (\d+), (\d{4})', s)
+    mon = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'].index(m.group(1)[:3]) + 1
+    return '%s-%02d-%02d' % (m.group(3), mon, int(m.group(2)))
+
+
+def _mini_list(title, items, extra='', dw=74):
+    """A compact dated list: items [(iso or date text, marker, text)]; markers net | pfa | ink | hatch | nv | star."""
+    mk = {'net': '<svg width="9" height="9"><circle cx="4.5" cy="4.5" r="4" fill="%s"/></svg>' % NET,
+          'pfa': '<svg width="9" height="9"><rect x="0.7" y="0.7" width="7.6" height="7.6" rx="1.4" fill="%s" stroke="%s" stroke-width="1.2"/></svg>' % (ANTH_T, ANTH_D),
+          'ink': '<svg width="9" height="9"><circle cx="4.5" cy="4.5" r="3.4" fill="#FFFFFF" stroke="%s" stroke-width="1.6"/></svg>' % INK,
+          'hatch': _sw(NET, kind='hatch', size=9), 'nv': '<svg width="9" height="9"><rect x="0.5" y="0.5" width="8" height="8" rx="1.4" fill="%s"/></svg>' % NV,
+          'letter': '<svg width="10" height="9" viewBox="-5 -4.5 10 9">%s</svg>' % shape('letter', 0, 0, 4.4, INK),
+          'star': '<svg width="10" height="10" viewBox="-5 -5 10 10">%s</svg>' % shape('star', 0, 0, 4.2, ANTH)}
+    fmt = lambda d: dfmt(d) if re.match(r'^\d{4}-\d\d-\d\d$', d) else e(d)
+    rows = ''.join('<div style="display:grid;grid-template-columns:10px %dpx 1fr;gap:0 6px;align-items:baseline;margin-top:5px">'
+                   '<span style="position:relative;top:1px">%s</span><span style="font-size:9.8px;font-weight:700;color:#4A4843">%s</span>'
+                   '<span style="font-size:10.5px;line-height:1.36;color:#141413">%s</span></div>' % (dw, mk[m], fmt(d), e(t)) for d, m, t in items)
+    head = '<div class="sec" style="margin-bottom:2px">%s</div>' % e(title) if title else ''
+    return '<div class="box" style="padding:10px 12px 9px">%s%s%s</div>' % (head, rows, extra)
+
+
+# The groups this post follows: the published repository's key (ties/committees/build_committees.py KEY_GROUPS) plus ARI's sister CRI.
+_KEY_EXPECTED = {'Center for a New American Security', 'Carnegie Endowment for International Peace', 'Foundation for American Innovation',
+                 'Americans for Responsible Innovation', 'Horizon Institute', 'Institute for Progress', 'Center for AI Safety',
+                 'Future of Life Institute', 'Open Philanthropy'}
+_bc = open(os.path.join(D.ROWS_ROOT, os.path.dirname(D.STREAMS['committees']), 'build_committees.py')).read()
+_kg = _bc[_bc.index('KEY_GROUPS = {'):_bc.index('}', _bc.index('KEY_GROUPS = {'))]
+assert set(re.findall(r"'([^']+)':", _kg)) == _KEY_EXPECTED, 'the key changed: update FOLLOWED'
+FOLLOWED = ('The groups this post follows: Open Philanthropy and groups it or its related foundation, Good Ventures, has funded: CNAS, the '
+            'Carnegie Endowment for International Peace, the Foundation for American Innovation (FAI), ARI and CRI, the Horizon Institute, '
+            'the Institute for Progress, the Center for AI Safety and the Future of Life Institute.')
+
+
+def _circle_matrix(extra=False, title='WHERE EACH MEETS IT'):
+    """Where each of the three chairmen meets the circle: only ties with a found row or a checked negative for every chairman."""
+    U = D.UNITS
+    cells = collections.OrderedDict()
+    pac = {}
+    for k in U:
+        rs = D.rows('money', 'ari_pac', unit=k, kind='ari_pac_gift', status='found')
+        assert len(rs) == 1
+        r = rs[0]
+        to = _re(r'to (.+?) on \d{4}', r['words'])
+        pac[k] = (usd(r['usd']), 'joint fund' if 'VICTORY' in to or 'FUND' in to else 'campaign', r['date'][:4])
+    yrs = sorted({v[2] for v in pac.values()})
+    cells['ARI’s PAC gave, %s' % (_yy(yrs[0], yrs[-1]))] = {k: ('net', pac[k][0], pac[k][1]) for k in U}
+    lt = _crows('statements', kind='letter_to_chairmen', status='found')
+    assert len(lt) == 1
+    lt = lt[0]
+    to = _re(r'wrote on \w+ \d+, \d{4} to (.+?): ', lt['words'])
+    cells['ARI’s president wrote to him urging a hearing on Nvidia (%s)' % dfmt(lt['date'])] = {
+        k: ('net', 'yes', '') if D.WHO[k]['short'] in to else ('none', '', '') for k in U}
+    ad = {}
+    for k in U:
+        f = D.rows('ads', 'pfa_ads', row_id='AK-ADG-%s-1' % k, status='found')
+        n = D.rows('ads', 'pfa_ads', row_id='AK-ADG-%s-0' % k, status='none')
+        assert len(f) + len(n) == 1
+        ad[k] = ('pfa', 'yes', _my(f[0]['date'])) if f else ('none', '', '')
+    mon = sorted({v[2] for v in ad.values() if v[2]})
+    cells['Named in a Public First Action ad'] = ad
+    wit = {}
+    for k in U:
+        t = _cone('testimony', row_id='TS-%s-network-witnesses' % k)
+        n = len([w for w in _crows('witnesses', unit=k, side='network', status='found') if 'Center for a New American Security' in w['quote']])
+        if t['status'] == 'found':
+            assert n == int(_re(r'Center for a New American Security (\d+)', t['words']))
+        else:
+            assert n == 0
+        wit[k] = ('net', str(n), '') if n else ('none', '', '')
+    cells['CNAS witness listings at his committee'] = wit
+    if extra:
+        # side by side (reader 1, Nov 30: the table gets its own card): two more ties checked for every chairman, from the same rows as
+        # cards_money2._three_cells
+        import cards_money2 as M2
+        tc = M2._three_cells()
+        bf = {}
+        for k in U:
+            has, big, sub = tc['before'][2][k]
+            assert has
+            d = re.search(r'(\w+ \d+, \d{4})', sub).group(1)
+            iso = [r['date'] for r in D.rows('committees', 'testimony', unit=k, side='anthropic', status='found') if dfmt(r['date']) == d]
+            assert iso, (k, d)
+            bf[k] = ('anth', {'Its CEO': 'CEO', 'Co-founder': 'co-founder', 'Outside adviser': 'an adviser'}[big],
+                     _my(iso[0]).replace('March', 'Mar.').replace('August', 'Aug.').replace('September', 'Sept.'))
+        new = collections.OrderedDict()
+        new['Someone tied to Anthropic before his committee'] = bf
+        for kk, vv in cells.items():
+            new[kk] = vv
+            if kk.startswith('Named in a Public First Action ad'):
+                pp = {}
+                for k in U:
+                    has, big, sub = tc['people'][2][k]
+                    pp[k] = ('net', big.split()[0], '') if has else ('none', '', '')
+                new['People tied to these groups on his committee or staff, 2025–26'] = pp
+        cells = new
+    LW, CW0 = 186, (BOXW - 186) / 3
+    parts = [T(LW + CW0 * (i + 0.5), 10, D.WHO[k]['short'], 9.8, 700, INKT, 'middle') for i, k in enumerate(U)]
+    parts.append('<text x="0" y="10" font-family="\'Inter\',sans-serif" font-size="9.2" font-weight="700" fill="%s" letter-spacing="1">%s</text>' % (GREY, title))
+    y = 18
+    for lab, row in cells.items():
+        ls = _wrap(lab, LW - 8, 9.6)
+        rh = max(len(ls) * 11.4 + 6, 29 if any(c[2] for c in row.values()) else 20)
+        parts.append('<line x1="0" y1="%.1f" x2="%d" y2="%.1f" stroke="%s" stroke-width="0.8"/>' % (y, BOXW, y, FAINT))
+        parts.append(_mt(0, y + 13, ls, 9.6, 500, INKT, 'start', 11.4))
+        for i, k in enumerate(U):
+            kind, big, small = row[k]
+            cx = LW + CW0 * (i + 0.5)
+            if kind == 'none':
+                parts.append(T(cx, y + 14, big or '–', 10.4, 700, '#A8A296', 'middle'))
+            else:
+                col = ANTH_D if kind in ('pfa', 'anth') else NET_D
+                if big == 'yes':
+                    parts.append(shape('square' if kind == 'pfa' else 'circle', cx, y + 10, 4.6, ANTH_T if kind == 'pfa' else NET, ANTH_D if kind == 'pfa' else None, 1.3))
+                else:
+                    parts.append(T(cx, y + 14, big, 10.4, 700, col, 'middle'))
+            if small:
+                parts.append(T(cx, y + 25.5, small, 8.4, 500, GREY, 'middle'))
+        y += rh
+    out = _svg(BOXW, y, ''.join(parts))
+    return (out, cells) if extra else out
+
+
+# ================================================================== 1. who is who
+def circle(u, ctx):
+    W = D.WHO[u]
+    G = lambda rid: D.one('ads', 'grants', row_id=rid)
+    K = lambda rid: D.one('ads', 'key_links', row_id=rid)
+    F = lambda rid: D.one('ads', 'pfa_funding', row_id=rid)
+    awards = lambda pre: sorted(D.rows('ads', 'grants', kind='grant_award', status='found', row_id=lambda v: v.startswith(pre)), key=lambda r: r['date'])
+
+    cnas_t = G('AK-GR-cnas-total')
+    n_cnas = int(_re(r'in (\d+) awards', cnas_t['words']))
+    assert n_cnas == len(awards('AK-GR-cnas-'))
+    ari_a, cri_a = awards('AK-GR-ari-'), awards('AK-GR-cri-')
+    assert abs(sum(D.num(r['usd']) for r in ari_a) - D.num(G('AK-GR-ari-total')['usd'])) < 1
+    assert abs(sum(D.num(r['usd']) for r in cri_a) - D.num(G('AK-GR-cri-total')['usd'])) < 1
+    pfa_g = sorted(D.rows('ads', 'pfa_funding', kind='pfa_donor', side='anthropic', status='found'), key=lambda r: r['date'])
+    pfa_tot = sum(D.num(r['usd']) for r in pfa_g)
+
+    e_cnas = 'received %s in %d awards, %s' % (_m(cnas_t['usd']), n_cnas, _yy(cnas_t['date'], cnas_t['end_date']))
+    e_ari = 'gave ' + '; '.join('%s, %s' % (_m(r['usd']), _my(r['date'])) for r in ari_a)
+    e_cri = 'gave ' + '; '.join('%s, %s' % (_m(r['usd']), _my(r['date'])) for r in cri_a)
+    e_pfa = 'received %s from Anthropic: %s' % (_m(pfa_tot), '; '.join('%s, %s' % (_m(r['usd']), _my(r['date'])) for r in pfa_g))
+
+    op = K('AK-KEY-op')
+    tuna = 'Cari Tuna' if 'Cari Tuna is president' in K('AK-KEY-op-related')['words'] else None
+    k_m1, k_m2 = K('AK-KEY-moskovitz-1'), K('AK-KEY-moskovitz-2')
+    k_h1, k_h2, k_h3 = K('AK-KEY-karnofsky-1'), K('AK-KEY-karnofsky-2'), K('AK-KEY-karnofsky-3')
+    k_l1, k_l2 = K('AK-KEY-muehlhauser-1'), K('AK-KEY-muehlhauser-2')
+    k_f, k_t, k_c = K('AK-KEY-fontaine-1'), K('AK-KEY-ltbt'), K('AK-KEY-cri')
+    f_found, f_pres = F('AK-FU-09'), F('AK-FU-10')
+    assert 'director' in k_m1['words'] and 'Series A' in k_m2['words'] and 'still lists Holden Karnofsky as a director' in k_h3['words']
+    assert 'co-CEO until 2023' in k_h1['words'] and 'husband' in k_h2['words'] and 'AI governance' in k_l2['words'] and 'step down' in k_l1['locator']
+    assert 'majority' in k_t['words'] and 'BRAD CARSON, PRESIDENT' in f_pres['words'] and 'lists him as its president' in f_pres['words']
+    assert 'Chris Stewart' in f_found['words'] and 'sister group' in k_c['words']
+    trustee_since = _re(r'served as a trustee since (\w+ \d{4})', k_f['words'])
+    karn_join = k_h2['date'] + ('-01' if len(k_h2['date']) == 7 else '')
+
+    # boxes: list of blocks (title, edge label, sub)
+    L = dict(op=([('Open Philanthropy', '', 'a grant-maker, renamed Coefficient Giving in %s%s' % (_my(op['date']), '; president: %s' % tuna if tuna else ''))], 'net'),
+             cnas=([('CNAS', e_cnas, '')], 'net'),
+             ari=([('ARI and its sister group, CRI', 'received: ARI %s; CRI %s' % (e_ari[5:], e_cri[5:]), '')], 'net'))
+    R = dict(anth=([('Anthropic', '', 'an AI developer; president: Daniela Amodei')], 'anth'),
+             ltbt=([('Its Long-Term Benefit Trust', '', 'can elect a majority of Anthropic’s board')], 'anth'),
+             pfa=([('Public First Action', e_pfa, '')], 'anth'))
+    rungs = dict(
+        top=[('Dustin Moskovitz', 'a director', 'invested in its first round, %s' % k_m2['date'][:4]),
+             ('Holden Karnofsky', 'still a director on its 2024 return', 'joined %s; husband of its president' % _my(karn_join)),
+             ('Luke Muehlhauser', 'leads its grants on AI governance', 'left its board %s' % _my(k_l1['date']))],
+        mid=[('Richard Fontaine', 'chief executive', 'a trustee since %s' % trustee_since)],
+        low=[('Brad Carson', 'president of ARI and of CRI', 'co-founded it with former Rep. Chris Stewart; its president')])
+
+    Wd = CHARTW
+    LX0, LX1, RX0, RX1, SPL, SPR = 11, 109, 263, 361, 4, 368
+    MID = (LX1 + RX0) / 2
+    IN = LX1 - LX0 - 10
+    HW = MID - LX1 - 4
+
+    def lines_of(box):
+        blocks, side = box
+        out = []
+        for bi, (title, edge, sub) in enumerate(blocks):
+            out.append(('title', _wrap(title, IN, 10.2, 700), 10.2, 700, ANTH_D if side == 'anth' else NET_D, 11.8, bi))
+            if edge:
+                out.append(('edge', _wrap(edge, IN, 8.6, 600), 8.6, 600, INKT, 10.2, bi))
+            if sub:
+                out.append(('sub', _wrap(sub, IN, 8.6, 400), 8.6, 400, INK2, 10.2, bi))
+        return out
+
+    def box_h(box):
+        ls = lines_of(box)
+        nb = len(box[0])
+        return 9 + sum(len(l[1]) * l[5] for l in ls) + 2.5 * (len(ls) - 1) + 12 * (nb - 1) + 5
+
+    def rung_h(r):
+        a, b = _wrap(r[1], HW, 8.4), _wrap(r[2], HW, 8.4)
+        return 7 + 16 + 10.2 * (max(len(a), len(b)) - 1) + 6
+
+    parts, boxes, arrows, y = [], {}, [], 2
+    for lk, rk, gk in (('op', 'anth', 'top'), ('cnas', 'ltbt', 'mid'), ('ari', 'pfa', 'low')):
+        hr = sum(rung_h(r) for r in rungs[gk])
+        H = max(box_h(L[lk]), box_h(R[rk]), hr + 6)
+        boxes[lk] = (LX0, LX1, y, y + H, L[lk])
+        boxes[rk] = (RX0, RX1, y, y + H, R[rk])
+        ry = y + (H - hr) / 2
+        for r in rungs[gk]:
+            nm, lt, rt = r
+            la, ra = _wrap(lt, HW, 8.4), _wrap(rt, HW, 8.4)
+            ly = ry + 7.5
+            parts.append('<line x1="%.1f" y1="%.1f" x2="%.1f" y2="%.1f" stroke="%s" stroke-width="1.6"/>' % (LX1, ly, MID, ly, NET))
+            parts.append('<line x1="%.1f" y1="%.1f" x2="%.1f" y2="%.1f" stroke="%s" stroke-width="1.6"/>' % (MID, ly, RX0, ly, ANTH))
+            pw = _tw(nm, 9.2, 700) + 14
+            parts.append('<rect x="%.1f" y="%.1f" width="%.1f" height="15" rx="7.5" fill="#FFFFFF" stroke="%s" stroke-width="1.1"/>' % (MID - pw / 2, ly - 7.5, pw, INK2))
+            parts.append(T(MID, ly + 3.3, nm, 9.2, 700, INKT, 'middle'))
+            parts.append(_mt(LX1 + 3, ly + 16, la, 8.4, 400, INK2, 'start', 10.2))
+            parts.append(_mt(RX0 - 3, ly + 16, ra, 8.4, 400, INK2, 'end', 10.2))
+            ry += rung_h(r)
+        y += H + 11
+    H_all = y - 11 + 2
+
+    for k, (x0, x1, y0, y1, box) in boxes.items():
+        side = box[1]
+        fill, stroke = (NET_T, NET) if side == 'net' else (ANTH_T, ANTH)
+        parts.insert(0, '<rect x="%.1f" y="%.1f" width="%.1f" height="%.1f" rx="6" fill="%s" stroke="%s" stroke-width="1.1"/>' % (x0, y0, x1 - x0, y1 - y0, fill, stroke))
+        ty, last_b = y0 + 9, 0
+        for kind, ls, sz, w, f, lh, bi in lines_of(box):
+            if bi != last_b:
+                parts.append('<line x1="%.1f" y1="%.1f" x2="%.1f" y2="%.1f" stroke="%s" stroke-width="0.9" stroke-dasharray="3 2"/>' % (x0 + 5, ty + 3, x1 - 5, ty + 3, stroke))
+                ty += 12
+                last_b = bi
+            ty += sz * 0.92
+            if kind == 'edge':
+                arrows.append((k, side, ty - sz * 0.36))
+            parts.append(_mt(x0 + 5, ty, ls, sz, w, f, 'start', lh))
+            ty += (len(ls) - 1) * lh + 2.5 + (lh - sz * 0.92)
+    # money: the funder's grants (left spine) and Anthropic's gift (right)
+    op_y = boxes['op'][2] + 14
+    la = [a for a in arrows if a[1] == 'net']
+    parts.append('<path d="M%.1f,%.1f H%.1f V%.1f" fill="none" stroke="%s" stroke-width="1.6"/>' % (LX0, op_y, SPL, max(a[2] for a in la), NET))
+    for k, side, ay in la:
+        parts.append('<line x1="%.1f" y1="%.1f" x2="%.1f" y2="%.1f" stroke="%s" stroke-width="1.6"/>' % (SPL, ay, LX0 - 1, ay, NET))
+        parts.append(_arrow(LX0 + 1.6, ay, 'right', NET, 3.3))
+    an_y = boxes['anth'][2] + 14
+    pa = [a for a in arrows if a[1] == 'anth'][0][2]
+    parts.append('<path d="M%.1f,%.1f H%.1f V%.1f H%.1f" fill="none" stroke="%s" stroke-width="1.6"/>' % (RX1, an_y, SPR, pa, RX1 + 1, ANTH))
+    parts.append(_arrow(RX1 - 1.6, pa, 'left', ANTH, 3.3))
+    xc = (RX0 + RX1) / 2
+    parts.append('<line x1="%.1f" y1="%.1f" x2="%.1f" y2="%.1f" stroke="%s" stroke-width="1.6"/>' % (xc, boxes['ltbt'][2], xc, boxes['anth'][3] + 5, ANTH))
+    parts.append(_arrow(xc, boxes['anth'][3] + 0.6, 'up', ANTH, 3.3))
+    svg = _svg(Wd, H_all, ''.join(parts))
+
+    leg = legend([(_sw(NET_T, NET), 'Open Philanthropy and groups it funds'),
+                  (_sw(ANTH_T, ANTH), 'Anthropic, its trust, and the group it funds'),
+                  ('<svg width="18" height="10" style="display:inline-block;vertical-align:-1.5px"><rect x="1" y="1" width="16" height="8" rx="4" fill="#FFF" stroke="%s"/></svg>' % INK2, 'a person with a role on each side'),
+                  ('<svg width="16" height="10" style="display:inline-block;vertical-align:-1.5px"><line x1="0" y1="5" x2="11" y2="5" stroke="%s" stroke-width="1.6"/>%s</svg>' % (NET, _arrow(15, 5, 'right', NET, 3.2)), 'money given')])
+    leg += ('<div class="cap" style="margin:4px 4px 0">CNAS: Center for a New American Security. ARI: Americans for Responsible Innovation; '
+            'CRI, its sister: Center for Responsible Innovation.</div>')
+    leg += '<div class="cap" style="margin:6px 4px 0">%s</div>' % e(FOLLOWED)
+
+    npeople = sum(len(v) for v in rungs.values())
+    hl = '%s people and one funder link Anthropic to the groups this post follows' % _nw(npeople, True)
+    deck = 'Each line is a role or a payment on record, not a sign of anyone acting for another.'
+    src = ('Sources: the funder’s grants index; 2024 tax returns; Anthropic’s releases and prospectus; Public First Action’s filings; '
+           'Fortune.')
+    if u == 'all':
+        body = '<div class="box chart">' + svg + leg + '</div>'
+        return C.card(ctx, 'Who is who', hl, body, deck, kcls='net', nxt=ctx.get('nxt'), src=src)
+
+    # one chairman's line: where he meets this circle
+    items = []
+    for r in D.rows('money', 'ari_pac', unit=u, kind='ari_pac_gift', status='found'):
+        to = _re(r'to (.+?) on \d{4}', r['words']).title().replace(' For ', ' for ')
+        items.append((r['date'], 'net', 'ARI’s PAC reports %s to %s' % (usd(r['usd']), to)))
+    for r in _cunit('statements', u, kind='letter_to_chairmen', status='found'):
+        q = _re(r'(whether Nvidia took sufficient measures)', r['quote'])
+        to = _re(r'wrote on \w+ \d+, \d{4} to (.+?): ', r['words'])
+        items.append((r['date'], 'net', 'ARI’s president writes to %s, urging a hearing on chip smuggling and on “%s”' % (to, q)))
+    if u == 'mast':
+        r = _cone('statements', row_id='ST-mast-overwatch-intro-ari')
+        assert 'Americans for Responsible Innovation' in r['quote']
+        items.append((r['date'], 'net', 'His committee lists ARI among the supporters of his AI OVERWATCH Act'))
+        for w in _crows('witnesses', unit=u, side='network', status='found'):
+            if 'Fontaine' in w['quote']:
+                items.append((w['date'], 'net', 'CNAS’s chief executive, Richard Fontaine, is listed as a witness at a Foreign Affairs subcommittee hearing'))
+    for r in D.rows('ads', 'shared_events', row_id='AK-EV-ad-%s' % u, status='found'):
+        items.append((r['date'], 'pfa', 'Public First Action’s ad naming him starts on Google; it runs to %s' % dfmt(r['end_date'])))
+    items.sort()
+    extra = ''
+    if u == 'crawford':
+        r = D.one('ads', 'pfa_ads', row_id='AK-ADG-crawford-0')
+        assert r['status'] == 'none' and 'Cotton' in r['words']
+        tw_ = _cone('testimony', row_id='TS-crawford-network-witnesses')
+        assert tw_['status'] == 'none'
+        nwit = _re(r'None of the (\d+) witness listings', tw_['words'])
+        extra = ('<div class="note" style="margin-top:6px">No ad by Public First Action names him or is aimed at his district (its Arkansas ads name Sen. Tom Cotton), '
+                 'and none of his committee’s %s witness listings comes from these groups.</div>') % nwit
+    mine = _mini_list('Where %s meets this circle' % W['short'], items, extra)
+    body = '<div class="box chart">' + svg + leg + '</div>' + mine
+    return C.card(ctx, 'Who is who', hl, body, deck, kcls='net', nxt=ctx.get('nxt'), src=src)
+
+
+# ================================================================== 2. what came before his committee
+def _waffle(cats, cell=8.4, gap=1.9, rows=6):
+    """cats: [(n, fill, stroke, dash)], drawn column by column in order. Returns (svg, width, height)."""
+    n = sum(c[0] for c in cats)
+    cols = -(-n // rows)
+    parts, i = [], 0
+    for cnt, fill, stroke, dash in cats:
+        for _ in range(cnt):
+            cx, cy = (i // rows) * (cell + gap), (i % rows) * (cell + gap)
+            st = ' stroke="%s" stroke-width="1.2"%s' % (stroke, ' stroke-dasharray="1.8 1.2"' if dash else '') if stroke else ''
+            inset = 0.6 if stroke else 0
+            parts.append('<rect x="%.1f" y="%.1f" width="%.1f" height="%.1f" rx="1.6" fill="%s"%s/>' % (
+                cx + inset, cy + inset, cell - 2 * inset, cell - 2 * inset, fill, st))
+            i += 1
+    w = cols * (cell + gap) - gap
+    h = rows * (cell + gap) - gap
+    return _svg(w + 1, h + 1, ''.join(parts)), w, h
+
+
+def _witness_block(u, special=None, compact=False):
+    """The unit chart of every witness listing of his committee: groups the series follows, other grantees of the funder, the rest."""
+    ws = _crows('witnesses', unit=u, kind='witness', status='found')
+    n = len(ws)
+    key = [w for w in ws if w['side'] == 'network']
+    anth = [w for w in ws if w['side'] == 'anthropic']
+    idx = [w for w in ws if w['side'] == 'other' and 'funder\'s grants index' in w['words']]
+    sp = [w for w in idx if special and special in w['quote']]
+    idx = [w for w in idx if w not in sp]
+    rest = n - len(key) - len(anth) - len(idx) - len(sp)
+    GRY = '#DDD8CC'
+    cats = [(len(anth), ANTH, None, False), (len(sp), '#FFFFFF', ANTH, False), (len(key), NET, None, False),
+            (len(idx), NET_T, NET, False), (rest, GRY, None, False)]
+    svg, w, h = _waffle([c for c in cats if c[0]])
+    tsn = _cone('testimony', row_id='TS-%s-network-witnesses' % u)
+    tsi = _cone('testimony', row_id='TS-%s-index-witnesses' % u)
+    assert len(idx) + len(sp) == int(_re(r'Counted more widely, (\d+) witness listings', tsi['words']))
+    short = {'Center for a New American Security': 'CNAS', 'Carnegie Endowment for International Peace': 'Carnegie Endowment',
+             'Foundation for American Innovation': 'Foundation for American Innovation'}
+    keys, zero = [], []
+    if anth:
+        nm = anth[0]['quote'].split(' | ')[0].replace('Mr. ', '')
+        keys.append((_sw(ANTH), '<b>%d</b> from Anthropic: %s' % (len(anth), e(nm))))
+    else:
+        zero.append('Anthropic')
+    if sp:
+        nm = sp[0]['quote'].split(' | ')[0].replace('Dr. ', '').replace('Benjamin', 'Ben')
+        keys.append((_sw('#FFFFFF', ANTH), '<b>%d</b> who calls himself an adviser to Anthropic: %s, listed with Johns Hopkins' % (len(sp), e(nm))))
+    if key:
+        assert tsn['status'] == 'found'
+        grp = _re(r"groups in the repository's key \((.*?)\) are listed", tsn['words'])
+        grp = '; '.join('%s %s' % (short.get(g.rsplit(' ', 1)[0], g.rsplit(' ', 1)[0]), g.rsplit(' ', 1)[1]) for g in grp.split('; '))
+        keys.append((_sw(NET), '<b>%d</b> from groups this post follows (%s)' % (len(key), e(grp if not compact else grp.replace('Foundation for American Innovation', 'FAI')))))
+    else:
+        assert tsn['status'] == 'none'
+        zero.append('groups this post follows')
+    if idx:
+        keys.append((_sw(NET_T, NET), ('<b>%d</b> from other Open Philanthropy grantees, mostly unrelated awards' if compact else
+                                        '<b>%d</b>%s from other organizations Open Philanthropy has given to, mostly for unrelated work') % ((len(idx),) if compact else (len(idx), ' more' if sp else ''))))
+    keys.append((_sw(GRY), '<b>%d</b> %s' % (rest, 'others' if compact else 'from everyone else')))
+    nv = _cone('testimony', row_id='TS-%s-nvidia-witness' % u)
+    assert nv['status'] == 'none'
+    zero.insert(len(zero) - (1 if 'groups this post follows' in zero else 0), 'Nvidia')
+    zs = zero[0] if len(zero) == 1 else ', '.join(zero[:-1]) + ' or ' + zero[-1]
+    keys.append((_sw('#FFFFFF', GREY, dash=True), '<b>0</b> from %s' % zs))
+    ev = _cone('testimony', row_id='TS-%s-events' % u)
+    nev = int(_re(r'lists (\d+) events', ev['words']))
+    nlist = int(_re(r'with (\d+) witness listings', ev['words']))
+    extra = n - nlist
+    cap = 'Every witness listing at its %d events since Jan. 2025%s' % (nev, (', and %d at a closed roundtable' % extra) if extra else '')
+    if compact:
+        cap = 'Every witness listing since Jan. 2025'
+    if w > 200 and compact:
+        inner = svg + '<div style="margin-top:5px">' + legend(keys) + '</div>'
+    elif w > 200:
+        inner = svg + '<div style="margin-top:5px">' + _keyrows(keys, 10) + '</div>'
+    else:
+        inner = ('<div style="display:flex;gap:12px;align-items:flex-start"><div style="flex:none;padding-top:4px">%s</div><div>%s</div></div>' % (svg, _keyrows(keys, 10)))
+    return '<div class="box"><div class="sec">%s</div>%s</div>' % (e(cap), inner), n, key, anth, sp, idx, rest
+
+
+def committee(u, ctx):
+    if u == 'mast':
+        rt = _cone('testimony', row_id='TS-mast-amodei-roundtable')
+        mt = _cone('testimony', row_id='TS-mast-nvidia-meeting')
+        assert 'Dario Amodei' in rt['quote'] and 'closed door' in rt['quote'] and 'second iteration' in rt['quote']
+        q_nv = _re(r'(Jensen met with the House Foreign Affairs Committee to discuss the strategic importance of AI as national infrastructure)', mt['words'])
+        block, n, key, anth, sp, idx, rest = _witness_block(u, compact=True)
+        li = ('<li class="anth"><span class="d">%s</span><span class="x"><span class="tg anth">closed</span>Mast hosts a roundtable with Anthropic’s '
+              'chief executive, Dario Amodei, on “DeepSeek, export controls and the AI arms race”. No record of what was said.</span><span></span></li>'
+              '<li class="nv"><span class="d">By %s</span><span class="x"><span class="tg nv">closed</span>Nvidia’s Jensen Huang meets the committee '
+              '(Fortune; Reuters). No date or record.</span><span></span></li>') % (dfmt(rt['date']), dfmt(mt['date']))
+        assert q_nv
+        # the people around his committee (people.tsv), drawn into this card
+        aide = _cone('people', row_id='PP-mast-former-aide-lobbyist')
+        gom = _cone('people', row_id='PP-mast-horizon-gomez')
+        nis = _cone('people', row_id='PP-mast-horizon-nisar')
+        nvl = _cone('people', row_id='PP-mast-nvidia-lobbyist-intern')
+        hzp = D.one('ads', 'grants', row_id='AK-GR-paid-05')
+        assert 'HORIZON' in hzp['locator'] and D.one('ads', 'grants', row_id='AK-GR-horizon-0')['status'] == 'none'
+        nrep = int(_re(r"each of the firm's (\d+) reports", aide['words']))
+        qa, ya, qb, yb = re.search(r'from the (\w+) quarter of (\d{4}) to the (\w+) quarter of (\d{4})', aide['words']).groups()
+        nq, nyr = re.search(r'report for the (\w+) quarter of (\d{4})', nvl['words']).groups()
+        assert 'none of its reports for 2023 or 2024' in aide['words'] and 'do not date his time' in aide['words']
+        assert 'Legislative Assistant, Rep. Brian Mast' in aide['quote'] and 'Intern, House Foreign Affairs Committee' in nvl['quote']
+        assert 'from Jan 2025' in nis['words']
+        ppl = _mini_list('Around his committee', [
+            (_yy(ya, yb), 'net',
+             'A former legislative assistant of Mast’s is listed as a lobbyist for Open Philanthropy’s action fund in all %d of his firm’s reports for it, '
+             'Q%d %s to Q%d %s. When he worked for Mast is not dated.' % (nrep, QN[qa], ya, QN[qb], yb)),
+            (_yy(gom['date'], gom['end_date']), 'hatch',
+             'A Horizon Institute fellow is placed with the committee (another, %s, before Mast chaired it). Open Philanthropy’s related foundation, Good Ventures, paid Horizon %s in the year to %s.' % (
+                 _yy(nis['date'], nis['end_date']), _m(hzp['usd']), _my(hzp['date']))),
+            ('Q%d %s' % (QN[nq], nyr), 'nv', 'Nvidia’s side: one of its lobbyists lists “Intern, House Foreign Affairs Committee” as a past post, undated.')], dw=56)
+        hl = 'Anthropic’s and Nvidia’s chiefs both met Mast’s committee in private'
+        deck = ('Of its %d witness listings since Jan. 2025 (%d events and a closed roundtable), %d came from groups this post follows; the two '
+                'chiefs’ closed meetings are not among them. People tied to those groups work around the committee, and one tied to Nvidia.') % (n, int(_re(r'lists (\d+) events', _cone('testimony', row_id='TS-mast-events')['words'])), len(key))
+        body = '<div class="box"><ul class="feed">%s</ul></div>' % li + block + ppl
+    elif u == 'moolenaar':
+        h = _cone('testimony', row_id='TS-moolenaar-clark-hearing')
+        qn = _cone('testimony', row_id='TS-moolenaar-clark-question')
+        qfr = _cone('testimony', row_id='TS-moolenaar-clark-qfr')
+        assert 'Moolenaar' in h['quote'] and 'presiding' in h['quote']
+        q1, q2 = h['quote'].split(' || ')[1:3]
+        title = _re(r'hearing "([^"]+)"', h['words'])
+        block, n, key, anth, sp, idx, rest = _witness_block(u)
+        body = ('<div class="box"><div class="q">“…%s…”</div><div class="qs"><b>Jack Clark</b>, Anthropic’s co-founder and head of policy, '
+                'written statement for the hearing “%s”, %s. It thanks the committee for its “%s”.</div>'
+                '<div class="q ink" style="margin-top:9px">“…%s…”</div><div class="qs"><b>Moolenaar</b>, presiding, asking Clark about chip export controls '
+                'and promoting American AI abroad (transcript). Clark’s written answers to the committee’s questions: %s.</div></div>') % (
+            e(q1), e(title), dfmt(h['date']), e(q2), e(qn['quote']), dfmt(qfr['date']))
+        body += block
+        hl = 'Anthropic’s co-founder asked Moolenaar’s committee to strengthen chip export controls'
+        deck = ('Jack Clark testified on %s, with Moolenaar presiding. He was %s of %d witness listings at the committee’s events; '
+                'none came from Nvidia or from the groups this post follows.') % (dfmt(h['date']), _nw(len(anth)), n)
+    else:
+        b = _cone('testimony', row_id='TS-crawford-buchanan')
+        ib = _cone('testimony', row_id='TS-crawford-industry-briefing')
+        rt = _cone('testimony', row_id='TS-crawford-ai-roundtable')
+        assert ib['status'] == 'not_decidable' and 'not listed with Anthropic' in b['words']
+        ncsis = len(re.findall(r'CSIS', rt['quote']))
+        csis_n, csis_y = _re(r'\((\w+) award, (\d{4}),', rt['words'], 1), _re(r'\((\w+) award, (\d{4}),', rt['words'], 2)
+        block, n, key, anth, sp, idx, rest = _witness_block(u, special='Buchanan')
+        li = ('<li class="nv"><span class="d">%s</span><span class="x"><span class="tg">briefing</span>A briefing “with industry experts” '
+              'on the AI race with China. The release names no company or person: who took part cannot be told.</span><span></span></li>'
+              '<li class="anthring"><span class="d">%s</span><span class="x"><span class="tg anth">hearing</span>Ben Buchanan, a Johns Hopkins professor, '
+              'testifies; his written statement calls him “%s”</span><span></span></li>'
+              '<li><span class="d">%s</span><span class="x"><span class="tg">roundtable</span>An open roundtable on AI datacenters with %s briefers from CSIS, '
+              'which the funder’s grants index lists with %s award, in %s.</span><span></span></li>') % (
+            dfmt(ib['date']), dfmt(b['date']), e(b['quote']), dfmt(rt['date']), _nw(ncsis), csis_n, csis_y)
+        body = '<div class="box"><ul class="feed">%s</ul></div>' % li + block
+        hl = 'A witness before Crawford’s committee calls himself an outside adviser to Anthropic'
+        deck = ('Ben Buchanan was listed with his university, not with Anthropic, and his statement does not say what the advice is. '
+                'None of the committee’s %d witness listings came from Anthropic, Nvidia or the groups this post follows.') % n
+    src = (('Sources: House witness lists; the Majority Leader’s weekly recap; Fortune; Reuters; lobbying reports; Horizon’s fellows page; Good Ventures’ return; ' if u == 'mast' else
+            'Sources: the House Committee Repository’s event pages and witness lists; hearing transcripts and written statements; ')
+           + ('the committee’s releases; ' if u == 'crawford' else '') + 'the funder’s grants index.')
+    return C.card(ctx, 'Before his committee', hl, body, deck, kcls='ink', nxt=ctx.get('nxt'), src=src)
+
+
+# ================================================================== 3. people between his committee or office and the groups
+def _gantt(rows, a, b, width=BOXW, marks=()):
+    """rows: [dict(title, segs=[(iso0, iso1, kind, colour)], points=[(iso, shape, colour)], cap)], kind solid | light | hatch | hatchl | ghost.
+    marks: [(iso, label)] dashed guides through every bar lane, labelled at the top."""
+    ax = TimeAxis(a, b, 2, width - 2)
+    defs = ('<pattern id="tiesHatch" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">'
+            '<rect width="5" height="5" fill="%s"/><line x1="0" y1="0" x2="0" y2="5" stroke="%s" stroke-width="2.2"/></pattern>'
+            '<pattern id="tiesHatchL" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">'
+            '<rect width="5" height="5" fill="#FFFFFF"/><line x1="0" y1="0" x2="0" y2="5" stroke="%s" stroke-width="1.1" stroke-opacity="0.7"/></pattern>') % (NET_T, NET, NET)
+    parts, lanes = [], []
+    y = 14 if marks else 2
+    for iso, lab in marks:
+        xx = ax.x(iso)
+        parts.append(T(xx + 4, 9, lab, 8.8, 700, INK, 'start' if xx < width * 0.6 else 'end'))
+    for r in rows:
+        parts.append(T(0, y + 10, r['title'], 10.2, 700, INKT))
+        by = y + 16
+        lanes.append((by - 3, by + 13))
+        parts.append('<line x1="%.1f" y1="%.1f" x2="%.1f" y2="%.1f" stroke="%s" stroke-width="0.8"/>' % (ax.x0, by + 5, ax.x1, by + 5, RULE))
+        for s0, s1, kind, col in r['segs']:
+            x0, x1 = ax.x(s0), ax.x(s1)
+            wd = max(x1 - x0, 3)
+            if kind == 'solid':
+                parts.append('<rect x="%.1f" y="%.1f" width="%.1f" height="10" rx="2.2" fill="%s"/>' % (x0, by, wd, col))
+            elif kind == 'light':
+                parts.append('<rect x="%.1f" y="%.1f" width="%.1f" height="10" rx="2.2" fill="%s" fill-opacity="0.3" stroke="%s" stroke-width="0.9"/>' % (x0, by, wd, col, col))
+            elif kind == 'hatch':
+                parts.append('<rect x="%.1f" y="%.1f" width="%.1f" height="10" rx="2.2" fill="url(#tiesHatch)" stroke="%s" stroke-width="1"/>' % (x0, by, wd, NET))
+            elif kind == 'hatchl':
+                parts.append('<rect x="%.1f" y="%.1f" width="%.1f" height="10" rx="2.2" fill="url(#tiesHatchL)" stroke="%s" stroke-width="0.8" stroke-dasharray="2 1.5"/>' % (x0, by, wd, NET))
+            elif kind == 'ghost':
+                parts.append('<rect x="%.1f" y="%.1f" width="%.1f" height="10" rx="2.2" fill="#FFFFFF" stroke="%s" stroke-width="1.1" stroke-dasharray="2.5 2"/>' % (x0, by, wd, col))
+        for iso, shp, col in r.get('points', ()):
+            parts.append(shape(shp, ax.x(iso), by + 5, 5.2, col, '#FFFFFF', 1.3))
+        cy = by + 23
+        lines = _wrap(r['cap'], width - 2, 9.3)
+        parts.append(_mt(0, cy, lines, 9.3, 400, INK2, 'start', 11.4))
+        y = cy + 11.4 * (len(lines) - 1) + 9
+    bottom = y
+    grid = []
+    for d in ax.months():
+        if d.month in (1, 4, 7, 10):
+            xx = ax.x(d.isoformat())
+            for l0, l1 in lanes:
+                grid.append('<line x1="%.1f" y1="%.1f" x2="%.1f" y2="%.1f" stroke="%s" stroke-width="%.1f"/>' % (
+                    xx, l0, xx, l1, RULE if d.month == 1 else FAINT, 1 if d.month == 1 else 0.7))
+    for iso, lab in marks:
+        xx = ax.x(iso)
+        grid.append('<line x1="%.1f" y1="12" x2="%.1f" y2="%.1f" stroke="%s" stroke-width="1.1" stroke-dasharray="3 2.5"/>' % (xx, xx, lanes[0][0], INK))
+        for l0, l1 in lanes:
+            grid.append('<line x1="%.1f" y1="%.1f" x2="%.1f" y2="%.1f" stroke="%s" stroke-width="1.1" stroke-dasharray="3 2.5"/>' % (xx, l0 - 2, xx, l1 + 2, INK))
+    ay = bottom + 2
+    grid.append('<line x1="%.1f" y1="%.1f" x2="%.1f" y2="%.1f" stroke="%s" stroke-width="1"/>' % (ax.x0, ay, ax.x1, ay, RULE))
+    for d in ax.months():
+        xx = ax.x(d.isoformat())
+        if d.month == 1:
+            grid.append('<line x1="%.1f" y1="%.1f" x2="%.1f" y2="%.1f" stroke="%s" stroke-width="1"/>' % (xx, ay, xx, ay + 5, INK2))
+        if d.month == 7:
+            grid.append(T(xx, ay + 13, str(d.year), 9, 700, INK2, 'middle'))
+    return _svg(width, ay + 17, ''.join(grid) + ''.join(parts), defs)
+
+
+QN = {'first': 1, 'second': 2, 'third': 3, 'fourth': 4}
+
+
+def _q_dates(q, year):
+    m = {1: ('01-01', '03-31'), 2: ('04-01', '06-30'), 3: ('07-01', '09-30'), 4: ('10-01', '12-31')}[QN[q]]
+    return '%s-%s' % (year, m[0]), '%s-%s' % (year, m[1])
+
+
+def people(u, ctx):
+    if u == 'moolenaar':
+        khan = _cone('people', row_id='PP-moolenaar-khan')
+        dor = _cone('people', row_id='PP-moolenaar-dorshow')
+        har = _cone('people', row_id='PP-moolenaar-harris')
+        hzn = _cone('people', row_id='PP-moolenaar-horizon-gardner')
+        web_iso = _iso_from_words(_re(r'webinar of (\w+ \d+, \d{4})', khan['words']))
+        assert 'Distinguished Fellow at the Institute for Progress' in khan['quote']
+        im = re.search(r'paid intern of the committee \((\d{4}-\d\d-\d\d) to (\d{4}-\d\d-\d\d), marked (\w+)\)', dor['words'])
+        i0, i1, iside = im.groups()
+        rel = _iso_from_words(_re(r'release of (\w+ \d+, \d{4})', har['words']))
+        institute = _re(r'to lead its (Frontier Security Institute)', har['words'])
+        ifp, cais, ari = (D.one('ads', 'grants', row_id='AK-GR-%s-total' % k) for k in ('ifp', 'cais', 'ari'))
+        hz0, hzp = D.one('ads', 'grants', row_id='AK-GR-horizon-0'), D.one('ads', 'grants', row_id='AK-GR-paid-05')
+        assert hz0['status'] == 'none' and 'HORIZON' in hzp['locator']
+        rows = [
+            dict(title='Saif M. Khan', segs=[(khan['date'], khan['end_date'], 'solid', INK)], points=[(web_iso, 'diamond', NET)],
+                 cap='Senior Advisor to the committee, %s to %s. An event page for %s calls him a Distinguished Fellow at the Institute for Progress.' % (
+                     dfmt(khan['date']), dfmt(khan['end_date']), dfmt(web_iso))),
+            dict(title=_re(r'a policy analyst, (Aaron \w+),', dor['words']), segs=[(i0, i1, 'light', INK), (dor['date'], dor['end_date'], 'solid', INK), (dor['end_date'], '2026-11-30', 'ghost', NET)],
+                 cap='Paid intern of the committee’s %s, %s to %s; Policy Assistant, %s to %s. Now a policy analyst at ARI; when he joined is not in the records.' % (
+                     iside, dfmt(i0, False), dfmt(i1), dfmt(dor['date']), dfmt(dor['end_date']))),
+            dict(title='Isaac Harris', segs=[(har['date'], har['end_date'], 'solid', INK)], points=[(rel, 'diamond', NET)],
+                 cap='Committee staff, %s to %s. On %s the Center for AI Safety named him to lead its new %s.' % (
+                     dfmt(har['date']), dfmt(har['end_date']), dfmt(rel), institute)),
+            dict(title='A fellow placed by Horizon', segs=[('%s-01-01' % hzn['date'], '%s-12-31' % hzn['end_date'], 'hatch', NET)],
+                 cap='An AI Fellow placed with the committee for %s by the Horizon Institute for Public Service (years only); the House’s pay records list no pay to the fellow.' % _yy(hzn['date'], hzn['end_date'])),
+        ]
+        svg = _gantt(rows, '2024-01-01', '2026-12-31')
+        fund = ('Open Philanthropy’s grants index lists %s to the Institute for Progress (%s), %s to the Center for AI Safety (%s) and %s to ARI (%s), '
+                'and nothing to Horizon, which its related foundation, Good Ventures, paid %s in the year to %s.') % (
+            _m(ifp['usd']), _yy(ifp['date'], ifp['end_date']), _m(cais['usd']), _yy(cais['date'], cais['end_date']), _m(ari['usd']), _yy(ari['date'], ari['end_date']),
+            _m(hzp['usd']), _my(hzp['date']))
+        leg = legend([(_sw(INK), 'paid by the committee (House pay records)'), ('<svg width="10" height="10" style="display:inline-block;vertical-align:-1.5px"><rect x="0.6" y="0.6" width="8.8" height="8.8" rx="1.5" fill="%s" fill-opacity="0.3" stroke="%s" stroke-width="0.9"/></svg>' % (INK, INK), 'as a paid intern'),
+                      (legend_icon('diamond', NET), 'dated role at a funded group'),
+                      (_sw(NET, kind='hatch'), 'Horizon fellow (years only)'), (_sw('#FFFFFF', NET, dash=True), 'at the group later, start not dated')])
+        hl = '%s people have worked both on Moolenaar’s committee and at groups funded by Open Philanthropy or Good Ventures' % _nw(len(rows), True)
+        deck = 'Two held both roles at once; two moved from the committee to such groups. A job on record is not a record of what anyone did in it.'
+        body = '<div class="box chart">%s%s</div><div class="note">%s</div>' % (svg, leg, e(fund))
+        src = 'Sources: the House’s statements of disbursements; CSET’s event page, ARI’s team page, the Center for AI Safety’s release, Horizon’s fellows page; the funder’s grants index; Good Ventures’ tax return.'
+    elif u == 'mast':
+        aide = _cone('people', row_id='PP-mast-former-aide-lobbyist')
+        gom = _cone('people', row_id='PP-mast-horizon-gomez')
+        nis = _cone('people', row_id='PP-mast-horizon-nisar')
+        nvl = _cone('people', row_id='PP-mast-nvidia-lobbyist-intern')
+        nrep = int(_re(r"each of the firm's (\d+) reports", aide['words']))
+        qa, ya, qb, yb = re.search(r'from the (\w+) quarter of (\d{4}) to the (\w+) quarter of (\d{4})', aide['words']).groups()
+        assert 'none of its reports for 2023 or 2024' in aide['words'] and 'do not date his time' in aide['words']
+        assert 'Legislative Assistant, Rep. Brian Mast' in aide['quote'] and 'Intern, House Foreign Affairs Committee' in nvl['quote']
+        nq, nyr = re.search(r'report for the (\w+) quarter of (\d{4})', nvl['words']).groups()
+        chair_from = '2025-01-01' if 'from Jan 2025' in nis['words'] else None
+        rows = [
+            dict(title='A former legislative assistant of his', segs=[(_q_dates(qa, ya)[0], _q_dates(qb, yb)[1], 'solid', NET)],
+                 cap='Listed as a lobbyist for Open Philanthropy’s action fund in all %d of his firm’s reports for it, Q%d %s to Q%d %s, and in none for 2023 or 2024. His time in Mast’s office is not dated.' % (
+                     nrep, QN[qa], ya, QN[qb], yb)),
+            dict(title='A fellow placed by Horizon', segs=[('%s-01-01' % gom['date'], '%s-12-31' % gom['end_date'], 'hatch', NET)],
+                 cap='A Nuclear Fellow placed with the committee for %s by the Horizon Institute for Public Service (years only); the House’s pay records list no pay to the fellow.' % _yy(gom['date'], gom['end_date'])),
+            dict(title='An earlier Horizon fellow', segs=[('%s-01-01' % nis['date'], '%s-12-31' % nis['end_date'], 'hatchl', NET)],
+                 cap='A Bio Fellow placed with the committee for %s, before Mast chaired it.' % _yy(nis['date'], nis['end_date'])),
+            dict(title='Nvidia’s side: a lobbyist for Nvidia', segs=[(_q_dates(nq, nyr)[0], _q_dates(nq, nyr)[1], 'solid', NV)],
+                 cap='Listed for Nvidia in a firm’s report for Q%d %s; he gives “Intern, House Foreign Affairs Committee” as a past post, undated.' % (QN[nq], nyr)),
+        ]
+        svg = _gantt(rows, '2023-01-01', '2026-12-31', marks=[(chair_from, 'Mast chairs the committee from Jan. 2025')] if chair_from else ())
+        leg = legend([(_sw(NET), 'lobbyist for Open Philanthropy’s action fund'), (_sw(NET, kind='hatch'), 'Horizon fellow (years only)'),
+                      (_sw(NV), 'lobbyist for Nvidia')])
+        hzp = D.one('ads', 'grants', row_id='AK-GR-paid-05')
+        assert _cone('people', row_id='PP-anthropic-lobbyists')['status'] == 'none'
+        note = ('Horizon is not in the funder’s grants index; Open Philanthropy’s related foundation, Good Ventures, paid it %s in the year to %s. '
+                'No lobbyist in Anthropic’s 2025–26 filings lists a post with Mast or his committee.') % (_m(hzp['usd']), _my(hzp['date']))
+        hl = 'A former aide of Mast’s has lobbied for Open Philanthropy’s action fund since %s' % ya
+        deck = 'Two fellows of Horizon, a group the funder’s foundation pays, were placed with his committee, one before he chaired it. On Nvidia’s side, one of its lobbyists interned there.'
+        body = '<div class="box chart">%s%s</div><div class="note">%s</div>' % (svg, leg, e(note))
+        src = 'Sources: Senate lobbying reports of 2023–26; Horizon’s fellows page; the House’s statements of disbursements; the funder’s grants index; Good Ventures’ tax return.'
+    else:
+        hz = _cone('people', row_id='PP-crawford-horizon')
+        al = _cone('people', row_id='PP-anthropic-lobbyists')
+        nl = _cone('people', row_id='PP-network-lobbyists')
+        assert hz['status'] == al['status'] == nl['status'] == 'none'
+        nfil = _re(r'In the (\d+) lobbying filings for Anthropic', al['words'])
+        groups = _re(r'filings of 2025 and 2026 for (.+?), no lobbyist', nl['words'])
+        found = {k: _crows('people', unit=k, status='found') for k in D.UNITS}
+        parts, y = [], 4
+        for k in D.UNITS:
+            parts.append(T(0, y + 12, D.WHO[k]['short'], 10.6, 700 if k == u else 600, INKT if k == u else INK2))
+            x = 92
+            fs = sorted(found[k], key=lambda r: (r['side'] != 'network', r['date']))
+            if not fs:
+                parts.append(T(x, y + 12, 'none found', 10, 600, INK2, 'start', italic=True))
+            for r in fs:
+                before = k == 'mast' and r['end_date'] and r['end_date'] < '2025'
+                if r['side'] == 'nvidia':
+                    parts.append(shape('square', x + 6, y + 8, 5.4, NV))
+                elif before:
+                    parts.append('<circle cx="%.1f" cy="%.1f" r="5.2" fill="#FFFFFF" stroke="%s" stroke-width="1.5"/>' % (x + 6, y + 8, NET))
+                else:
+                    parts.append('<circle cx="%.1f" cy="%.1f" r="5.8" fill="%s"/>' % (x + 6, y + 8, NET))
+                x += 17
+            parts.append('<line x1="0" y1="%.1f" x2="%d" y2="%.1f" stroke="%s" stroke-width="0.7"/>' % (y + 21, BOXW, y + 21, FAINT))
+            y += 26
+        svg = _svg(BOXW, y, ''.join(parts))
+        leg = legend([('<svg width="11" height="11" style="display:inline-block;vertical-align:-1.5px"><circle cx="5.5" cy="5.5" r="4.6" fill="%s"/></svg>' % NET, 'a person tied to a group Open Philanthropy funds'),
+                      ('<svg width="11" height="11" style="display:inline-block;vertical-align:-1.5px"><circle cx="5.5" cy="5.5" r="4.3" fill="#FFF" stroke="%s" stroke-width="1.3"/></svg>' % NET, 'the same, before Mast chaired'),
+                      (legend_icon('square', NV), 'a person tied to Nvidia')])
+        checks = [
+            ('Horizon’s list of fellows', 'No fellow with the Intelligence Committee or with any of the three chairmen’s own offices. Control: the same page lists fellows with the other two committees.'),
+            ('%s lobbying filings for Anthropic, 2025–26' % nfil, 'No lobbyist lists a past post with Crawford, his office or his committee. Control: the same scan finds the former Mast aide in Open Philanthropy’s action-fund filings and a former committee intern in Nvidia’s.'),
+            ('The groups’ own lobbying filings, 2025–26', 'None, in the filings for %s.' % groups),
+        ]
+        ck = ''.join('<div style="margin-top:7px"><div style="font-size:10.6px;font-weight:700;color:#141413">%s</div><div style="font-size:10.3px;line-height:1.42;color:#4A4843;margin-top:1px">%s</div></div>' % (e(a), e(b)) for a, b in checks)
+        hl = 'No one was found working both for Crawford and for these groups'
+        deck = ('Four such people were found around Moolenaar’s committee and three around Mast. For Crawford, the checks below found none; '
+                'two of them find the other chairmen’s ties, so they could have found his.')
+        assert len(found['moolenaar']) == 4 and len([r for r in found['mast'] if r['side'] == 'network']) == 3
+        body = ('<div class="box chart"><div class="sec" style="margin-left:4px">People found, by chairman</div>%s%s</div>'
+                '<div class="box"><div class="sec">Checked for Crawford</div>%s</div>') % (svg, leg, ck)
+        src = 'Sources: Horizon’s fellows page (saved Nov. 30, 2026); Senate lobbying filings of 2025–26 for Anthropic and the groups; the people found for the other two chairmen.'
+    return C.card(ctx, 'People in between', hl, body, deck, kcls='net', nxt=ctx.get('nxt'), src=src)
+
+
+# ================================================================== 4. what he said and posted
+def _months(a, b):
+    y, m = int(a[:4]), int(a[5:7])
+    out = []
+    while (y, m) <= (int(b[:4]), int(b[5:7])):
+        out.append('%d-%02d' % (y, m))
+        m += 1
+        if m == 13:
+            y, m = y + 1, 1
+    return out
+
+
+def _month_chart(lanes, a='2025-01', b='2026-11', width=CHARTW, notes=(), unit_max_h=104):
+    """lanes: dict(kind='units', title, items=[(iso, style)]) | dict(kind='bars', title, items=[iso], fill, height) |
+    dict(kind='marks', title, items=[(iso, shape, fill, label)]). Unit styles: 'nv' INK square, 'chip' light square, 'rt' white circle.
+    notes: [(lane index, 'YYYY-MM', text)] labelled above a column with a leader line."""
+    ms = _months(a, b)
+    x0 = 4
+    cw = (width - x0 - 4) / len(ms)
+    xm = lambda ym: x0 + cw * ms.index(ym) + cw / 2
+    xd = lambda iso: x0 + cw * ms.index(iso[:7]) + cw * (int(iso[8:10]) - 0.5) / 31.0
+    parts, y = [], 0
+    for li, ln in enumerate(lanes):
+        lane_notes = []
+        for _, ym, text in [n for n in notes if n[0] == li]:
+            xx = xm(ym)
+            room_r, room_l = width - 4 - xx, xx - 2
+            if _tw(text, 9, 600) <= room_r:
+                lane_notes.append((ym, [text], 'start'))
+            elif _tw(text, 9, 600) <= room_l:
+                lane_notes.append((ym, [text], 'end'))
+            else:
+                side = 'start' if room_r >= room_l else 'end'
+                lane_notes.append((ym, _wrap(text, max(room_r, room_l) - 4, 9, 600), side))
+        nh = sum(11 * len(ls) + 3 for _, ls, _ in lane_notes)
+        top = y + 16 + nh
+        tops = {}
+        if ln['kind'] == 'units':
+            cnt = collections.Counter(iso[:7] for iso, st in ln['items'])
+            hmax = max(cnt.values() or [1])
+            s = min(cw - 3.5, 10.5, unit_max_h / max(hmax, 1) - 1.6)
+            base = top + hmax * (s + 1.6) + 2
+            stack = collections.Counter()
+            for iso, st in sorted(ln['items'], key=lambda t: ({'nv': 0, 'chip': 1, 'rt': 2}[t[1]], t[0])):
+                ym = iso[:7]
+                cx = xm(ym)
+                cy = base - (stack[ym] + 0.5) * (s + 1.6)
+                stack[ym] += 1
+                if st == 'nv':
+                    parts.append('<rect x="%.1f" y="%.1f" width="%.1f" height="%.1f" rx="1.6" fill="%s"/>' % (cx - s / 2, cy - s / 2, s, s, INK))
+                elif st == 'chip':
+                    parts.append('<rect x="%.1f" y="%.1f" width="%.1f" height="%.1f" rx="1.6" fill="%s" stroke="%s" stroke-width="1.1"/>' % (cx - s / 2 + .5, cy - s / 2 + .5, s - 1, s - 1, INK_T, INK))
+                else:
+                    parts.append('<circle cx="%.1f" cy="%.1f" r="%.1f" fill="#FFFFFF" stroke="%s" stroke-width="1.2"/>' % (cx, cy, s / 2 - .6, INK))
+            tops = {ym: base - stack[ym] * (s + 1.6) for ym in stack}
+        elif ln['kind'] == 'bars':
+            cnt = collections.Counter(iso[:7] for iso in ln['items'])
+            hmax = max(cnt.values() or [1])
+            hh = ln.get('height', 56)
+            s = min(cw - 3.5, 10.5)
+            base = top + hh
+            for ym, c in cnt.items():
+                h = hh * c / hmax
+                parts.append('<rect x="%.1f" y="%.1f" width="%.1f" height="%.1f" rx="1.4" fill="%s"/>' % (xm(ym) - s / 2, base - h, s, h, ln.get('fill', INK)))
+            ymax = max(cnt, key=lambda k: cnt[k])
+            parts.append(T(xm(ymax) - s / 2 - 3, base - hh + 8, str(cnt[ymax]), 9, 700, INK2, 'end'))
+            tops = {ym: base - hh * c / hmax for ym, c in cnt.items()}
+        else:
+            # labels on two alternating rows above the marks, so neighbours never collide
+            its = sorted(ln['items'])
+            rows_end = [-1e9, -1e9]
+            labs = []
+            for iso, shp, fill, lab in its:
+                xx = xd(iso)
+                wdt = _tw(lab, 8.6, 600)
+                lx = min(max(xx, wdt / 2 + 1), width - wdt / 2 - 1)
+                r = 0 if lx - wdt / 2 > rows_end[0] + 4 else 1
+                rows_end[r] = lx + wdt / 2
+                labs.append((lx, r, lab, xx))
+            nrow = 2 if any(r == 1 for _, r, _, _ in labs) else 1
+            base = top + 11 * nrow + 12
+            for (lx, r, lab, xx), (iso, shp, fill, _) in zip(labs, its):
+                ly = top + 8 + 11 * r
+                parts.append(T(lx, ly, lab, 8.6, 600, INK2, 'middle'))
+                parts.append('<line x1="%.1f" y1="%.1f" x2="%.1f" y2="%.1f" stroke="%s" stroke-width="0.6"/>' % (xx, ly + 2.5, xx, base - 10, RULE))
+                parts.append(shape(shp, xx, base - 5, 4.6, fill))
+        parts.append(T(x0, y + 11, ln['title'], 9.4, 700, INK2))
+        parts.append('<line x1="%.1f" y1="%.1f" x2="%.1f" y2="%.1f" stroke="%s" stroke-width="0.9"/>' % (x0, base + 1.5, width - 4, base + 1.5, RULE))
+        ny = y + 16
+        for ym, ls, anchor in lane_notes:
+            xx = xm(ym)
+            tx = xx - 3 if anchor == 'start' else xx + 3
+            parts.append(_mt(tx, ny + 9, ls, 9, 600, INK, anchor, 11, halo=True))
+            parts.append('<line x1="%.1f" y1="%.1f" x2="%.1f" y2="%.1f" stroke="%s" stroke-width="0.8" stroke-dasharray="2 2"/>' % (
+                xx, ny + 11 * len(ls) + 1, xx, tops.get(ym, base) - 2, INK))
+            ny += 11 * len(ls) + 3
+        y = base + 8
+    ay = y - 6
+    for ym in ms:
+        if ym[5:7] in ('01', '04', '07', '10'):
+            parts.append(T(xm(ym), ay + 11, MONTHS[int(ym[5:7]) - 1][:3], 8.4, 400, GREY, 'middle'))
+        if ym[5:7] == '01':
+            parts.append(T(xm(ym), ay + 21, ym[:4], 8.6, 700, INK2, 'middle'))
+            parts.insert(0, '<line x1="%.1f" y1="0" x2="%.1f" y2="%.1f" stroke="%s" stroke-width="0.8"/>' % (xm(ym) - cw / 2, xm(ym) - cw / 2, ay, FAINT))
+    return _svg(width, ay + 25, ''.join(parts))
+
+
+def _summary_numbers(w):
+    """The five numbers of a PO-<unit>-nvidia-summary row (committees round 2 shape)."""
+    return dict(own_posts=int(_re(r"own accounts \([^)]*\) posted (\d+) times?", w)),
+                naming=int(_re(r'\((\d+) naming Nvidia or Huang\)', w)),
+                own_reposts=int(_re(r'and reposted (\d+) times?, \d+ of those reposts', w)),
+                own_reposts_of_committee=int(_re(r'reposted \d+ times?, (\d+) of those reposts', w)),
+                com_posts=int(_re(r"committee's account \([^)]*\) posted (\d+) times?", w)),
+                com_reposts=int(_re(r"committee's account \([^)]*\) posted \d+ times? and reposted (\d+) times?", w)))
+
+
+def _post_counts(u):
+    """Posts on Nvidia, Huang or chips from his own accounts (posts.tsv), checked against the stream's summary row."""
+    posts = _crows('posts', unit=u, side='nvidia', status='found')
+    own = [r for r in posts if r['row_id'].startswith('PO-nvidia-') and r['kind'] in ('post', 'repost') and 'committee' not in r['words'][:60]]
+    own_p = [r for r in own if r['kind'] == 'post']
+    own_rt = [r for r in own if r['kind'] == 'repost']
+    com_p = [r for r in posts if r['kind'] == 'post' and 'committee' in r['words'][:60]]
+    nvn = [r for r in own_p if re.search(r'nvidia|huang|jensen', r['quote'], re.I)]
+    summ = _cone('posts', row_id='PO-%s-nvidia-summary' % u)
+    S = _summary_numbers(summ['words'])
+    assert len(own_p) == S['own_posts'] and len(nvn) == S['naming'] and len(own_rt) == S['own_reposts'], (u, S)
+    assert len(com_p) == S['com_posts'], (u, len(com_p), S)
+    assert _cone('posts', row_id='PO-%s-anthropic-none' % u)['status'] == 'none'
+    # his own committee's account only (Crawford also reposted Foreign Affairs twice); @committeeonccp is @ChinaSelect's old handle
+    handle = {'mast': 'HouseForeignGOP', 'moolenaar': '(?:committeeonccp|ChinaSelect)', 'crawford': 'HouseIntel'}[u]
+    com_rt = [r for r in own_rt if re.search(r'RT @%s\b' % handle, r['quote'] or r['words'])]
+    assert len(com_rt) == S['own_reposts_of_committee'], (u, len(com_rt), S)
+    return dict(p=own_p, nv=nvn, rt=own_rt, com=com_p, com_rt=com_rt)
+
+
+def _said_all(ctx):
+    U = D.UNITS
+    pc = {k: _post_counts(k) for k in U}
+    tot, ctl = _search_line()
+    # the comparison: one row per chairman, one mark per post or repost from his own accounts
+    LW, S, STEP = 92, 9.4, 11.6
+    parts = [T(LW, 9, 'Each post or repost from his own accounts', 9.2, 700, INK2), T(CHARTW - 2, 9, 'Naming Anthropic', 9.2, 700, INK2, 'end')]
+    burst = [r for r in pc['mast']['p'] if '2026-01-16' <= r['date'] <= '2026-01-19']
+    cr_nv = pc['crawford']['nv']
+    notes = {'mast': '%d on %s–%s, 2026, several to Huang and @nvidia' % (
+                 len(burst), dfmt(min(r['date'] for r in burst), False), dfmt(max(r['date'] for r in burst), False).split(' ')[-1]),
+             'moolenaar': '%d of the %d reposts are of his committee’s posts' % (len(pc['moolenaar']['com_rt']), len(pc['moolenaar']['rt'])),
+             'crawford': 'his one post naming Nvidia: %s' % dfmt(cr_nv[0]['date']) if len(cr_nv) == 1 else ''}
+    y = 18
+    for k in U:
+        c = pc[k]
+        parts.append('<line x1="0" y1="%.1f" x2="%d" y2="%.1f" stroke="%s" stroke-width="0.8"/>' % (y, CHARTW, y, FAINT))
+        parts.append(T(2, y + 15, D.WHO[k]['short'], 11, 700, INKT))
+        parts.append(T(2, y + 27, 'committee account:', 8.4, 500, GREY))
+        parts.append(T(2, y + 37, '%d posts' % len(c['com']), 8.4, 500, GREY))
+        x = LW
+        seq = [('nv', r) for r in c['nv']] + [('chip', r) for r in c['p'] if r not in c['nv']] + [('rt', r) for r in c['rt']]
+        cy = y + 12
+        for st, r in seq:
+            if st == 'nv':
+                parts.append('<rect x="%.1f" y="%.1f" width="%.1f" height="%.1f" rx="1.6" fill="%s"/>' % (x, cy - S / 2, S, S, INK))
+            elif st == 'chip':
+                parts.append('<rect x="%.1f" y="%.1f" width="%.1f" height="%.1f" rx="1.6" fill="%s" stroke="%s" stroke-width="1.1"/>' % (x + .5, cy - S / 2 + .5, S - 1, S - 1, INK_T, INK))
+            else:
+                parts.append('<circle cx="%.1f" cy="%.1f" r="%.1f" fill="#FFFFFF" stroke="%s" stroke-width="1.2"/>' % (x + S / 2, cy, S / 2 - .5, INK))
+            x += STEP
+        if not seq:
+            parts.append(T(LW, cy + 3.5, 'none', 10, 600, INK2, italic=True))
+        pl = lambda n, w: '%d %s%s' % (n, w, '' if n == 1 else 's')
+        summ_t = ('%s (%d naming Nvidia or Huang), %s' % (pl(len(c['p']), 'post'), len(c['nv']), pl(len(c['rt']), 'repost'))) if c['p'] else \
+                 ('no post of his own, %s' % pl(len(c['rt']), 'repost'))
+        parts.append(T(LW, y + 30, summ_t, 9.4, 700, INKT))
+        if notes[k]:
+            parts.append(T(LW, y + 42, notes[k], 8.8, 400, INK2))
+        parts.append(T(CHARTW - 22, y + 18, '0', 17, 700, INKT, 'middle', family='Noto Serif'))
+        y += 50
+    svg = _svg(CHARTW, y, ''.join(parts))
+    leg = legend([(_sw(INK), 'post naming Nvidia or Huang'), (_sw(INK_T, INK), 'on chips, not naming them'), (_sw('#FFFFFF', INK, kind='circle'), 'repost')])
+
+    # what else: Moolenaar's letters and hearing remarks; the bill Sacks called "orchestrated"
+    letters = sorted(_crows('statements', unit='moolenaar', kind='letter', side='nvidia', status='found'), key=lambda r: r['date'])
+    assert len(letters) == 3
+    to = [('Huang' if 'wrote to Huang' in r['words'] else 'Commerce') for r in letters]
+    assert to[1] == to[2] == 'Commerce' and 'chips used by DeepSeek' in letters[0]['words'] and 'H20 sales to China' in letters[1]['words'] and 'used by DeepSeek and the Chinese military' in letters[2]['words']
+    hear = sorted([_cone('statements', row_id='ST-moolenaar-anthropic-opening-20260416'), _cone('statements', row_id='ST-moolenaar-anthropic-hearing-20260625')], key=lambda r: r['date'])
+    assert 'distillation' in hear[0]['words'] and 'distillation' in hear[1]['quote']
+    anth_c = _crows('posts', unit='moolenaar', side='anthropic', kind='post', status='found')
+    sk = _cone('posts', row_id='PO-sacks-correct')
+    sp = _cone('posts', row_id='PO-sacks-endorsed-post')
+    rg = _cone('statements', row_id='ST-mast-register-sacks')
+    q_orch = _re(r'(Never Trumpers and Obama/Biden former staffers)', sp['words'])
+    q_reg = _re(r'(with financial support from Anthropic CEO Dario Amodei)', rg['quote'])
+    assert 'It does not say that Amodei paid for the bill' in sp['words'] and '"Correct"' in sk['words']
+    items = [('%s–%s' % (letters[0]['date'][:4], letters[-1]['date'][2:4]), 'letter',
+              'Letters Moolenaar signed on Nvidia: to %s, %s (chips used by DeepSeek); to %s, %s (sales of Nvidia’s H20 chip to China) and %s (products used by '
+              'DeepSeek and the Chinese military).' % (to[0], dfmt(letters[0]['date']), to[1], dfmt(letters[1]['date']), dfmt(letters[2]['date']))),
+             ('%s' % hear[0]['date'][:4], 'star', 'Moolenaar named Anthropic in hearing remarks on %s and %s, both about Chinese labs copying American AI '
+              'models; his committee’s account posted %d times on reports by Anthropic.' % (dfmt(hear[0]['date'], False), dfmt(hear[1]['date']), len(anth_c))),
+             (sk['date'], 'ink', 'The White House AI adviser, David Sacks, answers “Correct” to a post calling Mast’s bill “orchestrated by … %s”. '
+              'The Register wrote that the post speculated the bill was orchestrated “%s”; the post does not say that.' % (q_orch, q_reg))]
+    fl = [_cone('statements', row_id='CR-%s-%s-none' % (k, s)) for k in U for s in ('anthropic', 'nvidia')]
+    assert all(r['status'] == 'none' for r in fl)
+    nsec = _re(r'In the (\d+) Congressional Record sections', fl[0]['words'])
+    lst = _mini_list('', items, extra='<div class="note" style="margin-top:7px">%s</div>' % e(
+        'No floor passage of the three in the Congressional Record names Anthropic or Nvidia (%s sections searched; a control search finds another member’s).' % nsec), dw=56)
+    hl = 'Mast posted %d times on Nvidia, Huang or chips; none of the three named Anthropic in a post of his own' % len(pc['mast']['p'])
+    r_an = _cone('posts', row_id='PO-mast-anthropic-none')
+    assert 'Americans for Responsible Innovation' in r_an['words'] and '@RepBrianMast or @BrianMastFL' in r_an['words']
+    deck = ('Their own five accounts since Jan. 2025: Mast’s two, Moolenaar’s two, Crawford’s one. A word search of all %s of their posts '
+            'finds none naming Anthropic or ARI; run as a control, the same search finds %s posts by three other members.') % (tot, ctl)
+    body = '<div class="box chart">%s%s</div>%s' % (svg, leg, lst)
+    src = 'Sources: X’s full-archive search (its own API), Nov. 30, 2026; the committees’ releases and letters; hearing transcripts; the Congressional Record; The Register.'
+    return C.card(ctx, 'What they said', hl, body, deck, kcls='ink', nxt=ctx.get('nxt'), src=src)
+
+
+def said(u, ctx):
+    if u == 'all':
+        return _said_all(ctx)
+    posts = _crows('posts', unit=u, side='nvidia', status='found')
+    own = [r for r in posts if r['row_id'].startswith('PO-nvidia-') and r['kind'] in ('post', 'repost') and 'committee' not in r['words'][:60]]
+    own_p = [r for r in own if r['kind'] == 'post']
+    own_rt = [r for r in own if r['kind'] == 'repost']
+    com_p = [r for r in posts if r['kind'] == 'post' and 'committee' in r['words'][:60]]
+    names_nv = lambda r: bool(re.search(r'nvidia|huang|jensen', r['quote'], re.I))
+    summ = _cone('posts', row_id='PO-%s-nvidia-summary' % u)
+    S = _summary_numbers(summ['words'])
+    assert len(own_p) == S['own_posts'] and sum(1 for r in own_p if names_nv(r)) == S['naming'] and len(own_rt) == S['own_reposts'], (u, S)
+    assert len(com_p) == S['com_posts'], (u, len(com_p), S)
+    assert _cone('posts', row_id='PO-%s-anthropic-none' % u)['status'] == 'none'
+    tot, ctl = _search_line()
+    floor = _floor_note(u)
+    QS = 'font-size:13.6px;line-height:1.4'
+    letters_huang = sorted(_crows('summons', row_id=('SU-20261105-letter', 'SU-20261112-second')), key=lambda r: r['date'])
+    lh_lab = '%s & %s' % (dfmt(letters_huang[0]['date'], False), dfmt(letters_huang[1]['date'], False).split(' ')[-1])
+    src = 'Sources: X’s full-archive search through its own API, run Nov. 30, 2026; the committees’ releases and letters; hearing transcripts; the Congressional Record (govinfo).'
+    search = ('A word search of all %s posts by the three chairmen’s five accounts finds none naming Anthropic or the groups; it finds %s by three other members.') % (tot, ctl)
+    if u == 'mast':
+        items = [(r['date'], 'nv' if names_nv(r) else 'chip') for r in own_p] + [(r['date'], 'rt') for r in own_rt]
+        burst = [r for r in own_p if '2026-01-16' <= r['date'] <= '2026-01-19']
+        nov = [r for r in own_p if r['date'] >= '2026-11-01']
+        intro = _cone('statements', row_id='ST-mast-overwatch-intro-ari')
+        adv = _cone('statements', row_id='ST-mast-overwatch-advances')
+        marks = [(intro['date'], 'up', INK, dfmt(intro['date'], False)), (adv['date'], 'down', INK, dfmt(adv['date'], False)),
+                 (letters_huang[0]['date'], 'letter', INK, lh_lab)]
+        chart = _month_chart([dict(kind='units', title='His two accounts’ posts on Nvidia, Huang or chips', items=items),
+                              dict(kind='marks', title='His bill, its committee vote, the letters to Huang', items=marks)],
+                             notes=[(0, '2026-01', '%d posts on %s–%s, several addressed to Huang and @nvidia' % (
+                                 len(burst), dfmt(min(r['date'] for r in burst), False), dfmt(max(r['date'] for r in burst), False).split(' ')[-1])),
+                                    (0, '2026-11', '%d after the summons' % len(nov))])
+        leg = legend([(_sw(INK), 'post naming Nvidia or Huang'), (_sw(INK_T, INK), 'on chips, not naming them'), (_sw('#FFFFFF', INK, kind='circle'), 'repost'),
+                      (legend_icon('up'), 'he introduces the AI OVERWATCH Act'), (legend_icon('down'), 'his committee approves it'), (legend_icon('letter'), 'letters to Huang')])
+        sk = _cone('posts', row_id='PO-sacks-correct')
+        sp = _cone('posts', row_id='PO-sacks-endorsed-post')
+        rg = _cone('statements', row_id='ST-mast-register-sacks')
+        q_orch = _re(r'(Never Trumpers and Obama/Biden former staffers)', sp['words'])
+        q_reg = _re(r'(with financial support from Anthropic CEO Dario Amodei)', rg['quote'])
+        assert 'It does not say that Amodei paid for the bill' in sp['words'] and '"Correct"' in sk['words']
+        body = ('<div class="box chart">%s%s</div>'
+                '<div class="box"><div class="q ink" style="%s">“%s”</div><div class="qs"><b>Mast</b>, in his committee’s release of %s, the day it approved his bill.</div></div>'
+                '<div class="note"><b>Said about his bill.</b> On %s the White House AI adviser, David Sacks, answered “Correct” to a post calling it '
+                '“orchestrated by … %s”. The Register reported the post as saying the bill had “%s”; the post does not say that.</div>') % (
+            chart, leg, QS, e(adv['quote']), dfmt(adv['date']), dfmt(sk['date']), e(q_orch), e(q_reg))
+        hl = 'Mast named Nvidia or Huang in %d posts, and Anthropic in none' % sum(1 for r in own_p if names_nv(r))
+        deck = 'His posts since Jan. 2025, by month. ' + search
+    elif u == 'moolenaar':
+        letters = sorted(_crows('statements', unit=u, kind='letter', side='nvidia', status='found'), key=lambda r: r['date'])
+        hear = sorted([_cone('statements', row_id='ST-moolenaar-anthropic-opening-20260416'), _cone('statements', row_id='ST-moolenaar-anthropic-hearing-20260625')], key=lambda r: r['date'])
+        res = _cone('statements', row_id='ST-moolenaar-resignation')
+        com_rt = sum(1 for r in own_rt if re.search(r'RT @(committeeonccp|ChinaSelect)', r['quote']))
+        anth_c = _crows('posts', unit=u, side='anthropic', kind='post', status='found')
+        marks = [(r['date'], 'letter', INK, dfmt(r['date'], False)) for r in letters] + [(r['date'], 'star', ANTH, dfmt(r['date'], False)) for r in hear] + \
+                [(res['date'], 'diamond', INK, dfmt(res['date'], False))]
+        CB = '#8C96A5'
+        chart = _month_chart([dict(kind='bars', title='His committee’s account: posts on Nvidia, Huang or chips', items=[r['date'] for r in com_p], fill=CB, height=46),
+                              dict(kind='units', title='His own accounts: %d posts, %d reposts' % (len(own_p), len(own_rt)), items=[(r['date'], 'rt') for r in own_rt]),
+                              dict(kind='marks', title='His letters, hearing remarks and statement', items=marks)], unit_max_h=60)
+        leg = legend([(_sw(CB), 'committee account post'), (_sw('#FFFFFF', INK, kind='circle'), 'his repost'), (legend_icon('letter'), 'his letter on Nvidia'),
+                      (legend_icon('star', ANTH), 'hearing remarks naming Anthropic'), (legend_icon('diamond'), 'statement on Huang’s departure')])
+        body = ('<div class="box chart">%s%s</div>'
+                '<div class="box"><div class="q ink" style="%s">“%s”</div><div class="qs"><b>Moolenaar</b>, on Huang’s departure from Nvidia, %s.</div></div>'
+                '<div class="note">Both hearings where he named Anthropic were on Chinese labs copying American AI models: “%s” His committee’s account posted %d times on '
+                'reports by Anthropic; his own accounts never named it. %s</div>') % (
+            chart, leg, QS, e(res['quote']), dfmt(res['date']), e(hear[0]['quote']), len(anth_c), e(floor))
+        floor = ''
+        hl = 'Moolenaar posted nothing of his own on Nvidia; his committee’s account posted %d times' % len(com_p)
+        deck = ('His official account reposted the committee %d times. ' % com_rt) + search
+    else:
+        st = _cone('statements', row_id='ST-crawford-ai-race-20250729')
+        nvp = [r for r in own_p if names_nv(r)]
+        items = [(r['date'], 'nv' if names_nv(r) else 'chip') for r in own_p] + [(r['date'], 'rt') for r in own_rt]
+        marks = [(st['date'], 'diamond', INK, dfmt(st['date'], False)), (letters_huang[0]['date'], 'letter', INK, lh_lab)]
+        chart = _month_chart([dict(kind='units', title='His own account on Nvidia, Huang or chips', items=items),
+                              dict(kind='units', title='His committee’s account', items=[(r['date'], 'nv' if names_nv(r) else 'chip') for r in com_p]),
+                              dict(kind='marks', title='His statement on export controls; the letters to Huang', items=marks)])
+        leg = legend([(_sw(INK), 'post naming Nvidia or Huang'), (_sw(INK_T, INK), 'on chips, not naming them'), (_sw('#FFFFFF', INK, kind='circle'), 'repost'),
+                      (legend_icon('diamond'), 'statement'), (legend_icon('letter'), 'letters to Huang')])
+        qn = _re(r'(The potential security breach with Nvidia[^.]*\.)', nvp[0]['quote'])
+        body = ('<div class="box chart">%s%s</div>'
+                '<div class="box"><div class="q ink" style="%s">“…%s”</div><div class="qs"><b>Crawford</b>, after his committee’s briefing on the AI race with China, %s.</div>'
+                '<div class="q ink" style="%s;margin-top:9px">“%s”</div><div class="qs"><b>Crawford</b>, his one post naming Nvidia, %s.</div></div>') % (
+            chart, leg, QS, e(st['quote']), dfmt(st['date']), QS, e(qn), dfmt(nvp[0]['date']))
+        hl = 'Crawford posted %s times on chips or Nvidia; %s post named Nvidia' % (_nw(len(own_p)), _nw(len(nvp)))
+        deck = ('Since Jan. 2025, beside %s reposts and his committee’s %s posts. ' % (_nw(len(own_rt)), _nw(len(com_p)))) + search
+    if floor:
+        body += '<div class="note">%s</div>' % e(floor)
+    return C.card(ctx, 'What he said', hl, body, deck, kcls='ink', nxt=ctx.get('nxt'), src=src)
+
+
+CARDS = [('circle', circle), ('committee', committee), ('people', people), ('said', said)]
+POST = [('all', 'circle', circle), ('mast', 'committee', committee), ('moolenaar', 'committee', committee),
+        ('moolenaar', 'people', people), ('all', 'said', said)]
+
+
+# ================================================================== side by side: where each chairman meets Anthropic and the groups
+def meets(u, ctx):
+    """The ties other than the employees' gifts, one row per kind, the same check for each chairman (reader 1, Nov 30: card 4's table
+    was too dense to read on a phone; it gets its own card here, with two more ties checked for all three)."""
+    svg, cells = _circle_matrix(extra=True, title='THE SAME CHECKS FOR EACH')
+    U = D.UNITS
+    has = {lab: [k for k in U if row[k][0] != 'none'] for lab, row in cells.items()}
+    allk = [lab for lab, ks in has.items() if len(ks) == 3]
+    before = [lab for lab in allk if lab.startswith('Someone tied to Anthropic')]
+    pac = [lab for lab in allk if lab.startswith('ARI’s PAC gave')]
+    assert before and pac, allk
+    hl = 'Someone tied to Anthropic came before each chairman’s committee, and the PAC of ARI, a group Open Philanthropy funds, gave to all three'
+    two = [lab for lab, ks in has.items() if ks == ['mast', 'moolenaar']]
+    assert any(l.startswith('ARI’s president wrote') for l in two) and any(l.startswith('Named in a Public First Action ad') for l in two)
+    assert has['People tied to these groups on his committee or staff, 2025–26'] == ['mast', 'moolenaar']
+    deck = ('The other ties split: ARI’s letter, the ads and people tied to the groups reach Mast and Moolenaar, not Crawford. '
+            'Each row is the same check for all three; a dash means checked, none found.')
+    notes = ('Before his committee: Mast hosted a closed roundtable with Anthropic’s chief executive (no record of what was said); '
+             'Anthropic’s co-founder testified to Moolenaar’s; a witness at Crawford’s called himself “an outside advisor to ... Anthropic”. '
+             'People: a fellow and a former aide for Mast; a fellow, an adviser and two former staff for Moolenaar.')
+    import cards_money2 as M2
+    pc = M2._three_cells()['people'][2]
+    assert pc['mast'][2] == 'fellow, ex-aide' and pc['moolenaar'][2] == 'fellow, adviser, 2 ex-staff', pc
+    body = ('<div class="box" style="padding:9px 12px 7px">%s</div>' % svg + '<div class="note">%s</div>' % e(notes))
+    src = ('Sources: FEC reports to Oct. 14, 2026; House witness lists, transcripts and the Majority Leader’s recap; ARI’s letter of Aug. 7, '
+           '2025; Google’s ads report and the stations’ files; House pay records; lobbying reports.')
+    return C.card(ctx, 'Side by side', hl, body, deck, kcls='net', nxt=ctx.get('nxt'), src=src)

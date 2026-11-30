@@ -1,0 +1,55 @@
+<?xml-stylesheet type='text/xsl' href='/xslt/cr-public.xslt'?>
+<committee-meeting congress-num="119" session-num="1" meeting-id="HHRG118428" meeting-type="HHRG" create-date="2025-06-18T12:07:41.947" orig-publish-date="2025-06-18T12:08:00.797" update-date="2025-09-18T15:22:34.227">
+  <current-status>S</current-status>
+  <language>en-us</language>
+  <copyright>Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain.</copyright>
+  <publish-dates>
+    <publish-date date="2025-06-18T12:08:00.797" />
+    <publish-date date="2025-06-18T12:08:05.673" />
+    <publish-date date="2025-06-25T12:08:57.530" />
+    <publish-date date="2025-06-25T12:09:05.937" />
+    <publish-date date="2025-07-23T15:39:59.667" />
+    <publish-date date="2025-07-23T15:40:10.463" />
+    <publish-date date="2025-07-23T15:40:19.467" />
+    <publish-date date="2025-09-18T15:22:34.227" />
+  </publish-dates>
+  <meeting-details>
+    <committees>
+      <committee-name id="ZS00">Select Committee on the Strategic Competition Between the United States and the Chinese Communist Party</committee-name>
+    </committees>
+    <meeting-date>
+      <calendar-date>2025-06-25</calendar-date>
+      <start-time>09:00:00</start-time>
+    </meeting-date>
+    <meeting-location>
+      <capitol-complex>
+        <room>HVC 210</room>
+        <building>CAPITOL</building>
+        <zip-suffix>515</zip-suffix>
+      </capitol-complex>
+    </meeting-location>
+    <meeting-title>Algorithms and Authoritarians: Why U.S. AI Must Lead</meeting-title>
+  </meeting-details>
+  <meeting-documents>
+    <meeting-document type="HT" add-date="2025-07-23T15:39:47.147" remove-date="" publish-date="2025-07-23T15:39:59.667">
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>HT</doc-type>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/ZS/ZS00/20250625/118428/HHRG-119-ZS00-Transcript-20250625.pdf" doc-type="PDF" add-date="2025-07-23T15:39:47.163" publish-date="2025-07-23T15:39:59.667" />
+      </files>
+    </meeting-document>
+    <meeting-document type="HQ" add-date="2025-09-18T15:22:28.230" remove-date="" publish-date="2025-09-18T15:22:34.227">
+      <description>Jack Clark Questions for the Record</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>HQ</doc-type>
+        <version-num>1</version-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/ZS/ZS00/20250625/118428/HHRG-119-ZS00-20250625-QFR001.pdf" doc-type="PDF" add-date="2025-09-18T15:22:28.260" publish-date="2025-09-18T15:22:34.227" />
+      </files>
+    </meeting-document>
+  </meeting-documents>
+</committee-meeting>

@@ -1,0 +1,39 @@
+<?xml-stylesheet type='text/xsl' href='/xslt/cr-public.xslt'?>
+<committee-meeting congress-num="119" session-num="1" meeting-id="HHRG118328" meeting-type="HHRG" create-date="2025-05-28T12:37:15.430" orig-publish-date="2025-05-28T12:42:03.927" update-date="2025-05-29T14:18:44.640">
+  <current-status>R</current-status>
+  <language>en-us</language>
+  <copyright>Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain.</copyright>
+  <publish-dates>
+    <publish-date date="2025-05-28T12:42:03.927" />
+    <publish-date date="2025-05-29T14:18:44.640" />
+  </publish-dates>
+  <meeting-details>
+    <updates>
+      <update-date date="2025-05-28T12:39:53.337" publish-date="2025-05-28T12:42:03.927">
+        <explanatory-notes doc-modified="False" />
+      </update-date>
+      <update-date date="2025-05-28T12:40:59.533" publish-date="2025-05-28T12:42:03.927">
+        <explanatory-notes doc-modified="False" />
+      </update-date>
+      <update-date date="2025-05-28T12:41:26.057" publish-date="2025-05-28T12:42:03.927">
+        <explanatory-notes doc-modified="False" />
+      </update-date>
+      <update-date date="2025-05-29T14:13:11.373" publish-date="2025-05-29T14:18:44.640">
+        <explanatory-notes doc-modified="False" />
+      </update-date>
+    </updates>
+    <subcommittees>
+      <committee-name id="IG02" parent-id="IG00" parent-name="Permanent Select Committee on Intelligence">Subcommittee on the National Security Agency and Cyber</committee-name>
+    </subcommittees>
+    <meeting-date>
+      <calendar-date>2025-06-04</calendar-date>
+      <start-time>13:30:00</start-time>
+    </meeting-date>
+    <meeting-location>
+      <capitol-complex>
+        <building>CAPITOL</building>
+      </capitol-complex>
+    </meeting-location>
+    <meeting-title>FY 2026 Budget Request for the National Security Agency (Closed)</meeting-title>
+  </meeting-details>
+</committee-meeting>

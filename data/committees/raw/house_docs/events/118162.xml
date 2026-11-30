@@ -1,0 +1,53 @@
+<?xml-stylesheet type='text/xsl' href='/xslt/cr-public.xslt'?>
+<committee-meeting congress-num="119" session-num="1" meeting-id="HHRG118162" meeting-type="HHRG" create-date="2025-04-22T12:02:00.870" orig-publish-date="2025-04-23T12:45:49.220" update-date="2025-04-30T13:59:07.437">
+  <current-status>S</current-status>
+  <language>en-us</language>
+  <copyright>Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain.</copyright>
+  <publish-dates>
+    <publish-date date="2025-04-23T12:45:49.220" />
+    <publish-date date="2025-04-28T10:49:26.410" />
+    <publish-date date="2025-04-28T10:50:48.047" />
+    <publish-date date="2025-04-28T10:52:19.407" />
+    <publish-date date="2025-04-28T19:19:35.227" />
+    <publish-date date="2025-04-30T13:59:07.437" />
+  </publish-dates>
+  <meeting-details>
+    <committees>
+      <committee-name id="FA00">Committee on Foreign Affairs</committee-name>
+    </committees>
+    <meeting-date>
+      <calendar-date>2025-04-30</calendar-date>
+      <start-time>10:00:00</start-time>
+    </meeting-date>
+    <meeting-location>
+      <capitol-complex>
+        <room>2172</room>
+        <building>RHOB</building>
+      </capitol-complex>
+    </meeting-location>
+    <meeting-title>The Need for an Authorized State Department</meeting-title>
+  </meeting-details>
+  <meeting-documents>
+    <meeting-document type="SD" add-date="2025-04-23T12:15:54.270" remove-date="" publish-date="2025-04-23T12:45:49.220">
+      <description>Hearing Notice</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>SD</doc-type>
+        <version-num>1</version-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20250430/118162/HHRG-119-FA00-20250430-SD001.pdf" doc-type="PDF" add-date="2025-04-23T12:15:54.283" publish-date="2025-04-23T12:45:49.220" />
+      </files>
+    </meeting-document>
+    <meeting-document type="HM" add-date="2025-04-30T13:58:56.853" remove-date="" publish-date="2025-04-30T13:59:07.437">
+      <description>Member Attendance</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>HM</doc-type>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20250430/118162/HHRG-119-FA00-20250430-MbrRoster.pdf" doc-type="PDF" add-date="2025-04-30T13:58:56.860" publish-date="2025-04-30T13:59:07.437" />
+      </files>
+    </meeting-document>
+  </meeting-documents>
+</committee-meeting>

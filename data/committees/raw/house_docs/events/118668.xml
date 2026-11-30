@@ -1,0 +1,98 @@
+<?xml-stylesheet type='text/xsl' href='/xslt/cr-public.xslt'?>
+<committee-meeting congress-num="119" session-num="1" meeting-id="HHRG118668" meeting-type="HHRG" create-date="2025-11-12T11:27:59.997" orig-publish-date="2025-11-12T11:28:04.750" update-date="2026-01-08T16:41:46.450">
+  <current-status>S</current-status>
+  <language>en-us</language>
+  <copyright>Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain.</copyright>
+  <publish-dates>
+    <publish-date date="2025-11-12T11:28:04.750" />
+    <publish-date date="2025-11-12T11:34:42.833" />
+    <publish-date date="2025-11-12T16:49:38.303" />
+    <publish-date date="2025-11-12T16:49:43.277" />
+    <publish-date date="2025-11-12T16:49:45.223" />
+    <publish-date date="2025-11-12T16:49:45.867" />
+    <publish-date date="2025-11-12T16:49:47.493" />
+    <publish-date date="2025-11-12T16:49:48.590" />
+    <publish-date date="2025-11-12T16:49:50.703" />
+    <publish-date date="2025-11-12T16:49:53.207" />
+    <publish-date date="2025-11-12T16:50:01.500" />
+    <publish-date date="2025-11-12T16:50:02.093" />
+    <publish-date date="2025-11-12T16:50:02.850" />
+    <publish-date date="2025-11-19T12:35:38.413" />
+    <publish-date date="2025-11-19T12:37:13.710" />
+    <publish-date date="2025-11-19T12:37:32.833" />
+    <publish-date date="2025-12-15T11:53:48.667" />
+    <publish-date date="2026-01-08T16:41:46.450" />
+  </publish-dates>
+  <meeting-details>
+    <committees>
+      <committee-name id="ZS00">Select Committee on the Strategic Competition Between the United States and the Chinese Communist Party</committee-name>
+    </committees>
+    <meeting-date>
+      <calendar-date>2025-11-19</calendar-date>
+      <start-time>10:00:00</start-time>
+    </meeting-date>
+    <meeting-location>
+      <capitol-complex>
+        <room>390</room>
+        <building>CHOB</building>
+        <zip-suffix>515</zip-suffix>
+      </capitol-complex>
+    </meeting-location>
+    <meeting-title>Predatory Pricing: How The Chinese Communist Party Manipulates Global Mineral Prices to Maintain Its Dominance</meeting-title>
+  </meeting-details>
+  <meeting-documents>
+    <meeting-document type="SD" add-date="2025-11-19T12:37:06.700" remove-date="" publish-date="2025-11-19T12:37:13.710">
+      <description>Predatory Pricing: How the Chinese Communist Party Manipulates Global Mineral Prices to Maintain Its Dominance</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>SD</doc-type>
+        <version-num>1</version-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/ZS/ZS00/20251119/118668/HHRG-119-ZS00-20251119-SD001.pdf" doc-type="PDF" add-date="2025-11-19T12:37:06.717" publish-date="2025-11-19T12:37:13.710" />
+      </files>
+    </meeting-document>
+    <meeting-document type="HT" add-date="2025-12-15T11:53:42.983" remove-date="" publish-date="2025-12-15T11:53:48.667">
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>HT</doc-type>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/ZS/ZS00/20251119/118668/HHRG-119-ZS00-Transcript-20251119.pdf" doc-type="PDF" add-date="2025-12-15T11:53:43" publish-date="2025-12-15T11:53:48.667" />
+      </files>
+    </meeting-document>
+    <meeting-document type="HQ" add-date="2026-01-08T16:30:52.297" remove-date="" publish-date="2026-01-08T16:41:46.450">
+      <description>Jonathan Evans QFR's</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>HQ</doc-type>
+        <version-num>1</version-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/ZS/ZS00/20251119/118668/HHRG-119-ZS00-20251119-QFR001.pdf" doc-type="PDF" add-date="2026-01-08T16:30:52.313" publish-date="2026-01-08T16:41:46.450" />
+      </files>
+    </meeting-document>
+    <meeting-document type="HQ" add-date="2026-01-08T16:31:24.387" remove-date="" publish-date="2026-01-08T16:41:46.450">
+      <description>Matthew Sloustcher QFR</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>HQ</doc-type>
+        <version-num>2</version-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/ZS/ZS00/20251119/118668/HHRG-119-ZS00-20251119-QFR002.pdf" doc-type="PDF" add-date="2026-01-08T16:31:24.400" publish-date="2026-01-08T16:41:46.450" />
+      </files>
+    </meeting-document>
+    <meeting-document type="HQ" add-date="2026-01-08T16:31:42.087" remove-date="" publish-date="2026-01-08T16:41:46.450">
+      <description>Jonathan Rowntree QFRs</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>HQ</doc-type>
+        <version-num>3</version-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/ZS/ZS00/20251119/118668/HHRG-119-ZS00-20251119-QFR003.pdf" doc-type="PDF" add-date="2026-01-08T16:31:42.100" publish-date="2026-01-08T16:41:46.450" />
+      </files>
+    </meeting-document>
+  </meeting-documents>
+</committee-meeting>

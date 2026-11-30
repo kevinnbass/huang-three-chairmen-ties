@@ -1,0 +1,50 @@
+                                                                                                                     Print Date 08/04/26 14:26:01         Page 1 of 1
+
+                                                                           ORDER
+
+Orders            Order / Rev:              5357716
+                  Alt Order #:              25015045
+                  Ext. Opp. ID:
+                  Product Desc:             MI-02                                                                             Grand Rapids WOTV
+
+                  Estimate:                 9238                                           Primary AE:                        Nexstar Political Account Executive
+                  Flight Dates:             08/05/26 - 08/18/26                            Sales Office:                      NSOP
+                  Original Date / Rev:      08/04/26 / 08/04/26                            Sales Region:                      Nat
+                  Order Type:               REG
+
+Agency            Name:                     Total Video Placements
+                  Buying Contact:                                                          Billing Type:                      Cash
+                  Billing Contact:          Kevin McCrady                                  Billing Calendar:                  Broadcast
+                                            P.O. Box 1051                                  Billing Cycle:                     EOM
+                                            New Albany, OH 43054                           Agency Commission:                 15%
+
+
+Advertiser        Name:                     POL/Public First Action PAC                    Order Brand:
+                  Demographic:              A35+                                           New Business End:
+                  Product Codes:            PL6                                            Advertiser External ID:
+                  Revenue Code 1:           AGY                                            Agency External ID:
+                  Revenue Code 2:           POL                                            Unit Code:                         General
+                  Revenue Code 3:           POL-ISS                                        Order Separation:                  00:15:00
+                  Priority:                 P4
+
+Bill Plan                                                                        Totals
+Start Date     End Date           # Spots Gross Amount        Net Amount         Month                           # Spots       Gross Amount        Net Amount        Rating
+07/27/26       08/30/26                 1           $250.00          $212.50     August 2026                            1             $250.00           $212.50        0.00
+                                                                                 Totals                                  1              $250.00         $212.50         0.00
+
+Account Executives
+Account Executive                Sales Office     Sales Region     Start Date / End Date                         Order %
+Nexstar Political Account Executive                                Start Of Order - End Of Order                    100%
+
+
+
+
+ Ln Ch         Start      End        Inventory Code           Break Start/End Time         Days       Len Spots               Rate Pri Rtg Type Spots               Amount
+N 1 WOTV 08/12/26 08/18/26 ABC This Week        CM    858-10a                         ------S              :30       1       $250.00 P4     0.00 NM        1         $250.00
+                             ABC This Week
+    THIS WEEK
+    NXST 3Q COMSCORE (sell) - GRAND RAPIDS-KALMZOO-B.CRK
+        Start Date End Date   Weekdays     Spots/Week     Rate                    Rating
+  Week: 08/12/26   08/18/26   ------S               1  $250.00                      0.00
+                                                                                                                                          Totals          1          $250.00
+

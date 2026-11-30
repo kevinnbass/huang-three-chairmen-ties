@@ -1,0 +1,145 @@
+"""Dated landmarks for the timelines and the list cards, from the streams' rows.
+
+Each event: dict(date, end, lane ('him' | 'anth' | 'nv' | 'net' | 'all'), shape, fill, label (short, for the figure),
+text (the list card's sentence), tag, src). Events from streams not yet done come from the published repo's events table and
+are marked interim=True; the final build refuses an interim event (build_cards.py --final).
+"""
+import csv, os
+import data as D
+from kit import INK, ANTH, ANTH_D, NET, NV, dfmt
+
+REPO_EVENTS = next((p for p in (os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'research', 'nv13_events.csv'),
+                                 os.path.expanduser('~/code/huang-three-chairmen-ties/research/nv13_events.csv')) if os.path.exists(p)), '')
+
+
+def ev(date, lane, shape, fill, label, text, tag, src, end='', interim=False):
+    return dict(date=date, end=end, lane=lane, shape=shape, fill=fill, label=label, text=text, tag=tag, src=src, interim=interim)
+
+
+def bill_events(unit):
+    out = []
+    import money_cards as M
+    for b in M.chip_bills(unit):
+        role = b['role']
+        verb = {'sponsor': 'Introduces', 'original cosponsor': 'Original cosponsor of', 'cosponsor': 'Cosponsors'}.get(role, role)
+        short = b['bill'] + (' (%s)' % b['title'] if b['title'] and len(b['title']) < 34 else '')
+        out.append(ev(b['role_date'], 'him', 'up', INK, '%s %s' % (verb.split(' of')[0], b['bill']),
+                      '%s %s, the %s.' % (verb, b['bill'], b['title'].replace(' of 2025', '')), 'bill', 'lobbying/rows/bills.tsv ' + b['row_id']))
+    return out
+
+
+def vote_events(unit):
+    """Committee votes to report one of the member's chip bills (the bills a report for Anthropic or Nvidia names)."""
+    import money_cards as M
+    mine = {b['bill'] for b in M.chip_bills(unit)}
+    out, seen = [], set()
+    for v in D.rows('lobbying', 'committee_actions', unit=unit, kind='committee_vote_record'):
+        if not v['words'].split('vote "')[-1].lower().startswith('to report') or v['bill'] not in mine:
+            continue
+        k = (v['date'], v['bill'])
+        if k in seen:
+            continue
+        seen.add(k)
+        out.append(ev(v['date'], 'him', 'down', INK, '%s passes %s–%s' % (v['bill'], v['yeas'], v['nays']),
+                      ('His committee approves %s, %s–%s.' % (v['bill'], v['yeas'], v['nays']) if unit == 'mast' else
+                       'Foreign Affairs approves %s, which he backs, %s–%s.' % (v['bill'], v['yeas'], v['nays'])),
+                      'vote', 'lobbying/rows/committee_actions.tsv ' + v['row_id']))
+    return out
+
+
+def report_events(unit, side='anthropic'):
+    """One event per quarter's posting of reports naming his bills (the first posting date of the quarter)."""
+    by_q = {}
+    for r in D.rows('lobbying', 'reports_naming_bills', unit=unit, side=side, status='found'):
+        q = (r['year'], r['quarter'])
+        by_q.setdefault(q, []).append(r)
+    out = []
+    for q, rs in sorted(by_q.items()):
+        d = min(r['posted'][:10] for r in rs)
+        uu = sorted({r['uuid'] for r in rs})
+        bills = sorted({r['bill_title'].replace(' of 2025', '') for r in rs})
+        who = 'Anthropic' if side == 'anthropic' else ('Nvidia' if side == 'nvidia' else 'groups Open Philanthropy funded')
+        out.append(ev(d, 'anth' if side == 'anthropic' else side, 'doc', ANTH if side == 'anthropic' else NV,
+                      '%s Q%s report%s' % (q[0], q[1][-1], 's' if len(uu) > 1 else ''),
+                      '%d lobbying report%s filed for %s for %s %s name%s the %s.' % (len(uu), 's' if len(uu) > 1 else '', who, q[1], q[0],
+                                                                         '' if len(uu) > 1 else 's', ', the '.join(bills[:-1]) + (' and the ' if len(bills) > 1 else '') + bills[-1]),
+                      'lobbying', 'lobbying/rows/reports_naming_bills.tsv'))
+    return out
+
+
+def _units(r):
+    return (r.get('unit') or '').split()
+
+
+ANTH_EVENTS = {'AK-EV-CE21': 'Anthropic gives the group $20M', 'AK-EV-CE22': 'Anthropic gives it $20M more'}
+NV_EVENTS = {'AK-EV-CE-2025-11-18': 'Nvidia commits up to $10B to Anthropic', 'AK-EV-CE05': 'The Times report on Huang',
+             'AK-EV-2026-11-11': 'Huang resigns', 'AK-EV-2026-11-19': 'Nvidia to buy ~$10B of Anthropic stock', 'AK-EV-2026-11-22': 'Huang reinstated'}
+SUMMONS = {'SU-20261105-letter': 'First letter to Huang', 'SU-20261112-second': 'Second letters: interview or subpoena',
+           'SU-20261117-agree': 'Huang agrees to appear Dec. 1'}
+
+
+def stream_events(unit):
+    """Curated events from the ads/key and committees streams. Lanes: 'him' and 'anth' are drawn in the timeline; 'nv' and
+    'ctx' appear only in the list card."""
+    out = []
+    if D.stream_ready('ads'):
+        for r in D.rows('ads', 'shared_events', status='found'):
+            us = _units(r)
+            if us not in (['all'], []) and unit not in us:
+                continue
+            rid = r['row_id']
+            if rid.startswith('AK-EV-ad-'):
+                out.append(ev(r['date'], 'anth', 'bar', ANTH, 'Ad naming him runs online', 'Public First Action’s online ad naming him runs on Google (to %s).' % dfmt(r['end_date']),
+                              'adrun', 'ties/ads_key/rows/shared_events.tsv ' + rid, end=r['end_date']))
+            elif rid.startswith('AK-EV-tv-'):
+                out.append(ev(r['date'], 'anth', 'bar', ANTH_D, 'TV spots', 'The group’s TV spots for his district’s market are scheduled (to %s).' % dfmt(r['end_date']),
+                              'tvrun', 'ties/ads_key/rows/shared_events.tsv ' + rid, end=r['end_date']))
+            elif rid in ANTH_EVENTS:
+                out.append(ev(r['date'], 'anth', 'star', ANTH, ANTH_EVENTS[rid], r['words'].rstrip('.') + '.', 'event', 'ties/ads_key/rows/shared_events.tsv ' + rid))
+            elif rid in NV_EVENTS:
+                out.append(ev(r['date'], 'nv', 'diamond', NV, NV_EVENTS[rid], r['words'].rstrip('.') + '.', 'nvidia', 'ties/ads_key/rows/shared_events.tsv ' + rid))
+    if D.stream_ready('committees'):
+        for r in D.rows('committees', 'summons', status='found'):
+            if r['row_id'] in SUMMONS and unit in _units(r):
+                lane = 'him' if r['kind'] == 'letter' else 'nv'
+                out.append(ev(r['date'], lane, 'letter' if lane == 'him' else 'diamond', INK if lane == 'him' else NV, SUMMONS[r['row_id']],
+                              r['words'].split(' (')[0].rstrip('.') + '.' if len(r['words']) < 200 else SUMMONS[r['row_id']] + '.', 'summons',
+                              'ties/committees/rows/summons.tsv ' + r['row_id']))
+        seen = set()
+        for r in D.rows('committees', 'testimony', unit=unit, status='found'):
+            if r['kind'] not in ('testimony', 'roundtable') or 'Anthropic' not in r['words'] or r['date'] in seen:
+                continue
+            if r['kind'] == 'testimony' and 'question' in r['row_id'] or 'qfr' in r['row_id']:
+                continue
+            seen.add(r['date'])
+            lab = {'mast': 'Roundtable with Anthropic’s chief', 'moolenaar': 'Anthropic’s co-founder testifies',
+                   'crawford': 'Ben Buchanan, an Anthropic adviser, testifies'}[unit]
+            txt = {'mast': 'He hosts a closed roundtable of his committee with Anthropic’s chief executive, Dario Amodei.',
+                   'moolenaar': 'Anthropic’s co-founder Jack Clark testifies to his committee, with him presiding.',
+                   'crawford': 'Ben Buchanan, who calls himself an outside adviser to Anthropic, testifies to his committee.'}[unit]
+            out.append(ev(r['date'], 'him', 'cross', INK, lab, txt, 'hearing',
+                          'ties/committees/rows/testimony.tsv ' + r['row_id']))
+    return out
+
+
+def interim_events(unit):
+    """Until the ads/key and committees streams are done: the published repo's dated events for this chairman (marked interim)."""
+    out = []
+    with open(REPO_EVENTS, newline='') as f:
+        for r in csv.DictReader(f):
+            if r['lane'] not in ('all', unit) or r['kind'] in ('bill',):
+                continue
+            if r['kind'] == 'adrun' and D.stream_ready('ads'):
+                continue
+            shape = {'letter': 'letter', 'hearing': 'down', 'ad': 'star', 'adrun': 'bar', 'money': 'star', 'press': 'star', 'clash': 'star'}.get(r['kind'], 'dot')
+            lane = 'him' if r['kind'] in ('letter', 'hearing') else 'anth'
+            fill = INK if lane == 'him' else ANTH
+            out.append(ev(r['date'], lane, shape, fill, r['words'], r['words'] + '.', r['kind'], 'repo nv13_events ' + r['row_id'], end=r['end'], interim=True))
+    return out
+
+
+def all_events(unit):
+    out = bill_events(unit) + vote_events(unit) + report_events(unit)
+    st = stream_events(unit)
+    out += st if (D.stream_ready('ads') and D.stream_ready('committees')) else st + interim_events(unit)
+    return sorted(out, key=lambda e: e['date'])

@@ -1,0 +1,60 @@
+<?xml-stylesheet type='text/xsl' href='/xslt/cr-public.xslt'?>
+<committee-meeting congress-num="119" session-num="1" meeting-id="HHRG118069" meeting-type="HHRG" create-date="2025-03-24T12:38:39.133" orig-publish-date="2025-03-25T16:00:06.193" update-date="2025-04-01T17:25:08.617">
+  <current-status>S</current-status>
+  <language>en-us</language>
+  <copyright>Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain.</copyright>
+  <publish-dates>
+    <publish-date date="2025-03-25T16:00:06.193" />
+    <publish-date date="2025-03-26T12:28:18.207" />
+    <publish-date date="2025-03-26T12:29:01.763" />
+    <publish-date date="2025-03-28T12:50:32.390" />
+    <publish-date date="2025-03-28T13:33:38.593" />
+    <publish-date date="2025-03-31T13:47:01.740" />
+    <publish-date date="2025-04-01T17:25:08.617" />
+  </publish-dates>
+  <meeting-details>
+    <committees>
+      <committee-name id="FA00">Committee on Foreign Affairs</committee-name>
+    </committees>
+    <meeting-date>
+      <calendar-date>2025-04-01</calendar-date>
+      <start-time>14:00:00</start-time>
+    </meeting-date>
+    <meeting-location>
+      <capitol-complex>
+        <room>2172</room>
+        <building>RHOB</building>
+      </capitol-complex>
+    </meeting-location>
+    <meeting-title>A Return to Maximum Pressure: Comprehensively Countering the Iranian Regime's Malign Activities</meeting-title>
+  </meeting-details>
+  <meeting-documents>
+    <meeting-document type="SD" add-date="2025-03-25T15:58:30.413" remove-date="" publish-date="2025-03-25T16:00:06.193">
+      <description>Hearing Notice</description>
+      <updates>
+        <update-date date="2025-03-26T12:28:08.577" publish-date="2025-03-26T12:29:01.763">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>SD</doc-type>
+        <version-num>1</version-num>
+        <update-num>1</update-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20250401/118069/HHRG-119-FA00-20250401-SD001-U1.pdf" doc-type="PDF" add-date="2025-03-26T12:28:08.593" publish-date="2025-03-25T16:00:06.193" />
+      </files>
+    </meeting-document>
+    <meeting-document type="HM" add-date="2025-04-01T17:24:59.707" remove-date="" publish-date="2025-04-01T17:25:08.617">
+      <description>Member Attendance</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>HM</doc-type>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20250401/118069/HHRG-119-FA00-20250401-MbrRoster.pdf" doc-type="PDF" add-date="2025-04-01T17:24:59.707" publish-date="2025-04-01T17:25:08.617" />
+      </files>
+    </meeting-document>
+  </meeting-documents>
+</committee-meeting>

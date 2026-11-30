@@ -1,0 +1,74 @@
+<?xml-stylesheet type='text/xsl' href='/xslt/cr-public.xslt'?>
+<committee-meeting congress-num="119" session-num="2" meeting-id="HHRG119593" meeting-type="HHRG" create-date="2026-11-05T11:26:34.160" orig-publish-date="2026-11-05T11:26:42.133" update-date="2026-11-24T13:05:01.840">
+  <current-status>R</current-status>
+  <language>en-us</language>
+  <copyright>Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain.</copyright>
+  <publish-dates>
+    <publish-date date="2026-11-05T11:26:42.133" />
+    <publish-date date="2026-11-11T16:39:43.583" />
+    <publish-date date="2026-11-16T10:10:11.340" />
+    <publish-date date="2026-11-16T10:10:49.797" />
+    <publish-date date="2026-11-16T10:11:07.887" />
+    <publish-date date="2026-11-17T14:45:32.737" />
+    <publish-date date="2026-11-18T15:41:32.710" />
+    <publish-date date="2026-11-19T10:01:00.600" />
+    <publish-date date="2026-11-19T10:06:46.320" />
+    <publish-date date="2026-11-20T12:13:26.143" />
+    <publish-date date="2026-11-20T12:13:54.720" />
+    <publish-date date="2026-11-24T13:05:01.840" />
+  </publish-dates>
+  <meeting-details>
+    <updates>
+      <update-date date="2026-11-09T16:22:32.177" publish-date="2026-11-11T16:39:43.583">
+        <explanatory-notes doc-modified="False" />
+      </update-date>
+      <update-date date="2026-11-16T10:11:01.460" publish-date="2026-11-16T10:11:07.887">
+        <explanatory-notes doc-modified="False" />
+      </update-date>
+    </updates>
+    <committees>
+      <committee-name id="ZS00">Select Committee on the Strategic Competition Between the United States and the Chinese Communist Pa</committee-name>
+    </committees>
+    <meeting-date>
+      <calendar-date>2026-11-20</calendar-date>
+      <start-time>08:30:00</start-time>
+      <end-time>10:30:00</end-time>
+    </meeting-date>
+    <rescheduled-dates>
+      <meeting-dates>
+        <calendar-date>2026-11-19</calendar-date>
+        <start-time>10:00:00</start-time>
+        <end-time>12:00:00</end-time>
+      </meeting-dates>
+    </rescheduled-dates>
+    <meeting-location>
+      <capitol-complex>
+        <room>210</room>
+        <building>CHOB</building>
+      </capitol-complex>
+    </meeting-location>
+    <meeting-title>Outproducing the CCP: Restoring American Manufacturing</meeting-title>
+  </meeting-details>
+  <meeting-documents>
+    <meeting-document type="SD" add-date="2026-11-20T12:12:59.883" remove-date="" publish-date="2026-11-20T12:13:26.143">
+      <description>Ken Biberaj Expert Testimony</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>SD</doc-type>
+        <version-num>1</version-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/ZS/ZS00/20261120/119593/HHRG-119-ZS00-20261120-SD001.pdf" doc-type="PDF" add-date="2026-11-20T12:12:59.910" publish-date="2026-11-20T12:13:26.143" />
+      </files>
+    </meeting-document>
+    <meeting-document type="HT" add-date="2026-11-24T13:04:44.700" remove-date="" publish-date="2026-11-24T13:05:01.840">
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>HT</doc-type>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/ZS/ZS00/20261120/119593/HHRG-119-ZS00-Transcript-20261120.pdf" doc-type="PDF" add-date="2026-11-24T13:04:44.737" publish-date="2026-11-24T13:05:01.840" />
+      </files>
+    </meeting-document>
+  </meeting-documents>
+</committee-meeting>

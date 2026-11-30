@@ -1,0 +1,3 @@
+row_id	unit	kind	side	date	end_date	usd	status	words	src	locator
+NOT001	all	fec_post_general	other	2026-10-15	2026-11-23		not_public_until:2026-12-04	FEC post-general reports of every committee read here (campaigns, joint committees, leadership PACs, AnthroPAC, ARI PAC, trade PACs, Public First), covering Oct 15 to Nov 23, 2026: due Dec 3, 2026.	FEC 2026 reporting dates	30G
+NOT002	all	ld203_h2_2026	other	2026-07-01	2026-12-31		not_public_until:2027-02-02	Lobbyists' contribution reports (LD-203) for Jul to Dec 2026: due Jan 30, 2027.	Lobbying Disclosure Act deadlines	LD-203 year-end

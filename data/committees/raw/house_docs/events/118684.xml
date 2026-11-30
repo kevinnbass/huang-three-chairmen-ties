@@ -1,0 +1,73 @@
+<?xml-stylesheet type='text/xsl' href='/xslt/cr-public.xslt'?>
+<committee-meeting congress-num="119" session-num="1" meeting-id="HHRG118684" meeting-type="HHRG" create-date="2025-11-13T23:22:53.357" orig-publish-date="2025-11-13T23:23:39.823" update-date="2025-11-20T16:42:01.580">
+  <current-status>S</current-status>
+  <language>en-us</language>
+  <copyright>Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain.</copyright>
+  <publish-dates>
+    <publish-date date="2025-11-13T23:23:39.823" />
+    <publish-date date="2025-11-19T16:12:17.743" />
+    <publish-date date="2025-11-19T17:23:38.620" />
+    <publish-date date="2025-11-20T09:28:26.220" />
+    <publish-date date="2025-11-20T09:29:16.170" />
+    <publish-date date="2025-11-20T09:29:28.277" />
+    <publish-date date="2025-11-20T09:29:28.793" />
+    <publish-date date="2025-11-20T09:29:29.263" />
+    <publish-date date="2025-11-20T09:29:33.927" />
+    <publish-date date="2025-11-20T09:30:08.620" />
+    <publish-date date="2025-11-20T09:30:08.980" />
+    <publish-date date="2025-11-20T09:31:10.033" />
+    <publish-date date="2025-11-20T09:31:10.393" />
+    <publish-date date="2025-11-20T10:46:05.700" />
+    <publish-date date="2025-11-20T12:31:20.780" />
+    <publish-date date="2025-11-20T14:03:26.197" />
+    <publish-date date="2025-11-20T16:42:01.580" />
+  </publish-dates>
+  <meeting-details>
+    <subcommittees>
+      <committee-name id="FA07" parent-id="FA00" parent-name="Committee on Foreign Affairs">Western Hemisphere Subcommittee</committee-name>
+    </subcommittees>
+    <meeting-date>
+      <calendar-date>2025-11-20</calendar-date>
+      <start-time>14:00:00</start-time>
+    </meeting-date>
+    <meeting-location>
+      <capitol-complex>
+        <room>2200</room>
+        <building>RHOB</building>
+      </capitol-complex>
+    </meeting-location>
+    <meeting-title>Democracy in Peril: the Fight for Free Elections in Honduras</meeting-title>
+  </meeting-details>
+  <meeting-documents>
+    <meeting-document type="SD" add-date="2025-11-13T23:23:18.160" remove-date="" publish-date="2025-11-13T23:23:39.823">
+      <description>Hearing Notice</description>
+      <updates>
+        <update-date date="2025-11-19T16:01:51.273" publish-date="2025-11-19T16:12:17.743">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2025-11-19T17:17:44.927" publish-date="2025-11-19T17:23:38.620">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>SD</doc-type>
+        <version-num>1</version-num>
+        <update-num>2</update-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA07/20251120/118684/HHRG-119-FA07-20251120-SD001-U2.pdf" doc-type="PDF" add-date="2025-11-19T17:17:44.943" publish-date="2025-11-13T23:23:39.823" />
+      </files>
+    </meeting-document>
+    <meeting-document type="HM" add-date="2025-11-20T16:41:51.097" remove-date="" publish-date="2025-11-20T16:42:01.580">
+      <description>Member Attendance</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>HM</doc-type>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA07/20251120/118684/HHRG-119-FA07-20251120-MbrRoster.pdf" doc-type="PDF" add-date="2025-11-20T16:41:51.130" publish-date="2025-11-20T16:42:01.580" />
+      </files>
+    </meeting-document>
+  </meeting-documents>
+</committee-meeting>

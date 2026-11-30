@@ -1,0 +1,82 @@
+<?xml-stylesheet type='text/xsl' href='/xslt/cr-public.xslt'?>
+<committee-meeting congress-num="119" session-num="2" meeting-id="HHRG119462" meeting-type="HHRG" create-date="2026-07-12T09:18:23.770" orig-publish-date="2026-07-14T16:43:00.530" update-date="2026-11-10T12:30:18.683">
+  <current-status>S</current-status>
+  <language>en-us</language>
+  <copyright>Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain.</copyright>
+  <publish-dates>
+    <publish-date date="2026-07-14T16:43:00.530" />
+    <publish-date date="2026-07-20T16:04:13.280" />
+    <publish-date date="2026-07-20T17:13:28.273" />
+    <publish-date date="2026-07-20T20:55:00.700" />
+    <publish-date date="2026-07-21T14:19:31.760" />
+    <publish-date date="2026-07-21T14:19:59.903" />
+    <publish-date date="2026-11-10T12:29:42.573" />
+    <publish-date date="2026-11-10T12:30:18.683" />
+  </publish-dates>
+  <meeting-details>
+    <updates>
+      <update-date date="2026-07-13T18:58:37.593" publish-date="2026-07-14T16:43:00.530">
+        <explanatory-notes doc-modified="False" />
+      </update-date>
+    </updates>
+    <committees>
+      <committee-name id="FA00">Committee on Foreign Affairs</committee-name>
+    </committees>
+    <meeting-date>
+      <calendar-date>2026-07-21</calendar-date>
+      <start-time>10:00:00</start-time>
+    </meeting-date>
+    <meeting-location>
+      <capitol-complex>
+        <room>2172</room>
+        <building>RHOB</building>
+      </capitol-complex>
+    </meeting-location>
+    <meeting-title>Confronting Haiti’s Terrorist Gangs: The Gang Suppression Force and the Path Ahead</meeting-title>
+  </meeting-details>
+  <meeting-documents>
+    <meeting-document type="SD" add-date="2026-07-12T09:28:57.650" remove-date="" publish-date="2026-07-14T16:43:00.530">
+      <description>Hearing Notice</description>
+      <updates>
+        <update-date date="2026-07-13T19:04:24.640" publish-date="2026-07-14T16:43:00.530">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2026-07-14T16:42:36" publish-date="2026-07-14T16:43:00.530">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2026-11-10T12:29:34.060" publish-date="">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2026-11-10T12:30:06.490" publish-date="">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>SD</doc-type>
+        <version-num>1</version-num>
+        <update-num>1</update-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260721/119462/HHRG-119-FA00-20260721-SD001-U1.pdf" doc-type="PDF" add-date="2026-11-10T12:30:06.503" publish-date="2026-07-14T16:43:00.530" />
+      </files>
+    </meeting-document>
+    <meeting-document type="HM" add-date="2026-07-21T14:19:25.290" remove-date="" publish-date="2026-07-21T14:19:31.760">
+      <description>Member Attendance</description>
+      <updates>
+        <update-date date="2026-07-21T14:19:51.880" publish-date="">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>HM</doc-type>
+        <version-num>1</version-num>
+        <update-num>1</update-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260721/119462/HHRG-119-FA00-20260721-SD001.pdf" doc-type="PDF" add-date="2026-07-21T14:19:25.313" publish-date="2026-07-21T14:19:31.760" />
+      </files>
+    </meeting-document>
+  </meeting-documents>
+</committee-meeting>

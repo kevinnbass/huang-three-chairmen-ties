@@ -1,0 +1,121 @@
+<?xml-stylesheet type='text/xsl' href='/xslt/cr-public.xslt'?>
+<committee-meeting congress-num="119" session-num="2" meeting-id="HHRG118891" meeting-type="HHRG" create-date="2026-01-16T13:16:28.063" orig-publish-date="2026-02-03T10:05:20.660" update-date="2026-02-10T14:46:32.307">
+  <current-status>S</current-status>
+  <language>en-us</language>
+  <copyright>Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain.</copyright>
+  <publish-dates>
+    <publish-date date="2026-02-03T10:05:20.660" />
+    <publish-date date="2026-02-06T11:40:23.973" />
+    <publish-date date="2026-02-06T12:31:47.297" />
+    <publish-date date="2026-02-06T13:41:01.390" />
+    <publish-date date="2026-02-06T19:37:33.777" />
+    <publish-date date="2026-02-09T10:25:14.247" />
+    <publish-date date="2026-02-09T10:32:03.163" />
+    <publish-date date="2026-02-09T10:37:21.590" />
+    <publish-date date="2026-02-09T10:40:33.653" />
+    <publish-date date="2026-02-09T10:40:35.957" />
+    <publish-date date="2026-02-09T10:42:10.280" />
+    <publish-date date="2026-02-09T10:42:11.810" />
+    <publish-date date="2026-02-09T10:42:34.763" />
+    <publish-date date="2026-02-09T10:43:33.460" />
+    <publish-date date="2026-02-09T10:43:34.890" />
+    <publish-date date="2026-02-09T10:43:57.550" />
+    <publish-date date="2026-02-09T10:44:04.393" />
+    <publish-date date="2026-02-09T10:44:05.653" />
+    <publish-date date="2026-02-09T10:44:21.880" />
+    <publish-date date="2026-02-09T10:44:40.017" />
+    <publish-date date="2026-02-09T10:44:41.723" />
+    <publish-date date="2026-02-09T10:44:42.863" />
+    <publish-date date="2026-02-09T10:44:44.220" />
+    <publish-date date="2026-02-09T10:45:22.050" />
+    <publish-date date="2026-02-09T10:45:23.360" />
+    <publish-date date="2026-02-09T10:45:24.337" />
+    <publish-date date="2026-02-09T10:45:25.530" />
+    <publish-date date="2026-02-09T15:26:43.063" />
+    <publish-date date="2026-02-10T14:29:37.530" />
+    <publish-date date="2026-02-10T14:32:55.757" />
+    <publish-date date="2026-02-10T14:32:57.760" />
+    <publish-date date="2026-02-10T14:33:04.567" />
+    <publish-date date="2026-02-10T14:33:18.137" />
+    <publish-date date="2026-02-10T14:33:19.140" />
+    <publish-date date="2026-02-10T14:33:20.483" />
+    <publish-date date="2026-02-10T14:33:29.600" />
+    <publish-date date="2026-02-10T14:33:30.750" />
+    <publish-date date="2026-02-10T14:34:13.383" />
+    <publish-date date="2026-02-10T14:37:20.667" />
+    <publish-date date="2026-02-10T14:37:21.893" />
+    <publish-date date="2026-02-10T14:37:23.020" />
+    <publish-date date="2026-02-10T14:37:24.340" />
+    <publish-date date="2026-02-10T14:37:31.920" />
+    <publish-date date="2026-02-10T14:37:50.710" />
+    <publish-date date="2026-02-10T14:38:12.090" />
+    <publish-date date="2026-02-10T14:38:13.587" />
+    <publish-date date="2026-02-10T14:39:02.143" />
+    <publish-date date="2026-02-10T14:39:03.660" />
+    <publish-date date="2026-02-10T14:40:15.220" />
+    <publish-date date="2026-02-10T14:40:16.420" />
+    <publish-date date="2026-02-10T14:40:27.737" />
+    <publish-date date="2026-02-10T14:40:28.963" />
+    <publish-date date="2026-02-10T14:40:30.307" />
+    <publish-date date="2026-02-10T14:41:17.010" />
+    <publish-date date="2026-02-10T14:41:18.337" />
+    <publish-date date="2026-02-10T14:41:19.540" />
+    <publish-date date="2026-02-10T14:41:52.073" />
+    <publish-date date="2026-02-10T14:41:53.770" />
+    <publish-date date="2026-02-10T14:46:32.307" />
+  </publish-dates>
+  <meeting-details>
+    <updates>
+      <update-date date="2026-01-23T15:38:04.823" publish-date="2026-02-03T10:05:20.660">
+        <explanatory-notes doc-modified="False" />
+      </update-date>
+    </updates>
+    <committees>
+      <committee-name id="FA00">Committee on Foreign Affairs</committee-name>
+    </committees>
+    <meeting-date>
+      <calendar-date>2026-02-10</calendar-date>
+      <start-time>10:00:00</start-time>
+    </meeting-date>
+    <meeting-location>
+      <capitol-complex>
+        <room>2172</room>
+        <building>RHOB</building>
+      </capitol-complex>
+    </meeting-location>
+    <meeting-title>Syria at a Crossroads: U.S. Policy Challenges Post-Assad</meeting-title>
+  </meeting-details>
+  <meeting-documents>
+    <meeting-document type="SD" add-date="2026-02-02T20:12:43.333" remove-date="" publish-date="2026-02-03T10:05:20.660">
+      <description>Hearing Notice</description>
+      <updates>
+        <update-date date="2026-02-02T20:23:55.343" publish-date="2026-02-03T10:05:20.660">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>SD</doc-type>
+        <version-num>1</version-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260210/118891/HHRG-119-FA00-20260210-SD001.pdf" doc-type="PDF" add-date="2026-02-02T20:23:55.377" publish-date="2026-02-03T10:05:20.660" />
+      </files>
+    </meeting-document>
+    <meeting-document type="HM" add-date="2026-02-10T14:29:08.973" remove-date="" publish-date="2026-02-10T14:29:37.530">
+      <description>Member Attendance</description>
+      <updates>
+        <update-date date="2026-02-10T14:32:44.717" publish-date="2026-02-10T14:32:55.757">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>HM</doc-type>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260210/118891/HHRG-119-FA00-20260210-MbrRoster.pdf" doc-type="PDF" add-date="2026-02-10T14:32:44.750" publish-date="2026-02-10T14:29:37.530" />
+      </files>
+    </meeting-document>
+  </meeting-documents>
+</committee-meeting>

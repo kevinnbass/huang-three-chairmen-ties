@@ -1,0 +1,90 @@
+<?xml-stylesheet type='text/xsl' href='/xslt/cr-public.xslt'?>
+<committee-meeting congress-num="119" session-num="1" meeting-id="HHRG117889" meeting-type="HHRG" create-date="2025-02-06T19:11:55.370" orig-publish-date="2025-02-06T20:03:42.277" update-date="2025-02-13T14:01:45.930">
+  <current-status>S</current-status>
+  <language>en-us</language>
+  <copyright>Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain.</copyright>
+  <publish-dates>
+    <publish-date date="2025-02-06T20:03:42.277" />
+    <publish-date date="2025-02-07T14:05:56.793" />
+    <publish-date date="2025-02-07T14:29:55.823" />
+    <publish-date date="2025-02-07T19:49:19.847" />
+    <publish-date date="2025-02-11T10:17:33.240" />
+    <publish-date date="2025-02-11T22:47:37.300" />
+    <publish-date date="2025-02-12T10:21:01.923" />
+    <publish-date date="2025-02-13T00:26:43.510" />
+    <publish-date date="2025-02-13T00:26:47.860" />
+    <publish-date date="2025-02-13T00:30:14.433" />
+    <publish-date date="2025-02-13T14:01:45.930" />
+  </publish-dates>
+  <meeting-details>
+    <updates>
+      <update-date date="2025-02-06T19:53:14.577" publish-date="2025-02-06T20:03:42.277">
+        <explanatory-notes doc-modified="False" />
+      </update-date>
+    </updates>
+    <committees>
+      <committee-name id="FA00">Committee on Foreign Affairs</committee-name>
+    </committees>
+    <meeting-date>
+      <calendar-date>2025-02-13</calendar-date>
+      <start-time>08:30:00</start-time>
+    </meeting-date>
+    <meeting-location>
+      <capitol-complex>
+        <room>2172</room>
+        <building>RHOB</building>
+      </capitol-complex>
+    </meeting-location>
+    <meeting-title>The USAID Betrayal</meeting-title>
+  </meeting-details>
+  <meeting-documents>
+    <meeting-document type="SD" add-date="2025-02-06T19:39:02.603" remove-date="" publish-date="2025-02-06T20:03:42.277">
+      <description>Hearing Notice</description>
+      <updates>
+        <update-date date="2025-02-06T19:40:45.110" publish-date="2025-02-06T20:03:42.277">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2025-02-06T19:42:35.610" publish-date="2025-02-06T20:03:42.277">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2025-02-06T19:58:46.940" publish-date="2025-02-06T20:03:42.277">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2025-02-06T20:00:38.707" publish-date="2025-02-06T20:03:42.277">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2025-02-07T14:05:46.407" publish-date="">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2025-02-07T14:28:48.720" publish-date="">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2025-02-07T14:29:43.380" publish-date="">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2025-02-07T19:47:02.840" publish-date="">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>SD</doc-type>
+        <version-num>1</version-num>
+        <update-num>6</update-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20250213/117889/HHRG-119-FA00-20250213-SD001-U6.pdf" doc-type="PDF" add-date="2025-02-07T19:47:02.873" publish-date="2025-02-06T20:03:42.277" />
+      </files>
+    </meeting-document>
+    <meeting-document type="HM" add-date="2025-02-13T14:01:28.403" remove-date="" publish-date="2025-02-13T14:01:45.930">
+      <description>Member Attendance</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>HM</doc-type>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20250213/117889/HHRG-119-FA00-20250213-MbrRoster.pdf" doc-type="PDF" add-date="2025-02-13T14:01:28.437" publish-date="2025-02-13T14:01:45.930" />
+      </files>
+    </meeting-document>
+  </meeting-documents>
+</committee-meeting>

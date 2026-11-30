@@ -1,0 +1,488 @@
+<?xml-stylesheet type='text/xsl' href='/xslt/cr-public.xslt'?>
+<committee-meeting congress-num="119" session-num="1" meeting-id="HMKP118127" meeting-type="HMKP" create-date="2025-04-02T13:10:04.503" orig-publish-date="2025-04-02T13:31:01.520" update-date="2025-04-09T17:35:23.897">
+  <current-status>S</current-status>
+  <language>en-us</language>
+  <copyright>Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain.</copyright>
+  <publish-dates>
+    <publish-date date="2025-04-02T13:31:01.520" />
+    <publish-date date="2025-04-02T15:50:31.047" />
+    <publish-date date="2025-04-02T15:54:54.820" />
+    <publish-date date="2025-04-04T13:50:22.450" />
+    <publish-date date="2025-04-04T20:40:34.533" />
+    <publish-date date="2025-04-05T16:47:44.877" />
+    <publish-date date="2025-04-07T08:48:09.077" />
+    <publish-date date="2025-04-07T09:46:23.770" />
+    <publish-date date="2025-04-07T16:02:33.313" />
+    <publish-date date="2025-04-07T19:09:46.860" />
+    <publish-date date="2025-04-08T10:21:36.320" />
+    <publish-date date="2025-04-08T14:47:59.920" />
+    <publish-date date="2025-04-08T18:55:48.743" />
+    <publish-date date="2025-04-08T20:43:19.230" />
+    <publish-date date="2025-04-08T21:53:58.580" />
+    <publish-date date="2025-04-08T22:08:39.830" />
+    <publish-date date="2025-04-08T22:08:43.287" />
+    <publish-date date="2025-04-08T22:08:44.920" />
+    <publish-date date="2025-04-08T22:08:53.873" />
+    <publish-date date="2025-04-08T22:08:55.150" />
+    <publish-date date="2025-04-08T22:09:07.740" />
+    <publish-date date="2025-04-08T22:09:09.417" />
+    <publish-date date="2025-04-08T22:15:16.493" />
+    <publish-date date="2025-04-09T02:25:35.980" />
+    <publish-date date="2025-04-09T07:51:39.500" />
+    <publish-date date="2025-04-09T07:51:41.417" />
+    <publish-date date="2025-04-09T07:51:43.263" />
+    <publish-date date="2025-04-09T09:37:33.187" />
+    <publish-date date="2025-04-09T10:35:09.393" />
+    <publish-date date="2025-04-09T10:38:57.807" />
+    <publish-date date="2025-04-09T11:33:07.007" />
+    <publish-date date="2025-04-09T16:26:00.060" />
+    <publish-date date="2025-04-09T17:06:52.710" />
+    <publish-date date="2025-04-09T17:35:23.897" />
+  </publish-dates>
+  <meeting-details>
+    <committees>
+      <committee-name id="FA00">Committee on Foreign Affairs</committee-name>
+    </committees>
+    <meeting-date>
+      <calendar-date>2025-04-09</calendar-date>
+      <start-time>10:00:00</start-time>
+    </meeting-date>
+    <meeting-location>
+      <capitol-complex>
+        <room>2172</room>
+        <building>RHOB</building>
+      </capitol-complex>
+    </meeting-location>
+    <meeting-title>Various Measures</meeting-title>
+  </meeting-details>
+  <meeting-documents>
+    <meeting-document type="SD" add-date="2025-04-02T13:10:36.087" remove-date="" publish-date="2025-04-02T13:31:01.520">
+      <description>Markup Notice</description>
+      <updates>
+        <update-date date="2025-04-04T20:40:21.467" publish-date="2025-04-07T16:02:33.313">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2025-04-07T09:46:13.503" publish-date="2025-04-07T16:02:33.313">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>SD</doc-type>
+        <version-num>1</version-num>
+        <update-num>2</update-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20250409/118127/HMKP-119-FA00-20250409-SD001-U2.pdf" doc-type="PDF" add-date="2025-04-07T09:46:13.517" publish-date="2025-04-02T13:31:01.520" />
+      </files>
+    </meeting-document>
+    <meeting-document type="BR" add-date="2025-04-02T13:11:45.680" remove-date="" publish-date="2025-04-02T13:31:01.520">
+      <description>H.R. 747, To impose sanctions with respect to Chinese producers of synthetic opioids and opioid precursors, to hold Chinese officials accountable for the spread of illicit fentanyl, and for other purposes.</description>
+      <legis-num>747</legis-num>
+      <filename-metadata>
+        <legis-num>747</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>BR</doc-type>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20250409/118127/BILLS-119747ih.pdf" doc-type="PDF" add-date="2025-04-02T13:11:45.693" publish-date="2025-04-02T13:31:01.520" />
+      </files>
+    </meeting-document>
+    <meeting-document type="BR" add-date="2025-04-02T13:12:12.433" remove-date="" publish-date="2025-04-02T13:31:01.520">
+      <description>H.R. 1998, To require the imposition of sanctions with respect to foreign persons engaged in piracy, and for other purposes.</description>
+      <legis-num>1998</legis-num>
+      <filename-metadata>
+        <legis-num>1998</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>BR</doc-type>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20250409/118127/BILLS-1191998ih.pdf" doc-type="PDF" add-date="2025-04-02T13:12:12.450" publish-date="2025-04-02T13:31:01.520" />
+      </files>
+    </meeting-document>
+    <meeting-document type="BR" add-date="2025-04-02T13:12:44.427" remove-date="" publish-date="2025-04-02T13:31:01.520">
+      <description>H.R. 2635, To support the human rights of Uyghurs and members of other minority groups residing primarily in the Xinjiang Uyghur Autonomous Region and safeguard their distinct identity, and for other purposes.</description>
+      <legis-num>2635</legis-num>
+      <updates>
+        <update-date date="2025-04-02T15:50:24.917" publish-date="2025-04-02T15:50:31.047">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2025-04-04T13:49:00.470" publish-date="2025-04-04T13:50:22.450">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2025-04-07T16:01:55.550" publish-date="2025-04-07T16:02:33.313">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-num>2635</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>BR</doc-type>
+        <update-num>2</update-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20250409/118127/BILLS-1192635ih-U2.pdf" doc-type="PDF" add-date="2025-04-07T16:01:55.563" publish-date="2025-04-02T13:31:01.520" />
+      </files>
+    </meeting-document>
+    <meeting-document type="BR" add-date="2025-04-02T13:13:11.803" remove-date="" publish-date="2025-04-02T13:31:01.520">
+      <description>H.R. 2619, To require a report on sanctions under the Robert Levinson Hostage Recovery and Hostage-Taking Accountability Act, and for other purposes.</description>
+      <legis-num>2619</legis-num>
+      <updates>
+        <update-date date="2025-04-04T13:48:13.070" publish-date="2025-04-04T13:50:22.450">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2025-04-07T16:02:06.440" publish-date="2025-04-07T16:02:33.313">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-num>2619</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>BR</doc-type>
+        <update-num>2</update-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20250409/118127/BILLS-1192619ih-U2.pdf" doc-type="PDF" add-date="2025-04-07T16:02:06.457" publish-date="2025-04-02T13:31:01.520" />
+      </files>
+    </meeting-document>
+    <meeting-document type="BR" add-date="2025-04-02T13:13:29.590" remove-date="" publish-date="2025-04-02T13:31:01.520">
+      <description>H.R. 1422, To impose sanctions with respect to persons engaged in logistical transactions and sanctions evasion relating to oil, gas, liquefied natural gas, and related petrochemical products from the Islamic Republic of Iran, and for other purposes.</description>
+      <legis-num>1422</legis-num>
+      <filename-metadata>
+        <legis-num>1422</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>BR</doc-type>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20250409/118127/BILLS-1191422ih.pdf" doc-type="PDF" add-date="2025-04-02T13:13:29.603" publish-date="2025-04-02T13:31:01.520" />
+      </files>
+    </meeting-document>
+    <meeting-document type="BR" add-date="2025-04-02T13:13:54.317" remove-date="" publish-date="2025-04-02T13:31:01.520">
+      <description>H.R. 2503, To require the development of a strategy to eliminate the availability to foreign adversaries of goods and technologies capable of supporting undersea cables, and for other purposes.</description>
+      <legis-num>2503</legis-num>
+      <updates>
+        <update-date date="2025-04-04T13:47:28.487" publish-date="2025-04-04T13:50:22.450">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2025-04-05T16:45:06.827" publish-date="2025-04-07T16:02:33.313">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2025-04-05T16:48:44.570" publish-date="2025-04-07T16:02:33.313">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2025-04-07T16:02:18.413" publish-date="2025-04-07T16:02:33.313">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-num>2503</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>BR</doc-type>
+        <update-num>3</update-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20250409/118127/BILLS-1192503ih-U3.pdf" doc-type="PDF" add-date="2025-04-07T16:02:18.430" publish-date="2025-04-02T13:31:01.520" />
+      </files>
+    </meeting-document>
+    <meeting-document type="BR" add-date="2025-04-02T13:14:22.020" remove-date="" publish-date="2025-04-02T13:31:01.520">
+      <description>H.R. 2683, To provide for control of remote access of items under the Export Control Reform Act of 2018.</description>
+      <legis-num>2683</legis-num>
+      <updates>
+        <update-date date="2025-04-07T19:09:38.430" publish-date="2025-04-08T14:47:59.920">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2025-04-08T10:21:24.713" publish-date="2025-04-08T14:47:59.920">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-num>2683</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>BR</doc-type>
+        <update-num>1</update-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20250409/118127/BILLS-119----ih-U1.pdf" doc-type="PDF" add-date="2025-04-07T19:09:38.460" publish-date="2025-04-02T13:31:01.520" />
+      </files>
+    </meeting-document>
+    <meeting-document type="BR" add-date="2025-04-02T13:14:35.400" remove-date="" publish-date="2025-04-02T13:31:01.520">
+      <description>H.R. 2643, To require the Secretary of State to submit an annual report to Congress regarding the ties between criminal gangs and political and economic elites in Haiti and impose sanctions on political and economic elites involved in such criminal activities.</description>
+      <legis-num>2643</legis-num>
+      <updates>
+        <update-date date="2025-04-04T13:48:39.540" publish-date="2025-04-04T13:50:22.450">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2025-04-07T16:01:38.750" publish-date="2025-04-07T16:02:33.313">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-num>2643</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>BR</doc-type>
+        <update-num>2</update-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20250409/118127/BILLS-1192643ih-U2.pdf" doc-type="PDF" add-date="2025-04-07T16:01:38.767" publish-date="2025-04-02T13:31:01.520" />
+      </files>
+    </meeting-document>
+    <meeting-document type="BR" add-date="2025-04-02T15:54:46.563" remove-date="" publish-date="2025-04-02T15:54:54.820">
+      <description>Jackson Amendment in the Nature of a Substitute to H.R. 1998, To require the imposition of sanctions with respect to foreign persons engaged in piracy, and for other purposes.</description>
+      <legis-num>ANS to 1998</legis-num>
+      <updates>
+        <update-date date="2025-04-09T02:25:21.703" publish-date="2025-04-09T07:51:39.500">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-num>ANS to 1998</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>BR</doc-type>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20250409/118127/BILLS-119ANSto1998ih.pdf" doc-type="PDF" add-date="2025-04-02T15:54:46.580" publish-date="2025-04-02T15:54:54.820" />
+      </files>
+    </meeting-document>
+    <meeting-document type="BR" add-date="2025-04-04T13:50:14.083" remove-date="" publish-date="2025-04-04T13:50:22.450">
+      <description>Barr Amendment in the Nature of a Substitute to H.R. 747, To impose sanctions with respect to Chinese producers of synthetic opioids and opioid precursors, to hold Chinese officials accountable for the spread of illicit fentanyl, and for other purposes.</description>
+      <legis-num>747 ANS</legis-num>
+      <updates>
+        <update-date date="2025-04-07T08:47:12.330" publish-date="2025-04-07T16:02:33.313">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2025-04-09T02:24:58.157" publish-date="2025-04-09T07:51:39.500">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-num>747 ANS</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>BR</doc-type>
+        <update-num>1</update-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20250409/118127/BILLS-119747ANSih-U1.pdf" doc-type="PDF" add-date="2025-04-07T08:47:12.360" publish-date="2025-04-04T13:50:22.450" />
+      </files>
+    </meeting-document>
+    <meeting-document type="BR" add-date="2025-04-05T16:43:40.933" remove-date="" publish-date="2025-04-07T16:02:33.313">
+      <description>H.R. 260, To require a strategy to oppose financial or material support by foreign countries and nongovernmental organizations to the Taliban, and for other purposes.</description>
+      <legis-num>260</legis-num>
+      <filename-metadata>
+        <legis-num>260</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>BR</doc-type>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20250409/118127/BILLS-119260ih.pdf" doc-type="PDF" add-date="2025-04-05T16:43:40.963" publish-date="2025-04-07T16:02:33.313" />
+      </files>
+    </meeting-document>
+    <meeting-document type="BR" add-date="2025-04-07T08:47:54.660" remove-date="" publish-date="2025-04-07T08:48:09.077">
+      <description>Lawler Amendment in the Nature of a Substitute to H.R. 1422, To impose sanctions with respect to persons engaged in logistical transactions and sanctions evasion relating to oil, gas, liquefied natural gas, and related petrochemical products from the Islamic Republic of Iran, and for other purposes.</description>
+      <legis-num>1422 ANS</legis-num>
+      <updates>
+        <update-date date="2025-04-09T02:24:27.827" publish-date="2025-04-09T07:51:39.500">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-num>1422 ANS</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>BR</doc-type>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20250409/118127/BILLS-1191422ANSih.pdf" doc-type="PDF" add-date="2025-04-07T08:47:54.677" publish-date="2025-04-07T08:48:09.077" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2025-04-08T10:21:12.067" remove-date="" publish-date="2025-04-08T10:21:36.320">
+      <description>Lawler Amendment in the Nature of a Substitute to H.R. 2683.</description>
+      <legis-num>2683</legis-num>
+      <filename-metadata>
+        <legis-num>2683</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>L000599</bioguideID>
+        <amdt-num>-</amdt-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20250409/118127/BILLS-119-2683-L000599-Amdt--.pdf" doc-type="PDF" add-date="2025-04-08T10:21:12.097" publish-date="2025-04-08T10:21:36.320" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2025-04-08T14:47:51.027" remove-date="" publish-date="2025-04-08T14:47:59.920">
+      <description>Meeks Amendment in the Nature of a Substitute #22 to H.R. 260.</description>
+      <legis-num>260</legis-num>
+      <updates>
+        <update-date date="2025-04-08T23:38:52.520" publish-date="2025-04-09T07:51:39.500">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-num>260</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>M001137</bioguideID>
+        <amdt-num>22</amdt-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20250409/118127/BILLS-119-260-M001137-Amdt-22.pdf" doc-type="PDF" add-date="2025-04-08T14:47:51.043" publish-date="2025-04-08T14:47:59.920" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2025-04-08T18:55:35.190" remove-date="" publish-date="2025-04-08T18:55:48.743">
+      <description>Keating Amendment #16 to H.R. 260</description>
+      <legis-num>260 updated</legis-num>
+      <updates>
+        <update-date date="2025-04-09T10:34:51.893" publish-date="2025-04-09T10:38:57.807">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2025-04-09T10:36:52.160" publish-date="2025-04-09T10:38:57.807">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2025-04-09T11:32:53.710" publish-date="2025-04-09T16:26:00.060">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-num>260 updated</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>K000375</bioguideID>
+        <amdt-num>16</amdt-num>
+        <update-num>1</update-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20250409/118127/BILLS-119-260-K000375-Amdt-16-U1.pdf" doc-type="PDF" add-date="2025-04-09T10:34:51.907" publish-date="2025-04-08T18:55:48.743" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2025-04-08T20:43:04.827" remove-date="" publish-date="2025-04-08T22:08:39.830">
+      <description>Kamlager-Dove Amendment #1 to H.R. 260</description>
+      <legis-num>260</legis-num>
+      <filename-metadata>
+        <legis-num>260</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>K000400</bioguideID>
+        <amdt-num>1</amdt-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20250409/118127/BILLS-119-260-K000400-Amdt-1.pdf" doc-type="PDF" add-date="2025-04-08T20:43:04.857" publish-date="2025-04-08T22:08:39.830" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2025-04-08T21:53:48.603" remove-date="" publish-date="2025-04-08T22:08:39.830">
+      <description>Johnson Amendment #2 to H.R. 260</description>
+      <legis-num>260</legis-num>
+      <filename-metadata>
+        <legis-num>260</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>J000310</bioguideID>
+        <amdt-num>2</amdt-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20250409/118127/BILLS-119-260-J000310-Amdt-2.pdf" doc-type="PDF" add-date="2025-04-08T21:53:48.650" publish-date="2025-04-08T22:08:39.830" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2025-04-09T07:50:57.800" remove-date="" publish-date="2025-04-09T07:51:39.500">
+      <description>Lawler Amendment in the Nature of a Substitute to H.R. 1422 (revised)</description>
+      <legis-num>1422</legis-num>
+      <filename-metadata>
+        <legis-num>1422</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>L000599</bioguideID>
+        <amdt-num>---</amdt-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20250409/118127/BILLS-119-1422-L000599-Amdt----.pdf" doc-type="PDF" add-date="2025-04-09T07:50:57.817" publish-date="2025-04-09T07:51:39.500" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2025-04-09T09:37:19.793" remove-date="" publish-date="2025-04-09T09:37:33.187">
+      <description>Jacobs Amendment #24 to H.R. 2619</description>
+      <legis-num>2619</legis-num>
+      <filename-metadata>
+        <legis-num>2619</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>J000305</bioguideID>
+        <amdt-num>24</amdt-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20250409/118127/BILLS-119-2619-J000305-Amdt-24.pdf" doc-type="PDF" add-date="2025-04-09T09:37:19.810" publish-date="2025-04-09T09:37:33.187" />
+      </files>
+    </meeting-document>
+    <meeting-document type="SD" add-date="2025-04-09T16:25:46.210" remove-date="" publish-date="2025-04-09T16:26:00.060">
+      <description>Markup Summary</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>SD</doc-type>
+        <version-num>1</version-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20250409/118127/HMKP-119-FA00-20250409-SD001.pdf" doc-type="PDF" add-date="2025-04-09T16:25:46.247" publish-date="2025-04-09T16:26:00.060" />
+      </files>
+    </meeting-document>
+    <meeting-document type="HM" add-date="2025-04-09T17:06:38.980" remove-date="" publish-date="2025-04-09T17:06:52.710">
+      <description>Member Attendance</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>HM</doc-type>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20250409/118127/HMKP-119-FA00-20250409-MbrRoster.pdf" doc-type="PDF" add-date="2025-04-09T17:06:38.997" publish-date="2025-04-09T17:06:52.710" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2025-04-09T17:32:59.857" remove-date="" publish-date="2025-04-09T17:35:23.897">
+      <description>To Report H.R. 2619</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>2</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20250409/118127/CRPT-119-FA00-Vote002-20250409.pdf" doc-type="PDF" add-date="2025-04-09T17:32:59.887" publish-date="2025-04-09T17:35:23.897" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2025-04-09T17:33:39.747" remove-date="" publish-date="2025-04-09T17:35:23.897">
+      <description>Jacobs Amendment #24 to H.R. 2619</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>1</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20250409/118127/CRPT-119-FA00-Vote001-20250409.pdf" doc-type="PDF" add-date="2025-04-09T17:33:39.780" publish-date="2025-04-09T17:35:23.897" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2025-04-09T17:34:11.473" remove-date="" publish-date="2025-04-09T17:35:23.897">
+      <description>To Report H.R. 2683 as amended</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>3</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20250409/118127/CRPT-119-FA00-Vote003-20250409.pdf" doc-type="PDF" add-date="2025-04-09T17:34:11.490" publish-date="2025-04-09T17:35:23.897" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2025-04-09T17:34:39.210" remove-date="" publish-date="2025-04-09T17:35:23.897">
+      <description>Meeks Amendment in the Nature of a Substitute #22 to H.R. 260</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>4</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20250409/118127/CRPT-119-FA00-Vote004-20250409.pdf" doc-type="PDF" add-date="2025-04-09T17:34:39.243" publish-date="2025-04-09T17:35:23.897" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2025-04-09T17:35:00.057" remove-date="" publish-date="2025-04-09T17:35:23.897">
+      <description>Johnson Amendment #2 to H.R. 260</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>5</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20250409/118127/CRPT-119-FA00-Vote005-20250409.pdf" doc-type="PDF" add-date="2025-04-09T17:35:00.090" publish-date="2025-04-09T17:35:23.897" />
+      </files>
+    </meeting-document>
+  </meeting-documents>
+</committee-meeting>

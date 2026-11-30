@@ -1,0 +1,53 @@
+<?xml-stylesheet type='text/xsl' href='/xslt/cr-public.xslt'?>
+<committee-meeting congress-num="119" session-num="1" meeting-id="HHRG117983" meeting-type="HHRG" create-date="2025-02-27T10:25:25.953" orig-publish-date="2025-02-27T10:25:32.970" update-date="2025-06-24T09:45:33.453">
+  <current-status>S</current-status>
+  <language>en-us</language>
+  <copyright>Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain.</copyright>
+  <publish-dates>
+    <publish-date date="2025-02-27T10:25:32.970" />
+    <publish-date date="2025-03-05T12:59:48.660" />
+    <publish-date date="2025-03-05T13:02:19.413" />
+    <publish-date date="2025-03-05T13:02:25.260" />
+    <publish-date date="2025-03-05T13:03:09.667" />
+    <publish-date date="2025-03-05T13:03:36.947" />
+    <publish-date date="2025-06-24T09:45:33.453" />
+  </publish-dates>
+  <meeting-details>
+    <committees>
+      <committee-name id="ZS00">Select Committee on the Strategic Competition Between the United States and the Chinese Communist Party</committee-name>
+    </committees>
+    <meeting-date>
+      <calendar-date>2025-03-05</calendar-date>
+      <start-time>09:15:00</start-time>
+    </meeting-date>
+    <meeting-location>
+      <capitol-complex>
+        <room>390</room>
+        <building>CHOB</building>
+      </capitol-complex>
+    </meeting-location>
+    <meeting-title>End the Typhoons: How to Deter Beijing's Cyber Actions and Enhance America's Lackluster Cyber Defenses</meeting-title>
+  </meeting-details>
+  <meeting-documents>
+    <meeting-document type="MS" add-date="2025-03-05T13:03:29.777" remove-date="" publish-date="2025-03-05T13:03:36.947">
+      <description>The Honorable Shontel M. Brown</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>MS</doc-type>
+        <bioguideID>B001313</bioguideID>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/ZS/ZS00/20250305/117983/HHRG-119-ZS00-MState-B001313-20250305.pdf" doc-type="PDF" add-date="2025-03-05T13:03:29.793" publish-date="2025-03-05T13:03:36.947" />
+      </files>
+    </meeting-document>
+    <meeting-document type="HT" add-date="2025-06-24T09:45:27.147" remove-date="" publish-date="2025-06-24T09:45:33.453">
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>HT</doc-type>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/ZS/ZS00/20250305/117983/HHRG-119-ZS00-Transcript-20250305.pdf" doc-type="PDF" add-date="2025-06-24T09:45:27.160" publish-date="2025-06-24T09:45:33.453" />
+      </files>
+    </meeting-document>
+  </meeting-documents>
+</committee-meeting>

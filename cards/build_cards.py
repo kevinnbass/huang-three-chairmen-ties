@@ -1,0 +1,154 @@
+"""Build the post's cards (one post of at most 20, all three chairmen) from the rows, then render them.
+
+    python3 build_cards.py [--only fn1,fn2 or NN-fn-unit] [--no-render] [--final] [--out DIR] [--check | --write-manifest]
+
+Writes <out>/post/NN-<card>-<unit>.html, <out>/post/png/*.png and <out>/story_post.tsv (n, card, unit, kicker, headline).
+--units is kept for the matrix gate only (the chairmen whose rows the post shows).
+--final refuses a card function that is missing or an event marked interim, and runs `gap-matrix gate` first (a chairman whose
+completeness matrix has an unchecked row is refused).
+"""
+import argparse, csv, importlib, os, shutil, subprocess, sys
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+import data as D
+
+MODULES = ['cards_core', 'cards_story', 'cards_ties', 'cards_money2']
+
+# One post of at most 20 cards: (card function, unit, teaser on the card BEFORE it, i.e. what this card is).
+POST = [
+    ('lead_three', 'all', None),
+    ('summons', 'all', 'What the chairmen asked of Huang'),
+    ('rivals', 'all', 'The two companies in this story'),
+    ('circle', 'all', 'Who is who'),
+    ('the_ads', 'all', 'The ads that praised two of them'),
+    ('who_paid', 'all', 'Who paid for the group behind the ads'),
+    # each chairman in the same order (reader 1, Nov 30): his gifts in order, his bills and the lobbying, his committee, its people
+    ('in_order', 'mast', 'Mast: the gifts in order'),
+    ('bill_lobbying', 'mast', 'Mast: his bills and the lobbying'),
+    ('committee', 'mast', 'Mast: his committee and its people'),
+    ('in_order', 'moolenaar', 'Moolenaar: the gifts in order'),
+    ('bill_lobbying', 'moolenaar', 'Moolenaar: his bills and the lobbying'),
+    ('committee', 'moolenaar', 'Moolenaar: Anthropic before his committee'),
+    ('people', 'moolenaar', 'Moolenaar: his committee’s people'),
+    ('in_order', 'crawford', 'Crawford: the gifts in order'),
+    ('bill_lobbying', 'crawford', 'Crawford: the lobbyists and his bills'),
+    ('said', 'all', 'What the three said'),
+    ('meets', 'all', 'The three side by side'),
+    ('every_side_three', 'all', 'Every side’s money, by the same rules'),
+    ('givers', 'all', 'The same people gave to all three'),
+    ('closing', 'all', 'What the records do not show, and the sources'),
+]
+assert len(POST) <= 20
+# cards that show gifts carry the fairness line ("A person's gift is that person's own money. A record shows a date, not a motive.")
+MONEY_CARDS = {'lead_three', 'in_order', 'every_side', 'every_side_three', 'givers', ('bill_lobbying', 'crawford')}   # closing: its headline says it
+
+
+def functions():
+    fns = {}
+    for m in MODULES:
+        try:
+            mod = importlib.import_module(m)
+        except ModuleNotFoundError:
+            continue
+        for k, v in vars(mod).items():
+            if callable(v) and getattr(v, '__module__', '') == m:
+                fns.setdefault(k, v)
+    return fns
+
+
+def placeholder(u, ctx, name):
+    import cards_core as C
+    return C.card(ctx, 'Pending', 'Card “%s” is not built yet' % name, '', '', nxt=ctx.get('nxt'))
+
+
+def build(only, out, final):
+    fns = functions()
+    if final:
+        missing = sorted({f for f, _, _ in POST if f not in fns})
+        if missing:
+            sys.exit('refused: no card function for %s' % ', '.join(missing))
+    N = len(POST)
+    os.makedirs(os.path.join(out, 'post'), exist_ok=True)
+    made, lines = [], ['n\tcard\tunit\tkicker\theadline']
+    for i, (name, u, _) in enumerate(POST):
+        nxt = POST[i + 1][2] if i + 1 < N else None
+        tag = '%02d-%s-%s' % (i + 1, name, u)
+        if only and name not in only and tag not in only:
+            continue
+        ctx = dict(unit=u, n=i + 1, N=N, nxt=nxt, fair=name in MONEY_CARDS or (name, u) in MONEY_CARDS)
+        res = fns[name](u, ctx) if name in fns else placeholder(u, ctx, name)
+        f = os.path.join(out, 'post', tag + '.html')
+        with open(f, 'w') as fh:
+            fh.write(res['html'])
+        made.append(f)
+        lines.append('%d\t%s\t%s\t%s\t%s' % (i + 1, name, u, res.get('kicker', ''), res.get('headline', '')))
+    if not only:
+        with open(os.path.join(out, 'story_post.tsv'), 'w') as fh:
+            fh.write('\n'.join(lines) + '\n')
+    return made
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument('--units', default='mast,moolenaar,crawford')
+    ap.add_argument('--only', default='')
+    ap.add_argument('--no-render', action='store_true')
+    ap.add_argument('--final', action='store_true')
+    ap.add_argument('--out', default=os.path.join(HERE, 'out'))
+    ap.add_argument('--check', action='store_true', help='rebuild in a temporary folder; exit 1 unless every card equals html_sha256.tsv')
+    ap.add_argument('--write-manifest', action='store_true', help='write html_sha256.tsv and story_post.tsv from a fresh build')
+    a = ap.parse_args()
+    units = [x for x in a.units.split(',') if x]
+    if a.final:
+        proj = os.path.dirname(HERE)
+        if shutil.which('gap-matrix') and os.path.exists(os.path.join(proj, '.gap-matrix.toml')):
+            r = subprocess.run(['gap-matrix', 'gate', '--project', proj] + sum([['--unit', u] for u in units], []))
+            if r.returncode:
+                sys.exit('refused: gap-matrix gate exit %d' % r.returncode)
+        else:
+            # the published repository: the completeness matrix as built (matrix/gap_matrix.tsv) must have no unchecked row
+            mp = os.path.join(proj, 'matrix', 'gap_matrix.tsv')
+            if not os.path.exists(mp):
+                sys.exit('refused: no completeness matrix at %s' % mp)
+            with open(mp, newline='') as f:
+                bad = [r for r in csv.DictReader(f, delimiter='\t') if r['status'] == 'unchecked' and r['key'] in units]
+            if bad:
+                sys.exit('refused: %d unchecked rows in %s' % (len(bad), mp))
+    only = set(x for x in a.only.split(',') if x)
+    if a.check or a.write_manifest:
+        # build into a temporary folder and compare with the shipped list of cards and the shipped fingerprints of their pages
+        # (embedded frame images set aside: their bytes change with the pillow version)
+        import hashlib, re, tempfile
+        with tempfile.TemporaryDirectory(prefix='nv13cards-') as tmp:
+            return check_or_write(a, tmp, hashlib, re)
+    made = build(only, a.out, a.final)
+    print('built %d cards' % len(made))
+    if not a.no_render and made:
+        from render import render
+        render(os.path.join(a.out, 'post', 'png'), sorted(made))
+
+
+def check_or_write(a, tmp, hashlib, re):
+    if True:
+        made = build(set(), tmp, a.final)
+        fp = {os.path.basename(f): hashlib.sha256(re.sub(r'data:image/png;base64,[A-Za-z0-9+/=]+', 'data:image/png;base64,',
+                                                         open(f).read()).encode()).hexdigest() for f in made}
+        man, st = os.path.join(HERE, 'html_sha256.tsv'), os.path.join(HERE, 'story_post.tsv')
+        if a.write_manifest:
+            with open(man, 'w') as fh:
+                fh.write(''.join('%s\t%s\n' % (h, n) for n, h in sorted(fp.items())))
+            import shutil as _sh
+            _sh.copyfile(os.path.join(tmp, 'story_post.tsv'), st)
+            print('wrote %s and %s (%d cards)' % (man, st, len(fp)))
+            return
+        want = dict(l.rstrip('\n').split('\t')[::-1] for l in open(man))
+        bad = sorted(n for n in set(want) | set(fp) if want.get(n) != fp.get(n))
+        same_story = open(os.path.join(tmp, 'story_post.tsv')).read() == open(st).read()
+        if bad or not same_story:
+            sys.exit('check: %d cards differ (%s); story list %s' % (len(bad), ', '.join(bad[:5]), 'same' if same_story else 'differs'))
+        print('check: %d cards rebuilt equal the shipped fingerprints; story list equal' % len(fp))
+
+
+if __name__ == '__main__':
+    main()

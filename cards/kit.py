@@ -1,0 +1,498 @@
+"""Card kit for the three-chairmen card sets: one page per card, 430 CSS px wide, rendered at 3x (1290 px).
+
+Type, palette and furniture follow the congress card sets (figures-alt/cards, Warner v14): Inter for text, Noto Serif for
+names, headlines and big numbers, the warm paper ground. Every component returns an HTML string; figures are inline SVG so a
+card is one self-contained file (fonts load from FONT_DIR).
+
+Colours (validated with the dataviz skill's validate_palette.js, light mode, on #FFFFFF and #FAF9F5):
+  ANTH  #C96442  Anthropic's side (its employees, its PAC, its lobbyists, Public First Action)
+  NET   #7A5BA6  groups Open Philanthropy or its related foundation funded, and their firms
+  INK   #3B4A5E  the member's own actions (bills, votes, letters, statements): a neutral ink, told apart by shape, never colour alone
+Nvidia is drawn in grey (#77736A) where it appears beside Anthropic: a comparison, labelled in words.
+"""
+import html, math, os, base64
+from datetime import date
+
+FONT_DIR = os.environ.get('CARD_FONT_DIR', '/usr/share/fonts')
+FONTS = {
+    ('Inter', 400): 'opentype/inter/Inter-Regular.otf', ('Inter', 500): 'opentype/inter/Inter-Medium.otf',
+    ('Inter', 600): 'opentype/inter/Inter-SemiBold.otf', ('Inter', 700): 'opentype/inter/Inter-Bold.otf',
+    ('Noto Serif', 400): 'truetype/noto/NotoSerif-Regular.ttf', ('Noto Serif', 700): 'truetype/noto/NotoSerif-Bold.ttf',
+}
+PAPER, WHITE, INKT, INK2, GREY, RULE, FAINT = '#FAF9F5', '#FFFFFF', '#141413', '#4A4843', '#77736A', '#E1DCD0', '#EEEBE2'
+ANTH, ANTH_D, ANTH_T = '#C96442', '#9A3E20', '#F8ECE6'
+NET, NET_D, NET_T = '#7A5BA6', '#5B4182', '#EFEAF6'
+INK, INK_T = '#3B4A5E', '#EEF1F4'
+NV = '#77736A'
+BOXW, CHARTW = 362, 372      # inner widths of .box (13 px padding) and .box.chart (8 px padding) on a 430 px card
+
+e = html.escape
+
+
+def font_css():
+    out = []
+    for (fam, w), rel in FONTS.items():
+        out.append("@font-face{font-family:'%s';font-weight:%d;font-style:normal;src:url('file://%s/%s');}" % (fam, w, FONT_DIR, rel))
+    return ''.join(out)
+
+
+CSS = r"""
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:430px;background:#FAF9F5;color:#141413;font-family:'Inter',system-ui,sans-serif;-webkit-font-smoothing:antialiased;text-rendering:geometricPrecision}
+body{padding:17px 20px 15px;display:flex;flex-direction:column;min-height:538px}
+body.lead{height:538px}
+svg{display:block;overflow:visible}
+b{font-weight:700}
+.mast{display:flex;justify-content:space-between;align-items:baseline;font-size:8.8px;letter-spacing:1.5px;font-weight:700;color:#77736A;text-transform:uppercase;padding-bottom:9px;border-bottom:1px solid #E1DCD0}
+.mast .pg{letter-spacing:0.6px;color:#4A4843}
+.who{margin-top:15px}
+.name{font-family:'Noto Serif',Georgia,serif;font-weight:700;font-size:28px;letter-spacing:-0.5px;line-height:1.1}
+.role{font-size:11.5px;color:#4A4843;margin-top:6px;line-height:1.35;font-weight:500}
+.hero{margin-top:20px;padding-left:13px;border-left:3px solid #C96442}
+.hero .n{font-family:'Noto Serif',Georgia,serif;font-weight:700;font-size:62px;letter-spacing:-2px;line-height:0.98}
+.hero .l{font-size:15.5px;font-weight:600;margin-top:8px;line-height:1.28}
+.hero .l em{font-style:normal;color:#9A3E20}
+.hero .s{font-size:11px;color:#4A4843;margin-top:6px;line-height:1.4}
+.pts{list-style:none;margin-top:16px;border-top:1px solid #E1DCD0;padding-top:2px}
+.pts li{position:relative;padding:8px 0 8px 15px;font-size:12.6px;line-height:1.42;color:#141413;border-bottom:1px solid #EEEBE2}
+.pts li:last-child{border-bottom:0}
+.pts li:before{content:"";position:absolute;left:0;top:14px;width:5.5px;height:5.5px;background:#C96442;border-radius:1px}
+.pts li.net:before{background:#7A5BA6}
+.pts li.ink:before{background:#3B4A5E}
+.ph{margin-top:12px}
+.ph .k{font-size:9.2px;letter-spacing:1.2px;text-transform:uppercase;font-weight:700;color:#9A3E20}
+.ph .k.net{color:#5B4182} .ph .k.ink{color:#3B4A5E}
+.ph h2{font-family:'Noto Serif',Georgia,serif;font-weight:700;font-size:20.5px;line-height:1.18;letter-spacing:-0.3px;margin-top:5px}
+.ph .dk{font-size:12.2px;line-height:1.45;color:#4A4843;margin-top:7px}
+.ph .dk b{color:#141413}
+.box{background:#FFFFFF;border:1px solid #E1DCD0;border-radius:9px;padding:12px 13px 10px;margin-top:11px}
+.box.chart{padding:10px 8px 6px}
+.box.flush{padding:0;overflow:hidden}
+.sec{font-size:9.2px;letter-spacing:1.1px;text-transform:uppercase;font-weight:700;color:#77736A;margin-bottom:7px}
+.note{font-size:10.6px;line-height:1.46;color:#4A4843;margin-top:8px}
+.note b{color:#141413}
+.foot{margin-top:auto;padding-top:9px;border-top:1px solid #E1DCD0;font-size:9.2px;line-height:1.45;color:#77736A}
+.foot b{color:#4A4843;font-weight:600}
+.next{display:flex;justify-content:space-between;gap:10px;align-items:baseline;margin-top:5px;font-size:9.4px;color:#4A4843;font-weight:600}
+.next .nx{color:#9A3E20;text-align:right}
+.gap{flex:1 1 auto;min-height:10px}
+.feed{list-style:none;position:relative;margin-left:4px}
+.feed:before{content:"";position:absolute;left:3.5px;top:8px;bottom:10px;width:1.2px;background:#E1DCD0}
+.feed li{position:relative;padding:0 0 8px 17px;display:grid;grid-template-columns:88px 1fr auto;gap:0 7px;align-items:baseline}
+.feed li:last-child{padding-bottom:0}
+.feed li:before{content:"";position:absolute;left:0;top:3px;width:8px;height:8px;border-radius:50%;background:#FFFFFF;border:1.8px solid #3B4A5E}
+.feed li.anth:before{background:#C96442;border-color:#C96442}
+.feed li.anthring:before{background:#FFFFFF;border-color:#C96442}
+.feed li.net:before{background:#7A5BA6;border-color:#7A5BA6}
+.feed li.pfa:before{border-color:#9A3E20;background:#F8ECE6;border-radius:2px}
+.feed li.nv:before{border-color:#77736A;background:#EEEBE2}
+.feed .d{font-size:10.2px;font-weight:700;color:#4A4843;line-height:1.4}
+.feed .x{font-size:11.4px;line-height:1.38}
+.feed .v{font-size:11.4px;font-weight:700;white-space:nowrap;text-align:right;color:#9A3E20}
+.feed .v.net{color:#5B4182}
+.feed .v small{display:block;font-size:8.6px;font-weight:500;color:#77736A}
+.tg{display:inline-block;font-size:7.4px;letter-spacing:0.6px;font-weight:700;padding:1.2px 4px;border-radius:3px;margin-right:5px;vertical-align:1.2px;background:#EEF1F4;color:#3B4A5E;text-transform:uppercase}
+.tg.anth{background:#F8ECE6;color:#9A3E20} .tg.net{background:#EFEAF6;color:#5B4182} .tg.nv{background:#EEEBE2;color:#4A4843}
+.q{font-family:'Noto Serif',Georgia,serif;font-size:15px;line-height:1.42;color:#141413;padding-left:12px;border-left:3px solid #C96442}
+.q.ink{border-left-color:#3B4A5E} .q.net{border-left-color:#7A5BA6} .q.nv{border-left-color:#77736A}
+.qs{font-size:10.2px;color:#4A4843;margin-top:5px;padding-left:15px;line-height:1.4}
+.qs b{color:#141413}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.tile{background:#FFFFFF;border:1px solid #E1DCD0;border-radius:8px;padding:9px 10px}
+.tile .tn{font-family:'Noto Serif',Georgia,serif;font-weight:700;font-size:24px;letter-spacing:-0.6px;line-height:1.05}
+.tile .tn.anth{color:#9A3E20} .tile .tn.net{color:#5B4182}
+.tile .tl{font-size:10.4px;line-height:1.38;color:#4A4843;margin-top:4px}
+.frames{display:grid;grid-template-columns:1fr 1fr;gap:5px}
+.frames img{width:100%;display:block;border-radius:4px;border:1px solid #E1DCD0}
+.cap{font-size:9.4px;color:#77736A;line-height:1.35;margin-top:4px}
+.kv{display:grid;grid-template-columns:auto 1fr;gap:3px 10px;font-size:11.2px;line-height:1.35;align-items:baseline}
+.kv dt{color:#77736A;font-size:9.4px;letter-spacing:0.6px;text-transform:uppercase;font-weight:700}
+.kv dd{color:#141413}
+.hl{background:linear-gradient(transparent 58%,#F8ECE6 58%)}
+.feed .d,.feed .v,.tile .tn{font-variant-numeric:tabular-nums}   /* Inter's tabular figures also space out the hyphen: only number columns get them */
+"""
+
+
+def page(body, cls='card', title='card'):
+    return ('<!doctype html><html lang="en"><head><meta charset="utf-8"><title>%s</title><style>%s%s</style></head>'
+            '<body class="%s">%s</body></html>') % (e(title), font_css(), CSS, cls, body)
+
+
+def mast(left, n, total):
+    return '<div class="mast"><span>%s</span><span class="pg">%d / %d</span></div>' % (left, n, total)
+
+
+def head(kicker, headline, deck='', kcls=''):
+    out = '<div class="ph"><div class="k %s">%s</div><h2>%s</h2>' % (kcls, kicker, headline)
+    if deck:
+        out += '<div class="dk">%s</div>' % deck
+    return out + '</div>'
+
+
+def foot(sources, nxt=None, nxt_label='Next'):
+    out = '<div class="gap"></div><div class="foot">%s' % sources
+    if nxt:
+        out += '<div class="next"><span></span><span class="nx">%s → %s</span></div>' % (nxt_label, nxt)
+    return out + '</div>'
+
+
+def usd(v, cents=False):
+    v = float(v)
+    if cents and abs(v - round(v)) > 0.004:
+        return '${:,.2f}'.format(v)
+    return '${:,.0f}'.format(v)
+
+
+MONTHS = ['Jan.', 'Feb.', 'March', 'April', 'May', 'June', 'July', 'Aug.', 'Sept.', 'Oct.', 'Nov.', 'Dec.']
+
+
+def dfmt(iso, year=True):
+    y, m, d = (int(x) for x in iso[:10].split('-'))
+    s = '%s %d' % (MONTHS[m - 1], d)
+    return s + (', %d' % y if year else '')
+
+
+def d2(iso):
+    y, m, d = (int(x) for x in iso[:10].split('-'))
+    return date(y, m, d)
+
+
+# ---------------------------------------------------------------- SVG helpers
+def T(x, y, s, size=9, w=400, fill=INK2, anchor='start', halo=False, family='Inter', italic=False):
+    st = ' paint-order="stroke" stroke="#FFFFFF" stroke-width="3.2" stroke-linejoin="round"' if halo else ''
+    it = ' font-style="italic"' if italic else ''
+    return ('<text x="%.1f" y="%.1f" font-family="\'%s\',sans-serif" font-size="%.1f" font-weight="%d" fill="%s" '
+            'text-anchor="%s"%s%s>%s</text>') % (x, y, family, size, w, fill, anchor, st, it, e(s))
+
+
+def shape(kind, x, y, s=4.2, fill=INK, stroke=None, sw=1.2):
+    st = ' stroke="%s" stroke-width="%.1f"' % (stroke, sw) if stroke else ''
+    if kind == 'up':
+        return '<path d="M%.1f,%.1f L%.1f,%.1f L%.1f,%.1f Z" fill="%s"%s/>' % (x, y - s, x + s, y + s * .8, x - s, y + s * .8, fill, st)
+    if kind == 'down':
+        return '<path d="M%.1f,%.1f L%.1f,%.1f L%.1f,%.1f Z" fill="%s"%s/>' % (x, y + s, x + s, y - s * .8, x - s, y - s * .8, fill, st)
+    if kind == 'diamond':
+        return '<path d="M%.1f,%.1f L%.1f,%.1f L%.1f,%.1f L%.1f,%.1f Z" fill="%s"%s/>' % (x, y - s, x + s, y, x, y + s, x - s, y, fill, st)
+    if kind == 'square':
+        return '<rect x="%.1f" y="%.1f" width="%.1f" height="%.1f" fill="%s"%s/>' % (x - s * .85, y - s * .85, s * 1.7, s * 1.7, fill, st)
+    if kind == 'star':
+        pts = []
+        for i in range(10):
+            r = s * 1.15 if i % 2 == 0 else s * 0.5
+            a = -math.pi / 2 + i * math.pi / 5
+            pts.append('%.1f,%.1f' % (x + r * math.cos(a), y + r * math.sin(a)))
+        return '<polygon points="%s" fill="%s"%s/>' % (' '.join(pts), fill, st)
+    if kind == 'cross':
+        a, b = s * 1.0, s * 0.36
+        d = ('M%.1f,%.1f h%.1f v%.1f h%.1f v%.1f h%.1f v%.1f h%.1f v%.1f h%.1f v%.1f Z' %
+             (x - b, y - a, 2 * b, a - b, a - b, 2 * b, -(a - b), a - b, -2 * b, -(a - b), -(a - b), -2 * b))
+        return '<path d="%s" fill="%s"%s/>' % (d, fill, st)
+    if kind == 'letter':
+        w, h = s * 1.0, s * 0.72
+        return ('<rect x="%.1f" y="%.1f" width="%.1f" height="%.1f" rx="0.8" fill="%s"/>'
+                '<path d="M%.1f,%.1f L%.1f,%.1f L%.1f,%.1f" fill="none" stroke="#FFFFFF" stroke-width="0.9"/>') % (
+            x - w, y - h, 2 * w, 2 * h, fill, x - w + 0.6, y - h + 0.6, x, y + 0.2, x + w - 0.6, y - h + 0.6)
+    if kind == 'doc':
+        return ('<rect x="%.1f" y="%.1f" width="%.1f" height="%.1f" rx="1" fill="#FFFFFF" stroke="%s" stroke-width="1.1"/>'
+                '<line x1="%.1f" y1="%.1f" x2="%.1f" y2="%.1f" stroke="%s" stroke-width="0.9"/>'
+                '<line x1="%.1f" y1="%.1f" x2="%.1f" y2="%.1f" stroke="%s" stroke-width="0.9"/>') % (
+            x - s * .8, y - s, s * 1.6, s * 2, fill, x - s * .45, y - s * .3, x + s * .45, y - s * .3, fill,
+            x - s * .45, y + s * .35, x + s * .45, y + s * .35, fill)
+    return '<circle cx="%.1f" cy="%.1f" r="%.1f" fill="%s"%s/>' % (x, y, s, fill, st)
+
+
+def legend_icon(kind, fill=INK):
+    return '<svg width="11" height="11" viewBox="-5.5 -5.5 11 11" style="display:inline-block;vertical-align:-1.5px">%s</svg>' % shape(kind, 0, 0, 3.6, fill)
+
+
+def legend(items):
+    """items: [(svg_icon_html, label)]"""
+    return ('<div style="display:flex;flex-wrap:wrap;gap:3px 11px;font-size:9.4px;line-height:1.3;color:#4A4843;margin:2px 4px 0">' +
+            ''.join('<span style="display:inline-flex;align-items:center;gap:4px">%s<span>%s</span></span>' % (ic, lb) for ic, lb in items) +
+            '</div>')
+
+
+class TimeAxis:
+    def __init__(self, a, b, x0, x1):
+        self.a, self.b, self.x0, self.x1 = d2(a), d2(b), x0, x1
+        self.span = (self.b - self.a).days
+
+    def x(self, iso):
+        return self.x0 + (self.x1 - self.x0) * (d2(iso) - self.a).days / self.span
+
+    def months(self):
+        y, m = self.a.year, self.a.month
+        while True:
+            d = date(y, m, 1)
+            if d > self.b:
+                break
+            if d >= self.a:
+                yield d
+            m += 1
+            if m == 13:
+                y, m = y + 1, 1
+
+
+def dot_timeline(lanes, a, b, width=372, label_months=True, window=None, events_top=(), money_lane=None, every=None):
+    """The set's dot timeline.
+
+    money_lane: dict(title, gifts=[(iso, usd, kind)], kinds: 'emp' dot, 'jfc' ring, 'pac' square, 'lob' diamond, 'net' purple dot)
+                plus running=True for the running-total step line.
+    lanes: [(title, [(iso, kind, fill, label_or_None, iso_end_or_None)])] — the member's and the others' dated actions.
+    events_top: [(iso, text, colour)] labelled with leader lines above the plot.
+    window: (iso_a, iso_b, label) shaded across the whole plot.
+    """
+    ax = TimeAxis(a, b, 40, width - 10)
+    if every is None:
+        every = 1 if ax.span <= 430 else 2
+    parts, y = [], 0
+    # labelled events above
+    top_h = 14 * len(events_top) + (6 if events_top else 0)
+    y = top_h
+    ev_lines = []
+    for i, (iso, text, col) in enumerate(events_top):
+        ty = 11 + 14 * i
+        x = ax.x(iso)
+        tw = len(text) * 9 * 0.56                     # Inter 600 at 9 px: about 0.56 em a character
+        anchor = 'end' if x > width * 0.5 else 'start'
+        if anchor == 'start' and x + 3 + tw > width:
+            anchor = 'end'
+        if anchor == 'end' and x - 3 - tw < 0:
+            anchor = 'start'
+        tx = x + (3 if anchor == 'start' else -3)
+        parts.append(T(tx, ty, text, 9, 600, col, anchor, halo=True))
+        ev_lines.append((x, ty + 3, col))
+    plot_top = y + 4
+    body = []
+    # money lane
+    if money_lane:
+        g = money_lane['gifts']
+        mx = max(v for _, v, _ in g) if g else 1
+        h = money_lane.get('height', 150)
+        body.append(('title', money_lane['title']))
+        lane_y0 = plot_top + 14
+        if money_lane.get('running'):
+            tot = sum(v for _, v, k in g if k in ('emp', 'jfc'))
+            run, pts = 0, [(ax.x(a), lane_y0 + 52)]
+            for iso, v, k in sorted(g):
+                if k not in ('emp', 'jfc'):
+                    continue
+                xx = ax.x(iso)
+                pts.append((xx, lane_y0 + 52 - 48 * run / tot))
+                run += v
+                pts.append((xx, lane_y0 + 52 - 48 * run / tot))
+            pts.append((ax.x(money_lane.get('run_end', b)), pts[-1][1]))
+            d = 'M' + ' L'.join('%.1f,%.1f' % p for p in pts)
+            parts.append('<path d="%s L%.1f,%.1f L%.1f,%.1f Z" fill="%s" fill-opacity="0.10"/>' % (d, pts[-1][0], lane_y0 + 52, pts[0][0], lane_y0 + 52, ANTH))
+            parts.append('<path d="%s" fill="none" stroke="%s" stroke-width="1.8"/>' % (d, ANTH))
+            parts.append(T(ax.x0, lane_y0 - 3, money_lane.get('run_label', 'Running total'), 9, 600, INK2))
+            parts.append(T(pts[-1][0], pts[-1][1] - 5, usd(tot), 10.5, 700, ANTH_D, 'end', halo=True, family='Noto Serif'))
+            dots_y = lane_y0 + 68
+        else:
+            dots_y = lane_y0 + 10
+        # dots: stack same-day gifts vertically
+        parts.append(T(ax.x0, dots_y - 2, money_lane.get('dot_label', 'Each gift, sized by amount'), 9, 600, INK2))
+        cy0 = dots_y + 16
+        placed = []                 # beeswarm: each dot drops to the first height where it touches no earlier dot
+        for iso, v, k in sorted(g, key=lambda t: (-t[1], t[0])):
+            r = max(2.6 + 7.5 * math.sqrt(v / mx), 4.2 if k in ('pac', 'lob', 'netpac') else 0)
+            xx = ax.x(iso)
+            cy = cy0 + r
+            while any((xx - px) ** 2 + (cy - py) ** 2 < (r + pr + 1.6) ** 2 for px, py, pr in placed):
+                cy += 1.0
+            placed.append((xx, cy, r))
+            if k in ('emp', 'jfc', 'net'):
+                col = NET if k == 'net' else ANTH
+                parts.append('<circle cx="%.1f" cy="%.1f" r="%.1f" fill="%s" stroke="#FFFFFF" stroke-width="1"/>' % (xx, cy, r, col))
+                if k == 'jfc':
+                    parts.append('<circle cx="%.1f" cy="%.1f" r="%.1f" fill="none" stroke="%s" stroke-width="1"/>' % (xx, cy, max(r - 2.6, 1.2), '#FFFFFF'))
+            elif k == 'pac':
+                parts.append(shape('square', xx, cy, r * 0.9, INKT))
+            elif k == 'lob':
+                parts.append(shape('diamond', xx, cy, r * 1.1, ANTH_D))
+            elif k == 'netpac':
+                parts.append(shape('square', xx, cy, r * 0.9, NET))
+        stack = {0: max([py + pr for px, py, pr in placed] + [cy0]) - cy0}
+        hmax = max(stack.values()) if stack else 20
+        y = cy0 + max(hmax, 24) + 8
+    else:
+        y = plot_top
+    # lanes
+    for title, items in lanes:
+        parts.append(T(ax.x0, y + 10, title, 9, 600, INK2))
+        ly = y + 24
+        parts.append('<line x1="%.1f" y1="%.1f" x2="%.1f" y2="%.1f" stroke="%s" stroke-width="0.8"/>' % (ax.x0, ly, ax.x1, ly, FAINT))
+        rows = {}
+        for it in items:
+            iso, kind, fill = it[0], it[1], it[2]
+            end = it[4] if len(it) > 4 else None
+            xx = ax.x(iso)
+            k = round(xx / 9)
+            off = rows.get(k, 0)
+            rows[k] = off + 11
+            if end:
+                x2 = ax.x(end)
+                parts.append('<rect x="%.1f" y="%.1f" width="%.1f" height="7" rx="2" fill="%s" fill-opacity="0.85"/>' % (xx, ly - 3.5 + off, max(x2 - xx, 3), fill))
+            else:
+                parts.append(shape(kind, xx, ly + off, 4.0, fill))
+        y = ly + max(rows.values() or [0]) + 8
+    plot_bottom = y
+    # window shading behind everything
+    if window:
+        wa, wb, wl = window
+        xa, xb = ax.x(wa), ax.x(wb)
+        parts.insert(0, '<rect x="%.1f" y="%.1f" width="%.1f" height="%.1f" fill="%s" fill-opacity="0.07"/>' % (xa, plot_top, max(xb - xa, 2), plot_bottom - plot_top, ANTH))
+        if wl:
+            parts.append(T(min(max((xa + xb) / 2, 60), width - 60), plot_top + 8, wl, 8.8, 700, ANTH_D, 'middle', halo=True))
+    # guide lines for top events
+    for x, ty, col in ev_lines:
+        parts.insert(0, '<line x1="%.1f" y1="%.1f" x2="%.1f" y2="%.1f" stroke="%s" stroke-width="0.9" stroke-dasharray="2 2.6" stroke-opacity="0.75"/>' % (x, ty, x, plot_bottom, col))
+    # grid + axis
+    grid = []
+    for d in ax.months():
+        xx = ax.x(d.isoformat())
+        grid.append('<line x1="%.1f" y1="%.1f" x2="%.1f" y2="%.1f" stroke="%s" stroke-width="%.1f"/>' % (xx, plot_top, xx, plot_bottom, RULE if d.month == 1 else FAINT, 0.9 if d.month == 1 else 0.6))
+    axis_y = plot_bottom + 4
+    grid.append('<line x1="%.1f" y1="%.1f" x2="%.1f" y2="%.1f" stroke="%s" stroke-width="1"/>' % (ax.x0, axis_y, ax.x1, axis_y, RULE))
+    for i, d in enumerate(ax.months()):
+        xx = ax.x(d.isoformat()) + (ax.x1 - ax.x0) * 15 / ax.span
+        if i % every == 0 and xx < ax.x1:
+            grid.append(T(xx, axis_y + 11, MONTHS[d.month - 1][:3], 8.2, 400, GREY, 'middle'))
+        if d.month == 1 or i == 0:
+            grid.append(T(xx, axis_y + 21, str(d.year), 8.4, 700, INK2, 'middle'))
+    total_h = axis_y + 26
+    return '<svg width="%d" height="%d" viewBox="0 0 %d %d" xmlns="http://www.w3.org/2000/svg">%s%s</svg>' % (
+        width, total_h, width, total_h, ''.join(grid), ''.join(parts))
+
+
+def hbars(rows, width=362, label_w=150, val_w=62, bar_h=9, gap=9, colour=ANTH):
+    """rows: [(label, value, value_text, colour or None, sublabel)]"""
+    mx = max(r[1] for r in rows) or 1
+    y, parts = 4, []
+    bw = width - label_w - val_w - 8
+    for lab, v, vt, col, sub in rows:
+        col = col or colour
+        parts.append(T(0, y + 9, lab, 10.6, 600, INKT))
+        if sub:
+            parts.append(T(0, y + 21, sub, 9, 400, GREY))
+        w = max(bw * v / mx, 2)
+        parts.append('<rect x="%.1f" y="%.1f" width="%.1f" height="%d" rx="2" fill="%s"/>' % (label_w, y + 2, w, bar_h, col))
+        parts.append(T(label_w + w + 5, y + 10, vt, 10.4, 700, INKT))
+        y += (bar_h + gap + (11 if sub else 4))
+    return '<svg width="%d" height="%d" viewBox="0 0 %d %d">%s</svg>' % (width, y, width, y, ''.join(parts))
+
+
+def img_data(path):
+    b = open(path, 'rb').read()
+    ext = os.path.splitext(path)[1].lower().strip('.')
+    mime = {'png': 'image/png', 'jpg': 'image/jpeg', 'jpeg': 'image/jpeg', 'webp': 'image/webp'}[ext]
+    return 'data:%s;base64,%s' % (mime, base64.b64encode(b).decode())
+
+
+def rank_strip(values, highlight, width=372, height=120, label_fmt=None, colour=ANTH, chamber='House'):
+    """values: list of (key, amount) for EVERY member of the chamber (zeros included), any order.
+    highlight: {key: label}. Bars sorted high to low; zero members drawn as a flat grey baseline run."""
+    vs = sorted(values, key=lambda kv: -kv[1])
+    n = len(vs)
+    mx = vs[0][1] or 1
+    x0, x1, base = 4, width - 4, height - 18
+    bw = (x1 - x0) / n
+    parts = []
+    nz = sum(1 for _, v in vs if v > 0)
+    for i, (k, v) in enumerate(vs):
+        x = x0 + i * bw
+        if v > 0:
+            h = max((base - 16) * math.sqrt(v / mx), 1.2)
+            col = colour if k in highlight else '#D9D3C6'
+            parts.append('<rect x="%.2f" y="%.1f" width="%.2f" height="%.1f" fill="%s"/>' % (x, base - h, max(bw - 0.25, 0.5), h, col))
+    parts.append('<line x1="%.1f" y1="%.1f" x2="%.1f" y2="%.1f" stroke="%s" stroke-width="1"/>' % (x0, base, x1, base, RULE))
+    zx = x0 + nz * bw
+    parts.append('<line x1="%.1f" y1="%.1f" x2="%.1f" y2="%.1f" stroke="%s" stroke-width="2.4"/>' % (zx, base, x1, base, '#CFC8B8'))
+    parts.append(T((zx + x1) / 2, base + 12, '%d received nothing' % (n - nz), 8.6, 600, GREY, 'middle'))
+    parts.append(T((x0 + zx) / 2, base + 12, '%d received something' % nz, 8.6, 600, GREY, 'middle'))
+    j = 0
+    for i, (k, v) in enumerate(vs):
+        if k in highlight:
+            x = x0 + i * bw + bw / 2
+            h = max((base - 16) * math.sqrt(v / mx), 1.2)
+            ly = 11 + 13 * j
+            j += 1
+            parts.append('<line x1="%.1f" y1="%.1f" x2="%.1f" y2="%.1f" stroke="%s" stroke-width="0.9"/>' % (x, base - h - 2, x, ly + 2, ANTH_D))
+            parts.append(T(x + 4, ly, highlight[k], 9.2, 700, ANTH_D, 'start', halo=True))
+    return '<svg width="%d" height="%d" viewBox="0 0 %d %d">%s</svg>' % (width, height, width, height, ''.join(parts))
+
+
+def quarter_grid(rows, quarters, width=362, cell=26):
+    """rows: [(label, sublabel, {quarter: [kinds...]}, colour)]; kinds 'in' (in-house, filled) or 'firm' (outlined).
+    One square per report, stacked inside its quarter's column."""
+    lw = 118
+    cw = (width - lw) / len(quarters)
+    parts, y = [], 16
+    for i, q in enumerate(quarters):
+        parts.append(T(lw + cw * i + cw / 2, 10, q, 8.6, 700, INK2, 'middle'))
+    for lab, sub, by_q, col in rows:
+        hmax = max([len(v) for v in by_q.values()] + [1])
+        rh = max(30, 10 * hmax + 12)
+        parts.append(T(0, y + 13, lab, 10.6, 700, INKT))
+        if sub:
+            parts.append(T(0, y + 25, sub, 9, 400, GREY))
+        for i, q in enumerate(quarters):
+            ks = by_q.get(q, [])
+            cx = lw + cw * i + cw / 2
+            for j, k in enumerate(ks):
+                yy = y + 4 + j * 10
+                if k == 'in':
+                    parts.append('<rect x="%.1f" y="%.1f" width="16" height="8" rx="1.5" fill="%s"/>' % (cx - 8, yy, col))
+                else:
+                    parts.append('<rect x="%.1f" y="%.1f" width="16" height="8" rx="1.5" fill="#FFFFFF" stroke="%s" stroke-width="1.2"/>' % (cx - 8, yy, col))
+            if not ks:
+                parts.append(T(cx, y + 12, '–', 9, 400, '#B8B2A6', 'middle'))
+        parts.append('<line x1="0" y1="%.1f" x2="%d" y2="%.1f" stroke="%s" stroke-width="0.8"/>' % (y + rh, width, y + rh, FAINT))
+        y += rh + 6
+    return '<svg width="%d" height="%d" viewBox="0 0 %d %d">%s</svg>' % (width, y, width, y, ''.join(parts))
+
+
+def vote_bar(yes, no, label, width=362, colour=INK):
+    tot = yes + no
+    w = width - 4
+    parts = ['<rect x="2" y="14" width="%.1f" height="14" rx="3" fill="%s"/>' % (w * yes / tot, colour),
+             '<rect x="%.1f" y="14" width="%.1f" height="14" rx="3" fill="#D9D3C6"/>' % (2 + w * yes / tot + 1.5, max(w * no / tot - 1.5, 2))]
+    parts.append(T(2, 10, label, 9.4, 700, INK2))
+    parts.append(T(6, 25, '%d yes' % yes, 9.4, 700, '#FFFFFF'))
+    parts.append(T(width - 4, 10, '%d no' % no, 9.4, 700, GREY, 'end'))
+    return '<svg width="%d" height="32" viewBox="0 0 %d 32">%s</svg>' % (width, width, ''.join(parts))
+
+
+def matrix_grid(rows, units, focus, width=388):
+    """rows: [(group, label, {unit: (mark, text)})], mark in 'a' (Anthropic side), 'w' (network), '' (none).
+    units: [(key, short name)]; focus: the unit whose column is emphasised."""
+    lw = 160
+    cw = (width - lw) / len(units)
+    parts, y = [], 0
+    for i, (k, nm) in enumerate(units):
+        cx = lw + cw * i + cw / 2
+        if k == focus:
+            parts.append('<rect x="%.1f" y="0" width="%.1f" height="{H}" rx="6" fill="%s" fill-opacity="0.07"/>' % (lw + cw * i + 2, cw - 4, ANTH))
+        parts.append(T(cx, 13, nm, 10, 700 if k == focus else 600, INKT if k == focus else INK2, 'middle'))
+    y = 22
+    last = None
+    for grp, lab, cells in rows:
+        if grp != last:
+            y += 6
+            col = {'anthropic': ANTH_D, 'pfa': ANTH_D, 'network': NET_D}.get(grp.split(':')[0], GREY)
+            parts.append(T(0, y + 8, grp.split(':', 1)[-1].upper(), 7.8, 700, col))
+            y += 12
+            last = grp
+        parts.append(T(0, y + 10, lab, 9.8, 500, INKT))
+        for i, (k, nm) in enumerate(units):
+            cx = lw + cw * i + cw / 2
+            mark, txt = cells.get(k, ('', ''))
+            if mark:
+                parts.append('<circle cx="%.1f" cy="%.1f" r="4.6" fill="%s"/>' % (cx - (0 if not txt else 0), y + 6.5, ANTH if mark == 'a' else NET))
+                if txt:
+                    parts.append(T(cx, y + 20, txt, 8.2, 600, INK2, 'middle'))
+            else:
+                parts.append(T(cx, y + 10, '–', 10, 400, '#B8B2A6', 'middle'))
+        y += 26 if any(c[1] for c in cells.values()) else 18
+    svg = ''.join(parts).replace('{H}', '%.1f' % (y + 2))
+    return '<svg width="%d" height="%.0f" viewBox="0 0 %d %.0f">%s</svg>' % (width, y + 4, width, y + 4, svg)

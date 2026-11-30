@@ -1,0 +1,66 @@
+<?xml-stylesheet type='text/xsl' href='/xslt/cr-public.xslt'?>
+<committee-meeting congress-num="119" session-num="2" meeting-id="HHRG119487" meeting-type="HHRG" create-date="2026-07-15T17:19:18.337" orig-publish-date="2026-07-15T17:20:49.513" update-date="2026-09-01T13:44:27.163">
+  <current-status>S</current-status>
+  <language>en-us</language>
+  <copyright>Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain.</copyright>
+  <publish-dates>
+    <publish-date date="2026-07-15T17:20:49.513" />
+    <publish-date date="2026-07-16T11:05:59.510" />
+    <publish-date date="2026-07-20T11:09:46.137" />
+    <publish-date date="2026-07-20T14:37:55.720" />
+    <publish-date date="2026-07-21T10:16:41.340" />
+    <publish-date date="2026-07-22T20:01:36.730" />
+    <publish-date date="2026-09-01T13:44:27.163" />
+  </publish-dates>
+  <meeting-details>
+    <subcommittees>
+      <committee-name id="FA13" parent-id="FA00" parent-name="Committee on Foreign Affairs">Middle East and North Africa Subcommittee</committee-name>
+    </subcommittees>
+    <meeting-date>
+      <calendar-date>2026-07-22</calendar-date>
+      <start-time>14:00:00</start-time>
+    </meeting-date>
+    <meeting-location>
+      <capitol-complex>
+        <room>2200</room>
+        <building>RHOB</building>
+      </capitol-complex>
+    </meeting-location>
+    <meeting-title>Building a New Regional Security Architecture: The Next Phase of the Abraham Accords</meeting-title>
+  </meeting-details>
+  <meeting-documents>
+    <meeting-document type="SD" add-date="2026-07-15T17:19:42.480" remove-date="" publish-date="2026-07-15T17:20:49.513">
+      <description>Hearing Notice</description>
+      <updates>
+        <update-date date="2026-07-16T11:04:38.710" publish-date="2026-07-16T11:05:59.510">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>SD</doc-type>
+        <version-num>1</version-num>
+        <update-num>1</update-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA13/20260722/119487/HHRG-119-FA13-20260722-SD001-U1.pdf" doc-type="PDF" add-date="2026-07-16T11:04:38.733" publish-date="2026-07-15T17:20:49.513" />
+      </files>
+    </meeting-document>
+    <meeting-document type="HM" add-date="2026-07-22T20:01:22.840" remove-date="" publish-date="2026-07-22T20:01:36.730">
+      <description>Member Attendance</description>
+      <updates>
+        <update-date date="2026-09-01T13:44:20.787" publish-date="">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>HM</doc-type>
+        <update-num>1</update-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA13/20260722/119487/HHRG-119-FA13-20260722-MbrRoster-U1.pdf" doc-type="PDF" add-date="2026-09-01T13:44:20.803" publish-date="2026-07-22T20:01:36.730" />
+      </files>
+    </meeting-document>
+  </meeting-documents>
+</committee-meeting>

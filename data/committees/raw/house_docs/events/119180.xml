@@ -1,0 +1,39 @@
+<?xml-stylesheet type='text/xsl' href='/xslt/cr-public.xslt'?>
+<committee-meeting congress-num="119" session-num="2" meeting-id="HHRG119180" meeting-type="HHRG" create-date="2026-04-10T12:50:09.043" orig-publish-date="2026-04-13T16:32:59.963" update-date="2026-04-13T16:32:59.963">
+  <current-status>S</current-status>
+  <language>en-us</language>
+  <copyright>Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain.</copyright>
+  <publish-dates>
+    <publish-date date="2026-04-13T16:32:59.963" />
+  </publish-dates>
+  <meeting-details>
+    <updates>
+      <update-date date="2026-04-10T12:50:39.193" publish-date="2026-04-13T16:32:59.963">
+        <explanatory-notes doc-modified="False" />
+      </update-date>
+      <update-date date="2026-04-10T13:07:06.423" publish-date="2026-04-13T16:32:59.963">
+        <explanatory-notes doc-modified="False" />
+      </update-date>
+      <update-date date="2026-04-10T13:22:01.283" publish-date="2026-04-13T16:32:59.963">
+        <explanatory-notes doc-modified="False" />
+      </update-date>
+      <update-date date="2026-04-13T13:54:03.740" publish-date="2026-04-13T16:32:59.963">
+        <explanatory-notes doc-modified="False" />
+      </update-date>
+    </updates>
+    <subcommittees>
+      <committee-name id="IG04" parent-id="IG00" parent-name="Permanent Select Committee on Intelligence">Subcommittee on Defense Intelligence and Overhead Architecture</committee-name>
+    </subcommittees>
+    <meeting-date>
+      <calendar-date>2026-04-22</calendar-date>
+      <start-time>11:30:00</start-time>
+    </meeting-date>
+    <meeting-location>
+      <capitol-complex>
+        <room>HVC-304</room>
+        <building>CAPITOL</building>
+      </capitol-complex>
+    </meeting-location>
+    <meeting-title>Fiscal Year 2027 Budget Request for the Defense Intelligence Agency, United States Cyber Command, and United States Special Operations Command (CLOSED)</meeting-title>
+  </meeting-details>
+</committee-meeting>

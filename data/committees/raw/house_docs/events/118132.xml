@@ -1,0 +1,45 @@
+<?xml-stylesheet type='text/xsl' href='/xslt/cr-public.xslt'?>
+<committee-meeting congress-num="119" session-num="1" meeting-id="HHRG118132" meeting-type="HHRG" create-date="2025-04-02T16:46:06.233" orig-publish-date="2025-04-02T16:46:57.143" update-date="2025-06-24T09:47:21.860">
+  <current-status>S</current-status>
+  <language>en-us</language>
+  <copyright>Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain.</copyright>
+  <publish-dates>
+    <publish-date date="2025-04-02T16:46:57.143" />
+    <publish-date date="2025-04-08T10:54:40.197" />
+    <publish-date date="2025-04-10T16:44:35.470" />
+    <publish-date date="2025-06-24T09:47:21.860" />
+  </publish-dates>
+  <meeting-details>
+    <updates>
+      <update-date date="2025-04-02T16:46:53.340" publish-date="2025-04-02T16:46:57.143">
+        <explanatory-notes doc-modified="False" />
+      </update-date>
+    </updates>
+    <committees>
+      <committee-name id="ZS00">Select Committee on the Strategic Competition Between the United States and the Chinese Communist Pa</committee-name>
+    </committees>
+    <meeting-date>
+      <calendar-date>2025-04-09</calendar-date>
+      <start-time>14:30:00</start-time>
+    </meeting-date>
+    <meeting-location>
+      <capitol-complex>
+        <room>106</room>
+        <building>DSOB</building>
+        <zip-suffix>1</zip-suffix>
+      </capitol-complex>
+    </meeting-location>
+    <meeting-title>Joint Hearing with U.S. Senate Special Committee on Aging: Financial Aggression: How the Chinese Communist Party Exploits American Retirees and Undermines National Security</meeting-title>
+  </meeting-details>
+  <meeting-documents>
+    <meeting-document type="HT" add-date="2025-06-24T09:47:17.617" remove-date="" publish-date="2025-06-24T09:47:21.860">
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>HT</doc-type>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/ZS/ZS00/20250409/118132/HHRG-119-ZS00-Transcript-20250409.pdf" doc-type="PDF" add-date="2025-06-24T09:47:17.633" publish-date="2025-06-24T09:47:21.860" />
+      </files>
+    </meeting-document>
+  </meeting-documents>
+</committee-meeting>

@@ -1,13 +1,19 @@
-"""Recompute every number the three-chairmen figure states from the tables in research/ and the copies in sources/, and
-check every quoted passage that has a copy in this repository. Standard library only.
-Run: python3 scripts/verify_nv13.py          (exit 0 if every check passes, 1 otherwise)
-It does not fetch anything. Passages whose source is only linked (not copied here) are listed with their links in
-research/evidence.tsv for a reader to open."""
-import csv, re, sys
+"""Check the three-chairmen figure (v4) against its tables, and the tables against the primary records saved in data/.
+Standard library only. Run: python3 scripts/verify_nv13.py          (exit 0 if every check passes, 1 otherwise)
+
+Three routes meet here. (1) The figure (figures/nv13-three-chairmen.html) must print what the tables in research/ hold.
+(2) The tables must equal what scripts/derive_research.py makes from data/*/rows/ (it is run with --check). (3) Where a
+number can be recounted from the saved primary records without the stream builders' code, it is recounted here a second
+way: each employee's gift against its line in the committee's own FEC filing, AnthroPAC's, ARI's and the trade groups'
+gifts against their filings, the lobbyists' gifts against their LD-203 items, the reports naming the chairmen's bills
+against the Senate's lobbying-disclosure answers, every grant against the funder's index, the ads against Google's report
+and the Census Bureau's table, the page counts against the page list. It fetches nothing. Passages whose source is a
+copy in data/ are looked up in that copy; the others are a link and a passage in research/evidence.tsv."""
+import csv, html as H, json, math, re, subprocess, sys
 from collections import Counter, defaultdict
-from datetime import datetime, timezone
 from pathlib import Path
-ROOT = Path(__file__).resolve().parents[1]; R = ROOT / 'research'; S = ROOT / 'sources'
+
+ROOT = Path(__file__).resolve().parents[1]; R = ROOT / 'research'; D = ROOT / 'data'
 csv.field_size_limit(10**9)
 THREE = ['mast', 'moolenaar', 'crawford']
 CAND = {'mast': 'H6FL18097', 'moolenaar': 'H4MI04126', 'crawford': 'H0AR01083'}
@@ -15,7 +21,13 @@ FAIL = []
 
 
 def table(name, delimiter=','):
-    return list(csv.DictReader(open(R / name, newline=''), delimiter=delimiter))
+    kw = dict(delimiter='\t', quoting=csv.QUOTE_NONE, escapechar='\\') if delimiter == '\t' else {}
+    return list(csv.DictReader(open(R / name, newline='', encoding='utf-8'), **kw))
+
+
+def rows(stream, name):
+    return list(csv.DictReader(open(D / stream / 'rows' / f'{name}.tsv', newline='', encoding='utf-8'), delimiter='\t',
+                               quoting=csv.QUOTE_NONE if stream == 'committees' else csv.QUOTE_MINIMAL))
 
 
 def check(ok, what, detail=''):
@@ -25,8 +37,8 @@ def check(ok, what, detail=''):
 
 
 def norm(s):
-    s = s.replace('’', "'").replace('‘', "'").replace('“', '"').replace('”', '"').replace('–', '-').replace('—', '-').replace(' ', ' ').replace('​', '')
-    for a, b in (('ﬁ', 'fi'), ('ﬂ', 'fl'), ('ﬃ', 'ffi'), ('ﬄ', 'ffl'), ('ﬀ', 'ff'), ('ʼ', "'")):
+    s = H.unescape(s)
+    for a, b in (('’', "'"), ('‘', "'"), ('“', '"'), ('”', '"'), ('–', '-'), ('—', '-'), ('\xa0', ' '), ('​', ''), ('ﬁ', 'fi'), ('ﬂ', 'fl'), ('ʼ', "'")):
         s = s.replace(a, b)
     return re.sub(r'\s+', ' ', s).strip().lower()
 
@@ -36,294 +48,285 @@ def money(v):
     return (f'${v / 1e6:,.1f}M' if v < 100e6 else f'${v / 1e6:,.0f}M') if v >= 1e6 else f'${v:,.0f}'
 
 
+def usd(v):
+    v = float(v)
+    return f'${v:,.2f}' if round(v * 100) % 100 else f'${v:,.0f}'
+
+
+def near(word, target, k):
+    """Edit distance of word and target is at most k."""
+    if abs(len(word) - len(target)) > k: return False
+    prev = list(range(len(target) + 1))
+    for i, a in enumerate(word, 1):
+        cur = [i] + [0] * len(target)
+        for j, b in enumerate(target, 1):
+            cur[j] = min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (a != b))
+        prev = cur
+    return prev[-1] <= k
+
+
+def names_company(field, company='ANTHROPIC', k=2):
+    return any(near(w, company, k) for w in re.findall(r'[A-Z]+', field.upper()))
+
+
+def fec_line(cid, file, line):
+    with open(D / 'money' / 'raw' / 'fec' / 'efile' / cid / f'{file}.fec', encoding='utf-8', errors='replace') as f:
+        for i, l in enumerate(f, 1):
+            if i == line:
+                return [x.strip().strip('"') for x in l.rstrip('\n').split('\x1c')]
+    return None
+
+
 def main():
-    gifts = table('employee_gifts.csv'); keys = {r['committee_id']: r for r in table('committee_keys.csv')}; rates = {r['side']: r for r in table('employee_gift_rates.csv')}
-    ties = table('nv13_ties.csv'); key = {r['id']: r for r in table('nv13_key.csv')}; who = {r['key']: r for r in table('nv13_members.csv')}
-    N = {r['key']: r['value'] for r in table('nv13_numbers.csv')}; lg = table('lobbyist_gifts.csv'); glance = table('nv13_glance.csv')
-    html = (ROOT / 'figures' / 'nv13-three-chairmen.html').read_text(encoding='utf-8'); flat = re.sub(r'<[^>]+>', '', html).replace('&amp;', '&')
-    NV = 'The same records for Nvidia' in flat            # True for the fuller version, which also draws Nvidia's side; the published figure leaves it out and says so
-    name = {'anthropic': 'ANTHROPIC', 'nvidia': 'NVIDIA'}
+    # ------------------------------------------------------------------ route 2: the tables are what the rows give
+    r = subprocess.run([sys.executable, '-I', str(ROOT / 'scripts' / 'derive_research.py'), '--check'], capture_output=True, text=True)
+    check(r.returncode == 0, 'research/ equals what scripts/derive_research.py makes from data/*/rows/', (r.stdout + r.stderr)[-300:])
+    N = {x['key']: x['value'] for x in table('nv13_numbers.csv')}
+    ties = table('nv13_ties.csv'); key = {x['id']: x for x in table('nv13_key.csv')}; glance = table('nv13_glance.csv'); who = {x['key']: x for x in table('nv13_members.csv')}
+    gifts = table('employee_gifts.csv'); lg = table('lobbyist_gifts.csv'); ev = table('evidence.tsv', '\t')
+    html = (ROOT / 'figures' / 'nv13-three-chairmen.html').read_text(encoding='utf-8'); flat = H.unescape(re.sub(r'<[^>]+>', ' ', html)); flat = re.sub(r'\s+', ' ', flat)
+    NV = 'The same records for Nvidia' in flat
     tie = lambda m, sec, typ: [t for t in ties if t['member'] == m and t['section'] == sec and t['type'].startswith(typ)]
-    # ---------------------------------------------------------------- every employee-gift line obeys the counting rule
-    check(len({g['sub_id'] for g in gifts}) == len(gifts), 'each gift line has its own FEC sub_id', f'{len(gifts)} lines')
-    check(all(g['employer_as_filed'].strip().upper().startswith(name[g['side']]) for g in gifts), 'the employer as filed begins with the company\'s name on every line')
-    check(all(g['date'] >= '2025-01-01' and float(g['usd']) > 0 for g in gifts), 'every line is dated Jan 1, 2025 or later and is above zero')
-    check(all(g['committee_id'] in keys and keys[g['committee_id']]['bioguide'] == g['bioguide'] for g in gifts), 'every line\'s committee is in committee_keys.csv, tied to the same member')
-    check(all(g['image_num'] and (g['file_num'] or g['amended_file_num']) for g in gifts), 'every line carries an FEC page-image number and a filing number')
-    early = [g for g in gifts if g['source'] == 'earlier-capture']
-    check(len(early) == 9 and all(g['side'] == 'anthropic' and g['committee'] == 'BANKS FOR SENATE' and g['amended_sub_id'] and g['amended_file_num'] and g['amended_image_num'] for g in early),
-          'nine lines come from the earlier capture, all Anthropic, all to Banks for Senate, each paired with its amended line', str(len(early)))
-    # ---------------------------------------------------------------- the rates across the 535 sitting members
-    party = {r['bioguide']: r['party'] for r in keys.values()}
-    for side in ('anthropic', 'nvidia'):
-        mine = [g for g in gifts if g['side'] == side]; tot = defaultdict(float)
-        for g in mine:
-            tot[g['bioguide']] += float(g['usd'])
-        r = rates[side]; d_, r_ = sum(party[b] == 'D' for b in tot), sum(party[b] == 'R' for b in tot); ind = len(tot) - d_ - r_
-        got = (len(tot), round(sum(tot.values()), 2), len(mine), len({g['donor_id'] for g in mine}), d_, r_)
-        want = (int(r['members_with_a_gift']), round(float(r['usd']), 2), int(r['lines']), int(r['donors']), int(r['democrats']), int(r['republicans']))
-        check(got == want, f'{side}: members reached, dollars, lines, people, Democrats, Republicans recomputed from the gift lines = {want}', str(got))
-        parties = f'{d_} Democrats, {r_} Republicans, {ind} independent{"s" if ind != 1 else ""}'
-        check(N[f'rate:{side}:members'] == str(len(tot)) and N[f'rate:{side}:usd'] == f'{sum(tot.values()):.0f}' and N[f'rate:{side}:parties'] == parties and (parties in flat or (side == 'nvidia' and not NV)),
-              f'{side}: the tile says {len(tot)} of 535, {money(sum(tot.values()))}; {parties}', N[f'rate:{side}:parties'])
-        if side == 'anthropic':
-            for k in THREE:
-                b = who[k]['bioguide']; above = sum(1 for x in tot.values() if x > tot[b] + 1e-9); same = sum(1 for x in tot.values() if abs(x - tot[b]) < 1e-9)
-                check(N[f'rank:{k}'] == ('joint ' if same > 1 else '') + str(above + 1), f'{k}: rank by dollars from Anthropic employees is {N[f"rank:{k}"]} ({above} members received more, {same - 1} the same)')
-    # ---------------------------------------------------------------- the three chairmen: employees' gifts and their scale
-    wt = (S / 'fec-candidate-totals-three-chairmen.txt').read_text(); three = 0.0; window = 0.0
-    for k in THREE:
-        gs = [g for g in gifts if g['member'] == k and g['side'] == 'anthropic']; usd = sum(float(g['usd']) for g in gs); people = len({g['donor_id'] for g in gs}); three += usd
-        window += sum(float(g['usd']) for g in gs if '2026-04-29' <= g['date'] <= '2026-05-20')
-        t = tie(k, 'anthropic', 'employee_gifts')[0]
-        ok = N[f'emp:anthropic:{k}'] == f'{usd:.0f}' and N[f'emp_people:anthropic:{k}'] == str(people) and abs(float(t['usd']) - usd) < 0.005 and t['first'] == min(g['date'] for g in gs) \
-            and t['last'] == max(g['date'] for g in gs) and t['words'].startswith(f'{money(usd)} from ')
-        check(ok, f'{k}: Anthropic employees gave {money(usd)} ({people} people, {len(gs)} lines, {t["first"]} to {t["last"]}), as the panel says')
-        check(not [g for g in gifts if g['member'] == k and g['side'] == 'nvidia'] and N[f'emp:nvidia:{k}'] == '0', f'{k}: no line from anyone who gave Nvidia as employer')
-        m = re.search(rf'CAND_ID={CAND[k]}; CAND_NAME=[^;]+; TTL_RECEIPTS=([\d.]+);.*?CVG_END_DT=(\S+)', wt)
-        rec = float(m.group(1)); share = f'{usd / rec * 100:.1f}'
-        check(N[f'receipts:{k}'] == f'{rec:.2f}' and N[f'share:{k}'] == share and m.group(2) == '10/14/2026' and f'it equals {share}% of the {money(rec)}' in t['words'],
-              f'{k}: campaign receipts {money(rec)} through Oct 14, 2026 (FEC summary file); the employees\' gifts equal {share}% of them')
-    check(N['emp:anthropic:three'] == f'{three:.0f}' and N['emp:anthropic:three:window'] == f'{window:.0f}' and f'{money(window)} of the {money(three)} that Anthropic employees gave the three chairmen' in flat,
-          f'the three together: {money(three)}, of which {money(window)} is dated Apr 29 to May 20, 2026')
-    # ---------------------------------------------------------------- lobbyists' own gifts, three sides, one rule
-    ok_rows = all(r['registered_from'] <= r['date'] and (not r['registration_ended'] or r['date'] <= r['registration_ended']) for r in lg)
-    check(ok_rows, f'all {len(lg)} lobbyist-gift lines are dated inside the firm\'s registration for the client')
-    check(all(r['measure'] in ('named', 'firm_only', 'firm_only_not_classified', 'firm_pac', 'own_pac') and r['member'] in THREE and r['shared_event'] == 'no' for r in lg), 'every line has a known measure, names one of the three, and is not a shared event')
-    check(all((r['measure'] in ('firm_pac', 'own_pac')) == (not r['lobbyist_no']) for r in lg), 'a line has a lobbyist number unless it is a firm\'s or a group\'s own PAC')
-    com = [r for r in lg if r['measure'] not in ('firm_pac', 'own_pac') and r['own_money'] == 'no']
-    check(all(r['own_money'] in ('yes', 'no') and (r['own_money'] == 'yes') == (not r['contributor']) for r in lg) and all(r['own_money'] == 'no' for r in lg if r['measure'] in ('firm_pac', 'own_pac'))
-          and all(r['contributor'].startswith('a campaign committee') for r in com)
-          and all('from a campaign committee that a lobbyist there lists in a contribution report' in tie(r['member'], r['side'], 'lobbyists')[0]['words'] for r in com)
-          and (not [r for r in com if NV or r['side'] != 'nvidia'] or "a campaign committee's contribution that a lobbyist's report lists, and the panel says so" in flat),
-          f'each line says whose money it is: {sum(r["own_money"] == "yes" for r in lg)} a lobbyist\'s own, {len(lg) - len(com) - sum(r["own_money"] == "yes" for r in lg)} a firm\'s or a group\'s PAC, '
-          f'{len(com)} a campaign committee\'s contribution that a lobbyist\'s report lists, and the panel and the notes say so for each of those')
-    cnt = [r for r in lg if r['measure'] != 'own_pac']
+
+    # ------------------------------------------------------------------ employees' gifts: every line against the committee's own filing
+    bad = []
+    for g in gifts:
+        m_ = re.match(r'FEC file (\d+) line (\d+)', g['file_line']); l = fec_line(g['committee_id'], m_.group(1), int(m_.group(2))) if m_ else None
+        ok = bool(l) and l[0].startswith('SA11') and l[1] == g['committee_id'] and g['date'].replace('-', '') in l and f'{float(g["usd"]):.2f}' in [f'{float(x):.2f}' for x in l if re.fullmatch(r'-?\d+\.\d\d', x)] \
+            and any(names_company(x) for x in (g['employer_as_filed'], g['occupation_as_filed'])) and (g['employer_as_filed'] in l and g['occupation_as_filed'] in l)
+        if not ok: bad.append(g['row_id'])
+    check(not bad and len(gifts) == sum(int(N[f'emp_lines:anthropic:{m}']) for m in THREE), f'each of the {len(gifts)} employees\' gift lines is on its committee\'s FEC filing, with that date, amount, employer and occupation, '
+          'and the employer or occupation names Anthropic (a misspelling within two letters counts)', str(bad[:5]))
+    tot3 = 0.0; win = 0.0; people3 = set()
+    for m in THREE:
+        gs = [g for g in gifts if g['member'] == m and g['side'] == 'anthropic']; u = sum(float(g['usd']) for g in gs); p = {g['person_id'] for g in gs}
+        tot3 += u; people3 |= p; win += sum(float(g['usd']) for g in gs if '2026-04-29' <= g['date'] <= '2026-05-20')
+        t = tie(m, 'anthropic', 'employee_gifts')[0]
+        check(N[f'emp:anthropic:{m}'] == f'{u:.0f}' and N[f'emp_people:anthropic:{m}'] == str(len(p)) and t['first'] == min(g['date'] for g in gs) and t['last'] == max(g['date'] for g in gs)
+              and t['words'].startswith(f'{usd(u)} from ') and abs(float(t['usd']) - u) < 0.005,
+              f'{m}: Anthropic employees gave {usd(u)} ({len(p)} people, {len(gs)} lines, {t["first"]} to {t["last"]}), as the panel says')
+        check(not [g for g in gifts if g['member'] == m and g['side'] == 'nvidia'] and N[f'emp:nvidia:{m}'] == '0', f'{m}: no line from anyone who gave Nvidia as employer or occupation')
+        # receipts: the per-report sums equal the total and the FEC summary file (two routes in the row); the share is the part in the campaign's own receipts
+        cr = next(x for x in rows('money', 'campaign_receipts') if x['unit'] == m and x['status'] == 'found')
+        per = sum(float(x.split()[-1]) for x in cr['reports'].split('; '))
+        camp = sum(float(g['usd']) for g in gs if g['committee_kind'] == 'campaign committee')
+        et = next(x for x in rows('money', 'employee_totals') if x['unit'] == m)
+        share = float(et['in_campaign_receipts_usd']) / float(cr['usd']) * 100
+        check(abs(per - float(cr['usd'])) < 0.005 and abs(float(cr['route2_weball26_usd']) - float(cr['usd'])) < 0.005 and N[f'receipts:{m}'] == f'{float(cr["usd"]):.2f}'
+              and float(et['in_campaign_receipts_usd']) >= camp and N[f'share:{m}'] == f'{share:.2f}' and f'is {share:.2f}% of the {usd(cr["usd"])}' in t['words'],
+              f'{m}: campaign receipts {usd(cr["usd"])} (sum of its {len(cr["reports"].split("; "))} reports = FEC summary file); the part in its own receipts is {share:.2f}% of them')
+        rk = int(N[f'rank:{m}'])
+        check(rk == int(et['members_with_more']) + 1 == int(et['rank_house_read_lines_only']) and et['house_members'] == N['house_members'] == '433',
+              f'{m}: rank {rk} of 433 House members (1 + the {et["members_with_more"]} members with more; the same on lines read on file only)')
+    check(N['emp:anthropic:three'] == f'{tot3:.0f}' and N['emp:anthropic:three:window'] == f'{win:.0f}' and N['emp_people:anthropic:three'] == str(len(people3))
+          and f'{money(win)} of the {money(tot3)} that Anthropic employees gave the three chairmen' in flat,
+          f'the three together: {money(tot3)} from {len(people3)} people, of which {money(win)} is dated Apr 29 to May 20, 2026')
+    # base rate across Congress: the row's counts against its own fields, and the tile
+    b1 = next(x for x in rows('money', 'base_rates') if x['row_id'] == 'BAS001')
+    lines = dict(kv.split('=') for kv in b1['lines_by_standing'].split(';'))
+    check(int(b1['house_with_gift']) + int(b1['senate_with_gift']) == int(b1['members']) and sum(map(int, lines.values())) == int(b1['lines'])
+          and sum(int(x) for x in re.findall(r'(\d+) (?:Democrats|Republicans|independents?)', b1['parties'])) == int(b1['members'])
+          and f'{b1["members"]} of {b1["serving"]}' in flat and b1['parties'] in flat and f'{int(b1["lines"]):,} lines' in flat,
+          f'across Congress: {b1["members"]} of {b1["serving"]} serving members ({b1["parties"]}; {b1["lines"]} lines), as the tile says')
+    ordn = lambda v: v + ('th' if v[-2:] in ('11', '12', '13') else {'1': 'st', '2': 'nd', '3': 'rd'}.get(v[-1], 'th'))
+    check(all(f'{k.capitalize()} ranks {ordn(N[f"rank:{k}"])}' in flat or f'{k.capitalize()} {ordn(N[f"rank:{k}"])}' in flat for k in THREE), 'the tile gives the three ranks', str([N[f'rank:{k}'] for k in THREE]))
+
+    # ------------------------------------------------------------------ lobbyists' gifts: each line against its LD-203 item
+    items = [json.loads(l) for l in open(D / 'money' / 'raw' / 'lda' / 'ld203_items_three.jsonl', encoding='utf-8')]
+    byu = defaultdict(list)
+    for it in items:
+        for c in it.get('contribution_items_matching', []): byu[it['filing_uuid']].append(c)
+    bad = [x['item'] for x in lg if not any(c['date'] == x['date'] and abs(float(c['amount']) - float(x['amount_usd'])) < 0.005 and c['payee_name'] == x['payee'] for c in byu[x['filing_uuid']])]
+    check(not bad and all(x['registered_from'] <= x['date'] and (not x['registration_ended'] or x['date'] <= x['registration_ended']) for x in lg),
+          f'each of the {len(lg)} lobbyists\' gifts is an item of its LD-203 report (date, amount, payee) and is dated inside the firm\'s registration for the client', str(bad[:5]))
     for side in ('anthropic', 'network', 'nvidia'):
-        for k in THREE:
-            rs = [r for r in cnt if r['side'] == side and r['member'] == k]; u = sum(float(r['amount_usd']) for r in rs); nm = sum(float(r['amount_usd']) for r in rs if r['measure'] == 'named')
-            t = tie(k, 'nvidia' if side == 'nvidia' else side, 'lobbyists'); tu = float(t[0]['usd']) if t and t[0]['usd'] else 0.0
-            check(N[f'lob:{side}:{k}:total'] == f'{u:.0f}' and N[f'lob:{side}:{k}:named'] == f'{nm:.0f}' and N[f'lob:{side}:{k}:items'] == str(len(rs)) and abs(tu - u) < 0.005,
-                  f'{k}, firms registered for {side}: {money(u)} in {len(rs)} gifts ({money(nm)} from lobbyists listed for the client)')
-        u = sum(float(r['amount_usd']) for r in cnt if r['side'] == side)
-        check(N[f'lob:{side}:three'] == f'{u:.0f}', f'firms registered for {side}: {money(u)} to the three together')
-    w = sum(float(r['amount_usd']) for r in cnt if r['side'] == 'nvidia' and r['member'] == 'mast' and '2025-11-17' <= r['date'] <= '2025-12-31')
-    check(N['lob:nvidia:mast:window'] == f'{w:.0f}' and (not NV or f'{money(w)} of the {money(float(N["lob:nvidia:mast:total"]))} that lobbyists and a PAC at Nvidia\'s firms gave Mast' in flat), f'Mast: {money(w)} from Nvidia\'s firms is dated Nov 17 to Dec 31, 2025')
+        for m in THREE:
+            rs = [x for x in lg if x['side'] == side and x['member'] == m]; u = sum(float(x['amount_usd']) for x in rs)
+            t = tie(m, 'nvidia' if side == 'nvidia' else side, 'lobbyists'); tu = float(t[0]['usd']) if t and t[0]['usd'] else 0.0
+            check(N[f'lob:{side}:{m}:total'] == f'{u:.0f}' and N[f'lob:{side}:{m}:items'] == str(len(rs)) and abs(tu - u) < 0.005, f'{m}, firms registered for {side}: {money(u)} in {len(rs)} gifts, as the panel says')
+        check(N[f'lob:{side}:three'] == f'{sum(float(x["amount_usd"]) for x in lg if x["side"] == side):.0f}', f'firms registered for {side}: {N[f"lob:{side}:three"]} to the three together')
+    com = [x for x in lg if x['filer_type'] == 'lobbyist' and x['own_money'] == 'no']
+    check(all('under another contributor\'s name' in tie(x['member'], x['side'], 'lobbyists')[0]['words'] for x in com) and (not [x for x in com if NV or x['side'] != 'nvidia'] or 'under another contributor\'s name, and the panel says so' in flat),
+          f'{len(com)} line(s) a lobbyist\'s report lists under another contributor\'s name: the panel and the notes say so')
     title = re.sub(r'<[^>]+>', '', re.search(r'<h1>(.*?)</h1>', html, re.S).group(1))
-    check((f'gave their committees {money(three)}' in title and 'Nvidia' not in title) if not NV else f'gave their committees {money(three)}, Nvidia\'s $0' in title and f'lobbyists and PACs at Nvidia\'s lobbying firms gave {money(float(N["lob:nvidia:three"]))}, at Anthropic\'s {money(float(N["lob:anthropic:three"]))}' in title
-          and any(r['side'] == 'nvidia' and r['measure'] == 'firm_pac' for r in cnt) and not any(r['side'] == 'anthropic' and r['measure'] == 'firm_pac' for r in cnt),
-          'the title\'s amounts are the sums above' + ('' if NV else ' (it names the employees\' sum and no sum for Nvidia)'), title)
-    # ---------------------------------------------------------------- the at-a-glance table repeats the tables
-    rows_a = [r for r in glance if r['group'] == 'anthropic']; rows_n = [r for r in glance if r['group'] == 'nvidia']; rows_w = [r for r in glance if r['group'] == 'network']
-    usd = lambda v: money(float(v)) if float(v) else '–'
-    check(all(rows_a[0][k] == f'{money(float(N[f"emp:anthropic:{k}"]))} · {N[f"emp_people:anthropic:{k}"]} {"people" if int(N[f"emp_people:anthropic:{k}"]) > 1 else "person"}' for k in THREE)
-          and all(rows_a[4][k] == usd(N[f'lob:anthropic:{k}:total']) for k in THREE) and all(rows_w[3][k] == usd(N[f'lob:network:{k}:total']) for k in THREE)
-          and all(rows_n[3][k] == usd(N[f'lob:nvidia:{k}:total']) and rows_n[0][k] == '$0' and rows_n[4][k] == usd(N[f'trade:nvidia:{k}']) for k in THREE), 'the at-a-glance table\'s money cells equal the numbers above')
-    check(all(f'>{r[k].replace("&", "&amp;")}<' in html for r in glance for k in THREE if NV or r['group'] != 'nvidia'), 'every cell of the at-a-glance table that the figure draws is drawn as the table has it')
-    # the sentence under the table: how many of its lines hold a record for each chairman (a dash, $0 or "none found" is not a record)
+    check(f'gave their committees {money(tot3)}' in title and (NV or 'Nvidia' not in title), 'the title\'s amount is the employees\' total' + ('' if NV else ', and it names no sum for Nvidia'), title)
+
+    # ------------------------------------------------------------------ PAC money against the PACs' own filings
+    for m in THREE:
+        a = [x for x in rows('money', 'anthropac') if x['unit'] == m and x['kind'] == 'anthropac_gift' and x['status'] == 'found']
+        ok = True
+        for x in a:
+            f, ln = re.match(r'FEC file (\d+) line (\d+)', x['locator']).groups(); l = fec_line('C00946111', f, int(ln))
+            ok &= bool(l) and l[0] == 'SB23' and x['date'].replace('-', '') in l and f'{float(x["usd"]):.2f}' in l and CAND[m] in l
+        t = tie(m, 'anthropic', 'company_pac')[0]
+        check(ok and ((not a and not t['usd']) or (a and abs(float(t['usd']) - float(a[0]['usd'])) < 0.005)), f'{m}: AnthroPAC {usd(a[0]["usd"]) if a else "none"}, its Schedule B line names his candidate id')
+        x = [x for x in rows('money', 'ari_pac') if x['unit'] == m and x['status'] == 'found'][0]
+        cid = re.search(r'efile/(C\d+)/', x['src']).group(1); f, ln = re.match(r'FEC file (\d+) line (\d+)', x['locator']).groups(); l = fec_line(cid, f, int(ln))
+        t = tie(m, 'network', 'ari_pac')[0]
+        check(bool(l) and l[0] == 'SB23' and x['date'].replace('-', '') in l and f'{float(x["usd"]):.2f}' in l and abs(float(t['usd']) - float(x['usd'])) < 0.005,
+              f'{m}: ARI\'s PAC {usd(x["usd"])} on {x["date"]}, its Schedule B line')
+    b3 = next(x for x in rows('money', 'base_rates') if x['row_id'] == 'BAS003'); b4 = next(x for x in rows('money', 'base_rates') if x['row_id'] == 'BAS004')
+    check(f'{b3["members"]} of {b1["serving"]}' in flat and money(b3['usd']) in flat and b3['members_to_sep30'] == b3['members'], f'AnthroPAC: {b3["members"]} serving members, {money(b3["usd"])}, as the tile says')
+    check(b4['candidates'] in flat and money(b4['usd']) in flat and b4['route2_itpas2_candidates'] == b4['candidates_to_sep30'] and abs(float(b4['route2_itpas2_usd']) - float(b4['usd_to_sep30'])) < 0.005,
+          f'ARI\'s PACs: {b4["candidates"]} candidates, {money(b4["usd"])}; to Sep 30 the PACs\' reports and the FEC\'s file agree ({b4["candidates_to_sep30"]}, {money(b4["usd_to_sep30"])})')
+    tg = table('trade_pac_gifts.csv'); ok = True
+    for x in tg:
+        cid = {'sia': 'C00613521', 'iti': 'C00419036'}[x['group']]; f, ln = re.match(r'FEC file (\d+) line (\d+)', x['file_line']).groups(); l = fec_line(cid, f, int(ln))
+        ok &= bool(l) and l[0] == 'SB23' and x['date'].replace('-', '') in l and f'{float(x["usd"]):.2f}' in l
+    for m in THREE:
+        u = sum(float(x['usd']) for x in tg if x['member'] == m); t = tie(m, 'nvidia', 'trade_pacs')[0]
+        ok &= N[f'trade:nvidia:{m}'] == f'{u:.0f}' and abs((float(t['usd']) if t['usd'] else 0.0) - u) < 0.005
+    check(ok and all(x['lists_nvidia'] == 'yes' and x['lists_anthropic'] == 'no' for x in tg), f'trade groups\' PACs: {len(tg)} gifts to Mast, each on its PAC\'s Schedule B, from groups that list Nvidia and not Anthropic')
+    if not NV:
+        check(not any(x in flat for x in ('Nvidia\'s firms and trade groups', 'Lobbyists and a PAC at Nvidia\'s firms', 'His posts on Nvidia')), 'no record of Nvidia\'s side is drawn')
+        check('Nvidia\'s employees and its PAC gave the three chairmen nothing' in flat and f'lobbyists and PACs at firms registered to lobby for Nvidia gave them {money(float(N["lob:nvidia:three"]))}' in flat
+              and f'the PACs of two trade groups that list Nvidia gave Mast {money(float(N["trade:nvidia:three"]))}' in flat
+              and f'({N["lobby:nvidia:mast:any"]} Mast\'s, {N["lobby:nvidia:moolenaar:any"]} Moolenaar\'s, {N["lobby:nvidia:crawford:any"]} Crawford\'s)' in flat,
+              'the notes say what the figure leaves out, with the tables\' sums')
+    ff = (D / 'ads_key' / 'raw' / 'fec' / '1952561.fec').read_text(encoding='utf-8', errors='replace').splitlines()
+    check(sum(1 for l in ff if l.startswith('F9')) >= 1 and not any(l.startswith('F92') for l in ff) and 'it reports $0 in donations and names no donor' in flat,
+          'Public First Action\'s one FEC filing is a notice of spending on an ad (Form 9) with no donor line (Form 92), as the key says')
+
+    # ------------------------------------------------------------------ lobbying reports: recounted from the Senate's answers
+    reps = {}
+    for f in sorted((D / 'lobbying' / 'raw' / 'lda').glob('*.json')):
+        side = 'anthropic' if f.name.startswith('anthropic') else 'nvidia' if f.name.startswith('nvidia') else 'network'
+        js = json.loads(f.read_text(encoding='utf-8'))
+        for x in (js['results'] if isinstance(js, dict) else js):
+            if x['filing_type'] in ('RR', 'RA'): continue
+            k = (side, x['registrant']['id'], x['client']['id'], x['filing_year'], x['filing_period'])
+            if k not in reps or x['dt_posted'] > reps[k]['dt_posted']: reps[k] = x
+    def named(side, rx, years):
+        return {x['filing_uuid'] for (s, *_), x in reps.items() if s == side and x['filing_year'] in years and any(re.search(rx, a['description'] or '') for a in x['lobbying_activities'])}
+    fam = {x['key']: x for x in table('lobbying_family_reports.csv')}
+    for bill, meas, rx in (('H.R. 6875', 'AI OVERWATCH Act', r'H\.?\s?R\.?\s?6875\b'), ('H.R. 5885', 'GAIN AI Act', r'H\.?\s?R\.?\s?5885\b'), ('H.R. 3447', 'Chip Security Act', r'H\.?\s?R\.?\s?3447\b'),
+                           ('H.R. 8170', 'MATCH Act', r'H\.?\s?R\.?\s?8170\b'), ('H.R. 2683', 'Remote Access Security Act', r'H\.?\s?R\.?\s?2683\b')):
+        for side in ('anthropic', 'nvidia', 'network'):
+            got = named(side, rx, (2025, 2026)); want = fam[f'{side}:{meas}']
+            check(len(got) == int(want['by_own_number']) and got <= set(want['uuids'].split()), f'{bill}: {len(got)} current reports filed for {side} give its number (recounted from the lobbying-disclosure answers)', f'{len(got)} vs {want["by_own_number"]}')
+    check(f'is named by its number in {fam["anthropic:AI OVERWATCH Act"]["reports"]} lobbying reports filed for Anthropic' in tie('mast', 'anthropic', 'lobbying:hr6875')[0]['words']
+          and f'and in {fam["nvidia:AI OVERWATCH Act"]["reports"]} filed for Nvidia' in tie('mast', 'anthropic', 'lobbying:hr6875')[0]['words'], 'Mast\'s panel gives the counts for H.R. 6875')
+    g = fam['anthropic:GAIN AI Act']; gn = fam['nvidia:GAIN AI Act']
+    check(f'is named in {g["reports"]} lobbying reports filed for Anthropic' in tie('moolenaar', 'anthropic', 'lobbying:hr5885')[0]['words'] and f'Of {gn["reports"]} filed for Nvidia' in tie('moolenaar', 'anthropic', 'lobbying:hr5885')[0]['words']
+          and (int(g['by_own_number']), int(g['by_senate_companion_number']), int(g['by_senate_amendment']), int(g['by_name_only'])) == (1, 1, 1, 1)
+          and (int(gn['by_own_number']), int(gn['by_senate_amendment'])) == (1, 2), f'Moolenaar\'s panel: the GAIN AI Act in {g["reports"]} reports for Anthropic (1 each by number, companion, amendment, name) and {gn["reports"]} for Nvidia')
+    sa = named('anthropic', r'S\.?\s?3150\b', (2025,)) | named('anthropic', r'3505', (2025,)); sn = named('nvidia', r'3505', (2025,))
+    check(len(sa) == 2 and len(sn) == 2, 'the GAIN AI Act by its Senate number or amendment: 2 reports for Anthropic and 2 for Nvidia (recounted)', f'{len(sa)} {len(sn)}')
+
+    # ------------------------------------------------------------------ the at-a-glance table repeats the tables, and the figure draws it
+    rows_a = {x['label']: x for x in glance if x['group'] != 'nvidia'}
+    e = rows_a['Its employees\' own gifts']
+    check(all(e[k] == f'{money(float(N[f"emp:anthropic:{k}"]))} · {N[f"emp_people:anthropic:{k}"]} people' for k in THREE) and rows_a['Gifts from lobbyists at its firms']['crawford'] == usd(N['lob:anthropic:crawford:total']),
+          'the at-a-glance table\'s money cells equal the numbers above')
+    check(all(f'>{H.escape(x[k], quote=False)}<' in html for x in glance for k in THREE if NV or x['group'] != 'nvidia'), 'every cell of the at-a-glance table that the figure draws is drawn as the table has it')
     quiet = lambda v: v.startswith('–') or v in ('$0', 'none found')
-    side = lambda r: 'nvidia' if r['group'] == 'nvidia' else 'aside'
-    held = {(sd, k): sum(1 for r in glance if side(r) == sd and not quiet(r[k])) for sd in ('aside', 'nvidia') for k in THREE}
-    lines = Counter(side(r) for r in glance)
-    check(all(N[f'glance:held:{sd}:{k}'] == str(held[(sd, k)]) for sd, k in held) and all(N[f'glance:lines:{sd}'] == str(lines[sd]) for sd in lines)
-          and f'Mast has {held[("aside", "mast")]} of {lines["aside"]}, Moolenaar {held[("aside", "moolenaar")]} and Crawford {held[("aside", "crawford")]}, the fewest, all of them gifts of money' in flat
-          and (not NV or f'Mast has {held[("nvidia", "mast")]} of {lines["nvidia"]}, Moolenaar {held[("nvidia", "moolenaar")]} and Crawford {held[("nvidia", "crawford")]}' in flat)
-          and held[('aside', 'crawford')] < min(held[('aside', 'mast')], held[('aside', 'moolenaar')])
-          and all(r['crawford'].startswith('$') for r in glance if not quiet(r['crawford'])),
-          f'lines of the table that hold a record: Anthropic\'s side {[held[("aside", k)] for k in THREE]} of {lines["aside"]}, Nvidia\'s side {[held[("nvidia", k)] for k in THREE]} of {lines["nvidia"]}; Crawford\'s are all gifts of money')
-    # ---------------------------------------------------------------- the timeline's marks: one dollar scale for the three shapes, and nothing drawn off the canvas
-    import math
-    per = []                                             # (dollars, area) of every mark that carries an amount
-    usd1 = lambda tip: float(re.search(r'\$([\d,]+(?:\.\d+)?)', tip.replace('&#x27;', "'")).group(1).replace(',', ''))
+    sd = lambda x: 'nvidia' if x['group'] == 'nvidia' else 'aside'
+    held = {(s, k): sum(1 for x in glance if sd(x) == s and not quiet(x[k])) for s in ('aside', 'nvidia') for k in THREE}
+    check(all(N[f'glance:held:{s}:{k}'] == str(held[(s, k)]) for s, k in held) and f'Mast has {held[("aside", "mast")]} of {sum(1 for x in glance if sd(x) == "aside")}, Moolenaar {held[("aside", "moolenaar")]} and Crawford {held[("aside", "crawford")]}, the fewest' in flat
+          and held[('aside', 'crawford')] < min(held[('aside', 'mast')], held[('aside', 'moolenaar')]), f'lines of the table that hold a record: {[held[("aside", k)] for k in THREE]}; Crawford\'s are the fewest')
+
+    # ------------------------------------------------------------------ every record of the drawn panels, key, stake and events is printed as its table words it
+    drawn = [t for t in ties if NV or t['section'] != 'nvidia']
+    miss = [t['row_id'] for t in drawn if norm(t['words']) not in norm(flat)]
+    check(not miss, f'each of the {len(drawn)} records drawn in the panels is printed as nv13_ties.csv words it', str(miss[:6]))
+    miss = [k for k, x in key.items() if norm(x['words']) not in norm(flat)]
+    check(not miss, f'each of the {len(key)} lines of the key is printed as nv13_key.csv words it', str(miss[:6]))
+    miss = [x['row_id'] for x in table('nv13_stake.csv') if norm(x['words']) not in norm(flat)]
+    check(not miss, 'each line on what is at stake is printed as nv13_stake.csv words it', str(miss[:6]))
+    evs = table('nv13_events.csv'); miss = [x['row_id'] for x in evs if norm(x['words']) not in norm(flat)]
+    check(not miss, f'each of the {len(evs)} dated events is on the timeline', str(miss[:6]))
+
+    # ------------------------------------------------------------------ the timeline's marks: one dollar scale for the three shapes, and nothing off the canvas
+    per = []
+    usd1 = lambda tip: float(re.search(r'\$([\d,]+(?:\.\d+)?)', tip).group(1).replace(',', ''))
     for m in re.finditer(r'<circle cx="([-\d.]+)" cy="[-\d.]+" r="([\d.]+)"[^>]*><title>([^<]*)</title>', html):
-        per.append((usd1(m.group(3)), math.pi * float(m.group(2)) ** 2, float(m.group(1))))
+        per.append((usd1(H.unescape(m.group(3))), math.pi * float(m.group(2)) ** 2, float(m.group(1))))
     for m in re.finditer(r'<rect x="([-\d.]+)" y="[-\d.]+" width="([\d.]+)" height="([\d.]+)"[^>]*><title>([^<]*)</title>', html):
-        per.append((usd1(m.group(4)), float(m.group(2)) * float(m.group(3)), float(m.group(1))))
+        per.append((usd1(H.unescape(m.group(4))), float(m.group(2)) * float(m.group(3)), float(m.group(1))))
     for m in re.finditer(r'<path d="M([-\d.]+),([-\d.]+) L([-\d.]+),([-\d.]+) L[^"]*Z"[^>]*><title>([^<]*)</title>', html):
-        q = float(m.group(3)) - float(m.group(1)); per.append((usd1(m.group(5)), 2 * q * q, float(m.group(1))))
-    big = [a / u for u, a, x in per]                     # every mark, whatever its size or shape
-    shown = [r for r in cnt if NV or r['side'] != 'nvidia']                    # the gifts the figure's timeline covers
-    drawn_2024 = [r for r in shown if r['date'] < '2025-01-01']
-    notes = all(f'not drawn: {n} gift{"s" if n != 1 else ""} dated 2024 ({money(u)})' in flat
-                for n, u in [(len(x), sum(float(r['amount_usd']) for r in x)) for x in ([r for r in drawn_2024 if r['member'] == k and (r['side'] == 'nvidia') == nv] for k in THREE for nv in (True, False)) if x])
-    check(len(per) >= (40 if NV else 20) and max(big) / min(big) < 1.02 and 'rx="2" fill-opacity' not in html and min(x for u, a, x in per) > 0 and notes and len(per) == len([r for r in shown if r['date'] >= '2025-01-01']) + sum(1 for g in gifts if g['member'] in THREE and g['side'] == 'anthropic')
-          + sum(1 for t in ties if t['type'] in ('company_pac', 'ari_pac') and t['usd']) + (sum(1 for x in table('trade_pac_gifts.csv') if x['lists_nvidia'] == 'yes' and x['lists_anthropic'] == 'no') if NV else 0),
-          f'the timeline draws {len(per)} gifts, equal dollars with equal areas whatever the shape (areas per dollar within {100 * (max(big) / min(big) - 1):.1f}%), none off the canvas; {len(drawn_2024)} gifts dated 2024 are announced, not drawn')
-    if not NV:                                           # the published figure: Nvidia's side is not drawn, and the notes give its result from the tables
-        check(not any(x in flat for x in ('Nvidia\'s firms and trade groups', 'Lobbyists at Nvidia\'s firms', 'Lobbyists and a PAC at Nvidia\'s firms', 'Nvidia\'s PAC.')),
-              'no record of Nvidia\'s side is drawn')
-        check('Nvidia\'s employees and its PAC gave the three chairmen nothing' in flat and all(N[f'emp:nvidia:{k}'] == '0' for k in THREE) and N['pac:nvidia:members'] == '0'
-              and f'lobbyists and PACs at firms registered to lobby for Nvidia gave them {money(float(N["lob:nvidia:three"]))}' in flat
-              and f'the PACs of two trade groups that list Nvidia gave Mast {money(float(N["trade:nvidia:three"]))}' in flat,
-              f'the notes say what the figure leaves out, with the tables\' sums: Nvidia\'s employees and PAC $0, lobbyists and PACs at its firms {money(float(N["lob:nvidia:three"]))}, two trade groups\' PACs {money(float(N["trade:nvidia:three"]))}')
-    # ---------------------------------------------------------------- who funds the group that ran the ads
-    ff = (S / 'fec-filings-C30003586-public-first-action.txt').read_text(encoding='utf-8')
-    check('filings listed: 1 (pages: 1)' in ff and 'form_type: F9' in ff and 'document_description: 24 HOUR NOTIFICATION 2026' in ff and 'it names no donor, and it is not an account of the group' in flat,
-          'the FEC lists one filing by Public First Action Inc.: a 24-hour notice of spending on an ad (form F9)')
-    # ---------------------------------------------------------------- page counts in the panel headers
+        q = float(m.group(3)) - float(m.group(1)); per.append((usd1(H.unescape(m.group(5))), 2 * q * q, float(m.group(1))))
+    k_ = [a / u for u, a, x in per]
+    shown = [x for x in lg if NV or x['side'] != 'nvidia']
+    early = [x for x in shown if x['date'] < '2025-01-01']
+    want = len(shown) - len(early) + len(gifts) + sum(1 for t in ties if t['type'] in ('company_pac', 'ari_pac') and t['usd']) + (len(tg) if NV else 0)
+    check(len(per) == want and max(k_) / min(k_) < 1.02 and min(x for u, a, x in per) > 0, f'the timeline draws {len(per)} gifts, equal dollars with equal areas whatever the shape; {len(early)} gifts dated 2024 are announced, not drawn', f'{len(per)} vs {want}')
+
+    # ------------------------------------------------------------------ the key: grants against the funder's index; people from tax returns
+    idx = {}
+    for f in (D / 'ads_key' / 'raw' / 'grants_index').glob('coefficient_grants_*.json'):
+        js = json.loads(f.read_text(encoding='utf-8'))
+        for h in (js.get('hits') if isinstance(js, dict) else js) or []:
+            idx[h.get('objectID')] = h
+    gr = table('grants_cited.csv'); bad = [x['object_id'] for x in gr if x['object_id'] not in idx or int(idx[x['object_id']].get('grant_amount', -1)) != int(float(x['amount_usd']))]
+    check(idx and not bad, f'each of the {len(gr)} awards in grants_cited.csv is in the funder\'s index as saved, with that amount', str(bad[:5]) if idx else 'index not read')
+    by = defaultdict(list)
+    for x in gr: by[x['link']].append(x)
+    for k, xs in by.items():
+        if k == 'cri': continue
+        tot = sum(float(x['amount_usd']) for x in xs); ys = sorted(x['year'] for x in xs); span = ys[0] if ys[0] == ys[-1] else f'{ys[0]}–{ys[-1][2:]}'
+        check(key[k]['words'].startswith(f'{money(tot)} in awards, {span}') or f'{money(tot)} in awards, {span}' in key[k]['words'], f'key, {k}: {len(xs)} awards sum to {money(tot)} ({span}), as the key says', key[k]['words'][:80])
+
+    # ------------------------------------------------------------------ the ads as run: Google's report and the Census table
+    ads = list(csv.DictReader(open(D / 'ads_key' / 'raw' / 'google' / 'google-political-ads-creative-stats.csv', newline='', encoding='utf-8')))
+    pfa = [x for x in ads if x['Advertiser_Name'] == 'Public First Action Inc']
+    check(N['pfa_google_entries'] == str(len(pfa)), f'Google\'s report lists {len(pfa)} entries by Public First Action')
+    cz = [l.split('|') for l in (D / 'ads_key' / 'raw' / 'census' / 'tab20_cd11920_zcta520_natl.txt').read_text(encoding='utf-8-sig').splitlines() if re.match(r'\d+\|\d{4}\|', l)]
+    fl21 = {l[8] for l in cz if l[1] == '1221' and l[8]}; also = {l[8] for l in cz if l[1] != '1221' and l[8] in fl21}
+    for t in ties:
+        if t['type'] != 'ad_run': continue
+        cr = re.search(r'Ad_ID=(CR\d+)', ' '.join(x for x in t['q'].split(' || ') + t['src'].split(' || '))) or re.search(r'(CR\d{10,})', t['rows'] + ' ' + t['q'])
+        aid = {'mast': 'CR08230337604738875393', 'moolenaar': 'CR04292619503667249153'}[t['member']]; x = next(a for a in ads if a['Ad_ID'] == aid)
+        lo, hi = (int(v) for v in x['Impressions'].split('-'))
+        check(x['Advertiser_Name'] == 'Public First Action Inc' and x['Ad_Type'] == 'VIDEO' and x['Date_Range_Start'] == t['first'] and x['Date_Range_End'] == t['last']
+              and f'{lo:,} to {hi:,} showings' in t['words'] and f'${int(x["Spend_Range_Min_USD"]):,} to ${int(x["Spend_Range_Max_USD"]):,} spent' in t['words'], f'{t["member"]}: the ad\'s dates, showings and spending match Google\'s report line {aid}')
+        if t['member'] == 'mast':
+            z = set(re.findall(r'(\d{5}),Florida', x['Geo_Targeting_Included']))
+            check(z == fl21 and f'aimed at {len(z)} Florida zip codes' in t['words'] and N['fl21_zip_areas'] == str(len(fl21)) and N['fl21_zip_areas_shared'] == str(len(also)),
+                  f'mast: the ad\'s {len(z)} zip codes are exactly the zip-code areas the Census table places wholly or partly in FL-21; {len(also)} of them also lie in another district')
+        else:
+            check(x['Geo_Targeting_Included'].startswith('MI-2 '), 'moolenaar: the ad\'s target on Google\'s report line is MI-2')
+
+    # ------------------------------------------------------------------ page counts in the panel headers
     pages = table('story_pages.tsv', '\t')
     for k in THREE:
         n = sum(1 for p in pages if p['names_' + k] == 'yes')
         check(n == int(who[k]['pages_naming']) and len(pages) == int(who[k]['pages_total']) and f'named on {n} of the {len(pages):,} news pages saved' in flat, f'{k}: named on {n} of the {len(pages):,} saved news pages (story_pages.tsv)')
-    # ---------------------------------------------------------------- PAC money
-    pacs = table('pacs_by_member.csv'); base = {r['pac']: r for r in table('pac_base_rates.csv')}
-    a = [r for r in pacs if r['pac'] == 'anthropic' and float(r['net_usd']) > 0]
-    check(len(a) == int(base['anthropic']['sitting_members_with_net_above_zero']) == int(N['pac:anthropic:members']) and abs(sum(float(r['net_usd']) for r in a) - float(N['pac:anthropic:usd'])) < 0.5,
-          f'AnthroPAC: {len(a)} sitting members, {money(sum(float(r["net_usd"]) for r in a))}, recomputed from pacs_by_member.csv')
-    check(int(base['nvidia']['sitting_members_with_net_above_zero']) == 0 == int(N['pac:nvidia:members']) and not [r for r in pacs if r['pac'] == 'nvidia'], 'Nvidia\'s employee PAC: no sitting member')
-    for k in THREE:
-        t = [t for t in tie(k, 'anthropic', 'company_pac') if t['usd']]; r = [r for r in a if r['member_bioguide'] == who[k]['bioguide']]
-        check(len(t) == len(r) and all(abs(float(x['usd']) - float(y['net_usd'])) < 0.005 for x, y in zip(t, r)), f'{k}: the AnthroPAC line matches pacs_by_member.csv ({r[0]["net_usd"] if r else "none"})')
-    ari = [l.split('|') for l in (S / 'fec-committee-to-candidate-ari-pacs.txt').read_text(encoding='latin-1').splitlines()[1:]]
-    cand = Counter()
-    for l in ari:
-        if l[5] in ('24K', '24Z'):
-            cand[l[16]] += float(l[14])
-    check(N['ari_pac_candidates'] == str(sum(1 for v in cand.values() if v > 0)) and N['ari_pac_usd'] == f'{sum(cand.values()):.0f}' and cand[CAND['mast']] == 2500 and cand[CAND['crawford']] == 1000 and CAND['moolenaar'] not in cand,
-          f'ARI\'s two PACs: {sum(1 for v in cand.values() if v > 0)} candidates, {money(sum(cand.values()))}; Mast $2,500, Crawford $1,000 (FEC committee-to-candidate lines)')
-    # trade groups: each group's member list as saved, and its PAC's gifts in the FEC committee-to-candidate file
-    tg = table('trade_pac_gifts.csv'); G = {'sia': ('C00613521', 'sia-members.txt'), 'iti': ('C00419036', 'iti-members.txt'), 'technet': ('C00328369', 'technet-members.txt')}
-    tl = [l.split('|') for l in (S / 'fec-committee-to-candidate-trade-pacs.txt').read_text(encoding='latin-1').splitlines()[1:]]
-    back = {v: k for k, v in CAND.items()}
-    # a line with no candidate id takes the candidate of its recipient committee, from the FEC's committee master
-    cmc = {l.split('|')[0]: l.split('|')[2] for l in (S / 'fec-committee-master-for-blank-candidate-ids.txt').read_text(encoding='latin-1').splitlines()[1:]}
-    n_blank = sum(1 for l in tl if not l[16])
-    for l in tl:
-        l[16] = l[16] or cmc.get(l[15], '')
-    check(all(l[16] for l in tl), f'every trade-group PAC line names a candidate, {n_blank} of them through the recipient committee (the FEC line leaves the candidate id blank)')
-    for g, (cid, fn) in G.items():
-        t = (S / 'trade-groups' / fn).read_text(); nv, an = 'Nvidia is listed.' in t, 'Anthropic is listed.' in t; names = int(re.search(r'\((\d+) names;', t).group(1))
-        mine = [l for l in tl if l[0] == cid and l[5] in ('24K', '24Z')]
-        got = sorted((back[l[16]], f'{l[13][4:]}-{l[13][:2]}-{l[13][2:4]}', float(l[14])) for l in mine if l[16] in back)
-        want = sorted((r['member'], r['date'], float(r['usd'])) for r in tg if r['group'] == g)
-        check(got == want and N[f'trade:{g}:members'] == str(names) and N[f'trade:{g}:candidates'] == str(len({l[16] for l in mine}))
-              and all((r['lists_nvidia'] == 'yes') == nv and (r['lists_anthropic'] == 'yes') == an for r in tg if r['group'] == g),
-              f'{g}: its list ({names} members) {"lists" if nv else "does not list"} Nvidia and {"lists" if an else "does not list"} Anthropic; its PAC gave the three {money(sum(x[2] for x in got))} in {len(got)} gifts')
-    for k in THREE:
-        u = sum(float(r['usd']) for r in tg if r['member'] == k and r['lists_nvidia'] == 'yes' and r['lists_anthropic'] == 'no'); t = tie(k, 'nvidia', 'trade_pacs')[0]
-        check(N[f'trade:nvidia:{k}'] == f'{u:.0f}' and abs((float(t['usd']) if t['usd'] else 0.0) - u) < 0.005, f'{k}: {money(u)} from PACs of trade groups that list Nvidia and not Anthropic')
-    check(N['trade:nvidia:three'] == f'{sum(float(r["usd"]) for r in tg if r["group"] in ("sia", "iti")):.0f}' and N['trade:technet:three'] == '0' and not [r for r in tg if r['group'] == 'technet'],
-          'the three together: the trade-group total, and nothing from the PAC of TechNet, which lists both companies')
-    own = [r for r in lg if r['measure'] == 'own_pac']
-    for k in THREE:
-        t = tie(k, 'network', 'ari_pac'); o = sum(float(r['amount_usd']) for r in own if r['member'] == k)
-        check(len(t) == 1 and abs(float(t[0]['usd']) - o) < 0.005, f'{k}: the ARI PAC line ({money(float(t[0]["usd"]))}) equals what ARI\'s own report to the Senate lists')
-    # ---------------------------------------------------------------- lobbying reports naming each bill
-    lb = {r['key']: r for r in table('lobbying_bill_reports.csv')}; lf = {r['uuid']: r for r in table('lobbying_filings.csv')}
-    for t in ties:
-        if t['type'].startswith('lobbying:') and t['section'] == 'anthropic':
-            m = re.search(r'^(H\.R\. \d+).*?is named in (\d+) lobbying reports? filed for Anthropic and (\d+) filed for Nvidia', t['words']); bill = m.group(1)
-            for side, n in (('anthropic', int(m.group(2))), ('nvidia', int(m.group(3)))):
-                r = lb.get(f'{side}:{bill}'); u = r['uuids'].split() if r else []
-                check(len(u) == n and all(x in lf and bill in lf[x]['bills'] and lf[x]['side'] == side for x in u), f'{t["member"]}: {n} {side} lobbying reports name {bill}, each in lobbying_filings.csv')
-    # reports that name a measure without a bill number (a Senate amendment's number, or the name only): one rule for both companies, counted apart
-    fam = {r['key']: r for r in table('lobbying_family_reports.csv')}; cbill = {r['bill']: r for r in table('chip_bills.csv')}
-    for t in ties:
-        if t['type'].startswith('lobbying:') and t['section'] == 'anthropic':
-            bill = re.search(r'^(H\.R\. \d+)', t['words']).group(1); measure = cbill[bill]['family']
-            m2 = re.search(r'(\d+) more filed for Anthropic and (\d+) more filed for Nvidia name the act without a bill number', t['words'])
-            nvl = [x for x in ties if x['member'] == t['member'] and x['section'] == 'nvidia' and x['type'] == 'lobbying']; m3 = re.search(r"(\d+) more name the .+? without a bill number.*\(Anthropic's: (\d+) more\)", nvl[0]['words']) if nvl else None
-            for side, i in (('anthropic', 1), ('nvidia', 2)):
-                r = fam[f'{side}:{measure}']; u = (r['uuids_by_senate_amendment_number'] + ' ' + r['uuids_by_name_only']).split(); want = int(m2.group(i)) if m2 else 0
-                check(len(u) == want == int(r['by_senate_amendment_number']) + int(r['by_name_only']) and int(r['reports']) == int(r['by_bill_number']) + want
-                      and all(x in lf and lf[x]['side'] == side and lf[x]['current'] == 'yes' and measure + ' [' in lf[x]['chip_measures'] and measure + ' [bill number]' not in lf[x]['chip_measures'] and not any(b in lf[x]['bills'].split('; ') for b in cbill if cbill[b]['family'] == measure) for x in u),
-                      f'{t["member"]}: {want} {side} lobbying reports name the {measure} without a bill number, each in lobbying_filings.csv with no number of that measure')
-            check((m2 is None and m3 is None) or (m2 is not None and m3 is not None and (m3.group(2), m3.group(1)) == (m2.group(1), m2.group(2))), f'{t["member"]}: both panels give the same counts of reports without a bill number')
-    # ---------------------------------------------------------------- the key: grant totals
-    gr = defaultdict(list)
-    for r in table('grants_cited.csv'):
-        gr[r['link']].append(r)
-    for i, rs in gr.items():
-        tot = sum(float(r['amount_usd']) for r in rs); ys = sorted(r['year'] for r in rs)
-        span = ys[0] if ys[0] == ys[-1] else f'{ys[0]}–{ys[-1][2:]}'
-        words = key[i]['words']
-        ok = (f'${tot / 1e6:,.1f}M in award' in words and span in words) if i != 'horizon' else f'${tot / 1e6:,.1f}M in its fiscal year ending Jun {ys[0]}' in words
-        check(ok, f'key, {i}: {len(rs)} grant rows sum to ${tot / 1e6:,.1f}M ({span}), as the key says', words)
-    # a total read again from the funder's grants index (Nov 24, 2026): its rows come from saved replies of the index, not from an evidence set. Each row must be
-    # the award its cited passage records (amount, award date, recipient, and the focus area where the row gives one); every award, count, title and date the
-    # line states must agree with the rows and passages; and the status sentence must give the line's total now and before as the line does
-    kid = {k['id']: k['row_id'] for k in key.values()}; evq = defaultdict(list)
-    for e in table('evidence.tsv', '\t'):
-        evq[(e['row_id'], e['source_ref'])].append(e['passage'])
-    def rec(p):     # the record's own fields in a passage of a saved reply (a highlight block writes "x": { "value": ... }, which is not read here)
-        g = lambda f: (re.search(rf'"{f}": (\d+)', p) or [None, None])[1]; o = re.search(r'"organization_name": \[ "([^"]+)" \]', p)
-        fa = re.search(r'"focus-area": \[ ((?:"[^"]*"(?:, )?)+) \]', p)
-        return {'key': (g('grant_amount'), g('award_date'), o.group(1) if o else None), 'pub': g('publication_date'), 'title': (re.search(r'"title": "([^"]*)"', p) or [None, None])[1],
-                'focus': '; '.join(x.replace('&amp;', '&') for x in re.findall(r'"([^"]*)"', fa.group(1))) if fa else ''}
-    at = lambda d: str(int(datetime(*map(int, d.split('-')), tzinfo=timezone.utc).timestamp())) if len(d) == 10 else None
-    MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec']; dd = lambda d: f'{MON[int(d[5:7]) - 1]} {int(d[8:10])}, {d[:4]}'
-    NW = {w: n for n, w in enumerate(['no', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve'])}
-    status = {m.group(1): m for m in re.finditer(r"The line on the (.+?) read (\$[\d.]+M) in awards, (\d{4}–\d\d), .*? and the line reads (\$[\d.]+M)\.", flat)}
-    for i, rs in gr.items():
-        rr = [r for r in rs if not r['source_ref'].startswith('evidence-set:')]
-        if not rr:
-            continue
-        w = key[i]['words']; got = {}
-        for r in rr:
-            hit = [x for x in map(rec, evq[(kid[i], r['source_ref'])]) if x['key'] == (r['amount_usd'], at(r['date']), r['recipient'])]
-            got[id(r)] = hit[0] if len(hit) == 1 and (not r['focus_area'] or hit[0]['focus'] == r['focus_area']) else None
-        ok = all(got.values())
-        ok &= all(any(int(r['amount_usd']) == int(a.replace(',', '')) and r['year'] == y for r in rr) for a, y in re.findall(r'\$([\d,]+) in (\d{4})', w))
-        m = re.search(r'files (\w+) of the (\w+) under its focus area "([^"]+)" \(([^)]*)\)', w)
-        if m:
-            fa = sorted((r['date'], r['year']) for r in rr if m.group(3) in r['focus_area'].split('; '))
-            ok &= NW.get(m.group(1)) == len(fa) and NW.get(m.group(2)) == len(rr) and re.split(r', | and ', m.group(4)) == [y for _, y in fa]
-        m = re.search(r'The largest, \$([\d,]+) in (\d{4}), filed there, is titled "([^"]+)".*?The index dates it (\w+ \d+, \d{4}) and shows it published on (\w+ \d+, \d{4})', w)
-        if m:
-            big = max(rr, key=lambda r: float(r['amount_usd'])); gb = got[id(big)]
-            ok &= bool(gb) and int(m.group(1).replace(',', '')) == int(big['amount_usd']) and m.group(2) == big['year'] and m.group(3) == big['purpose'] == (gb or {}).get('title') \
-                and m.group(4) == dd(big['date']) and bool(gb['pub']) and m.group(5) == dd(datetime.fromtimestamp(int(gb['pub']), timezone.utc).strftime('%Y-%m-%d'))
-        check(ok, f'key, {i}: each of its {len(rr)} awards read again from the funder\'s grants index is the award its cited passage records, and every award, count, title and date the line gives agrees with them', w[:120])
-        st = status.get(key[i]['label'])
-        check(bool(st) and w.startswith(f'{st.group(4)} in awards, {st.group(3)}, ') and re.search(rf'this line read {re.escape(st.group(2))}\b', w) is not None,
-              f'key, {i}: the status sentence gives the line\'s total now and before as the line does', st.group(0)[:160] if st else 'no status sentence for the correction')
-    # ---------------------------------------------------------------- the ads as run
-    ads = list(csv.DictReader(open(S / 'google-political-ads-pfa-20260916.csv', newline='')))
-    check(N['pfa_google_entries'] == str(sum(1 for x in ads if x['Advertiser_Name'] == 'Public First Action Inc')), f'Google\'s report lists {N["pfa_google_entries"]} entries by Public First Action')
-    cz = [l.split('|') for l in (S / 'census-cd119-zcta-fl21.txt').read_text(encoding='utf-8').splitlines() if re.match(r'\d+\|\d{4}\|', l)]
-    fl21 = {l[8] for l in cz if l[1] == '1221' and l[8]}; also = {l[8] for l in cz if l[1] != '1221' and l[8] in fl21}
-    for t in ties:
-        if t['type'] == 'ad_run':
-            cr = re.search(r'Ad_ID=(CR\d+)', t['q']).group(1); r = next(x for x in ads if x['Ad_ID'] == cr); lo, hi = (int(x) for x in r['Impressions'].split('-'))
-            ok = r['Advertiser_Name'] == 'Public First Action Inc' and r['Ad_Type'] == 'VIDEO' and r['Date_Range_Start'] == t['first'] and r['Date_Range_End'] == t['last'] \
-                and f'{lo:,} to {hi:,} showings' in t['words'] and f'${int(r["Spend_Range_Min_USD"]):,} to ${int(r["Spend_Range_Max_USD"]):,} spent' in t['words']
-            check(ok, f'{t["member"]}: the ad\'s dates, showings and spending match Google\'s report line {cr}')
-            if t['member'] == 'mast':
-                z = set(re.findall(r'(\d{5}),Florida', r['Geo_Targeting_Included']))
-                check(z == fl21 and f'{len(z)} Florida zip codes' in t['words'] and N['fl21_zip_areas'] == str(len(fl21)) and N['fl21_zip_areas_shared'] == str(len(also)),
-                      f'mast: the ad\'s {len(z)} zip codes are exactly the zip-code areas the Census table places wholly or partly in Florida district 21; {len(also)} of them also lie in another district', f'{len(z)} vs {len(fl21)}')
-            else:
-                check(r['Geo_Targeting_Included'].startswith('MI-2 '), 'moolenaar: the ad\'s target on Google\'s report line is MI-2')
-    # ---------------------------------------------------------------- evidence: every row has it; every copied passage is in its copy
-    ev = table('evidence.tsv', '\t'); by = defaultdict(list)
-    for e in ev:
-        by[e['row_id']].append(e)
+
+    # ------------------------------------------------------------------ evidence: every row has it; every passage with a copy here is found in the copy
+    by = defaultdict(list)
+    for x in ev: by[x['row_id']].append(x)
     used = re.search(r'<!-- rows: (.*?) -->', html).group(1).split()
     check(all(i in by for i in used), f'each of the {len(used)} rows the figure rests on has evidence lines', str([i for i in used if i not in by][:5]))
-    cache = {}; tables = {}; n_copy = n_ok = 0; miss = []
-    for e in ev:
-        if not e['copy_in_repo']:
-            continue
-        p = ROOT / e['copy_in_repo'].split('#')[0]
+    check(all(x['copy_in_repo'] or x['url'] for x in ev), f'all {len(ev)} evidence lines give a copy in this repository or a link')
+    cache = {}; n_q = n_ok = 0; miss = []; by_eye = []
+
+    def text_of(p):
         if p not in cache:
-            cache[p] = norm(p.read_text(encoding='utf-8', errors='replace'))
-        n_copy += 1
-        kv = re.match(r'^(\w+)=(.+)$', e['passage']) if p.suffix == '.csv' else None      # a cell of a copied table, written column=value
-        if kv and p.name.startswith('google-political-ads'):
-            if p not in tables:
-                tables[p] = list(csv.DictReader(open(p, newline='')))
-            found = any(r.get(kv.group(1)) == kv.group(2) for r in tables[p])
-        else:
-            found = norm(e['passage']) in cache[p]
-        if found:
-            n_ok += 1
-        else:
-            miss.append((e['row_id'], e['copy_in_repo'], e['passage'][:50]))
-    check(n_ok == n_copy, f'{n_copy} passages have a copy of their source here and all are found in it', str(miss[:4]))
-    check(all(e['url'] or e['copy_in_repo'] for e in ev), f'all {len(ev)} evidence lines give a link or a copy')
-    linked = sum(1 for e in ev if not e['copy_in_repo'])
-    print(f'\n{len(ev)} evidence lines: {n_copy} checked against a copy in this repository; {linked} are a link and a passage for a reader to open (research/evidence.tsv).')
-    print('Not recomputed here (the source is linked, not copied): the 11 House members on Public First Action\'s list of Jul 17, 2026.')
+            files = [p] if p.is_file() else sorted(q for q in p.rglob('*') if q.is_file() and q.stat().st_size < 20_000_000) if p.is_dir() else sorted(p.parent.glob(p.name))
+            t = ''
+            for q in files[:400]:
+                raw = q.read_text(encoding='utf-8', errors='replace')
+                if q.suffix in ('.json', '.jsonl') or raw[:1] in '{[':
+                    try: raw = raw + ' ' + json.dumps(json.loads(raw), ensure_ascii=False)
+                    except ValueError: pass
+                t += ' ' + re.sub(r'<[^>]+>', ' ', raw.replace('\\"', '"'))
+            cache[p] = norm(t)
+        return cache[p]
+    for x in ev:
+        if not x['quote'] or not x['copy_in_repo'] or x['src'].startswith('http'): continue      # a row whose first source is a page: its passage is that page's (a link)
+        if 'read by eye' in x['src']:                                                            # a page image with no text layer: listed, not machine-checked
+            by_eye.append(x['row_id']); continue
+        for qq in x['quote'].split(' || '):
+            qq = qq.strip()
+            if not qq: continue
+            n_q += 1; t = ' '.join(text_of(ROOT / c) for c in x['copy_in_repo'].split())
+            parts = [norm(p_.rstrip('.').strip('"')) for p_ in re.split(r' \| |; ', qq)]      # a witness listing is quoted as name | position (fields of the record), several joined by '; '
+            if all(p_ in t or p_[:60] in t for p_ in parts): n_ok += 1
+            else: miss.append((x['row_id'], x['data_row'], qq[:50]))
+    check(n_ok == n_q, f'{n_q} passages have a copy of their source in data/ and all are found in it', str(miss[:4]))
+    linked = sum(1 for x in ev if not x['copy_in_repo'])
+    print(f'Read by eye from page images with no text layer, not machine-checked: {len(by_eye)} passage(s) of rows {sorted(set(by_eye))}.')
+    print(f'\n{len(ev)} evidence lines: {len(ev) - linked} with a copy in data/; {linked} are a link and a passage for a reader to open (research/evidence.tsv).')
     print('ALL CHECKS PASS' if not FAIL else f'{len(FAIL)} CHECK(S) FAILED')
     return 1 if FAIL else 0
 

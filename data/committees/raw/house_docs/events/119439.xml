@@ -1,0 +1,148 @@
+<?xml-stylesheet type='text/xsl' href='/xslt/cr-public.xslt'?>
+<committee-meeting congress-num="119" session-num="2" meeting-id="HHRG119439" meeting-type="HHRG" create-date="2026-07-01T15:36:33.140" orig-publish-date="2026-07-01T15:36:51.883" update-date="2026-10-20T15:04:51.573">
+  <current-status>S</current-status>
+  <language>en-us</language>
+  <copyright>Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain.</copyright>
+  <publish-dates>
+    <publish-date date="2026-07-01T15:36:51.883" />
+    <publish-date date="2026-07-09T09:40:52.357" />
+    <publish-date date="2026-07-15T13:42:13.120" />
+    <publish-date date="2026-07-17T10:17:54.933" />
+    <publish-date date="2026-07-20T12:37:24.270" />
+    <publish-date date="2026-10-20T15:04:51.573" />
+  </publish-dates>
+  <meeting-details>
+    <updates>
+      <update-date date="2026-07-09T09:35:12.423" publish-date="2026-07-09T09:40:52.357">
+        <explanatory-notes doc-modified="False" />
+      </update-date>
+    </updates>
+    <committees>
+      <committee-name id="ZS00">Select Committee on the Strategic Competition Between the United States and the Chinese Communist Pa</committee-name>
+    </committees>
+    <meeting-date>
+      <calendar-date>2026-07-15</calendar-date>
+      <start-time>10:00:00</start-time>
+      <end-time>12:00:00</end-time>
+    </meeting-date>
+    <meeting-location>
+      <capitol-complex>
+        <room>390</room>
+        <building>CHOB</building>
+      </capitol-complex>
+    </meeting-location>
+    <meeting-title>Protecting American Innovation: The Federal Research Security Enterprise</meeting-title>
+  </meeting-details>
+  <meeting-documents>
+    <meeting-document type="MS" add-date="2026-07-17T10:17:35.660" remove-date="" publish-date="2026-07-17T10:17:54.933">
+      <description>The Honorable Brian Babin</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>MS</doc-type>
+        <bioguideID>B001291</bioguideID>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/ZS/ZS00/20260715/119439/HHRG-119-ZS00-MState-B001291-20260715.pdf" doc-type="PDF" add-date="2026-07-17T10:17:35.680" publish-date="2026-07-17T10:17:54.933" />
+      </files>
+    </meeting-document>
+    <meeting-document type="HT" add-date="2026-07-20T12:37:15.713" remove-date="" publish-date="2026-07-20T12:37:24.270">
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>HT</doc-type>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/ZS/ZS00/20260715/119439/HHRG-119-ZS00-Transcript-20260715.pdf" doc-type="PDF" add-date="2026-07-20T12:37:15.733" publish-date="2026-07-20T12:37:24.270" />
+      </files>
+    </meeting-document>
+    <meeting-document type="HQ" add-date="2026-10-20T15:01:54.533" remove-date="" publish-date="2026-10-20T15:04:51.573">
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>HQ</doc-type>
+        <version-num>1</version-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/ZS/ZS00/20260715/119439/HHRG-119-ZS00-20260715-QFR001.pdf" doc-type="PDF" add-date="2026-10-20T15:01:54.553" publish-date="2026-10-20T15:04:51.573" />
+      </files>
+    </meeting-document>
+    <meeting-document type="HQ" add-date="2026-10-20T15:02:28.413" remove-date="" publish-date="2026-10-20T15:04:51.573">
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>HQ</doc-type>
+        <version-num>2</version-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/ZS/ZS00/20260715/119439/HHRG-119-ZS00-20260715-QFR002.pdf" doc-type="PDF" add-date="2026-10-20T15:02:28.433" publish-date="2026-10-20T15:04:51.573" />
+      </files>
+    </meeting-document>
+    <meeting-document type="HQ" add-date="2026-10-20T15:02:41.707" remove-date="" publish-date="2026-10-20T15:04:51.573">
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>HQ</doc-type>
+        <version-num>3</version-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/ZS/ZS00/20260715/119439/HHRG-119-ZS00-20260715-QFR003.pdf" doc-type="PDF" add-date="2026-10-20T15:02:41.723" publish-date="2026-10-20T15:04:51.573" />
+      </files>
+    </meeting-document>
+    <meeting-document type="HQ" add-date="2026-10-20T15:03:10.600" remove-date="" publish-date="2026-10-20T15:04:51.573">
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>HQ</doc-type>
+        <version-num>4</version-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/ZS/ZS00/20260715/119439/HHRG-119-ZS00-20260715-QFR004.pdf" doc-type="PDF" add-date="2026-10-20T15:03:10.613" publish-date="2026-10-20T15:04:51.573" />
+      </files>
+    </meeting-document>
+    <meeting-document type="HQ" add-date="2026-10-20T15:03:28.303" remove-date="" publish-date="2026-10-20T15:04:51.573">
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>HQ</doc-type>
+        <version-num>5</version-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/ZS/ZS00/20260715/119439/HHRG-119-ZS00-20260715-QFR005.pdf" doc-type="PDF" add-date="2026-10-20T15:03:28.323" publish-date="2026-10-20T15:04:51.573" />
+      </files>
+    </meeting-document>
+    <meeting-document type="HQ" add-date="2026-10-20T15:03:44.273" remove-date="" publish-date="2026-10-20T15:04:51.573">
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>HQ</doc-type>
+        <version-num>6</version-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/ZS/ZS00/20260715/119439/HHRG-119-ZS00-20260715-QFR006.pdf" doc-type="PDF" add-date="2026-10-20T15:03:44.290" publish-date="2026-10-20T15:04:51.573" />
+      </files>
+    </meeting-document>
+    <meeting-document type="HQ" add-date="2026-10-20T15:04:04.107" remove-date="" publish-date="2026-10-20T15:04:51.573">
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>HQ</doc-type>
+        <version-num>7</version-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/ZS/ZS00/20260715/119439/HHRG-119-ZS00-20260715-QFR007.pdf" doc-type="PDF" add-date="2026-10-20T15:04:04.130" publish-date="2026-10-20T15:04:51.573" />
+      </files>
+    </meeting-document>
+    <meeting-document type="HQ" add-date="2026-10-20T15:04:18.510" remove-date="" publish-date="2026-10-20T15:04:51.573">
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>HQ</doc-type>
+        <version-num>8</version-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/ZS/ZS00/20260715/119439/HHRG-119-ZS00-20260715-QFR008.pdf" doc-type="PDF" add-date="2026-10-20T15:04:18.530" publish-date="2026-10-20T15:04:51.573" />
+      </files>
+    </meeting-document>
+    <meeting-document type="HQ" add-date="2026-10-20T15:04:33.873" remove-date="" publish-date="2026-10-20T15:04:51.573">
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>HQ</doc-type>
+        <version-num>9</version-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/ZS/ZS00/20260715/119439/HHRG-119-ZS00-20260715-QFR009.pdf" doc-type="PDF" add-date="2026-10-20T15:04:33.890" publish-date="2026-10-20T15:04:51.573" />
+      </files>
+    </meeting-document>
+  </meeting-documents>
+</committee-meeting>

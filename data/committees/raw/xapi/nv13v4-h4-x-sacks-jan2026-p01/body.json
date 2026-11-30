@@ -1,0 +1,1660 @@
+{
+ "data": [
+  {
+   "author_id": "1137701",
+   "conversation_id": "2014732103842251091",
+   "created_at": "2026-01-23T16:09:00.000Z",
+   "edit_history_tweet_ids": [
+    "2014732103842251091"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "pic.x.com/c3oz0lpyP6",
+      "end": 121,
+      "expanded_url": "https://x.com/DavidSacks/status/2014732103842251091/photo/1",
+      "media_key": "3_2014732076143030272",
+      "start": 98,
+      "url": "https://t.co/c3oz0lpyP6"
+     },
+     {
+      "display_url": "pic.x.com/c3oz0lpyP6",
+      "end": 121,
+      "expanded_url": "https://x.com/DavidSacks/status/2014732103842251091/photo/2",
+      "media_key": "3_2014732076151427073",
+      "start": 98,
+      "url": "https://t.co/c3oz0lpyP6"
+     }
+    ]
+   },
+   "id": "2014732103842251091",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 605,
+    "impression_count": 993347,
+    "like_count": 11743,
+    "quote_count": 133,
+    "reply_count": 690,
+    "retweet_count": 1417
+   },
+   "text": "Democrat Billionaires in Silicon Valley are learning: Play socialist games, win socialist prizes. https://t.co/c3oz0lpyP6"
+  },
+  {
+   "author_id": "1137701",
+   "conversation_id": "2014657978935238843",
+   "created_at": "2026-01-23T11:14:27.000Z",
+   "edit_history_tweet_ids": [
+    "2014657978935238843"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 15,
+      "id": "27434900",
+      "start": 3,
+      "username": "JohnLeFevre"
+     }
+    ],
+    "urls": [
+     {
+      "display_url": "pic.x.com/3RyhykVQ4o",
+      "end": 88,
+      "expanded_url": "https://x.com/overton_news/status/2014047894446182425/video/1",
+      "media_key": "13_2014043221370769408",
+      "start": 65,
+      "url": "https://t.co/3RyhykVQ4o"
+     }
+    ]
+   },
+   "id": "2014657978935238843",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 0,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 2962
+   },
+   "referenced_tweets": [
+    {
+     "id": "2014582965930525118",
+     "type": "retweeted"
+    }
+   ],
+   "text": "RT @JohnLeFevre: This is probably the best takeaway from Davos.\n\nhttps://t.co/3RyhykVQ4o"
+  },
+  {
+   "author_id": "1137701",
+   "conversation_id": "2014646488547123470",
+   "created_at": "2026-01-23T10:28:47.000Z",
+   "edit_history_tweet_ids": [
+    "2014646488547123470"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 16,
+      "id": "69156861",
+      "start": 3,
+      "username": "TheChiefNerd"
+     }
+    ]
+   },
+   "id": "2014646488547123470",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 1,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 269
+   },
+   "referenced_tweets": [
+    {
+     "id": "2014635220964700469",
+     "type": "retweeted"
+    }
+   ],
+   "text": "RT @TheChiefNerd: DAVID SACKS: “President Trump has been really clear that consumers should not have to pay higher rates for electricity be…"
+  },
+  {
+   "author_id": "1137701",
+   "conversation_id": "2014645910337106046",
+   "created_at": "2026-01-23T10:26:29.000Z",
+   "edit_history_tweet_ids": [
+    "2014645910337106046"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 15,
+      "id": "1234260054368342016",
+      "start": 3,
+      "username": "theallinpod"
+     },
+     {
+      "end": 77,
+      "id": "1137701",
+      "start": 66,
+      "username": "DavidSacks"
+     },
+     {
+      "end": 98,
+      "id": "19749462",
+      "start": 82,
+      "username": "MichaelKratsios"
+     },
+     {
+      "end": 128,
+      "id": "208155240",
+      "start": 113,
+      "username": "MariaBartiromo"
+     }
+    ]
+   },
+   "id": "2014645910337106046",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 0,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 71
+   },
+   "referenced_tweets": [
+    {
+     "id": "2014559745894441167",
+     "type": "retweeted"
+    }
+   ],
+   "text": "RT @theallinpod: LIVE from Davos: Inside America’s AI Strategy 🚨\n\n@DavidSacks and @MichaelKratsios sit down with @MariaBartiromo to discuss…"
+  },
+  {
+   "author_id": "1137701",
+   "conversation_id": "2014461076239212960",
+   "created_at": "2026-01-22T22:12:02.000Z",
+   "edit_history_tweet_ids": [
+    "2014461076239212960"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 16,
+      "id": "69156861",
+      "start": 3,
+      "username": "TheChiefNerd"
+     }
+    ]
+   },
+   "id": "2014461076239212960",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 0,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 292
+   },
+   "referenced_tweets": [
+    {
+     "id": "2014447547616788492",
+     "type": "retweeted"
+    }
+   ],
+   "text": "RT @TheChiefNerd: 🔥 Under Sec. of State Sarah Rogers Says Europe Can Build Their Own Social Media Platforms If They Want More Censorship…"
+  },
+  {
+   "author_id": "1137701",
+   "conversation_id": "2014439160069738713",
+   "created_at": "2026-01-22T21:01:14.000Z",
+   "edit_history_tweet_ids": [
+    "2014443258756178218"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 11,
+      "id": "12858902",
+      "start": 0,
+      "username": "UnderSecPD"
+     },
+     {
+      "end": 18,
+      "id": "3840",
+      "start": 12,
+      "username": "Jason"
+     }
+    ]
+   },
+   "id": "2014443258756178218",
+   "in_reply_to_user_id": "12858902",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 5,
+    "impression_count": 17725,
+    "like_count": 637,
+    "quote_count": 0,
+    "reply_count": 13,
+    "retweet_count": 9
+   },
+   "referenced_tweets": [
+    {
+     "id": "2014439160069738713",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@UnderSecPD @Jason Thank you for joining us. You’re doing amazing work standing up for freedom of speech."
+  },
+  {
+   "author_id": "1137701",
+   "conversation_id": "2014420619010465805",
+   "created_at": "2026-01-22T19:31:16.000Z",
+   "edit_history_tweet_ids": [
+    "2014420619010465805"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 15,
+      "id": "1234260054368342016",
+      "start": 3,
+      "username": "theallinpod"
+     },
+     {
+      "end": 126,
+      "id": "12858902",
+      "start": 115,
+      "username": "UnderSecPD"
+     },
+     {
+      "end": 139,
+      "id": "3840",
+      "start": 133,
+      "username": "Jason"
+     }
+    ]
+   },
+   "id": "2014420619010465805",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 0,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 139
+   },
+   "referenced_tweets": [
+    {
+     "id": "2014412752047981015",
+     "type": "retweeted"
+    }
+   ],
+   "text": "RT @theallinpod: LIVE from Davos: Under Secretary of State Sarah B. Rogers on the Censorship Industrial Complex 🚨\n\n@UnderSecPD joins @Jason…"
+  },
+  {
+   "author_id": "1137701",
+   "conversation_id": "2014412594681962864",
+   "created_at": "2026-01-22T18:59:23.000Z",
+   "edit_history_tweet_ids": [
+    "2014412594681962864"
+   ],
+   "entities": {
+    "hashtags": [
+     {
+      "end": 61,
+      "start": 55,
+      "tag": "Davos"
+     }
+    ],
+    "mentions": [
+     {
+      "end": 15,
+      "id": "39219035",
+      "start": 3,
+      "username": "borgebrende"
+     },
+     {
+      "end": 51,
+      "id": "44196397",
+      "start": 42,
+      "username": "elonmusk"
+     }
+    ]
+   },
+   "id": "2014412594681962864",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 0,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 467
+   },
+   "referenced_tweets": [
+    {
+     "id": "2014384064220852259",
+     "type": "retweeted"
+    }
+   ],
+   "text": "RT @borgebrende: Great to finally welcome @elonmusk to #Davos.\n\nHis conversation with Larry Fink on AI, robotics and the future of technolo…"
+  },
+  {
+   "author_id": "1137701",
+   "conversation_id": "2014337035310698974",
+   "created_at": "2026-01-22T18:58:38.000Z",
+   "edit_history_tweet_ids": [
+    "2014412408563867859"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 13,
+      "id": "20571756",
+      "start": 0,
+      "username": "satyanadella"
+     },
+     {
+      "end": 20,
+      "id": "3840",
+      "start": 14,
+      "username": "Jason"
+     }
+    ]
+   },
+   "id": "2014412408563867859",
+   "in_reply_to_user_id": "20571756",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 2,
+    "impression_count": 16869,
+    "like_count": 351,
+    "quote_count": 0,
+    "reply_count": 9,
+    "retweet_count": 2
+   },
+   "referenced_tweets": [
+    {
+     "id": "2014337035310698974",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@satyanadella @Jason Thanks for a great conversation!"
+  },
+  {
+   "author_id": "1137701",
+   "conversation_id": "2014412265437478996",
+   "created_at": "2026-01-22T18:58:04.000Z",
+   "edit_history_tweet_ids": [
+    "2014412265437478996"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 16,
+      "id": "20571756",
+      "start": 3,
+      "username": "satyanadella"
+     },
+     {
+      "end": 36,
+      "id": "1137701",
+      "start": 25,
+      "username": "DavidSacks"
+     },
+     {
+      "end": 47,
+      "id": "3840",
+      "start": 41,
+      "username": "Jason"
+     }
+    ]
+   },
+   "id": "2014412265437478996",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 2,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 186
+   },
+   "referenced_tweets": [
+    {
+     "id": "2014337035310698974",
+     "type": "retweeted"
+    }
+   ],
+   "text": "RT @satyanadella: Thanks @DavidSacks and @Jason for the fun conversation!"
+  },
+  {
+   "author_id": "1137701",
+   "conversation_id": "2014233665820082684",
+   "created_at": "2026-01-22T07:08:23.000Z",
+   "edit_history_tweet_ids": [
+    "2014233665820082684"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 11,
+      "id": "22330739",
+      "start": 3,
+      "username": "Benioff"
+     },
+     {
+      "end": 54,
+      "id": "1137701",
+      "start": 43,
+      "username": "DavidSacks"
+     },
+     {
+      "end": 115,
+      "id": "5120691",
+      "start": 111,
+      "username": "wef"
+     },
+     {
+      "end": 125,
+      "id": "102700680",
+      "start": 119,
+      "username": "Davos"
+     }
+    ]
+   },
+   "id": "2014233665820082684",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 13,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 36
+   },
+   "referenced_tweets": [
+    {
+     "id": "2014231190270570557",
+     "type": "retweeted"
+    }
+   ],
+   "text": "RT @Benioff: Great conversation today with @DavidSacks on the future of AI and the lenses of regulation at the @wef in @Davos."
+  },
+  {
+   "author_id": "1137701",
+   "conversation_id": "2014097184447164434",
+   "created_at": "2026-01-21T22:06:03.000Z",
+   "edit_history_tweet_ids": [
+    "2014097184447164434"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 15,
+      "id": "1234260054368342016",
+      "start": 3,
+      "username": "theallinpod"
+     },
+     {
+      "end": 83,
+      "id": "20571756",
+      "start": 70,
+      "username": "satyanadella"
+     },
+     {
+      "end": 105,
+      "id": "3840",
+      "start": 99,
+      "username": "Jason"
+     },
+     {
+      "end": 121,
+      "id": "1137701",
+      "start": 110,
+      "username": "DavidSacks"
+     }
+    ]
+   },
+   "id": "2014097184447164434",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 1,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 147
+   },
+   "referenced_tweets": [
+    {
+     "id": "2014091713954840759",
+     "type": "retweeted"
+    }
+   ],
+   "text": "RT @theallinpod: LIVE from Davos: Satya Nadella joins the Besties! 🚨\n\n@satyanadella sits down with @Jason and @DavidSacks from the main sta…"
+  },
+  {
+   "author_id": "1137701",
+   "conversation_id": "2014077855680889132",
+   "created_at": "2026-01-21T20:49:15.000Z",
+   "edit_history_tweet_ids": [
+    "2014077855680889132"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 16,
+      "id": "1653800539698737173",
+      "start": 3,
+      "username": "overton_news"
+     }
+    ]
+   },
+   "id": "2014077855680889132",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 1,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 2490
+   },
+   "referenced_tweets": [
+    {
+     "id": "2014047894446182425",
+     "type": "retweeted"
+    }
+   ],
+   "text": "RT @overton_news: David Sacks just revealed the secret behind the Trump administration’s lightning-fast action: President Trump himself.\n\n@…"
+  },
+  {
+   "author_id": "1137701",
+   "conversation_id": "2014076188335989192",
+   "created_at": "2026-01-21T20:42:37.000Z",
+   "edit_history_tweet_ids": [
+    "2014076188335989192"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 17,
+      "id": "457984599",
+      "start": 3,
+      "username": "BreitbartNews"
+     },
+     {
+      "end": 33,
+      "id": "1878717459148230656",
+      "start": 20,
+      "username": "davidsacks47"
+     }
+    ]
+   },
+   "id": "2014076188335989192",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 0,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 2921
+   },
+   "referenced_tweets": [
+    {
+     "id": "2013986091632676936",
+     "type": "retweeted"
+    }
+   ],
+   "text": "RT @BreitbartNews: .@davidsacks47 blasts California's so-called \"Billionaire Tax Act\"\n\n“This is this is not a tax, this is an asset seizure…"
+  },
+  {
+   "author_id": "1137701",
+   "conversation_id": "2014076144543265270",
+   "created_at": "2026-01-21T20:42:27.000Z",
+   "edit_history_tweet_ids": [
+    "2014076144543265270"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 17,
+      "id": "457984599",
+      "start": 3,
+      "username": "BreitbartNews"
+     },
+     {
+      "end": 33,
+      "id": "1878717459148230656",
+      "start": 20,
+      "username": "davidsacks47"
+     }
+    ]
+   },
+   "id": "2014076144543265270",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 0,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 933
+   },
+   "referenced_tweets": [
+    {
+     "id": "2013990517919433175",
+     "type": "retweeted"
+    }
+   ],
+   "text": "RT @BreitbartNews: .@davidsacks47: Here the question that people are not asking: why does the state of California need so much money? It's…"
+  },
+  {
+   "author_id": "1137701",
+   "conversation_id": "2014064159030177903",
+   "created_at": "2026-01-21T19:54:49.000Z",
+   "edit_history_tweet_ids": [
+    "2014064159030177903"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 41,
+      "id": "33792634",
+      "start": 27,
+      "username": "andrewrsorkin"
+     },
+     {
+      "end": 53,
+      "id": "119372054",
+      "start": 42,
+      "username": "BeckyQuick"
+     },
+     {
+      "end": 64,
+      "id": "553036368",
+      "start": 54,
+      "username": "JoeSquawk"
+     },
+     {
+      "end": 77,
+      "id": "1904142400554995714",
+      "start": 65,
+      "username": "mkratsios47"
+     }
+    ],
+    "urls": [
+     {
+      "description": "David Sacks, White House AI and crypto czar, and Michael Kratsios, ...",
+      "display_url": "youtube.com/watch?v=EJ7CEK…",
+      "end": 104,
+      "expanded_url": "https://www.youtube.com/watch?v=EJ7CEKCHsBM",
+      "images": [
+       {
+        "height": 720,
+        "url": "https://pbs.twimg.com/news_img/2108241411053096960/U7go-wXZ?format=jpg&name=orig",
+        "width": 1280
+       },
+       {
+        "height": 150,
+        "url": "https://pbs.twimg.com/news_img/2108241411053096960/U7go-wXZ?format=jpg&name=150x150",
+        "width": 150
+       }
+      ],
+      "start": 81,
+      "status": 200,
+      "title": "Watch CNBC's full interview with White House AI & crypto czar David Sacks",
+      "unwound_url": "https://www.youtube.com/watch?v=EJ7CEKCHsBM",
+      "url": "https://t.co/NXEWIz1Lzh"
+     }
+    ]
+   },
+   "id": "2014064159030177903",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 70,
+    "impression_count": 81947,
+    "like_count": 464,
+    "quote_count": 2,
+    "reply_count": 30,
+    "retweet_count": 49
+   },
+   "text": "Live from Davos today with @andrewrsorkin @BeckyQuick @JoeSquawk @mkratsios47. \n\nhttps://t.co/NXEWIz1Lzh"
+  },
+  {
+   "author_id": "1137701",
+   "conversation_id": "2013745001491030063",
+   "created_at": "2026-01-20T22:46:36.000Z",
+   "edit_history_tweet_ids": [
+    "2013745001491030063"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 18,
+      "id": "437179266",
+      "start": 3,
+      "username": "Geiger_Capital"
+     }
+    ]
+   },
+   "id": "2013745001491030063",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 0,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 1901
+   },
+   "referenced_tweets": [
+    {
+     "id": "2013663792152895639",
+     "type": "retweeted"
+    }
+   ],
+   "text": "RT @Geiger_Capital: In 1917, the US bought the Virgin Islands from Denmark for $25 million…\n\nDanish leaders resisted the sale, so Sec of St…"
+  },
+  {
+   "author_id": "1137701",
+   "conversation_id": "2013226592382705709",
+   "created_at": "2026-01-19T12:26:38.000Z",
+   "edit_history_tweet_ids": [
+    "2013226592382705709"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 14,
+      "id": "319495411",
+      "start": 3,
+      "username": "profstonge"
+     }
+    ]
+   },
+   "id": "2013226592382705709",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 1,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 1027
+   },
+   "referenced_tweets": [
+    {
+     "id": "2012976935660302414",
+     "type": "retweeted"
+    }
+   ],
+   "text": "RT @profstonge: 5.3% growth while cutting 2 million government workers and illegals 🤯"
+  },
+  {
+   "author_id": "1137701",
+   "conversation_id": "2013046965974503653",
+   "created_at": "2026-01-19T00:32:51.000Z",
+   "edit_history_tweet_ids": [
+    "2013046965974503653"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 15,
+      "id": "1234260054368342016",
+      "start": 3,
+      "username": "theallinpod"
+     }
+    ]
+   },
+   "id": "2013046965974503653",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 0,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 253
+   },
+   "referenced_tweets": [
+    {
+     "id": "2013045411716518005",
+     "type": "retweeted"
+    }
+   ],
+   "text": "RT @theallinpod: David Sacks explains why Greenland is so important to President Trump and the US\n\n“(Greenland) is becoming more significan…"
+  },
+  {
+   "author_id": "1137701",
+   "conversation_id": "2012945663739273299",
+   "created_at": "2026-01-18T17:50:19.000Z",
+   "edit_history_tweet_ids": [
+    "2012945663739273299"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 8,
+      "id": "676573",
+      "start": 3,
+      "username": "tobi"
+     }
+    ]
+   },
+   "id": "2012945663739273299",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 0,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 343
+   },
+   "referenced_tweets": [
+    {
+     "id": "2012909122589491534",
+     "type": "retweeted"
+    }
+   ],
+   "text": "RT @tobi: Remember this the next time people gaslight you with anti data center crap. Speaking of gaslighting: Canada flares off 7 GW of na…"
+  },
+  {
+   "author_id": "1137701",
+   "conversation_id": "2012719957545558042",
+   "created_at": "2026-01-18T02:53:27.000Z",
+   "edit_history_tweet_ids": [
+    "2012719957545558042"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 14,
+      "id": "50772918",
+      "start": 3,
+      "username": "ClayTravis"
+     }
+    ]
+   },
+   "id": "2012719957545558042",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 0,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 3801
+   },
+   "referenced_tweets": [
+    {
+     "id": "2012555405818318983",
+     "type": "retweeted"
+    }
+   ],
+   "text": "RT @ClayTravis: Murders collapsed, drug overdoses collapsed, GDP soared to 4.3%, core inflation is at a four year low at 2.6%, all time rec…"
+  },
+  {
+   "author_id": "1137701",
+   "conversation_id": "2012586753056776592",
+   "created_at": "2026-01-17T23:27:24.000Z",
+   "edit_history_tweet_ids": [
+    "2012668107215519993"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 8,
+      "id": "42226885",
+      "start": 0,
+      "username": "vkhosla"
+     },
+     {
+      "end": 18,
+      "id": "771152516",
+      "start": 9,
+      "username": "RoKhanna"
+     }
+    ]
+   },
+   "id": "2012668107215519993",
+   "in_reply_to_user_id": "42226885",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 70,
+    "impression_count": 152669,
+    "like_count": 4551,
+    "quote_count": 9,
+    "reply_count": 139,
+    "retweet_count": 178
+   },
+   "referenced_tweets": [
+    {
+     "id": "2012586753056776592",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@vkhosla @RoKhanna Ro may be ambitious but he’s not dumb. Why is it politically advantageous for him to support asset seizures? Because that’s the direction of travel in the Democrat Party."
+  },
+  {
+   "author_id": "1137701",
+   "conversation_id": "2012558193629553007",
+   "created_at": "2026-01-17T16:10:39.000Z",
+   "edit_history_tweet_ids": [
+    "2012558193629553007"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 10,
+      "id": "615786753",
+      "start": 3,
+      "username": "jawwwn"
+     },
+     {
+      "end": 24,
+      "id": "1137701",
+      "start": 13,
+      "username": "DavidSacks"
+     },
+     {
+      "end": 106,
+      "id": "1234260054368342016",
+      "start": 94,
+      "username": "theallinpod"
+     }
+    ]
+   },
+   "id": "2012558193629553007",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 0,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 107
+   },
+   "referenced_tweets": [
+    {
+     "id": "2012345986212098233",
+     "type": "retweeted"
+    }
+   ],
+   "text": "RT @jawwwn: .@DavidSacks after the Wi-Fi in his new Texas home went out while filming today’s @theallinpod:\n\n“I’d rather have an internet…"
+  },
+  {
+   "author_id": "1137701",
+   "conversation_id": "2012557777072263392",
+   "created_at": "2026-01-17T16:09:00.000Z",
+   "edit_history_tweet_ids": [
+    "2012557777072263392"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 10,
+      "id": "615786753",
+      "start": 3,
+      "username": "jawwwn"
+     },
+     {
+      "end": 24,
+      "id": "1137701",
+      "start": 13,
+      "username": "DavidSacks"
+     }
+    ]
+   },
+   "id": "2012557777072263392",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 0,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 22
+   },
+   "referenced_tweets": [
+    {
+     "id": "2012390783983202651",
+     "type": "retweeted"
+    }
+   ],
+   "text": "RT @jawwwn: .@DavidSacks on Greenland as a new Frontier 🇺🇸🤠\n\n“The Frontier was over by 1910.”\n\n“I do wonder whether the Frontier was this…"
+  },
+  {
+   "author_id": "1137701",
+   "conversation_id": "2012555927346463071",
+   "created_at": "2026-01-17T16:01:39.000Z",
+   "edit_history_tweet_ids": [
+    "2012555927346463071"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 16,
+      "id": "69156861",
+      "start": 3,
+      "username": "TheChiefNerd"
+     }
+    ]
+   },
+   "id": "2012555927346463071",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 0,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 2442
+   },
+   "referenced_tweets": [
+    {
+     "id": "2012339064423284739",
+     "type": "retweeted"
+    }
+   ],
+   "text": "RT @TheChiefNerd: 🚨 DAVID SACKS: “California collects roughly double per capita what Texas and Florida do … And services got worse, test sc…"
+  },
+  {
+   "author_id": "1137701",
+   "conversation_id": "2012325546470854759",
+   "created_at": "2026-01-17T15:53:27.000Z",
+   "edit_history_tweet_ids": [
+    "2012553863941763343"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 31,
+      "id": "1745106082790318080",
+      "start": 17,
+      "username": "SemiAnalysis_"
+     }
+    ],
+    "urls": [
+     {
+      "display_url": "x.com/dylan522p/stat…",
+      "end": 55,
+      "expanded_url": "https://twitter.com/dylan522p/status/2012548714620223565",
+      "start": 32,
+      "url": "https://t.co/duAosaqPll"
+     }
+    ]
+   },
+   "id": "2012553863941763343",
+   "in_reply_to_user_id": "1137701",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 34,
+    "impression_count": 89166,
+    "like_count": 248,
+    "quote_count": 0,
+    "reply_count": 19,
+    "retweet_count": 8
+   },
+   "referenced_tweets": [
+    {
+     "id": "2012548714620223565",
+     "type": "quoted"
+    },
+    {
+     "id": "2012325546470854759",
+     "type": "replied_to"
+    }
+   ],
+   "text": "Full analysis by @SemiAnalysis_ https://t.co/duAosaqPll"
+  },
+  {
+   "author_id": "1137701",
+   "conversation_id": "2012328551035379723",
+   "created_at": "2026-01-17T00:58:08.000Z",
+   "edit_history_tweet_ids": [
+    "2012328551035379723"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 15,
+      "id": "1234260054368342016",
+      "start": 3,
+      "username": "theallinpod"
+     }
+    ]
+   },
+   "id": "2012328551035379723",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 0,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 115
+   },
+   "referenced_tweets": [
+    {
+     "id": "2012318903364432382",
+     "type": "retweeted"
+    }
+   ],
+   "text": "RT @theallinpod: 🚨 POD UP!\n\n-- Iran's Breaking Point\n\n-- Trump's Greenland Acquisition\n\n-- Solving Energy Prices\n\n-- Billionaire Tax Backla…"
+  },
+  {
+   "author_id": "1137701",
+   "conversation_id": "2012325546470854759",
+   "created_at": "2026-01-17T00:46:12.000Z",
+   "edit_history_tweet_ids": [
+    "2012325546470854759"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "pic.x.com/Sa1A1fAthe",
+      "end": 214,
+      "expanded_url": "https://x.com/DavidSacks/status/2012325546470854759/photo/1",
+      "media_key": "3_2012325543593623554",
+      "start": 191,
+      "url": "https://t.co/Sa1A1fAthe"
+     }
+    ]
+   },
+   "id": "2012325546470854759",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 1288,
+    "impression_count": 1328890,
+    "like_count": 7947,
+    "quote_count": 123,
+    "reply_count": 384,
+    "retweet_count": 629
+   },
+   "text": "Narrative violation: The largest AI data center uses roughly the same amount of water as two burger joints. There are over 200,000 fast food restaurants in the U.S. so this is a tiny amount. https://t.co/Sa1A1fAthe"
+  },
+  {
+   "author_id": "1137701",
+   "conversation_id": "2012227945956515971",
+   "created_at": "2026-01-17T00:28:57.000Z",
+   "edit_history_tweet_ids": [
+    "2012321206444192147"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 8,
+      "id": "21125274",
+      "start": 0,
+      "username": "Altimor"
+     }
+    ]
+   },
+   "id": "2012321206444192147",
+   "in_reply_to_user_id": "21125274",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 27,
+    "impression_count": 84675,
+    "like_count": 4097,
+    "quote_count": 5,
+    "reply_count": 118,
+    "retweet_count": 86
+   },
+   "referenced_tweets": [
+    {
+     "id": "2012227945956515971",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@Altimor Progressives will see this and think: we need exit taxes."
+  },
+  {
+   "author_id": "1137701",
+   "conversation_id": "2012228177616158724",
+   "created_at": "2026-01-16T18:19:17.000Z",
+   "edit_history_tweet_ids": [
+    "2012228177616158724"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "axios.com/2026/01/16/bla…",
+      "end": 188,
+      "expanded_url": "https://www.axios.com/2026/01/16/blackrock-ai-construction-job-growth?utm_source=newsletter&utm_medium=email&utm_campaign=newsletter_axiosam&stream=top",
+      "start": 165,
+      "status": 200,
+      "unwound_url": "https://www.axios.com/2026/01/16/blackrock-ai-construction-job-growth?utm_source=newsletter&utm_medium=email&utm_campaign=newsletter_axiosam&stream=top",
+      "url": "https://t.co/4ZX8aRG5Cb"
+     }
+    ]
+   },
+   "id": "2012228177616158724",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 116,
+    "impression_count": 128296,
+    "like_count": 2249,
+    "quote_count": 35,
+    "reply_count": 212,
+    "retweet_count": 205
+   },
+   "text": "Narrative violation: according to Blackrock, the U.S. does not have enough workers to meet surging demand for the construction boom. AI is creating too many jobs! \n\nhttps://t.co/4ZX8aRG5Cb"
+  },
+  {
+   "author_id": "1137701",
+   "conversation_id": "2012219327018156202",
+   "created_at": "2026-01-16T17:44:07.000Z",
+   "edit_history_tweet_ids": [
+    "2012219327018156202"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "pic.x.com/TIyWyEttHl",
+      "end": 177,
+      "expanded_url": "https://x.com/DavidSacks/status/2012219327018156202/photo/1",
+      "media_key": "3_2012219322219778048",
+      "start": 154,
+      "url": "https://t.co/TIyWyEttHl"
+     }
+    ]
+   },
+   "id": "2012219327018156202",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 231,
+    "impression_count": 245647,
+    "like_count": 1374,
+    "quote_count": 34,
+    "reply_count": 121,
+    "retweet_count": 130
+   },
+   "text": "Narrative violation: A new paper from Stanford this week finds that “AI substantially reduces wage inequality while raising average wages by 21 percent.” https://t.co/TIyWyEttHl"
+  },
+  {
+   "author_id": "1137701",
+   "conversation_id": "2012207011841159673",
+   "created_at": "2026-01-16T16:55:11.000Z",
+   "edit_history_tweet_ids": [
+    "2012207011841159673"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 14,
+      "id": "319495411",
+      "start": 3,
+      "username": "profstonge"
+     }
+    ]
+   },
+   "id": "2012207011841159673",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 22,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 4604
+   },
+   "referenced_tweets": [
+    {
+     "id": "2012140279965401446",
+     "type": "retweeted"
+    }
+   ],
+   "text": "RT @profstonge: GDP hits 5.5%.\n\nMeaning the American economy is now growing faster than China.\n\n- Productivity growth tripled\n- Wages are g…"
+  },
+  {
+   "author_id": "1137701",
+   "conversation_id": "2011967944754926066",
+   "created_at": "2026-01-16T01:05:13.000Z",
+   "edit_history_tweet_ids": [
+    "2011967944754926066"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 16,
+      "id": "3180247177",
+      "start": 3,
+      "username": "KevinKileyCA"
+     }
+    ]
+   },
+   "id": "2011967944754926066",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 2,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 1871
+   },
+   "referenced_tweets": [
+    {
+     "id": "2011950564108562450",
+     "type": "retweeted"
+    }
+   ],
+   "text": "RT @KevinKileyCA: Newsom has announced a $348.9 billion budget. That's $147.5 billion larger than when he took office, a 73.2% increase. Sp…"
+  },
+  {
+   "author_id": "1137701",
+   "conversation_id": "2011959576678002710",
+   "created_at": "2026-01-16T00:31:58.000Z",
+   "edit_history_tweet_ids": [
+    "2011959576678002710"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "x.com/WallStreetMav/…",
+      "end": 31,
+      "expanded_url": "https://twitter.com/WallStreetMav/status/2011941538859749644",
+      "start": 8,
+      "url": "https://t.co/Lk6CqIWu9E"
+     }
+    ]
+   },
+   "id": "2011959576678002710",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 42,
+    "impression_count": 258753,
+    "like_count": 1049,
+    "quote_count": 11,
+    "reply_count": 58,
+    "retweet_count": 103
+   },
+   "referenced_tweets": [
+    {
+     "id": "2011941538859749644",
+     "type": "quoted"
+    }
+   ],
+   "text": "Correct https://t.co/Lk6CqIWu9E"
+  },
+  {
+   "author_id": "1137701",
+   "conversation_id": "2011866888180285942",
+   "created_at": "2026-01-15T18:23:39.000Z",
+   "edit_history_tweet_ids": [
+    "2011866888180285942"
+   ],
+   "id": "2011866888180285942",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 167,
+    "impression_count": 285872,
+    "like_count": 6736,
+    "quote_count": 53,
+    "reply_count": 398,
+    "retweet_count": 538
+   },
+   "text": "Based on current political trends, the logical end state for California is that everyone will be a government worker. Two-thirds will be on pensions after retiring in their 40s. One-third will provide free stuff to illegal aliens."
+  },
+  {
+   "author_id": "1137701",
+   "conversation_id": "2011858219321217259",
+   "created_at": "2026-01-15T17:49:12.000Z",
+   "edit_history_tweet_ids": [
+    "2011858219321217259"
+   ],
+   "id": "2011858219321217259",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 42,
+    "impression_count": 144631,
+    "like_count": 1848,
+    "quote_count": 5,
+    "reply_count": 66,
+    "retweet_count": 94
+   },
+   "text": "The only reason there is any serious political opposition to BTA is that the other unions weren’t cut in on the loot. SEIU-UHW kept it all for themselves. You can be sure this will be fixed in ‘28. California is cooked."
+  },
+  {
+   "author_id": "1137701",
+   "conversation_id": "2011843313930760460",
+   "created_at": "2026-01-15T17:15:27.000Z",
+   "edit_history_tweet_ids": [
+    "2011849725335519689"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 10,
+      "id": "358545917",
+      "start": 0,
+      "username": "Cernovich"
+     },
+     {
+      "end": 23,
+      "id": "1679606151426588673",
+      "start": 11,
+      "username": "Philip_A747"
+     }
+    ]
+   },
+   "id": "2011849725335519689",
+   "in_reply_to_user_id": "358545917",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 2548,
+    "like_count": 32,
+    "quote_count": 0,
+    "reply_count": 3,
+    "retweet_count": 0
+   },
+   "referenced_tweets": [
+    {
+     "id": "2011849289098473791",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@Cernovich @Philip_A747 So true. Starting to wake up now though. A good number supported Trump in ‘24 and BTA having an effect now."
+  },
+  {
+   "author_id": "1137701",
+   "conversation_id": "2011843313930760460",
+   "created_at": "2026-01-15T16:57:59.000Z",
+   "edit_history_tweet_ids": [
+    "2011845330665418900"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 10,
+      "id": "358545917",
+      "start": 0,
+      "username": "Cernovich"
+     }
+    ]
+   },
+   "id": "2011845330665418900",
+   "in_reply_to_user_id": "358545917",
+   "lang": "und",
+   "public_metrics": {
+    "bookmark_count": 5,
+    "impression_count": 33200,
+    "like_count": 498,
+    "quote_count": 0,
+    "reply_count": 9,
+    "retweet_count": 1
+   },
+   "referenced_tweets": [
+    {
+     "id": "2011845206585528674",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@Cernovich Yes"
+  },
+  {
+   "author_id": "1137701",
+   "conversation_id": "2011844822282231983",
+   "created_at": "2026-01-15T16:55:58.000Z",
+   "edit_history_tweet_ids": [
+    "2011844822282231983"
+   ],
+   "id": "2011844822282231983",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 74,
+    "impression_count": 112280,
+    "like_count": 4147,
+    "quote_count": 22,
+    "reply_count": 190,
+    "retweet_count": 323
+   },
+   "text": "Whether BTA passes or not, California has proven itself to be an unreliable business environment. Founders, when a state shows you who they are, believe them. Opening a backup HQ in a red state should be part of every growth-stage plan."
+  },
+  {
+   "author_id": "1137701",
+   "conversation_id": "2011843313930760460",
+   "created_at": "2026-01-15T16:49:58.000Z",
+   "edit_history_tweet_ids": [
+    "2011843313930760460"
+   ],
+   "id": "2011843313930760460",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 126,
+    "impression_count": 739027,
+    "like_count": 3611,
+    "quote_count": 26,
+    "reply_count": 215,
+    "retweet_count": 217
+   },
+   "text": "The Billionaire Tax Act is still underestimated. Most founders aren’t paying attention, don’t think it applies to them, or believe the cavalry is still coming. That will change if BTA gets on the ballot in April. There will be a panic and rush for the exits."
+  },
+  {
+   "author_id": "1137701",
+   "conversation_id": "2011824159332917285",
+   "created_at": "2026-01-15T16:28:04.000Z",
+   "edit_history_tweet_ids": [
+    "2011837800266486048"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 15,
+      "id": "437179266",
+      "start": 0,
+      "username": "Geiger_Capital"
+     }
+    ]
+   },
+   "id": "2011837800266486048",
+   "in_reply_to_user_id": "437179266",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 14,
+    "impression_count": 41247,
+    "like_count": 1619,
+    "quote_count": 1,
+    "reply_count": 40,
+    "retweet_count": 24
+   },
+   "referenced_tweets": [
+    {
+     "id": "2011824159332917285",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@Geiger_Capital True"
+  },
+  {
+   "author_id": "1137701",
+   "conversation_id": "2011837703537520752",
+   "created_at": "2026-01-15T16:27:41.000Z",
+   "edit_history_tweet_ids": [
+    "2011837703537520752"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "x.com/geiger_capital…",
+      "end": 28,
+      "expanded_url": "https://twitter.com/geiger_capital/status/2011824159332917285",
+      "start": 5,
+      "url": "https://t.co/kE2ahUZsnG"
+     }
+    ]
+   },
+   "id": "2011837703537520752",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 25,
+    "impression_count": 136970,
+    "like_count": 1680,
+    "quote_count": 1,
+    "reply_count": 81,
+    "retweet_count": 80
+   },
+   "referenced_tweets": [
+    {
+     "id": "2011824159332917285",
+     "type": "quoted"
+    }
+   ],
+   "text": "True https://t.co/kE2ahUZsnG"
+  },
+  {
+   "author_id": "1137701",
+   "conversation_id": "2011813374225441007",
+   "created_at": "2026-01-15T14:51:00.000Z",
+   "edit_history_tweet_ids": [
+    "2011813374225441007"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "x.com/friedberg/stat…",
+      "end": 145,
+      "expanded_url": "https://twitter.com/friedberg/status/2011703965143220457",
+      "start": 122,
+      "url": "https://t.co/s110f685Ex"
+     }
+    ]
+   },
+   "id": "2011813374225441007",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 240,
+    "impression_count": 506915,
+    "like_count": 10097,
+    "quote_count": 39,
+    "reply_count": 288,
+    "retweet_count": 860
+   },
+   "referenced_tweets": [
+    {
+     "id": "2011703965143220457",
+     "type": "quoted"
+    }
+   ],
+   "text": "It’s not a “one-time” tax, it’s a first-time asset seizure. It will be the first of many if the precedent is established. https://t.co/s110f685Ex"
+  }
+ ],
+ "meta": {
+  "newest_id": "2014732103842251091",
+  "next_token": "b26v89c19zqg8o3juebhnvy0cb8du6bdkdmq27kmb1oql",
+  "oldest_id": "2011813374225441007",
+  "result_count": 43
+ }
+}

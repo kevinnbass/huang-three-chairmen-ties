@@ -1,0 +1,79 @@
+<?xml-stylesheet type='text/xsl' href='/xslt/cr-public.xslt'?>
+<committee-meeting congress-num="119" session-num="2" meeting-id="HHRG119301" meeting-type="HHRG" create-date="2026-05-12T14:40:40.983" orig-publish-date="2026-05-12T16:04:38.740" update-date="2026-07-14T16:35:45.510">
+  <current-status>R</current-status>
+  <language>en-us</language>
+  <copyright>Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain.</copyright>
+  <publish-dates>
+    <publish-date date="2026-05-12T16:04:38.740" />
+    <publish-date date="2026-05-14T13:15:55.813" />
+    <publish-date date="2026-07-07T14:02:49.220" />
+    <publish-date date="2026-07-13T20:42:37.293" />
+    <publish-date date="2026-07-13T20:52:31.700" />
+    <publish-date date="2026-07-13T22:42:17.753" />
+    <publish-date date="2026-07-14T09:05:22.090" />
+    <publish-date date="2026-07-14T16:35:45.510" />
+  </publish-dates>
+  <meeting-details>
+    <updates>
+      <update-date date="2026-05-14T13:15:25.887" publish-date="2026-05-14T13:15:55.813">
+        <explanatory-notes doc-modified="False" />
+      </update-date>
+      <update-date date="2026-07-07T14:02:38.050" publish-date="2026-07-07T14:02:49.220">
+        <explanatory-notes doc-modified="False" />
+      </update-date>
+    </updates>
+    <subcommittees>
+      <committee-name id="FA05" parent-id="FA00" parent-name="Committee on Foreign Affairs">East Asia and Pacific Subcommittee</committee-name>
+    </subcommittees>
+    <meeting-date>
+      <calendar-date>2026-07-14</calendar-date>
+      <start-time>14:00:00</start-time>
+    </meeting-date>
+    <rescheduled-dates>
+      <meeting-dates>
+        <calendar-date>2026-05-19</calendar-date>
+        <start-time>14:00:00</start-time>
+        <end-time>00:00:00</end-time>
+      </meeting-dates>
+    </rescheduled-dates>
+    <meeting-location>
+      <capitol-complex>
+        <room>2172</room>
+        <building>RHOB</building>
+      </capitol-complex>
+    </meeting-location>
+    <meeting-title>More Bang for the Buck: Aligning Commercial Diplomacy Between State and Commerce</meeting-title>
+  </meeting-details>
+  <meeting-documents>
+    <meeting-document type="SD" add-date="2026-05-12T14:41:09.427" remove-date="" publish-date="2026-05-12T16:04:38.740">
+      <description>Hearing Notice</description>
+      <updates>
+        <update-date date="2026-05-14T13:15:47.610" publish-date="2026-05-14T13:15:55.813">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2026-07-07T11:35:50.650" publish-date="2026-07-13T20:42:37.293">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>SD</doc-type>
+        <version-num>1</version-num>
+        <update-num>2</update-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA05/20260714/119301/HHRG-119-FA05-20260714-SD001-U2.pdf" doc-type="PDF" add-date="2026-07-07T11:35:50.667" publish-date="2026-05-12T16:04:38.740" />
+      </files>
+    </meeting-document>
+    <meeting-document type="HM" add-date="2026-07-14T16:35:35.343" remove-date="" publish-date="2026-07-14T16:35:45.510">
+      <description>Member Attendance</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>HM</doc-type>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA05/20260714/119301/HHRG-119-FA05-20260714-MbrRoster.pdf" doc-type="PDF" add-date="2026-07-14T16:35:35.357" publish-date="2026-07-14T16:35:45.510" />
+      </files>
+    </meeting-document>
+  </meeting-documents>
+</committee-meeting>

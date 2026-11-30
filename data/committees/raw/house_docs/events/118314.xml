@@ -1,0 +1,32 @@
+<?xml-stylesheet type='text/xsl' href='/xslt/cr-public.xslt'?>
+<committee-meeting congress-num="119" session-num="1" meeting-id="HHRG118314" meeting-type="HHRG" create-date="2025-05-27T16:04:20.350" orig-publish-date="2025-05-27T16:23:51.247" update-date="2025-05-27T16:23:51.247">
+  <current-status>S</current-status>
+  <language>en-us</language>
+  <copyright>Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain.</copyright>
+  <publish-dates>
+    <publish-date date="2025-05-27T16:23:51.247" />
+  </publish-dates>
+  <meeting-details>
+    <updates>
+      <update-date date="2025-05-27T16:21:48.850" publish-date="2025-05-27T16:23:51.247">
+        <explanatory-notes doc-modified="False" />
+      </update-date>
+      <update-date date="2025-05-27T16:23:09.137" publish-date="2025-05-27T16:23:51.247">
+        <explanatory-notes doc-modified="False" />
+      </update-date>
+    </updates>
+    <subcommittees>
+      <committee-name id="IG04" parent-id="IG00" parent-name="Permanent Select Committee on Intelligence">Subcommittee on Defense Intelligence and Overhead Architecture</committee-name>
+    </subcommittees>
+    <meeting-date>
+      <calendar-date>2025-06-05</calendar-date>
+      <start-time>09:00:00</start-time>
+    </meeting-date>
+    <meeting-location>
+      <capitol-complex>
+        <building>CAPITOL</building>
+      </capitol-complex>
+    </meeting-location>
+    <meeting-title>FY 2026 Budget Request for the Military Services (CLOSED)</meeting-title>
+  </meeting-details>
+</committee-meeting>

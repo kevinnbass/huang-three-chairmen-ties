@@ -1,0 +1,40 @@
+<?xml-stylesheet type='text/xsl' href='/xslt/cr-public.xslt'?>
+<committee-meeting congress-num="119" session-num="2" meeting-id="HHRG119497" meeting-type="HHRG" create-date="2026-07-22T13:19:33.150" orig-publish-date="2026-08-26T16:32:53.790" update-date="2026-09-01T18:35:42.413">
+  <current-status>S</current-status>
+  <language>en-us</language>
+  <copyright>Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain.</copyright>
+  <publish-dates>
+    <publish-date date="2026-08-26T16:32:53.790" />
+    <publish-date date="2026-09-01T12:58:58.367" />
+    <publish-date date="2026-09-01T12:58:59.270" />
+    <publish-date date="2026-09-01T16:02:59.207" />
+    <publish-date date="2026-09-01T18:35:42.413" />
+  </publish-dates>
+  <meeting-details>
+    <updates>
+      <update-date date="2026-08-26T16:19:22.940" publish-date="2026-08-26T16:32:53.790">
+        <explanatory-notes doc-modified="False" />
+      </update-date>
+      <update-date date="2026-08-26T16:23:41.700" publish-date="2026-08-26T16:32:53.790">
+        <explanatory-notes doc-modified="False" />
+      </update-date>
+      <update-date date="2026-08-26T16:32:12.740" publish-date="2026-08-26T16:32:53.790">
+        <explanatory-notes doc-modified="False" />
+      </update-date>
+    </updates>
+    <committees>
+      <committee-name id="IG00">Permanent Select Committee on Intelligence</committee-name>
+    </committees>
+    <meeting-date>
+      <calendar-date>2026-09-02</calendar-date>
+      <start-time>10:00:00</start-time>
+    </meeting-date>
+    <meeting-location>
+      <capitol-complex>
+        <room>1334</room>
+        <building>LHOB</building>
+      </capitol-complex>
+    </meeting-location>
+    <meeting-title>Persistent Competition &amp; Legacy Architectures</meeting-title>
+  </meeting-details>
+</committee-meeting>

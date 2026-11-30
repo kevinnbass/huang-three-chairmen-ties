@@ -1,0 +1,3421 @@
+<?xml-stylesheet type='text/xsl' href='/xslt/cr-public.xslt'?>
+<committee-meeting congress-num="119" session-num="2" meeting-id="HMKP119329" meeting-type="HMKP" create-date="2026-05-19T21:59:07.180" orig-publish-date="2026-06-02T16:45:21.780" update-date="2026-07-23T10:26:43.977">
+  <current-status>S</current-status>
+  <language>en-us</language>
+  <copyright>Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain.</copyright>
+  <publish-dates>
+    <publish-date date="2026-06-02T16:45:21.780" />
+    <publish-date date="2026-06-03T15:53:13.153" />
+    <publish-date date="2026-06-04T14:19:57.080" />
+    <publish-date date="2026-06-05T10:43:01.970" />
+    <publish-date date="2026-06-06T20:43:31.507" />
+    <publish-date date="2026-06-06T20:43:34.440" />
+    <publish-date date="2026-06-07T00:41:11.800" />
+    <publish-date date="2026-06-07T01:06:37.513" />
+    <publish-date date="2026-06-07T01:09:56.523" />
+    <publish-date date="2026-06-07T01:13:00.200" />
+    <publish-date date="2026-06-07T01:30:13.003" />
+    <publish-date date="2026-06-07T01:30:16.087" />
+    <publish-date date="2026-06-07T01:30:19.667" />
+    <publish-date date="2026-06-07T11:08:52.103" />
+    <publish-date date="2026-06-07T11:58:54.890" />
+    <publish-date date="2026-06-07T11:58:59.047" />
+    <publish-date date="2026-06-07T12:20:49.857" />
+    <publish-date date="2026-06-07T12:50:37.293" />
+    <publish-date date="2026-06-07T13:46:47.973" />
+    <publish-date date="2026-06-07T13:54:29.477" />
+    <publish-date date="2026-06-07T13:54:34.810" />
+    <publish-date date="2026-06-07T13:54:41.123" />
+    <publish-date date="2026-06-07T18:46:47.953" />
+    <publish-date date="2026-06-07T18:48:50.350" />
+    <publish-date date="2026-06-07T18:48:55.270" />
+    <publish-date date="2026-06-07T18:50:49.080" />
+    <publish-date date="2026-06-07T21:00:24.753" />
+    <publish-date date="2026-06-07T21:15:10.970" />
+    <publish-date date="2026-06-07T22:09:33.570" />
+    <publish-date date="2026-06-07T23:03:29.230" />
+    <publish-date date="2026-06-07T23:03:34.240" />
+    <publish-date date="2026-06-08T09:23:39.363" />
+    <publish-date date="2026-06-08T11:15:05.060" />
+    <publish-date date="2026-06-08T12:30:03.047" />
+    <publish-date date="2026-06-08T12:30:08.597" />
+    <publish-date date="2026-06-08T12:33:11.693" />
+    <publish-date date="2026-06-08T12:34:11.660" />
+    <publish-date date="2026-06-08T12:57:13.547" />
+    <publish-date date="2026-06-08T12:57:18.873" />
+    <publish-date date="2026-06-08T13:29:13.520" />
+    <publish-date date="2026-06-08T13:37:13.813" />
+    <publish-date date="2026-06-08T13:59:34.643" />
+    <publish-date date="2026-06-08T14:09:09.143" />
+    <publish-date date="2026-06-08T14:09:19.010" />
+    <publish-date date="2026-06-08T14:17:24.063" />
+    <publish-date date="2026-06-08T14:25:03.617" />
+    <publish-date date="2026-06-08T14:25:09.637" />
+    <publish-date date="2026-06-08T14:25:15.683" />
+    <publish-date date="2026-06-08T14:39:15.140" />
+    <publish-date date="2026-06-08T14:39:21.390" />
+    <publish-date date="2026-06-08T15:49:26.523" />
+    <publish-date date="2026-06-08T16:00:26.650" />
+    <publish-date date="2026-06-08T16:12:16.170" />
+    <publish-date date="2026-06-08T16:22:35.870" />
+    <publish-date date="2026-06-08T16:22:45.140" />
+    <publish-date date="2026-06-08T16:57:39.880" />
+    <publish-date date="2026-06-08T16:57:54.727" />
+    <publish-date date="2026-06-08T17:11:51.117" />
+    <publish-date date="2026-06-08T17:14:20.107" />
+    <publish-date date="2026-06-08T17:31:49.153" />
+    <publish-date date="2026-06-08T17:31:55.763" />
+    <publish-date date="2026-06-08T17:57:07.297" />
+    <publish-date date="2026-06-08T17:57:13.067" />
+    <publish-date date="2026-06-08T18:29:58.147" />
+    <publish-date date="2026-06-08T18:30:06.623" />
+    <publish-date date="2026-06-08T18:30:12.973" />
+    <publish-date date="2026-06-08T18:30:21.650" />
+    <publish-date date="2026-06-08T18:30:28.080" />
+    <publish-date date="2026-06-08T18:36:28.473" />
+    <publish-date date="2026-06-08T18:36:35.113" />
+    <publish-date date="2026-06-08T18:36:41.177" />
+    <publish-date date="2026-06-08T18:36:47.197" />
+    <publish-date date="2026-06-08T19:48:49.527" />
+    <publish-date date="2026-06-08T19:53:46.967" />
+    <publish-date date="2026-06-08T20:09:44.437" />
+    <publish-date date="2026-06-08T20:30:22.917" />
+    <publish-date date="2026-06-08T21:23:45.850" />
+    <publish-date date="2026-06-08T22:15:46.450" />
+    <publish-date date="2026-06-08T22:15:54.460" />
+    <publish-date date="2026-06-08T22:16:09.070" />
+    <publish-date date="2026-06-08T22:16:17.623" />
+    <publish-date date="2026-06-08T22:23:01.653" />
+    <publish-date date="2026-06-08T23:03:21.707" />
+    <publish-date date="2026-06-08T23:11:07.690" />
+    <publish-date date="2026-06-08T23:11:32.277" />
+    <publish-date date="2026-06-08T23:11:38.380" />
+    <publish-date date="2026-06-09T08:22:13.953" />
+    <publish-date date="2026-06-09T08:26:39.587" />
+    <publish-date date="2026-06-09T08:26:46.537" />
+    <publish-date date="2026-06-09T09:22:15.703" />
+    <publish-date date="2026-06-09T09:39:28.630" />
+    <publish-date date="2026-06-09T09:39:37.030" />
+    <publish-date date="2026-06-09T09:41:44.930" />
+    <publish-date date="2026-06-09T09:50:55.277" />
+    <publish-date date="2026-06-09T10:03:38.777" />
+    <publish-date date="2026-06-09T10:03:46.713" />
+    <publish-date date="2026-06-09T10:08:04.787" />
+    <publish-date date="2026-06-09T10:08:13.170" />
+    <publish-date date="2026-06-09T10:08:21.007" />
+    <publish-date date="2026-06-09T10:18:06.753" />
+    <publish-date date="2026-06-09T10:22:31.260" />
+    <publish-date date="2026-06-09T10:22:38.240" />
+    <publish-date date="2026-06-09T11:23:39.393" />
+    <publish-date date="2026-06-09T11:26:55.620" />
+    <publish-date date="2026-06-09T11:27:03.717" />
+    <publish-date date="2026-06-09T11:27:10.457" />
+    <publish-date date="2026-06-09T11:27:17.710" />
+    <publish-date date="2026-06-09T12:12:55.653" />
+    <publish-date date="2026-06-09T12:17:52.390" />
+    <publish-date date="2026-06-09T12:17:59.740" />
+    <publish-date date="2026-06-09T12:18:06.750" />
+    <publish-date date="2026-06-09T12:18:15.120" />
+    <publish-date date="2026-06-09T12:40:48.777" />
+    <publish-date date="2026-06-09T12:44:44.257" />
+    <publish-date date="2026-06-09T12:47:38.993" />
+    <publish-date date="2026-06-09T12:47:46.990" />
+    <publish-date date="2026-06-09T12:47:55.050" />
+    <publish-date date="2026-06-09T12:54:47.397" />
+    <publish-date date="2026-06-09T12:54:55.183" />
+    <publish-date date="2026-06-09T12:55:03.610" />
+    <publish-date date="2026-06-09T12:55:11.420" />
+    <publish-date date="2026-06-09T13:34:06.720" />
+    <publish-date date="2026-06-09T13:34:13.390" />
+    <publish-date date="2026-06-09T13:34:20.890" />
+    <publish-date date="2026-06-09T13:34:27.387" />
+    <publish-date date="2026-06-09T13:34:33.977" />
+    <publish-date date="2026-06-09T13:34:40.723" />
+    <publish-date date="2026-06-09T14:18:10.190" />
+    <publish-date date="2026-06-09T14:18:20.400" />
+    <publish-date date="2026-06-09T14:22:39.143" />
+    <publish-date date="2026-06-09T15:16:32.697" />
+    <publish-date date="2026-06-09T15:48:47.457" />
+    <publish-date date="2026-06-09T15:48:56.660" />
+    <publish-date date="2026-06-09T15:49:05.163" />
+    <publish-date date="2026-06-09T16:16:45.520" />
+    <publish-date date="2026-06-09T16:16:55.090" />
+    <publish-date date="2026-06-09T16:45:33.230" />
+    <publish-date date="2026-06-09T16:45:41.950" />
+    <publish-date date="2026-06-09T16:45:53.020" />
+    <publish-date date="2026-06-09T17:22:51.553" />
+    <publish-date date="2026-06-09T17:42:01.323" />
+    <publish-date date="2026-06-09T17:42:10.260" />
+    <publish-date date="2026-06-09T18:11:05.143" />
+    <publish-date date="2026-06-09T18:11:26.670" />
+    <publish-date date="2026-06-09T19:54:38.387" />
+    <publish-date date="2026-06-09T20:10:53" />
+    <publish-date date="2026-06-09T20:11:02.550" />
+    <publish-date date="2026-06-09T20:14:58.153" />
+    <publish-date date="2026-06-09T20:15:07.420" />
+    <publish-date date="2026-06-09T20:18:38.913" />
+    <publish-date date="2026-06-09T20:18:46.917" />
+    <publish-date date="2026-06-09T20:25:54.787" />
+    <publish-date date="2026-06-09T20:26:04.667" />
+    <publish-date date="2026-06-09T20:26:15.387" />
+    <publish-date date="2026-06-09T20:26:25.603" />
+    <publish-date date="2026-06-09T20:26:34.087" />
+    <publish-date date="2026-06-11T11:40:46.567" />
+    <publish-date date="2026-06-11T15:27:33.700" />
+    <publish-date date="2026-06-15T17:11:14.190" />
+    <publish-date date="2026-06-18T13:42:36.057" />
+    <publish-date date="2026-06-22T09:49:45.547" />
+    <publish-date date="2026-06-22T09:49:58.617" />
+    <publish-date date="2026-06-22T09:50:27.257" />
+    <publish-date date="2026-06-22T11:17:24.813" />
+    <publish-date date="2026-06-22T11:18:16.407" />
+    <publish-date date="2026-06-22T11:18:32.397" />
+    <publish-date date="2026-06-22T11:18:48.077" />
+    <publish-date date="2026-06-22T11:19:01.987" />
+    <publish-date date="2026-06-22T15:34:56.710" />
+    <publish-date date="2026-06-22T15:35:11.573" />
+    <publish-date date="2026-06-22T19:57:20.790" />
+    <publish-date date="2026-06-22T19:57:36.923" />
+    <publish-date date="2026-06-22T19:57:53.120" />
+    <publish-date date="2026-06-24T09:47:22.787" />
+    <publish-date date="2026-06-24T15:16:00.123" />
+    <publish-date date="2026-06-24T15:16:14.940" />
+    <publish-date date="2026-06-24T15:17:55.720" />
+    <publish-date date="2026-06-24T15:18:10.757" />
+    <publish-date date="2026-06-24T15:18:26.720" />
+    <publish-date date="2026-06-29T14:18:08.960" />
+    <publish-date date="2026-06-29T14:18:23.790" />
+    <publish-date date="2026-06-29T14:18:38.293" />
+    <publish-date date="2026-06-29T14:18:53.420" />
+    <publish-date date="2026-06-29T14:19:08.110" />
+    <publish-date date="2026-06-29T14:19:22.757" />
+    <publish-date date="2026-06-29T14:31:05.443" />
+    <publish-date date="2026-06-29T14:31:20.517" />
+    <publish-date date="2026-06-29T14:31:35.627" />
+    <publish-date date="2026-06-29T14:31:50.967" />
+    <publish-date date="2026-06-29T17:45:42.363" />
+    <publish-date date="2026-07-17T17:09:06.693" />
+    <publish-date date="2026-07-17T17:09:27.363" />
+    <publish-date date="2026-07-22T22:53:31.133" />
+    <publish-date date="2026-07-22T22:53:58.837" />
+    <publish-date date="2026-07-22T22:54:26.497" />
+    <publish-date date="2026-07-22T22:57:40.260" />
+    <publish-date date="2026-07-22T22:58:07.687" />
+    <publish-date date="2026-07-23T00:03:52.183" />
+    <publish-date date="2026-07-23T10:25:55.827" />
+    <publish-date date="2026-07-23T10:26:22.200" />
+    <publish-date date="2026-07-23T10:26:43.977" />
+  </publish-dates>
+  <meeting-details>
+    <updates>
+      <update-date date="2026-05-19T21:59:26.940" publish-date="2026-06-02T16:45:21.780">
+        <explanatory-notes doc-modified="False" />
+      </update-date>
+      <update-date date="2026-06-24T15:17:02.973" publish-date="2026-06-24T15:17:55.720">
+        <explanatory-notes doc-modified="False" />
+      </update-date>
+      <update-date date="2026-06-29T17:44:54.333" publish-date="2026-06-29T17:45:42.363">
+        <explanatory-notes doc-modified="False" />
+      </update-date>
+      <update-date date="2026-06-30T16:46:17.030" publish-date="2026-07-17T17:09:06.693">
+        <explanatory-notes doc-modified="False" />
+      </update-date>
+    </updates>
+    <committees>
+      <committee-name id="FA00">Committee on Foreign Affairs</committee-name>
+    </committees>
+    <meeting-date>
+      <calendar-date>2026-06-09</calendar-date>
+      <start-time>10:00:00</start-time>
+      <end-time>23:50:00</end-time>
+    </meeting-date>
+    <meeting-location>
+      <capitol-complex>
+        <room>2172</room>
+        <building>RHOB</building>
+      </capitol-complex>
+    </meeting-location>
+    <meeting-title>Various Measures</meeting-title>
+  </meeting-details>
+  <meeting-documents>
+    <meeting-document type="BR" add-date="2026-06-02T16:42:32.960" remove-date="" publish-date="2026-06-02T16:45:21.780">
+      <description>H.R. 9086, To amend the Foreign Service Act of 1980 to modify and improve that Act.</description>
+      <legis-num>9086</legis-num>
+      <updates>
+        <update-date date="2026-06-02T16:43:03.433" publish-date="2026-06-02T16:45:21.780">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2026-06-03T15:52:56.750" publish-date="2026-06-03T15:53:13.153">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-num>9086</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>BR</doc-type>
+        <update-num>1</update-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/BILLS-1199086ih-U1.pdf" doc-type="PDF" add-date="2026-06-03T15:52:56.783" publish-date="2026-06-02T16:45:21.780" />
+      </files>
+    </meeting-document>
+    <meeting-document type="BR" add-date="2026-06-02T16:42:57.670" remove-date="" publish-date="2026-06-02T16:45:21.780">
+      <description>H.R. 9062, To increase the capacity and effectiveness of the Department in supporting American businesses operating overseas and protecting American industries from adversaries, and for other purposes.</description>
+      <legis-num>9062</legis-num>
+      <updates>
+        <update-date date="2026-06-03T15:52:45.603" publish-date="2026-06-03T15:53:13.153">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-num>9062</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>BR</doc-type>
+        <update-num>1</update-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/BILLS-1199062ih-U1.pdf" doc-type="PDF" add-date="2026-06-03T15:52:45.647" publish-date="2026-06-02T16:45:21.780" />
+      </files>
+    </meeting-document>
+    <meeting-document type="BR" add-date="2026-06-02T16:43:26.067" remove-date="" publish-date="2026-06-02T16:45:21.780">
+      <description>H.R. 9087, To direct the Secretary of State to take actions with respect to certain foreign affairs matters.</description>
+      <legis-num>9087</legis-num>
+      <updates>
+        <update-date date="2026-06-03T15:53:06.357" publish-date="2026-06-03T15:53:13.153">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-num>9087</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>BR</doc-type>
+        <update-num>1</update-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/BILLS-1199087ih-U1.pdf" doc-type="PDF" add-date="2026-06-03T15:53:06.383" publish-date="2026-06-02T16:45:21.780" />
+      </files>
+    </meeting-document>
+    <meeting-document type="SD" add-date="2026-06-02T16:43:49.550" remove-date="" publish-date="2026-06-02T16:45:21.780">
+      <description>Markup Notice</description>
+      <updates>
+        <update-date date="2026-06-05T10:42:51.397" publish-date="2026-06-05T10:43:01.970">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>SD</doc-type>
+        <version-num>1</version-num>
+        <update-num>1</update-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/HMKP-119-FA00-20260609-SD001-U1.pdf" doc-type="PDF" add-date="2026-06-05T10:42:51.460" publish-date="2026-06-02T16:45:21.780" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-06-04T12:13:00.967" remove-date="" publish-date="2026-06-04T14:19:57.080">
+      <description>Baird Amendment to the Amendment in the Nature of a Substitute #41 to H.R. 9087</description>
+      <legis-num>9087</legis-num>
+      <updates>
+        <update-date date="2026-06-08T20:04:47.080" publish-date="2026-06-08T20:30:22.917">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2026-06-08T20:05:08.220" publish-date="2026-06-08T20:30:22.917">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-num>9087</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>B001307</bioguideID>
+        <amdt-num>41</amdt-num>
+        <update-num>1</update-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/BILLS-119-9087-B001307-Amdt-41-U1.pdf" doc-type="PDF" add-date="2026-06-08T20:04:47.107" publish-date="2026-06-04T14:19:57.080" />
+      </files>
+    </meeting-document>
+    <meeting-document type="BR" add-date="2026-06-04T13:49:07.113" remove-date="" publish-date="2026-06-05T10:43:01.970">
+      <description>H.R. 1939, To require the imposition of sanctions with respect to conflict in Sudan, and for other purposes.</description>
+      <legis-num>1939</legis-num>
+      <filename-metadata>
+        <legis-num>1939</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>BR</doc-type>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/BILLS-1191939ih.pdf" doc-type="PDF" add-date="2026-06-04T13:49:07.137" publish-date="2026-06-05T10:43:01.970" />
+      </files>
+    </meeting-document>
+    <meeting-document type="BR" add-date="2026-06-04T13:49:59.923" remove-date="" publish-date="2026-06-05T10:43:01.970">
+      <description>Meeks Amendment in the Nature of a Substitute #133 to H.R. 1939</description>
+      <legis-num>1939 ANS</legis-num>
+      <filename-metadata>
+        <legis-num>1939 ANS</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>BR</doc-type>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/BILLS-1191939ANSih.pdf" doc-type="PDF" add-date="2026-06-04T13:49:59.960" publish-date="2026-06-05T10:43:01.970" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-06-04T14:19:42.397" remove-date="" publish-date="2026-06-04T14:19:57.080">
+      <description>Baird Amendment #40 to H.R. 9087</description>
+      <legis-num>9087</legis-num>
+      <updates>
+        <update-date date="2026-06-08T14:15:25.523" publish-date="2026-06-08T16:22:35.870">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-num>9087</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>B001307</bioguideID>
+        <amdt-num>40</amdt-num>
+        <enbloc-num>1</enbloc-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/BILLS-119-9087-B001307-Amdt-40.pdf" doc-type="PDF" add-date="2026-06-08T14:15:25.587" publish-date="2026-06-04T14:19:57.080" />
+      </files>
+    </meeting-document>
+    <meeting-document type="BR" add-date="2026-06-05T10:39:47.447" remove-date="" publish-date="2026-06-05T10:43:01.970">
+      <description>Mast Amendment in the Nature of a Substitute #160 to H.R. 9087</description>
+      <legis-num>9087ANS</legis-num>
+      <filename-metadata>
+        <legis-num>9087ANS</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>BR</doc-type>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/BILLS-1199087ANSih.pdf" doc-type="PDF" add-date="2026-06-05T10:39:47.470" publish-date="2026-06-05T10:43:01.970" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-06-05T18:11:40.980" remove-date="" publish-date="2026-06-06T20:43:31.507">
+      <description>Jackson of IL Amendment to the Amendment in the Nature of a Substitute #47 to H.R. 9087</description>
+      <legis-num>9087</legis-num>
+      <updates>
+        <update-date date="2026-06-08T20:16:33.190" publish-date="2026-06-08T20:30:22.917">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2026-06-09T09:31:14.963" publish-date="2026-06-09T09:50:55.277">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-num>9087</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>J000309</bioguideID>
+        <amdt-num>47</amdt-num>
+        <update-num>1</update-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/BILLS-119-9087-J000309-Amdt-47-U1.pdf" doc-type="PDF" add-date="2026-06-09T09:31:14.990" publish-date="2026-06-06T20:43:31.507" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-06-05T18:12:53.453" remove-date="" publish-date="2026-06-06T20:43:31.507">
+      <description>Titus Amendment to the Amendment in the Nature of a Substitute #312 to H.R. 9087</description>
+      <legis-num>9087</legis-num>
+      <updates>
+        <update-date date="2026-06-08T16:22:04.517" publish-date="2026-06-08T16:22:35.870">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-num>9087</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>T000468</bioguideID>
+        <amdt-num>312</amdt-num>
+        <update-num>1</update-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/BILLS-119-9087-T000468-Amdt-312-U1.pdf" doc-type="PDF" add-date="2026-06-08T16:22:04.543" publish-date="2026-06-06T20:43:31.507" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-06-05T18:13:56.243" remove-date="" publish-date="2026-06-06T20:43:31.507">
+      <description>Self Amendment to the Amendment in the Nature of a Substitute #180 to H.R. 9087</description>
+      <legis-num>9087</legis-num>
+      <filename-metadata>
+        <legis-num>9087</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>S001224</bioguideID>
+        <amdt-num>180</amdt-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/BILLS-119-9087-S001224-Amdt-180.pdf" doc-type="PDF" add-date="2026-06-05T18:13:56.273" publish-date="2026-06-06T20:43:31.507" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-06-05T18:14:28.900" remove-date="" publish-date="2026-06-06T20:43:31.507">
+      <description>Self Amendment to the Amendment in the Nature of a Substitute #181 to H.R. 9087</description>
+      <legis-num>9087</legis-num>
+      <filename-metadata>
+        <legis-num>9087</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>S001224</bioguideID>
+        <amdt-num>181</amdt-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/BILLS-119-9087-S001224-Amdt-181.pdf" doc-type="PDF" add-date="2026-06-05T18:14:28.947" publish-date="2026-06-06T20:43:31.507" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-06-05T18:15:13.513" remove-date="" publish-date="2026-06-06T20:43:31.507">
+      <description>Self Amendment to the Amendment in the Nature of a Substitute #182 to H.R. 9087</description>
+      <legis-num>9087</legis-num>
+      <filename-metadata>
+        <legis-num>9087</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>S001224</bioguideID>
+        <amdt-num>182</amdt-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/BILLS-119-9087-S001224-Amdt-182.pdf" doc-type="PDF" add-date="2026-06-05T18:15:13.540" publish-date="2026-06-06T20:43:31.507" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-06-05T18:15:50.347" remove-date="" publish-date="2026-06-06T20:43:31.507">
+      <description>Self Amendment to the Amendment in the Nature of a Substitute #183 to H.R. 9087</description>
+      <legis-num>9087</legis-num>
+      <filename-metadata>
+        <legis-num>9087</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>S001224</bioguideID>
+        <amdt-num>183</amdt-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/BILLS-119-9087-S001224-Amdt-183.pdf" doc-type="PDF" add-date="2026-06-05T18:15:50.380" publish-date="2026-06-06T20:43:31.507" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-06-05T18:16:35.910" remove-date="" publish-date="2026-06-06T20:43:31.507">
+      <description>Self Amendment to the Amendment in the Nature of a Substitute #184 to H.R. 9087</description>
+      <legis-num>9087</legis-num>
+      <filename-metadata>
+        <legis-num>9087</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>S001224</bioguideID>
+        <amdt-num>184</amdt-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/BILLS-119-9087-S001224-Amdt-184.pdf" doc-type="PDF" add-date="2026-06-05T18:16:35.940" publish-date="2026-06-06T20:43:31.507" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-06-05T18:17:05.833" remove-date="" publish-date="2026-06-06T20:43:31.507">
+      <description>Self Amendment to the Amendment in the Nature of a Substitute #185 to H.R. 9087</description>
+      <legis-num>9087</legis-num>
+      <filename-metadata>
+        <legis-num>9087</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>S001224</bioguideID>
+        <amdt-num>185</amdt-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/BILLS-119-9087-S001224-Amdt-185.pdf" doc-type="PDF" add-date="2026-06-05T18:17:05.860" publish-date="2026-06-06T20:43:31.507" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-06-05T18:17:35.803" remove-date="" publish-date="2026-06-06T20:43:31.507">
+      <description>Self Amendment to the Amendment in the Nature of a Substitute #186 to H.R. 9087</description>
+      <legis-num>9087</legis-num>
+      <filename-metadata>
+        <legis-num>9087</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>S001224</bioguideID>
+        <amdt-num>186</amdt-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/BILLS-119-9087-S001224-Amdt-186.pdf" doc-type="PDF" add-date="2026-06-05T18:17:35.833" publish-date="2026-06-06T20:43:31.507" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-06-05T18:18:04.530" remove-date="" publish-date="2026-06-06T20:43:31.507">
+      <description>Self Amendment to the Amendment in the Nature of a Substitute #187 to H.R. 9087</description>
+      <legis-num>9087</legis-num>
+      <filename-metadata>
+        <legis-num>9087</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>S001224</bioguideID>
+        <amdt-num>187</amdt-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/BILLS-119-9087-S001224-Amdt-187.pdf" doc-type="PDF" add-date="2026-06-05T18:18:04.563" publish-date="2026-06-06T20:43:31.507" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-06-06T20:35:59.527" remove-date="" publish-date="2026-06-06T20:43:31.507">
+      <description>Biggs Amendment to the Amendment in the Nature of a Substitute #60 to H.R. 9087</description>
+      <legis-num>9087</legis-num>
+      <filename-metadata>
+        <legis-num>9087</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>B001325</bioguideID>
+        <amdt-num>60</amdt-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/BILLS-119-9087-B001325-Amdt-60.pdf" doc-type="PDF" add-date="2026-06-06T20:35:59.573" publish-date="2026-06-06T20:43:31.507" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-06-06T20:38:00.490" remove-date="" publish-date="2026-06-06T20:43:31.507">
+      <description>Baird Amendment #44 to H.R. 9087</description>
+      <legis-num>9087</legis-num>
+      <filename-metadata>
+        <legis-num>9087</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>B001307</bioguideID>
+        <amdt-num>44</amdt-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/BILLS-119-9087-B001307-Amdt-44.pdf" doc-type="PDF" add-date="2026-06-06T20:38:00.510" publish-date="2026-06-06T20:43:31.507" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-06-06T20:40:15.907" remove-date="" publish-date="2026-06-06T20:43:31.507">
+      <description>Olszewski Amendment to the Amendment in the Nature of a Substitute #67 to H.R. 9087</description>
+      <legis-num>9087</legis-num>
+      <updates>
+        <update-date date="2026-06-07T18:46:06.230" publish-date="2026-06-07T18:46:47.953">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-num>9087</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>O000176</bioguideID>
+        <amdt-num>67</amdt-num>
+        <update-num>1</update-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/BILLS-119-9087-O000176-Amdt-67-U1.pdf" doc-type="PDF" add-date="2026-06-07T18:46:06.267" publish-date="2026-06-06T20:43:31.507" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-06-06T20:41:06.327" remove-date="" publish-date="2026-06-06T20:43:31.507">
+      <description>Olszewski Amendment to the Amendment in the Nature of a Substitute #66 to H.R. 9087</description>
+      <legis-num>9087</legis-num>
+      <filename-metadata>
+        <legis-num>9087</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>O000176</bioguideID>
+        <amdt-num>66</amdt-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/BILLS-119-9087-O000176-Amdt-66.pdf" doc-type="PDF" add-date="2026-06-06T20:41:06.360" publish-date="2026-06-06T20:43:31.507" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-06-07T00:40:46.227" remove-date="" publish-date="2026-06-07T00:41:11.800">
+      <description>Olszewski Amendment to the Amendment in the Nature of a Substitute #78 to H.R. 9087</description>
+      <legis-num>9087</legis-num>
+      <updates>
+        <update-date date="2026-06-08T20:08:18.370" publish-date="2026-06-08T20:30:22.917">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-num>9087</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>O000176</bioguideID>
+        <amdt-num>78</amdt-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/BILLS-119-9087-K000375-Amdt-78.pdf" doc-type="PDF" add-date="2026-06-08T20:08:18.387" publish-date="2026-06-07T00:41:11.800" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-06-07T01:05:43.537" remove-date="" publish-date="2026-06-07T01:06:37.513">
+      <description>Moylan Amendment to the Amendment in the Nature of a Substitute #146 to H.R. 9087</description>
+      <legis-num>9087</legis-num>
+      <filename-metadata>
+        <legis-num>9087</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>M001219</bioguideID>
+        <amdt-num>146</amdt-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/BILLS-119-9087-M001219-Amdt-146.pdf" doc-type="PDF" add-date="2026-06-07T01:05:43.560" publish-date="2026-06-07T01:06:37.513" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-06-07T01:06:14.230" remove-date="" publish-date="2026-06-07T01:06:37.513">
+      <description>Moylan Amendment to the Amendment in the Nature of a Substitute #147 to H.R. 9087</description>
+      <legis-num>9087</legis-num>
+      <updates>
+        <update-date date="2026-06-09T14:22:20.687" publish-date="2026-06-09T18:11:05.143">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-num>9087</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>M001219</bioguideID>
+        <amdt-num>147</amdt-num>
+        <update-num>1</update-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/BILLS-119-9087-M001219-Amdt-147.pdf" doc-type="PDF" add-date="2026-06-09T14:22:20.730" publish-date="2026-06-07T01:06:37.513" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-06-07T01:09:27.090" remove-date="" publish-date="2026-06-07T01:09:56.523">
+      <description>Moylan Amendment to the Amendment in the Nature of a Substitute #148 to H.R. 9087</description>
+      <legis-num>9087</legis-num>
+      <filename-metadata>
+        <legis-num>9087</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>M001219</bioguideID>
+        <amdt-num>148</amdt-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/BILLS-119-9087-M001219-Amdt-148.pdf" doc-type="PDF" add-date="2026-06-07T01:09:27.117" publish-date="2026-06-07T01:09:56.523" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-06-07T10:37:25.050" remove-date="" publish-date="2026-06-07T11:08:52.103">
+      <description>Titus Amendment to the Amendment in the Nature of a Substitute #321 to H.R. 9087</description>
+      <legis-num>9087</legis-num>
+      <updates>
+        <update-date date="2026-06-08T17:13:44.153" publish-date="2026-06-08T17:14:20.107">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-num>9087</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>T000468</bioguideID>
+        <amdt-num>321</amdt-num>
+        <update-num>1</update-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/BILLS-119-9087-T000468-Amdt-321-U1.pdf" doc-type="PDF" add-date="2026-06-08T17:13:44.183" publish-date="2026-06-07T11:08:52.103" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-06-07T10:39:14.057" remove-date="" publish-date="2026-06-07T11:08:52.103">
+      <description>Jackson of Texas Amendment to the Amendment in the Nature of a Substitute #144 to H.R. 9087</description>
+      <legis-num>9087</legis-num>
+      <filename-metadata>
+        <legis-num>9087</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>J000304</bioguideID>
+        <amdt-num>144</amdt-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/BILLS-119-9087-J000304-Amdt-144.pdf" doc-type="PDF" add-date="2026-06-07T10:39:14.117" publish-date="2026-06-07T11:08:52.103" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-06-07T10:41:51.523" remove-date="" publish-date="2026-06-07T11:08:52.103">
+      <description>Titus Amendment to the Amendment in the Nature of a Substitute #319 to H.R. 9087</description>
+      <legis-num>9087</legis-num>
+      <filename-metadata>
+        <legis-num>9087</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>T000468</bioguideID>
+        <amdt-num>319</amdt-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/BILLS-119-9087-T000468-Amdt-319.pdf" doc-type="PDF" add-date="2026-06-07T10:41:51.560" publish-date="2026-06-07T11:08:52.103" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-06-07T10:43:58.967" remove-date="" publish-date="2026-06-07T11:08:52.103">
+      <description>Jackson of TX Amendment to the Amendment in the Nature of a Substitute #143 to H.R. 9087</description>
+      <legis-num>9087</legis-num>
+      <filename-metadata>
+        <legis-num>9087</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>J000304</bioguideID>
+        <amdt-num>143</amdt-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/BILLS-119-9087-J000304-Amdt-143.pdf" doc-type="PDF" add-date="2026-06-07T10:43:58.997" publish-date="2026-06-07T11:08:52.103" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-06-07T10:46:03.870" remove-date="" publish-date="2026-06-07T11:08:52.103">
+      <description>Jackson of TX Amendment to the Amendment in the Nature of a Substitute #142 to H.R. 9087</description>
+      <legis-num>9087</legis-num>
+      <filename-metadata>
+        <legis-num>9087</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>J000304</bioguideID>
+        <amdt-num>142</amdt-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/BILLS-119-9087-J000304-Amdt-142.pdf" doc-type="PDF" add-date="2026-06-07T10:46:03.883" publish-date="2026-06-07T11:08:52.103" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-06-07T10:46:45.063" remove-date="" publish-date="2026-06-07T11:08:52.103">
+      <description>Jackson of TX Amendment to the Amendment in the Nature of a Substitute #141 to H.R. 9087</description>
+      <legis-num>9087</legis-num>
+      <filename-metadata>
+        <legis-num>9087</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>J000304</bioguideID>
+        <amdt-num>141</amdt-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/BILLS-119-9087-J000304-Amdt-141.pdf" doc-type="PDF" add-date="2026-06-07T10:46:45.080" publish-date="2026-06-07T11:08:52.103" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-06-07T10:48:04.693" remove-date="" publish-date="2026-06-07T11:08:52.103">
+      <description>Titus Amendment to the Amendment in the Nature of a Substitute #314 to H.R. 9087</description>
+      <legis-num>9087</legis-num>
+      <filename-metadata>
+        <legis-num>9087</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>T000468</bioguideID>
+        <amdt-num>314</amdt-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/BILLS-119-9087-T000468-Amdt-314.pdf" doc-type="PDF" add-date="2026-06-07T10:48:04.713" publish-date="2026-06-07T11:08:52.103" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-06-07T10:48:41.190" remove-date="" publish-date="2026-06-07T11:08:52.103">
+      <description>Titus Amendment to the Amendment in the Nature of a Substitute #316 to H.R. 9087</description>
+      <legis-num>9087</legis-num>
+      <updates>
+        <update-date date="2026-06-08T16:20:34.477" publish-date="2026-06-08T16:22:35.870">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2026-06-08T16:21:14.560" publish-date="2026-06-08T16:22:35.870">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-num>9087</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>T000468</bioguideID>
+        <amdt-num>316</amdt-num>
+        <update-num>1</update-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/BILLS-119-9087-T000468-Amdt-316.pdf" doc-type="PDF" add-date="2026-06-08T16:20:34.500" publish-date="2026-06-07T11:08:52.103" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-06-07T10:51:11.690" remove-date="" publish-date="2026-06-07T11:08:52.103">
+      <description>Stanton Amendment to the Amendment in the Nature of a Substitute #94 to H.R. 9087</description>
+      <legis-num>9087</legis-num>
+      <updates>
+        <update-date date="2026-06-09T08:21:14.510" publish-date="2026-06-09T08:26:39.587">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-num>9087</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>S001211</bioguideID>
+        <amdt-num>94</amdt-num>
+        <update-num>1</update-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/BILLS-119-9087-S001211-Amdt-94-U1.pdf" doc-type="PDF" add-date="2026-06-09T08:21:14.543" publish-date="2026-06-07T11:08:52.103" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-06-07T10:57:27.323" remove-date="" publish-date="2026-06-07T11:08:52.103">
+      <description>Biggs Amendment to the Amendment in the Nature of a Substitute #61 to H.R. 9087</description>
+      <legis-num>9087</legis-num>
+      <filename-metadata>
+        <legis-num>9087</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>B001325</bioguideID>
+        <amdt-num>61</amdt-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/BILLS-119-9087-B001325-Amdt-61.pdf" doc-type="PDF" add-date="2026-06-07T10:57:27.367" publish-date="2026-06-07T11:08:52.103" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-06-07T11:03:51.537" remove-date="" publish-date="2026-06-07T11:08:52.103">
+      <description>Castro Amendment to the Amendment in the Nature of a Substitute #121 to H.R. 9087</description>
+      <legis-num>9087</legis-num>
+      <updates>
+        <update-date date="2026-06-09T08:15:38.290" publish-date="2026-06-09T08:26:39.587">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-num>9087</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>C001091</bioguideID>
+        <amdt-num>121</amdt-num>
+        <update-num>1</update-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/BILLS-119-9087-C001091-Amdt-121-U1.pdf" doc-type="PDF" add-date="2026-06-09T08:15:38.313" publish-date="2026-06-07T11:08:52.103" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-06-07T11:04:35.210" remove-date="" publish-date="2026-06-07T11:08:52.103">
+      <description>Castro Amendment to the Amendment in the Nature of a Substitute #122 to H.R. 9087 as Amended by Unanimous Consent</description>
+      <legis-num>9087</legis-num>
+      <updates>
+        <update-date date="2026-06-08T14:28:23.230" publish-date="2026-06-08T16:22:35.870">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2026-06-08T15:43:02.130" publish-date="2026-06-08T16:22:35.870">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2026-06-11T15:25:43.797" publish-date="2026-06-22T19:57:20.790">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-num>9087</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>C001091</bioguideID>
+        <amdt-num>122</amdt-num>
+        <update-num>3</update-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/BILLS-119-9087-C001091-Amdt-122-U3.pdf" doc-type="PDF" add-date="2026-06-11T15:25:43.877" publish-date="2026-06-07T11:08:52.103" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-06-07T11:05:07.973" remove-date="" publish-date="2026-06-07T11:08:52.103">
+      <description>Castro Amendment to the Amendment in the Nature of a Substitute #124 to H.R. 9087</description>
+      <legis-num>9087</legis-num>
+      <filename-metadata>
+        <legis-num>9087</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>C001091</bioguideID>
+        <amdt-num>124</amdt-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/BILLS-119-9087-C001091-Amdt-124.pdf" doc-type="PDF" add-date="2026-06-07T11:05:08" publish-date="2026-06-07T11:08:52.103" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-06-07T11:05:42.927" remove-date="" publish-date="2026-06-07T11:08:52.103">
+      <description>Castro Amendment to the Amendment in the Nature of a Substitute #129 to H.R. 9087</description>
+      <legis-num>9087</legis-num>
+      <updates>
+        <update-date date="2026-06-09T10:22:16.890" publish-date="2026-06-09T12:47:38.993">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-num>9087</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>C001091</bioguideID>
+        <amdt-num>129</amdt-num>
+        <update-num>1</update-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/BILLS-119-9087-C001091-Amdt-129-U1.pdf" doc-type="PDF" add-date="2026-06-09T10:22:16.910" publish-date="2026-06-07T11:08:52.103" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-06-07T11:06:22.400" remove-date="" publish-date="2026-06-07T11:08:52.103">
+      <description>Castro Amendment to the Amendment in the Nature of a Substitute #137 to H.R. 9087</description>
+      <legis-num>9087</legis-num>
+      <updates>
+        <update-date date="2026-06-08T20:38:35.490" publish-date="2026-06-08T21:23:45.850">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2026-06-09T09:33:26.243" publish-date="2026-06-09T09:50:55.277">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-num>9087</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>C001091</bioguideID>
+        <amdt-num>137</amdt-num>
+        <update-num>2</update-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/BILLS-119-9087-C001091-Amdt-137-U2.pdf" doc-type="PDF" add-date="2026-06-09T09:33:26.287" publish-date="2026-06-07T11:08:52.103" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-06-07T11:06:56.627" remove-date="" publish-date="2026-06-07T11:08:52.103">
+      <description>Castro Amendment to the Amendment in the Nature of a Substitute #131 to H.R. 9087</description>
+      <legis-num>9087</legis-num>
+      <updates>
+        <update-date date="2026-06-08T20:24:09.697" publish-date="2026-06-08T20:30:22.917">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-num>9087</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>C001091</bioguideID>
+        <amdt-num>131</amdt-num>
+        <update-num>1</update-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/BILLS-119-9087-C001091-Amdt-131-U1.pdf" doc-type="PDF" add-date="2026-06-08T20:24:09.737" publish-date="2026-06-07T11:08:52.103" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-06-07T11:07:58.510" remove-date="" publish-date="2026-06-07T11:08:52.103">
+      <description>Castro Amendment to the Amendment in the Nature of a Substitute #120 to H.R. 9087</description>
+      <legis-num>9087</legis-num>
+      <updates>
+        <update-date date="2026-06-08T21:07:22.620" publish-date="2026-06-08T21:23:45.850">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2026-06-18T13:42:12.083" publish-date="2026-06-22T19:57:20.790">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-num>9087</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>C001091</bioguideID>
+        <amdt-num>120</amdt-num>
+        <update-num>2</update-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/BILLS-119-9087-C001091-Amdt-120-U2.pdf" doc-type="PDF" add-date="2026-06-18T13:42:12.100" publish-date="2026-06-07T11:08:52.103" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-06-07T11:28:33.037" remove-date="" publish-date="2026-06-07T11:58:54.890">
+      <description>Davidson Amendment to the Amendment in the Nature of a Substitute #135 to H.R. 9087</description>
+      <legis-num>9087</legis-num>
+      <filename-metadata>
+        <legis-num>9087</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>D000626</bioguideID>
+        <amdt-num>135</amdt-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/BILLS-119-9087-D000626-Amdt-135.pdf" doc-type="PDF" add-date="2026-06-07T11:28:33.053" publish-date="2026-06-07T11:58:54.890" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-06-07T11:30:17.143" remove-date="" publish-date="2026-06-07T11:58:54.890">
+      <description>McCaul Amendment to the Amendment in the Nature of a Substitute #47 to H.R. 9087</description>
+      <legis-num>9087</legis-num>
+      <updates>
+        <update-date date="2026-06-08T14:45:30.823" publish-date="2026-06-08T16:22:35.870">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-num>9087</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>M001157</bioguideID>
+        <amdt-num>47</amdt-num>
+        <update-num>1</update-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/BILLS-119-9087-M001157-Amdt-47-U1.pdf" doc-type="PDF" add-date="2026-06-08T14:45:30.853" publish-date="2026-06-07T11:58:54.890" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-06-07T11:31:16.363" remove-date="" publish-date="2026-06-07T11:58:54.890">
+      <description>Mills Amendment to the Amendment in the Nature of a Substitute #142 to H.R. 9087</description>
+      <legis-num>9087</legis-num>
+      <updates>
+        <update-date date="2026-06-09T08:19:43.500" publish-date="2026-06-09T08:26:39.587">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-num>9087</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>M001216</bioguideID>
+        <amdt-num>142</amdt-num>
+        <update-num>1</update-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/BILLS-119-9087-M001216-Amdt-142-U1.pdf" doc-type="PDF" add-date="2026-06-09T08:19:43.523" publish-date="2026-06-07T11:58:54.890" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-06-07T11:31:43.617" remove-date="" publish-date="2026-06-07T11:58:54.890">
+      <description>Mills Amendment to the Amendment in the Nature of a Substitute #143 to H.R. 9087</description>
+      <legis-num>9087</legis-num>
+      <updates>
+        <update-date date="2026-06-09T15:48:34.340" publish-date="2026-06-09T18:11:05.143">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2026-06-09T20:14:39.280" publish-date="2026-06-09T20:25:54.787">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2026-06-09T20:18:20.070" publish-date="2026-06-09T20:25:54.787">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2026-06-09T20:25:27.093" publish-date="2026-06-09T20:25:54.787">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-num>9087</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>M001216</bioguideID>
+        <amdt-num>143</amdt-num>
+        <update-num>4</update-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/BILLS-119-9087-M001216-Amdt-143-U4.pdf" doc-type="PDF" add-date="2026-06-09T20:25:27.113" publish-date="2026-06-07T11:58:54.890" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-06-07T11:35:37.190" remove-date="" publish-date="2026-06-07T11:58:54.890">
+      <description>Olszewski Amendment to the Amendment in the Nature of a Substitute #71 to H.R. 9087</description>
+      <legis-num>9087</legis-num>
+      <updates>
+        <update-date date="2026-06-08T19:52:56.833" publish-date="2026-06-08T20:30:22.917">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2026-06-08T21:23:17.693" publish-date="2026-06-08T21:23:45.850">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-num>9087</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>O000176</bioguideID>
+        <amdt-num>71</amdt-num>
+        <update-num>2</update-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/BILLS-119-9087-O000176-Amdt-71-U2.pdf" doc-type="PDF" add-date="2026-06-08T21:23:17.717" publish-date="2026-06-07T11:58:54.890" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-06-07T11:50:52.643" remove-date="" publish-date="2026-06-07T11:58:54.890">
+      <description>Miller Amendment to the Amendment in the Nature of a Substitute #84 to H.R. 9087</description>
+      <legis-num>9087</legis-num>
+      <filename-metadata>
+        <legis-num>9087</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>M001222</bioguideID>
+        <amdt-num>84</amdt-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/BILLS-119-9087-M001222-Amdt-84.pdf" doc-type="PDF" add-date="2026-06-07T11:50:52.663" publish-date="2026-06-07T11:58:54.890" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-06-07T11:53:03.353" remove-date="" publish-date="2026-06-07T11:58:54.890">
+      <description>Self Amendment to the Amendment in the Nature of a Substitute #190 to H.R. 9087</description>
+      <legis-num>9087</legis-num>
+      <updates>
+        <update-date date="2026-06-08T12:42:55.920" publish-date="2026-06-08T13:37:13.813">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2026-06-08T12:43:03.310" publish-date="2026-06-08T13:37:13.813">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2026-06-08T15:44:59.130" publish-date="2026-06-08T16:22:35.870">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-num>9087</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>S001224</bioguideID>
+        <amdt-num>190</amdt-num>
+        <update-num>1</update-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/BILLS-119-9087-S001224-Amdt-190-U1.pdf" doc-type="PDF" add-date="2026-06-08T15:44:59.147" publish-date="2026-06-07T11:58:54.890" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-06-07T11:53:49.633" remove-date="" publish-date="2026-06-07T11:58:54.890">
+      <description>Issa Amendment to the Amendment in the Nature of a Substitute #128 to H.R. 9087</description>
+      <legis-num>9087</legis-num>
+      <filename-metadata>
+        <legis-num>9087</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>I000056</bioguideID>
+        <amdt-num>128</amdt-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/BILLS-119-9087-I000056-Amdt-128.pdf" doc-type="PDF" add-date="2026-06-07T11:53:49.660" publish-date="2026-06-07T11:58:54.890" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-06-07T11:54:47.530" remove-date="" publish-date="2026-06-07T11:58:54.890">
+      <description>Issa Amendment to the Amendment in the Nature of a Substitute #129 to H.R. 9087</description>
+      <legis-num>9087</legis-num>
+      <filename-metadata>
+        <legis-num>9087</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>I000056</bioguideID>
+        <amdt-num>129</amdt-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/BILLS-119-9087-I000056-Amdt-129.pdf" doc-type="PDF" add-date="2026-06-07T11:54:47.560" publish-date="2026-06-07T11:58:54.890" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-06-07T11:55:17.540" remove-date="" publish-date="2026-06-07T11:58:54.890">
+      <description>Issa Amendment to the Amendment in the Nature of a Substitute #130 to H.R. 9087</description>
+      <legis-num>9087</legis-num>
+      <filename-metadata>
+        <legis-num>9087</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>I000056</bioguideID>
+        <amdt-num>130</amdt-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/BILLS-119-9087-I000056-Amdt-130.pdf" doc-type="PDF" add-date="2026-06-07T11:55:17.563" publish-date="2026-06-07T11:58:54.890" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-06-07T11:55:44.923" remove-date="" publish-date="2026-06-07T11:58:54.890">
+      <description>Issa Amendment to the Amendment in the Nature of a Substitute #131 to H.R. 9087</description>
+      <legis-num>9087</legis-num>
+      <filename-metadata>
+        <legis-num>9087</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>I000056</bioguideID>
+        <amdt-num>131</amdt-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/BILLS-119-9087-I000056-Amdt-131.pdf" doc-type="PDF" add-date="2026-06-07T11:55:44.943" publish-date="2026-06-07T11:58:54.890" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-06-07T11:56:13.710" remove-date="" publish-date="2026-06-07T11:58:54.890">
+      <description>Issa Amendment to the Amendment in the Nature of a Substitute #132 to H.R. 9087</description>
+      <legis-num>9087</legis-num>
+      <filename-metadata>
+        <legis-num>9087</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>I000056</bioguideID>
+        <amdt-num>132</amdt-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/BILLS-119-9087-I000056-Amdt-132.pdf" doc-type="PDF" add-date="2026-06-07T11:56:13.730" publish-date="2026-06-07T11:58:54.890" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-06-07T11:56:43.737" remove-date="" publish-date="2026-06-07T11:58:54.890">
+      <description>Issa Amendment to the Amendment in the Nature of a Substitute #133 to H.R. 9087</description>
+      <legis-num>9087</legis-num>
+      <filename-metadata>
+        <legis-num>9087</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>I000056</bioguideID>
+        <amdt-num>133</amdt-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/BILLS-119-9087-I000056-Amdt-133.pdf" doc-type="PDF" add-date="2026-06-07T11:56:43.757" publish-date="2026-06-07T11:58:54.890" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-06-07T11:57:11.163" remove-date="" publish-date="2026-06-07T11:58:54.890">
+      <description>Issa Amendment to the Amendment in the Nature of a Substitute #137 to H.R. 9087</description>
+      <legis-num>9087</legis-num>
+      <filename-metadata>
+        <legis-num>9087</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>I000056</bioguideID>
+        <amdt-num>137</amdt-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/BILLS-119-9087-I000056-Amdt-137.pdf" doc-type="PDF" add-date="2026-06-07T11:57:11.183" publish-date="2026-06-07T11:58:54.890" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-06-07T11:57:48.130" remove-date="" publish-date="2026-06-07T11:58:54.890">
+      <description>Issa Amendment to the Amendment in the Nature of a Substitute #135 to H.R. 9087</description>
+      <legis-num>9087</legis-num>
+      <updates>
+        <update-date date="2026-06-08T12:31:43.530" publish-date="2026-06-08T12:33:11.693">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-num>9087</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>I000056</bioguideID>
+        <amdt-num>135</amdt-num>
+        <update-num>1</update-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/BILLS-119-9087-I000056-Amdt-135-U1.pdf" doc-type="PDF" add-date="2026-06-08T12:31:43.550" publish-date="2026-06-07T11:58:54.890" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-06-07T11:58:17.483" remove-date="" publish-date="2026-06-07T11:58:54.890">
+      <description>Issa Amendment to the Amendment in the Nature of a Substitute #136 to H.R. 9087</description>
+      <legis-num>9087</legis-num>
+      <updates>
+        <update-date date="2026-06-08T17:56:41.653" publish-date="2026-06-08T19:48:49.527">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2026-06-08T17:56:56.663" publish-date="2026-06-08T19:48:49.527">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2026-06-09T16:16:24.920" publish-date="2026-06-09T18:11:05.143">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-num>9087</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>I000056</bioguideID>
+        <amdt-num>136</amdt-num>
+        <update-num>2</update-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/BILLS-119-9087-I000056-Amdt-136-U1.pdf" doc-type="PDF" add-date="2026-06-09T16:16:24.983" publish-date="2026-06-07T11:58:54.890" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-06-07T12:20:19.603" remove-date="" publish-date="2026-06-07T12:20:49.857">
+      <description>Jackson of IL Amendment to the Amendment in the Nature of a Substitute #59 to H.R. 9087</description>
+      <legis-num>9087</legis-num>
+      <updates>
+        <update-date date="2026-06-08T20:16:59.260" publish-date="2026-06-08T20:30:22.917">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2026-06-09T12:51:37.790" publish-date="2026-06-09T12:54:47.397">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-num>9087</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>J000309</bioguideID>
+        <amdt-num>59</amdt-num>
+        <update-num>2</update-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/BILLS-119-9087-J000309-Amdt-59-U2.pdf" doc-type="PDF" add-date="2026-06-09T12:51:37.827" publish-date="2026-06-07T12:20:49.857" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-06-07T12:49:45.330" remove-date="" publish-date="2026-06-07T12:50:37.293">
+      <description>Smith Amendment to the Amendment in the Nature of a Substitute #111 to H.R. 9087</description>
+      <legis-num>9087</legis-num>
+      <updates>
+        <update-date date="2026-06-09T11:26:43.080" publish-date="2026-06-09T12:47:38.993">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-num>9087</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>S000522</bioguideID>
+        <amdt-num>111</amdt-num>
+        <update-num>1</update-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/BILLS-119-9087-S000522-Amdt-111-U1.pdf" doc-type="PDF" add-date="2026-06-09T11:26:43.100" publish-date="2026-06-07T12:50:37.293" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-06-07T13:35:06.657" remove-date="" publish-date="2026-06-07T13:46:47.973">
+      <description>Davidson Amendment #129 to H.R. 9087</description>
+      <legis-num>9087</legis-num>
+      <filename-metadata>
+        <legis-num>9087</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>D000626</bioguideID>
+        <amdt-num>129</amdt-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/BILLS-119-9087-D000626-Amdt-129.pdf" doc-type="PDF" add-date="2026-06-07T13:35:06.697" publish-date="2026-06-07T13:46:47.973" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-06-07T13:36:21.183" remove-date="" publish-date="2026-06-07T13:46:47.973">
+      <description>Davidson Amendment #131 to H.R. 9087</description>
+      <legis-num>9087</legis-num>
+      <filename-metadata>
+        <legis-num>9087</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>D000626</bioguideID>
+        <amdt-num>131</amdt-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/BILLS-119-9087-D000626-Amdt-131.pdf" doc-type="PDF" add-date="2026-06-07T13:36:21.207" publish-date="2026-06-07T13:46:47.973" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-06-07T13:36:56.430" remove-date="" publish-date="2026-06-07T13:46:47.973">
+      <description>Davidson Amendment to the Amendment in the Nature of a Substitute #136 to H.R. 9087</description>
+      <legis-num>9087</legis-num>
+      <updates>
+        <update-date date="2026-06-09T16:39:39.520" publish-date="2026-06-09T18:11:05.143">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-num>9087</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>D000626</bioguideID>
+        <amdt-num>136</amdt-num>
+        <update-num>1</update-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/BILLS-119-9087-D000626-Amdt-136-U1.pdf" doc-type="PDF" add-date="2026-06-09T16:39:39.543" publish-date="2026-06-07T13:46:47.973" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-06-07T13:46:26.597" remove-date="" publish-date="2026-06-07T13:46:47.973">
+      <description>Lawler Amendment to the Amendment in the Nature of a Substitute #191 to H.R. 9087</description>
+      <legis-num>9087</legis-num>
+      <filename-metadata>
+        <legis-num>9087</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>L000599</bioguideID>
+        <amdt-num>191</amdt-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/BILLS-119-9087-L000599-Amdt-191.pdf" doc-type="PDF" add-date="2026-06-07T13:46:26.633" publish-date="2026-06-07T13:46:47.973" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-06-07T13:52:48.200" remove-date="" publish-date="2026-06-07T13:54:29.477">
+      <description>Lawler Amendment to the Amendment in the Nature of a Substitute #192 to H.R. 9087</description>
+      <legis-num>9087</legis-num>
+      <updates>
+        <update-date date="2026-06-08T13:48:01.613" publish-date="2026-06-08T16:22:35.870">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-num>9087</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>L000599</bioguideID>
+        <amdt-num>192</amdt-num>
+        <update-num>1</update-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/BILLS-119-9087-L000599-Amdt-192-U1.pdf" doc-type="PDF" add-date="2026-06-08T13:48:01.647" publish-date="2026-06-07T13:54:29.477" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-06-07T20:59:48.353" remove-date="" publish-date="2026-06-07T21:00:24.753">
+      <description>Jacobs Amendment to the Amendment in the Nature of a Substitute #215 to H.R. 9087</description>
+      <legis-num>9087</legis-num>
+      <updates>
+        <update-date date="2026-06-08T15:50:56.710" publish-date="2026-06-08T16:22:35.870">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-num>9087</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>J000305</bioguideID>
+        <amdt-num>215</amdt-num>
+        <update-num>1</update-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/BILLS-119-9087-J000305-Amdt-215.pdf" doc-type="PDF" add-date="2026-06-08T15:50:56.740" publish-date="2026-06-07T21:00:24.753" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-06-07T21:14:36.530" remove-date="" publish-date="2026-06-07T21:15:10.970">
+      <description>Jacobs Amendment to the Amendment in the Nature of a Substitute #203 to H.R. 9087</description>
+      <legis-num>9087</legis-num>
+      <updates>
+        <update-date date="2026-06-08T23:07:15.547" publish-date="2026-06-08T23:11:07.690">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2026-06-09T09:20:08.570" publish-date="2026-06-09T09:22:15.703">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-num>9087</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>J000305</bioguideID>
+        <amdt-num>203</amdt-num>
+        <update-num>2</update-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/BILLS-119-9087-J000305-Amdt-203-U2.pdf" doc-type="PDF" add-date="2026-06-09T09:20:08.593" publish-date="2026-06-07T21:15:10.970" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-06-07T22:04:13" remove-date="" publish-date="2026-06-07T22:09:33.570">
+      <description>Jacobs Amendment to the Amendment in the Nature of a Substitute #202 to H.R. 9087</description>
+      <legis-num>9087</legis-num>
+      <updates>
+        <update-date date="2026-06-09T09:18:01.603" publish-date="2026-06-09T09:22:15.703">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2026-06-09T09:20:18.203" publish-date="2026-06-09T09:22:15.703">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-num>9087</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>J000305</bioguideID>
+        <amdt-num>202</amdt-num>
+        <update-num>1</update-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/BILLS-119-9087-J000305-Amdt-202.pdf" doc-type="PDF" add-date="2026-06-09T09:18:01.623" publish-date="2026-06-07T22:09:33.570" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-06-07T22:07:58.623" remove-date="" publish-date="2026-06-07T22:09:33.570">
+      <description>Jacobs Amendment #197 to H.R. 9087</description>
+      <legis-num>9087</legis-num>
+      <filename-metadata>
+        <legis-num>9087</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>J000305</bioguideID>
+        <amdt-num>197</amdt-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/BILLS-119-9087-J000305-Amdt-197.pdf" doc-type="PDF" add-date="2026-06-07T22:07:58.650" publish-date="2026-06-07T22:09:33.570" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-06-07T22:09:03.133" remove-date="" publish-date="2026-06-07T22:09:33.570">
+      <description>Jacobs Amendment #198 to H.R. 9087</description>
+      <legis-num>9087</legis-num>
+      <filename-metadata>
+        <legis-num>9087</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>J000305</bioguideID>
+        <amdt-num>198</amdt-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/BILLS-119-9087-J000305-Amdt-198.pdf" doc-type="PDF" add-date="2026-06-07T22:09:03.170" publish-date="2026-06-07T22:09:33.570" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-06-07T23:02:59.683" remove-date="" publish-date="2026-06-07T23:03:29.230">
+      <description>Jacobs Amendment to the Amendment in the Nature of a Substitute #216 to H.R. 9087</description>
+      <legis-num>9087</legis-num>
+      <updates>
+        <update-date date="2026-06-08T19:57:00.187" publish-date="2026-06-08T20:30:22.917">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-num>9087</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>J000305</bioguideID>
+        <amdt-num>216</amdt-num>
+        <update-num>1</update-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/BILLS-119-9087-J000305-Amdt-216-U1.pdf" doc-type="PDF" add-date="2026-06-08T19:57:00.203" publish-date="2026-06-07T23:03:29.230" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-06-08T12:07:54.177" remove-date="" publish-date="2026-06-08T12:30:03.047">
+      <description>Jacobs Amendment to the Amendment in the Nature of a Substitute #207 to H.R. 9087</description>
+      <legis-num>9087</legis-num>
+      <filename-metadata>
+        <legis-num>9087</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>J000305</bioguideID>
+        <amdt-num>207</amdt-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/BILLS-119-9087-J000305-Amdt-207.pdf" doc-type="PDF" add-date="2026-06-08T12:07:54.200" publish-date="2026-06-08T12:30:03.047" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-06-08T12:10:04.957" remove-date="" publish-date="2026-06-08T12:30:03.047">
+      <description>Jayapal Amendment to the Amendment in the Nature of a Substitute #117 to H.R. 9087</description>
+      <legis-num>9087</legis-num>
+      <updates>
+        <update-date date="2026-06-09T09:35:24.947" publish-date="2026-06-09T09:50:55.277">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2026-06-09T09:41:31.670" publish-date="2026-06-09T09:50:55.277">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-num>9087</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>J000298</bioguideID>
+        <amdt-num>117</amdt-num>
+        <update-num>2</update-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/BILLS-119-9087-J000298-Amdt-117-U1.pdf" doc-type="PDF" add-date="2026-06-09T09:35:24.973" publish-date="2026-06-08T12:30:03.047" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-06-08T12:29:22.637" remove-date="" publish-date="2026-06-08T12:30:03.047">
+      <description>Jacobs Amendment to the Amendment in the Nature of a Substitute #208 to H.R.9087</description>
+      <legis-num>9087</legis-num>
+      <filename-metadata>
+        <legis-num>9087</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>J000305</bioguideID>
+        <amdt-num>208</amdt-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/BILLS-119-9087-J000305-Amdt-208.pdf" doc-type="PDF" add-date="2026-06-08T12:29:22.670" publish-date="2026-06-08T12:30:03.047" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-06-08T13:27:55.073" remove-date="" publish-date="2026-06-08T13:29:13.520">
+      <description>Jacobs Amendment to the Amendment in the Nature of a Substitute #212 to H.R. 9087</description>
+      <legis-num>9087</legis-num>
+      <filename-metadata>
+        <legis-num>9087</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>J000305</bioguideID>
+        <amdt-num>212</amdt-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/BILLS-119-9087-J000305-Amdt-212.pdf" doc-type="PDF" add-date="2026-06-08T13:27:55.103" publish-date="2026-06-08T13:29:13.520" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-06-08T13:34:15.020" remove-date="" publish-date="2026-06-08T13:37:13.813">
+      <description>Stanton Amendment to the Amendment in the Nature of a Substitute #101 to H.R. 9087</description>
+      <legis-num>9087</legis-num>
+      <updates>
+        <update-date date="2026-06-09T09:21:48.227" publish-date="2026-06-09T09:22:15.703">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-num>9087</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>S001211</bioguideID>
+        <amdt-num>101</amdt-num>
+        <update-num>1</update-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/BILLS-119-9087-S001211-Amdt-101-U1.pdf" doc-type="PDF" add-date="2026-06-09T09:21:48.267" publish-date="2026-06-08T13:37:13.813" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-06-08T13:35:21.880" remove-date="" publish-date="2026-06-08T13:37:13.813">
+      <description>Baird Amendment to the Amendment in the Nature of a Substitute #42 to H.R. 9087</description>
+      <legis-num>9087</legis-num>
+      <filename-metadata>
+        <legis-num>9087</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>B001307</bioguideID>
+        <amdt-num>42</amdt-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/BILLS-119-9087-B001307-Amdt-42.pdf" doc-type="PDF" add-date="2026-06-08T13:35:21.897" publish-date="2026-06-08T13:37:13.813" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-06-08T13:41:31.217" remove-date="" publish-date="2026-06-08T13:59:34.643">
+      <description>Keating Amendment to the Amendment in the Nature of a Substitute #104 to H.R. 9087</description>
+      <legis-num>9087</legis-num>
+      <updates>
+        <update-date date="2026-06-08T14:08:39.993" publish-date="2026-06-08T16:22:35.870">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2026-06-08T14:47:49.277" publish-date="2026-06-08T16:22:35.870">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2026-06-08T17:10:07.277" publish-date="2026-06-08T17:14:20.107">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-num>9087</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>K000375</bioguideID>
+        <amdt-num>104</amdt-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/BILLS-119-9087-K000375-Amdt-104.pdf" doc-type="PDF" add-date="2026-06-08T14:47:49.297" publish-date="2026-06-08T13:59:34.643" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-06-08T13:43:26.910" remove-date="" publish-date="2026-06-08T13:59:34.643">
+      <description>Keating Amendment to the Amendment in the Nature of a Substitute #107 to H.R. 9087</description>
+      <legis-num>9087</legis-num>
+      <updates>
+        <update-date date="2026-06-08T13:50:32.220" publish-date="2026-06-08T13:59:34.643">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-num>9087</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>K000375</bioguideID>
+        <amdt-num>107</amdt-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/BILLS-119-9087-K000375-Amdt-97.pdf" doc-type="PDF" add-date="2026-06-08T13:43:26.927" publish-date="2026-06-08T13:59:34.643" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-06-08T13:53:21.260" remove-date="" publish-date="2026-06-08T13:59:34.643">
+      <description>Keating Amendment to the Amendment in the Nature of a Substitute #110 to H.R. 9087</description>
+      <legis-num>9087</legis-num>
+      <updates>
+        <update-date date="2026-06-08T14:08:11.800" publish-date="2026-06-08T16:22:35.870">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2026-06-08T17:11:22.533" publish-date="2026-06-08T17:14:20.107">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-num>9087</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>K000375</bioguideID>
+        <amdt-num>110</amdt-num>
+        <update-num>1</update-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/BILLS-119-9087-K000375-Amdt-110-U1.pdf" doc-type="PDF" add-date="2026-06-08T17:11:22.553" publish-date="2026-06-08T13:59:34.643" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-06-08T13:54:39.383" remove-date="" publish-date="2026-06-08T13:59:34.643">
+      <description>Keating Amendment to the Amendment in the Nature of a Substitute #108 to H.R. 9087</description>
+      <legis-num>9087</legis-num>
+      <updates>
+        <update-date date="2026-06-09T10:17:49.303" publish-date="2026-06-09T12:47:38.993">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-num>9087</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>K000375</bioguideID>
+        <amdt-num>108</amdt-num>
+        <update-num>1</update-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/BILLS-119-9087-K000375-Amdt-108-U1.pdf" doc-type="PDF" add-date="2026-06-09T10:17:49.333" publish-date="2026-06-08T13:59:34.643" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-06-08T13:55:47.830" remove-date="" publish-date="2026-06-08T13:59:34.643">
+      <description>Keating Amendment to the Amendment in the Nature of a Substitute #109 to H.R. 9087</description>
+      <legis-num>9087</legis-num>
+      <filename-metadata>
+        <legis-num>9087</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>K000375</bioguideID>
+        <amdt-num>109</amdt-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/BILLS-119-9087-K000375-Amdt-109.pdf" doc-type="PDF" add-date="2026-06-08T13:55:47.860" publish-date="2026-06-08T13:59:34.643" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-06-08T13:57:47.917" remove-date="" publish-date="2026-06-08T13:59:34.643">
+      <description>Keating Amendment to the Amendment in the Nature of a Substitute #106 to H.R. 9087</description>
+      <legis-num>9087</legis-num>
+      <filename-metadata>
+        <legis-num>9087</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>K000375</bioguideID>
+        <amdt-num>106</amdt-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/BILLS-119-9087-K000375-Amdt-106.pdf" doc-type="PDF" add-date="2026-06-08T13:57:47.957" publish-date="2026-06-08T13:59:34.643" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-06-08T14:24:03.077" remove-date="" publish-date="2026-06-08T14:25:03.617">
+      <description>Zinke Amendment to the Amendment in the Nature of a Substitute to H.R. 9087 (1)</description>
+      <legis-num>9087</legis-num>
+      <filename-metadata>
+        <legis-num>9087</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>Z000018</bioguideID>
+        <amdt-num>-</amdt-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/BILLS-119-9087-Z000018-Amdt--.pdf" doc-type="PDF" add-date="2026-06-08T14:24:03.097" publish-date="2026-06-08T14:25:03.617" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-06-08T15:53:33.457" remove-date="" publish-date="2026-06-08T16:00:26.650">
+      <description>Jacobs Amendment to the Amendment in the Nature of a Substitute #214 to H.R. 9087</description>
+      <legis-num>9087</legis-num>
+      <updates>
+        <update-date date="2026-06-08T21:14:54.453" publish-date="2026-06-08T21:23:45.850">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2026-06-09T16:44:32.820" publish-date="2026-06-09T18:11:05.143">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-num>9087</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>J000305</bioguideID>
+        <amdt-num>214</amdt-num>
+        <update-num>2</update-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/BILLS-119-9087-J000305-Amdt-214-U2.pdf" doc-type="PDF" add-date="2026-06-09T16:44:32.863" publish-date="2026-06-08T16:00:26.650" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-06-08T16:04:04.803" remove-date="" publish-date="2026-06-08T16:12:16.170">
+      <description>Miller Amendment to the Amendment in the Nature of a Substitute #86 to H.R. 9087</description>
+      <legis-num>9087</legis-num>
+      <filename-metadata>
+        <legis-num>9087</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>M001222</bioguideID>
+        <amdt-num>86</amdt-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/BILLS-119-9087-M001222-Amdt-86.pdf" doc-type="PDF" add-date="2026-06-08T16:04:04.823" publish-date="2026-06-08T16:12:16.170" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-06-08T16:06:36.650" remove-date="" publish-date="2026-06-08T16:12:16.170">
+      <description>Kamlager-Dove Amendment #144 to H.R. 9062</description>
+      <legis-num>9062</legis-num>
+      <filename-metadata>
+        <legis-num>9062</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>K000400</bioguideID>
+        <amdt-num>144</amdt-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/BILLS-119-9062-K000400-Amdt-144.pdf" doc-type="PDF" add-date="2026-06-08T16:06:36.663" publish-date="2026-06-08T16:12:16.170" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-06-08T17:25:04.523" remove-date="" publish-date="2026-06-08T17:31:49.153">
+      <description>Amo Amendment to the Amendment in the Nature of a Substitute #81 to H.R. 9087</description>
+      <legis-num>9087</legis-num>
+      <updates>
+        <update-date date="2026-06-08T18:29:14.343" publish-date="2026-06-08T19:48:49.527">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2026-06-08T18:35:41.093" publish-date="2026-06-08T19:48:49.527">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2026-06-15T17:09:59.883" publish-date="2026-06-22T19:57:20.790">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-num>9087</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>A000380</bioguideID>
+        <amdt-num>81</amdt-num>
+        <update-num>2</update-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/BILLS-119-9087-A000380-Amdt-81-U2.pdf" doc-type="PDF" add-date="2026-06-15T17:09:59.903" publish-date="2026-06-08T17:31:49.153" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-06-08T17:26:20.720" remove-date="" publish-date="2026-06-08T17:31:49.153">
+      <description>Amo Amendment to the Amendment in the Nature of a Substitute #82 to H.R. 9087</description>
+      <legis-num>9087</legis-num>
+      <updates>
+        <update-date date="2026-06-08T18:29:37.797" publish-date="2026-06-08T19:48:49.527">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2026-06-08T18:35:58.240" publish-date="2026-06-08T19:48:49.527">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2026-06-15T17:10:49.303" publish-date="2026-06-22T19:57:20.790">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-num>9087</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>A000380</bioguideID>
+        <amdt-num>82</amdt-num>
+        <update-num>2</update-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/BILLS-119-9087-A000380-Amdt-82-U2.pdf" doc-type="PDF" add-date="2026-06-15T17:10:49.320" publish-date="2026-06-08T17:31:49.153" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-06-08T17:27:39.260" remove-date="" publish-date="2026-06-08T17:31:49.153">
+      <description>Amo Amendment to the Amendment in the Nature of a Substitute #76 to H.R. 9087</description>
+      <legis-num>9087</legis-num>
+      <filename-metadata>
+        <legis-num>9087</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>A000380</bioguideID>
+        <amdt-num>76</amdt-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/BILLS-119-9087-A000380-Amdt-76.pdf" doc-type="PDF" add-date="2026-06-08T17:27:39.280" publish-date="2026-06-08T17:31:49.153" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-06-08T17:28:57.653" remove-date="" publish-date="2026-06-08T17:31:49.153">
+      <description>Amo Amendment to the Amendment in the Nature of a Substitute #80 to H.R. 9087</description>
+      <legis-num>9087</legis-num>
+      <updates>
+        <update-date date="2026-06-08T17:29:10.873" publish-date="2026-06-08T17:31:49.153">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2026-06-08T22:15:22.717" publish-date="2026-06-08T22:23:01.653">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-num>9087</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>A000380</bioguideID>
+        <amdt-num>80</amdt-num>
+        <update-num>1</update-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/BILLS-119-9087-A000380-Amdt-80-U1.pdf" doc-type="PDF" add-date="2026-06-08T22:15:22.763" publish-date="2026-06-08T17:31:49.153" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-06-08T17:30:14.050" remove-date="" publish-date="2026-06-08T17:31:49.153">
+      <description>Amo Amendment to the Amendment in the Nature of a Substitute #103 to H.R. 9087</description>
+      <legis-num>9087</legis-num>
+      <updates>
+        <update-date date="2026-06-08T18:29:45.540" publish-date="2026-06-08T19:48:49.527">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2026-06-08T18:36:16.790" publish-date="2026-06-08T19:48:49.527">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2026-06-22T09:49:18.640" publish-date="2026-06-22T19:57:20.790">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-num>9087</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>A000380</bioguideID>
+        <amdt-num>103</amdt-num>
+        <update-num>2</update-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/BILLS-119-9087-A000380-Amdt-103-U2.pdf" doc-type="PDF" add-date="2026-06-22T09:49:18.667" publish-date="2026-06-08T17:31:49.153" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-06-08T19:59:54.413" remove-date="" publish-date="2026-06-08T20:09:44.437">
+      <description>Issa Amendment to the Amendment in Nature of a Substitute #142 to H.R. 9087</description>
+      <legis-num>9087</legis-num>
+      <updates>
+        <update-date date="2026-06-08T20:02:23.223" publish-date="2026-06-08T20:09:44.437">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2026-06-22T15:33:07.500" publish-date="2026-06-22T19:57:20.790">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-num>9087</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>I000056</bioguideID>
+        <amdt-num>142</amdt-num>
+        <update-num>2</update-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/BILLS-119-9087-I000056-Amdt-142-U2.pdf" doc-type="PDF" add-date="2026-06-22T15:33:07.527" publish-date="2026-06-08T20:09:44.437" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-06-08T20:02:27.153" remove-date="" publish-date="2026-06-08T20:09:44.437">
+      <description>Olszewski Amendment to the Amendment in the Nature of a Substitute #68 to H.R. 9087</description>
+      <legis-num>9087</legis-num>
+      <filename-metadata>
+        <legis-num>9087</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>O000176</bioguideID>
+        <amdt-num>68</amdt-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/BILLS-119-9087-O000176-Amdt-68.pdf" doc-type="PDF" add-date="2026-06-08T20:02:27.177" publish-date="2026-06-08T20:09:44.437" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-06-08T20:05:52.047" remove-date="" publish-date="2026-06-08T20:09:44.437">
+      <description>Jacobs Amendment to the Amendment in the Nature of a Substitute #218 to H.R. 9087</description>
+      <legis-num>9087</legis-num>
+      <filename-metadata>
+        <legis-num>9087</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>J000305</bioguideID>
+        <amdt-num>218</amdt-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/BILLS-119-9087-J000305-Amdt-218.pdf" doc-type="PDF" add-date="2026-06-08T20:05:52.070" publish-date="2026-06-08T20:09:44.437" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-06-08T20:10:11.837" remove-date="" publish-date="2026-06-08T20:30:22.917">
+      <description>Jacobs Amendment to the Amendment in the Nature of a Substitute #211 to H.R. 9087</description>
+      <legis-num>9087</legis-num>
+      <updates>
+        <update-date date="2026-06-08T21:18:50.153" publish-date="2026-06-08T21:23:45.850">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-num>9087</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>J000305</bioguideID>
+        <amdt-num>211</amdt-num>
+        <update-num>1</update-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/BILLS-119-9087-J000305-Amdt-211-U1.pdf" doc-type="PDF" add-date="2026-06-08T21:18:50.183" publish-date="2026-06-08T20:30:22.917" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-06-08T20:15:44.287" remove-date="" publish-date="2026-06-08T20:30:22.917">
+      <description>Stanton Amendment to the Amendment in the Nature of a Substitute #100 to H.R. 9087</description>
+      <legis-num>9087</legis-num>
+      <filename-metadata>
+        <legis-num>9087</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>S001211</bioguideID>
+        <amdt-num>100</amdt-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/BILLS-119-9087-S001211-Amdt-100.pdf" doc-type="PDF" add-date="2026-06-08T20:15:44.323" publish-date="2026-06-08T20:30:22.917" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-06-08T21:17:11.470" remove-date="" publish-date="2026-06-08T21:23:45.850">
+      <description>Jacobs Amendment to the Amendment in the Nature of a Substitute #220 to H.R. 9087</description>
+      <legis-num>9087</legis-num>
+      <filename-metadata>
+        <legis-num>9087</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>J000305</bioguideID>
+        <amdt-num>220</amdt-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/BILLS-119-9087-A000370-Amdt-220.pdf" doc-type="PDF" add-date="2026-06-08T21:17:11.493" publish-date="2026-06-08T21:23:45.850" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-06-08T22:19:01.043" remove-date="" publish-date="2026-06-08T22:23:01.653">
+      <description>Titus Amendment to the Amendment in Nature of a Substitute #322 to H.R. 9087</description>
+      <legis-num>9087</legis-num>
+      <filename-metadata>
+        <legis-num>9087</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>T000468</bioguideID>
+        <amdt-num>322</amdt-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/BILLS-119-9087-T000468-Amdt-322.pdf" doc-type="PDF" add-date="2026-06-08T22:19:01.083" publish-date="2026-06-08T22:23:01.653" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-06-08T22:21:28.090" remove-date="" publish-date="2026-06-08T22:23:01.653">
+      <description>Bera Amendment to the Amendment in the Nature of a Substitute #77 to H.R. 9087</description>
+      <legis-num>9087</legis-num>
+      <filename-metadata>
+        <legis-num>9087</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>B001287</bioguideID>
+        <amdt-num>77</amdt-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/BILLS-119-9087-B001287-Amdt-77.pdf" doc-type="PDF" add-date="2026-06-08T22:21:28.130" publish-date="2026-06-08T22:23:01.653" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-06-08T22:22:18.273" remove-date="" publish-date="2026-06-08T22:23:01.653">
+      <description>Bera Amendment to the Amendment in the Nature of a Substitute #78 to H.R. 9087</description>
+      <legis-num>9087</legis-num>
+      <filename-metadata>
+        <legis-num>9087</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>B001287</bioguideID>
+        <amdt-num>78</amdt-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/BILLS-119-9087-B001287-Amdt-78.pdf" doc-type="PDF" add-date="2026-06-08T22:22:18.310" publish-date="2026-06-08T22:23:01.653" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-06-08T23:09:50.267" remove-date="" publish-date="2026-06-08T23:11:07.690">
+      <description>Meeks Amendment to the Amendment in the Nature of a Substitute #134 to H.R. 9087</description>
+      <legis-num>9087</legis-num>
+      <filename-metadata>
+        <legis-num>9087</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>M001137</bioguideID>
+        <amdt-num>134</amdt-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/BILLS-119-9087-M001137-Amdt-134.pdf" doc-type="PDF" add-date="2026-06-08T23:09:50.280" publish-date="2026-06-08T23:11:07.690" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-06-08T23:10:30.870" remove-date="" publish-date="2026-06-08T23:11:07.690">
+      <description>Meeks Amendment to the Amendment in the Nature of a Substitute #135 to H.R. 9087</description>
+      <legis-num>9087</legis-num>
+      <filename-metadata>
+        <legis-num>9087</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>M001137</bioguideID>
+        <amdt-num>135</amdt-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/BILLS-119-9087-M001137-Amdt-135.pdf" doc-type="PDF" add-date="2026-06-08T23:10:30.887" publish-date="2026-06-08T23:11:07.690" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-06-09T08:12:08.880" remove-date="" publish-date="2026-06-09T08:22:13.953">
+      <description>Meeks Amendment to the Amendment in the Nature of a Substitute #139 to H.R. 1939</description>
+      <legis-num>1939</legis-num>
+      <filename-metadata>
+        <legis-num>1939</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>M001137</bioguideID>
+        <amdt-num>139</amdt-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/BILLS-119-1939-M001137-Amdt-139.pdf" doc-type="PDF" add-date="2026-06-09T08:12:08.900" publish-date="2026-06-09T08:22:13.953" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-06-09T08:18:11.190" remove-date="" publish-date="2026-06-09T08:22:13.953">
+      <description>Jacobs Amendment to the Amendment in the Nature of a Substitute #131 to H.R. 9087</description>
+      <legis-num>9087</legis-num>
+      <filename-metadata>
+        <legis-num>9087</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>J000305</bioguideID>
+        <amdt-num>131</amdt-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/BILLS-119-9087-J000305-Amdt-131.pdf" doc-type="PDF" add-date="2026-06-09T08:18:11.203" publish-date="2026-06-09T08:22:13.953" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-06-09T10:01:57.463" remove-date="" publish-date="2026-06-09T10:03:38.777">
+      <description>Jayapal Amendment to the Amendment in the Nature of a Substitute #118 to H.R. 9087</description>
+      <legis-num>9087</legis-num>
+      <updates>
+        <update-date date="2026-06-09T10:06:30.720" publish-date="2026-06-09T12:47:38.993">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-num>9087</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>J000298</bioguideID>
+        <amdt-num>118</amdt-num>
+        <update-num>1</update-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/BILLS-119-9087-J000298-Amdt-118.pdf" doc-type="PDF" add-date="2026-06-09T10:01:57.487" publish-date="2026-06-09T10:03:38.777" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-06-09T10:03:19.143" remove-date="" publish-date="2026-06-09T10:03:38.777">
+      <description>Jayapal Amendment to the Amendment in the Nature of a Substitute #119 to H.R. 9087</description>
+      <legis-num>9087</legis-num>
+      <filename-metadata>
+        <legis-num>9087</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>J000298</bioguideID>
+        <amdt-num>119</amdt-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/BILLS-119-9087-J000298-Amdt-119.pdf" doc-type="PDF" add-date="2026-06-09T10:03:19.160" publish-date="2026-06-09T10:03:38.777" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-06-09T12:10:23.503" remove-date="" publish-date="2026-06-09T12:12:55.653">
+      <description>Sherman Amendment to the Amendment in the Nature of a Substitute #135 to H.R. 9087</description>
+      <legis-num>9087</legis-num>
+      <filename-metadata>
+        <legis-num>9087</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>S000344</bioguideID>
+        <amdt-num>135</amdt-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/BILLS-119-9087-S000344-Amdt-135.pdf" doc-type="PDF" add-date="2026-06-09T12:10:23.520" publish-date="2026-06-09T12:12:55.653" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-06-09T12:11:11.263" remove-date="" publish-date="2026-06-09T12:12:55.653">
+      <description>Sherman Amendment to the Amendment in the Nature of a Substitute #136 to H.R. 9087 as Amended</description>
+      <legis-num>9087</legis-num>
+      <updates>
+        <update-date date="2026-06-24T09:45:41.203" publish-date="2026-07-22T22:53:31.133">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-num>9087</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>S000344</bioguideID>
+        <amdt-num>136</amdt-num>
+        <update-num>1</update-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/BILLS-119-9087-S000344-Amdt-136-U1.pdf" doc-type="PDF" add-date="2026-06-24T09:45:41.227" publish-date="2026-06-09T12:12:55.653" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-06-09T12:47:04.330" remove-date="" publish-date="2026-06-09T12:47:38.993">
+      <description>Bera Amendment to the Amendment in the Nature of a Substitute #83 to H.R. 9087</description>
+      <legis-num>9087</legis-num>
+      <filename-metadata>
+        <legis-num>9087</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>B001287</bioguideID>
+        <amdt-num>83</amdt-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/BILLS-119-9087-B001287-Amdt-83.pdf" doc-type="PDF" add-date="2026-06-09T12:47:04.363" publish-date="2026-06-09T12:47:38.993" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-06-09T16:41:44.263" remove-date="" publish-date="2026-06-09T16:45:33.230">
+      <description>Bera Amendment to the Amendment in the Nature of a Substitute #85 to H.R. 9087</description>
+      <legis-num>9087</legis-num>
+      <updates>
+        <update-date date="2026-06-09T17:17:43.133" publish-date="2026-06-09T18:11:05.143">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-num>9087</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>B001287</bioguideID>
+        <amdt-num>85</amdt-num>
+        <update-num>1</update-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/BILLS-119-9087-B001287-Amdt-85-U1.pdf" doc-type="PDF" add-date="2026-06-09T17:17:43.163" publish-date="2026-06-09T16:45:33.230" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-06-09T17:21:29.883" remove-date="" publish-date="2026-06-09T17:22:51.553">
+      <description>Sherman Amendment to the Amendment in the Nature of a Substitute #143 to H.R. 9087</description>
+      <legis-num>9087</legis-num>
+      <updates>
+        <update-date date="2026-06-29T14:17:47.487" publish-date="2026-07-22T22:53:31.133">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-num>9087</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>S000344</bioguideID>
+        <amdt-num>143</amdt-num>
+        <update-num>1</update-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/BILLS-119-9087-S000344-Amdt-143-U1.pdf" doc-type="PDF" add-date="2026-06-29T14:17:47.503" publish-date="2026-06-09T17:22:51.553" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-06-09T17:22:20.157" remove-date="" publish-date="2026-06-09T17:22:51.553">
+      <description>Sherman Amendment to the Amendment in the Nature of a Substitute #144 to H.R. 9087</description>
+      <legis-num>9087</legis-num>
+      <filename-metadata>
+        <legis-num>9087</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>S000344</bioguideID>
+        <amdt-num>144</amdt-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/BILLS-119-9087-S000344-Amdt-144.pdf" doc-type="PDF" add-date="2026-06-09T17:22:20.193" publish-date="2026-06-09T17:22:51.553" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-06-09T18:10:31.470" remove-date="" publish-date="2026-06-09T18:11:05.143">
+      <description>Biggs Amendment to the Amendment in the Nature of a Substitute #62 to H.R. 90887</description>
+      <legis-num>9087</legis-num>
+      <filename-metadata>
+        <legis-num>9087</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>B001325</bioguideID>
+        <amdt-num>62</amdt-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/BILLS-119-9087-B001325-Amdt-62.pdf" doc-type="PDF" add-date="2026-06-09T18:10:31.517" publish-date="2026-06-09T18:11:05.143" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-06-09T19:54:17.090" remove-date="" publish-date="2026-06-09T19:54:38.387">
+      <description>Mast Amendment #168 to Sherman Amendment #136 to the Amendment in the Nature of a Substitute to H.R. 9087</description>
+      <legis-num>9087</legis-num>
+      <updates>
+        <update-date date="2026-06-11T11:39:30.267" publish-date="2026-06-11T11:40:46.567">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-num>9087</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>M001199</bioguideID>
+        <amdt-num>168</amdt-num>
+        <update-num>1</update-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/BILLS-119-9087-M001199-Amdt-168-U1.pdf" doc-type="PDF" add-date="2026-06-11T11:39:30.300" publish-date="2026-06-09T19:54:38.387" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2026-06-22T11:13:26.050" remove-date="" publish-date="2026-06-22T11:18:16.407">
+      <description>To Report H.R. 9086</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>1</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/CRPT-119-FA00-Vote001-20260609.pdf" doc-type="PDF" add-date="2026-06-22T11:13:26.063" publish-date="2026-06-22T11:18:16.407" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2026-06-22T11:14:07.053" remove-date="" publish-date="2026-06-22T11:18:16.407">
+      <description>To Report H.R. 9139 as Amended</description>
+      <updates>
+        <update-date date="2026-06-22T11:16:30.180" publish-date="2026-06-22T11:18:16.407">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>2</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/CRPT-119-FA00-Vote002-20260609.pdf" doc-type="PDF" add-date="2026-06-22T11:16:30.200" publish-date="2026-06-22T11:18:16.407" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2026-06-22T19:56:42.270" remove-date="" publish-date="2026-06-22T19:57:20.790">
+      <description>Sherman Amendment to the Amendment in the Nature of the Substitute #139 to H.R. 9087</description>
+      <legis-num>9087</legis-num>
+      <updates>
+        <update-date date="2026-06-29T14:30:19.010" publish-date="2026-07-22T22:53:31.133">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-num>9087</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>S000344</bioguideID>
+        <amdt-num>139</amdt-num>
+        <update-num>1</update-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/BILLS-119-9087-S000344-Amdt-139-U1.pdf" doc-type="PDF" add-date="2026-06-29T14:30:19.027" publish-date="2026-06-22T19:57:20.790" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2026-07-22T20:43:52.300" remove-date="" publish-date="2026-07-22T22:53:31.133">
+      <description>To Report H.R. 9087 as Amended</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>99</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/CRPT-119-FA00-Vote099-20260609.pdf" doc-type="PDF" add-date="2026-07-22T20:43:52.323" publish-date="2026-07-22T22:53:31.133" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2026-07-22T20:52:08.183" remove-date="" publish-date="2026-07-22T22:53:31.133">
+      <description>Biggs Amendment #60 to H.R. 9087</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>3</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/CRPT-119-FA00-Vote003-20260609.pdf" doc-type="PDF" add-date="2026-07-22T20:52:08.203" publish-date="2026-07-22T22:53:31.133" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2026-07-22T20:55:31.593" remove-date="" publish-date="2026-07-22T22:53:31.133">
+      <description>Jackson of TX Amendment #141 to H.R. 9087</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>4</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/CRPT-119-FA00-Vote004-20260609.pdf" doc-type="PDF" add-date="2026-07-22T20:55:31.613" publish-date="2026-07-22T22:53:31.133" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2026-07-22T20:56:24.620" remove-date="" publish-date="2026-07-22T22:53:31.133">
+      <description>Jackson of TX Amendment #142 to H.R. 9087</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>5</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/CRPT-119-FA00-Vote005-20260609.pdf" doc-type="PDF" add-date="2026-07-22T20:56:24.643" publish-date="2026-07-22T22:53:31.133" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2026-07-22T20:57:26.687" remove-date="" publish-date="2026-07-22T22:53:31.133">
+      <description>Jackson of TX Amendment #143 to H.R. 9087</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>6</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/CRPT-119-FA00-Vote006-20260609.pdf" doc-type="PDF" add-date="2026-07-22T20:57:26.707" publish-date="2026-07-22T22:53:31.133" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2026-07-22T20:58:10.737" remove-date="" publish-date="2026-07-22T22:53:31.133">
+      <description>Jackson of TX Amendment #144 to H.R. 9087</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>7</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/CRPT-119-FA00-Vote007-20260609.pdf" doc-type="PDF" add-date="2026-07-22T20:58:10.753" publish-date="2026-07-22T22:53:31.133" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2026-07-22T21:02:17.723" remove-date="" publish-date="2026-07-22T22:53:31.133">
+      <description>Titus Amendment #312 to H.R. 9087</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>8</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/CRPT-119-FA00-Vote008-20260609.pdf" doc-type="PDF" add-date="2026-07-22T21:02:17.740" publish-date="2026-07-22T22:53:31.133" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2026-07-22T21:02:52.963" remove-date="" publish-date="2026-07-22T22:53:31.133">
+      <description>Titus Amendment #314 to H.R. 9087</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>9</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/CRPT-119-FA00-Vote009-20260609.pdf" doc-type="PDF" add-date="2026-07-22T21:02:52.977" publish-date="2026-07-22T22:53:31.133" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2026-07-22T21:03:38.133" remove-date="" publish-date="2026-07-22T22:53:31.133">
+      <description>Titus Amendment #316 to H.R. 9087</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>10</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/CRPT-119-FA00-Vote010-20260609.pdf" doc-type="PDF" add-date="2026-07-22T21:03:38.153" publish-date="2026-07-22T22:53:31.133" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2026-07-22T21:04:10.090" remove-date="" publish-date="2026-07-22T22:53:31.133">
+      <description>Titus Amendment #319 to H.R. 9087</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>11</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/CRPT-119-FA00-Vote011-20260609.pdf" doc-type="PDF" add-date="2026-07-22T21:04:10.103" publish-date="2026-07-22T22:53:31.133" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2026-07-22T21:04:45.980" remove-date="" publish-date="2026-07-22T22:53:31.133">
+      <description>Titus Amendment #321 to H.R. 9087</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>12</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/CRPT-119-FA00-Vote012-20260609.pdf" doc-type="PDF" add-date="2026-07-22T21:04:45.990" publish-date="2026-07-22T22:53:31.133" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2026-07-22T21:06:32.373" remove-date="" publish-date="2026-07-22T22:53:31.133">
+      <description>Stanton Amendment #94 to H.R. 9087</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>13</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/CRPT-119-FA00-Vote013-20260609.pdf" doc-type="PDF" add-date="2026-07-22T21:06:32.393" publish-date="2026-07-22T22:53:31.133" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2026-07-22T21:06:57.343" remove-date="" publish-date="2026-07-22T22:53:31.133">
+      <description>Stanton Amendment #100 to H.R. 9087</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>14</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/CRPT-119-FA00-Vote014-20260609.pdf" doc-type="PDF" add-date="2026-07-22T21:06:57.360" publish-date="2026-07-22T22:53:31.133" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2026-07-22T21:07:51.480" remove-date="" publish-date="2026-07-22T22:53:31.133">
+      <description>Baird Amendment #40 to H.R. 9087</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>15</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/CRPT-119-FA00-Vote015-20260609.pdf" doc-type="PDF" add-date="2026-07-22T21:07:51.497" publish-date="2026-07-22T22:53:31.133" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2026-07-22T21:08:34.927" remove-date="" publish-date="2026-07-22T22:53:31.133">
+      <description>Baird Amendment #41 to H.R. 9087</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>16</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/CRPT-119-FA00-Vote016-20260609.pdf" doc-type="PDF" add-date="2026-07-22T21:08:34.947" publish-date="2026-07-22T22:53:31.133" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2026-07-22T21:09:11.347" remove-date="" publish-date="2026-07-22T22:53:31.133">
+      <description>Baird Amendment #44 to H.R. 9087</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>17</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/CRPT-119-FA00-Vote017-20260609.pdf" doc-type="PDF" add-date="2026-07-22T21:09:11.367" publish-date="2026-07-22T22:53:31.133" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2026-07-22T21:10:11.897" remove-date="" publish-date="2026-07-22T22:53:31.133">
+      <description>Zinke Amendment (1) to H.R. 9087</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>18</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/CRPT-119-FA00-Vote018-20260609.pdf" doc-type="PDF" add-date="2026-07-22T21:10:11.913" publish-date="2026-07-22T22:53:31.133" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2026-07-22T21:11:12.200" remove-date="" publish-date="2026-07-22T22:53:31.133">
+      <description>Olszewski Amendment #67 to H.R. 9087</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>19</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/CRPT-119-FA00-Vote019-20260609.pdf" doc-type="PDF" add-date="2026-07-22T21:11:12.220" publish-date="2026-07-22T22:53:31.133" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2026-07-22T21:11:57.973" remove-date="" publish-date="2026-07-22T22:53:31.133">
+      <description>Olszewski Amendment #66 to H.R. 9087</description>
+      <updates>
+        <update-date date="2026-07-22T21:13:54.830" publish-date="2026-07-22T22:53:31.133">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>20</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/CRPT-119-FA00-Vote020-20260609.pdf" doc-type="PDF" add-date="2026-07-22T21:11:57.993" publish-date="2026-07-22T22:53:31.133" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2026-07-22T21:14:22.430" remove-date="" publish-date="2026-07-22T22:53:31.133">
+      <description>McCaul Amendment #47 to H.R. 9087</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>21</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/CRPT-119-FA00-Vote021-20260609.pdf" doc-type="PDF" add-date="2026-07-22T21:14:22.447" publish-date="2026-07-22T22:53:31.133" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2026-07-22T21:15:16.967" remove-date="" publish-date="2026-07-22T22:53:31.133">
+      <description>Olszewski Amendment #78 to H.R. 9087</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>22</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/CRPT-119-FA00-Vote022-20260609.pdf" doc-type="PDF" add-date="2026-07-22T21:15:16.983" publish-date="2026-07-22T22:53:31.133" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2026-07-22T21:16:08.190" remove-date="" publish-date="2026-07-22T22:53:31.133">
+      <description>Smith Amendment #111 to H.R. 9087</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>23</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/CRPT-119-FA00-Vote023-20260609.pdf" doc-type="PDF" add-date="2026-07-22T21:16:08.207" publish-date="2026-07-22T22:53:31.133" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2026-07-22T21:17:04.860" remove-date="" publish-date="2026-07-22T22:53:31.133">
+      <description>Castro Amendment #137 to H.R. 9087</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>24</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/CRPT-119-FA00-Vote024-20260609.pdf" doc-type="PDF" add-date="2026-07-22T21:17:04.880" publish-date="2026-07-22T22:53:31.133" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2026-07-22T21:17:44.620" remove-date="" publish-date="2026-07-22T22:53:31.133">
+      <description>Castro Amendment #131 to H.R. 9087</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>25</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/CRPT-119-FA00-Vote025-20260609.pdf" doc-type="PDF" add-date="2026-07-22T21:17:44.643" publish-date="2026-07-22T22:53:31.133" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2026-07-22T21:18:33.153" remove-date="" publish-date="2026-07-22T22:53:31.133">
+      <description>Castro Amendment #120 to H.R. 9087</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>26</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/CRPT-119-FA00-Vote026-20260609.pdf" doc-type="PDF" add-date="2026-07-22T21:18:33.173" publish-date="2026-07-22T22:53:31.133" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2026-07-22T21:20:14.470" remove-date="" publish-date="2026-07-22T22:53:31.133">
+      <description>Castro Amendment #121 to H.R. 9087</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>27</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/CRPT-119-FA00-Vote027-20260609.pdf" doc-type="PDF" add-date="2026-07-22T21:20:14.490" publish-date="2026-07-22T22:53:31.133" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2026-07-22T21:21:00.723" remove-date="" publish-date="2026-07-22T22:53:31.133">
+      <description>Castro Amendment #122 as Amended by UC  to H.R. 9087</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>28</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/CRPT-119-FA00-Vote028-20260609.pdf" doc-type="PDF" add-date="2026-07-22T21:21:00.750" publish-date="2026-07-22T22:53:31.133" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2026-07-22T21:21:47.310" remove-date="" publish-date="2026-07-22T22:53:31.133">
+      <description>Castro Amendment #124 to H.R. 9087</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>29</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/CRPT-119-FA00-Vote029-20260609.pdf" doc-type="PDF" add-date="2026-07-22T21:21:47.333" publish-date="2026-07-22T22:53:31.133" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2026-07-22T21:22:21.220" remove-date="" publish-date="2026-07-22T22:53:31.133">
+      <description>Castro Amendment #129 to H.R. 9087</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>30</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/CRPT-119-FA00-Vote030-20260609.pdf" doc-type="PDF" add-date="2026-07-22T21:22:21.237" publish-date="2026-07-22T22:53:31.133" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2026-07-22T21:23:04.100" remove-date="" publish-date="2026-07-22T22:53:31.133">
+      <description>Davidson Amendment #135 to H.R. 9087</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>31</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/CRPT-119-FA00-Vote031-20260609.pdf" doc-type="PDF" add-date="2026-07-22T21:23:04.123" publish-date="2026-07-22T22:53:31.133" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2026-07-22T21:24:10.070" remove-date="" publish-date="2026-07-22T22:53:31.133">
+      <description>Olszewski Amendment #68 to H.R. 9087</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>32</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/CRPT-119-FA00-Vote032-20260609.pdf" doc-type="PDF" add-date="2026-07-22T21:24:10.097" publish-date="2026-07-22T22:53:31.133" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2026-07-22T21:25:10.940" remove-date="" publish-date="2026-07-22T22:53:31.133">
+      <description>Olszewski Amendment #71 to H.R. 9087</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>33</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/CRPT-119-FA00-Vote033-20260609.pdf" doc-type="PDF" add-date="2026-07-22T21:25:10.953" publish-date="2026-07-22T22:53:31.133" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2026-07-22T21:26:39.700" remove-date="" publish-date="2026-07-22T22:53:31.133">
+      <description>Lawler Amendment #191 to H.R. 9087</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>34</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/CRPT-119-FA00-Vote034-20260609.pdf" doc-type="PDF" add-date="2026-07-22T21:26:39.720" publish-date="2026-07-22T22:53:31.133" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2026-07-22T21:27:25.227" remove-date="" publish-date="2026-07-22T22:53:31.133">
+      <description>Lawler Amendment #192 to H.R. 9087</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>35</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/CRPT-119-FA00-Vote035-20260609.pdf" doc-type="PDF" add-date="2026-07-22T21:27:25.243" publish-date="2026-07-22T22:53:31.133" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2026-07-22T21:28:54.613" remove-date="" publish-date="2026-07-22T22:53:31.133">
+      <description>Self Amendment #180 to H.R. 9087</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>36</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/CRPT-119-FA00-Vote036-20260609.pdf" doc-type="PDF" add-date="2026-07-22T21:28:54.637" publish-date="2026-07-22T22:53:31.133" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2026-07-22T21:54:18.713" remove-date="" publish-date="2026-07-22T22:53:31.133">
+      <description>Self Amendment #181 to H.R. 9087</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>37</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/CRPT-119-FA00-Vote037-20260609.pdf" doc-type="PDF" add-date="2026-07-22T21:54:18.740" publish-date="2026-07-22T22:53:31.133" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2026-07-22T21:54:47.330" remove-date="" publish-date="2026-07-22T22:53:31.133">
+      <description>Self Amendment #182 to H.R. 9087</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>38</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/CRPT-119-FA00-Vote038-20260609.pdf" doc-type="PDF" add-date="2026-07-22T21:54:47.350" publish-date="2026-07-22T22:53:31.133" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2026-07-22T21:55:26.803" remove-date="" publish-date="2026-07-22T22:53:31.133">
+      <description>Self Amendment #183 to H.R. 9087</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>39</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/CRPT-119-FA00-Vote039-20260609.pdf" doc-type="PDF" add-date="2026-07-22T21:55:26.820" publish-date="2026-07-22T22:53:31.133" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2026-07-22T21:55:58.400" remove-date="" publish-date="2026-07-22T22:53:31.133">
+      <description>Self Amendment #184 to H.R. 9087</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>40</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/CRPT-119-FA00-Vote040-20260609.pdf" doc-type="PDF" add-date="2026-07-22T21:55:58.420" publish-date="2026-07-22T22:53:31.133" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2026-07-22T21:56:28.293" remove-date="" publish-date="2026-07-22T22:53:31.133">
+      <description>Self Amendment #185 to H.R. 9087</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>41</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/CRPT-119-FA00-Vote041-20260609.pdf" doc-type="PDF" add-date="2026-07-22T21:56:28.313" publish-date="2026-07-22T22:53:31.133" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2026-07-22T21:57:03.947" remove-date="" publish-date="2026-07-22T22:53:31.133">
+      <description>Self Amendment #186 to H.R. 9087</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>42</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/CRPT-119-FA00-Vote042-20260609.pdf" doc-type="PDF" add-date="2026-07-22T21:57:03.973" publish-date="2026-07-22T22:53:31.133" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2026-07-22T21:57:29.400" remove-date="" publish-date="2026-07-22T22:53:31.133">
+      <description>Self Amendment #187 to H.R. 9087</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>43</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/CRPT-119-FA00-Vote043-20260609.pdf" doc-type="PDF" add-date="2026-07-22T21:57:29.423" publish-date="2026-07-22T22:53:31.133" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2026-07-22T21:57:54.257" remove-date="" publish-date="2026-07-22T22:53:31.133">
+      <description>Self Amendment #190 to H.R. 9087</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>44</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/CRPT-119-FA00-Vote044-20260609.pdf" doc-type="PDF" add-date="2026-07-22T21:57:54.277" publish-date="2026-07-22T22:53:31.133" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2026-07-22T21:58:54.767" remove-date="" publish-date="2026-07-22T22:53:31.133">
+      <description>Moylan Amendment #146 to H.R. 9087</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>45</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/CRPT-119-FA00-Vote045-20260609.pdf" doc-type="PDF" add-date="2026-07-22T21:58:54.787" publish-date="2026-07-22T22:53:31.133" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2026-07-22T21:59:25.660" remove-date="" publish-date="2026-07-22T22:53:31.133">
+      <description>Moylan Amendment #147 to H.R. 9087</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>46</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/CRPT-119-FA00-Vote046-20260609.pdf" doc-type="PDF" add-date="2026-07-22T21:59:25.680" publish-date="2026-07-22T22:53:31.133" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2026-07-22T21:59:49.807" remove-date="" publish-date="2026-07-22T22:53:31.133">
+      <description>Moylan Amendment #148 to H.R. 9087</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>47</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/CRPT-119-FA00-Vote047-20260609.pdf" doc-type="PDF" add-date="2026-07-22T21:59:49.833" publish-date="2026-07-22T22:53:31.133" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2026-07-22T22:00:34.650" remove-date="" publish-date="2026-07-22T22:53:31.133">
+      <description>Issa Amendment #128 to H.R. 9087</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>48</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/CRPT-119-FA00-Vote048-20260609.pdf" doc-type="PDF" add-date="2026-07-22T22:00:34.663" publish-date="2026-07-22T22:53:31.133" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2026-07-22T22:01:06.727" remove-date="" publish-date="2026-07-22T22:53:31.133">
+      <description>Issa Amendment #129 to H.R. 9087</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>49</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/CRPT-119-FA00-Vote049-20260609.pdf" doc-type="PDF" add-date="2026-07-22T22:01:06.743" publish-date="2026-07-22T22:53:31.133" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2026-07-22T22:01:33.307" remove-date="" publish-date="2026-07-22T22:53:31.133">
+      <description>Issa Amendment #130 to H.R. 9087</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>50</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/CRPT-119-FA00-Vote050-20260609.pdf" doc-type="PDF" add-date="2026-07-22T22:01:33.327" publish-date="2026-07-22T22:53:31.133" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2026-07-22T22:02:25.457" remove-date="" publish-date="2026-07-22T22:53:31.133">
+      <description>Meeks Amendment #134 to H.R. 9087</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>51</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/CRPT-119-FA00-Vote051-20260609.pdf" doc-type="PDF" add-date="2026-07-22T22:02:25.470" publish-date="2026-07-22T22:53:31.133" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2026-07-22T22:02:52.110" remove-date="" publish-date="2026-07-22T22:53:31.133">
+      <description>Meeks Amendment #135 to H.R. 9087</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>52</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/CRPT-119-FA00-Vote052-20260609.pdf" doc-type="PDF" add-date="2026-07-22T22:02:52.130" publish-date="2026-07-22T22:53:31.133" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2026-07-22T22:03:33.740" remove-date="" publish-date="2026-07-22T22:53:31.133">
+      <description>Keating Amendment #106 to H.R. 9087</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>57</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/CRPT-119-FA00-Vote057-20260609.pdf" doc-type="PDF" add-date="2026-07-22T22:03:33.760" publish-date="2026-07-22T22:53:31.133" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2026-07-22T22:04:03.387" remove-date="" publish-date="2026-07-22T22:53:31.133">
+      <description>Keating Amendment #107 to H.R. 9087</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>53</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/CRPT-119-FA00-Vote053-20260609.pdf" doc-type="PDF" add-date="2026-07-22T22:04:03.400" publish-date="2026-07-22T22:53:31.133" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2026-07-22T22:04:42.703" remove-date="" publish-date="2026-07-22T22:53:31.133">
+      <description>Keating Amendment #108 to H.R. 9087</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>55</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/CRPT-119-FA00-Vote055-20260609.pdf" doc-type="PDF" add-date="2026-07-22T22:04:42.717" publish-date="2026-07-22T22:53:31.133" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2026-07-22T22:05:21.110" remove-date="" publish-date="2026-07-22T22:53:31.133">
+      <description>Keating Amendment #109 to H.R. 9087</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>56</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/CRPT-119-FA00-Vote056-20260609.pdf" doc-type="PDF" add-date="2026-07-22T22:05:21.123" publish-date="2026-07-22T22:53:31.133" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2026-07-22T22:06:17.107" remove-date="" publish-date="2026-07-22T22:53:31.133">
+      <description>Issa Amendment #131 to H.R. 9087</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>58</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/CRPT-119-FA00-Vote058-20260609.pdf" doc-type="PDF" add-date="2026-07-22T22:06:17.120" publish-date="2026-07-22T22:53:31.133" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2026-07-22T22:06:47.973" remove-date="" publish-date="2026-07-22T22:53:31.133">
+      <description>Issa Amendment #132 to H.R. 9087</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>59</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/CRPT-119-FA00-Vote059-20260609.pdf" doc-type="PDF" add-date="2026-07-22T22:06:47.990" publish-date="2026-07-22T22:53:31.133" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2026-07-22T22:07:13.247" remove-date="" publish-date="2026-07-22T22:53:31.133">
+      <description>Issa Amendment #133 to H.R. 9087</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>60</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/CRPT-119-FA00-Vote060-20260609.pdf" doc-type="PDF" add-date="2026-07-22T22:07:13.260" publish-date="2026-07-22T22:53:31.133" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2026-07-22T22:07:42.160" remove-date="" publish-date="2026-07-22T22:53:31.133">
+      <description>Issa Amendment #135 to H.R. 9087</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>61</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/CRPT-119-FA00-Vote061-20260609.pdf" doc-type="PDF" add-date="2026-07-22T22:07:42.173" publish-date="2026-07-22T22:53:31.133" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2026-07-22T22:08:11.090" remove-date="" publish-date="2026-07-22T22:53:31.133">
+      <description>Issa Amendment #136 to H.R. 9087</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>62</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/CRPT-119-FA00-Vote062-20260609.pdf" doc-type="PDF" add-date="2026-07-22T22:08:11.110" publish-date="2026-07-22T22:53:31.133" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2026-07-22T22:08:49.930" remove-date="" publish-date="2026-07-22T22:53:31.133">
+      <description>Issa Amendment #137 to H.R. 9087</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>63</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/CRPT-119-FA00-Vote063-20260609.pdf" doc-type="PDF" add-date="2026-07-22T22:08:49.950" publish-date="2026-07-22T22:53:31.133" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2026-07-22T22:09:29.817" remove-date="" publish-date="2026-07-22T22:53:31.133">
+      <description>Issa Amendment #142 to H.R. 9087</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>64</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/CRPT-119-FA00-Vote064-20260609.pdf" doc-type="PDF" add-date="2026-07-22T22:09:29.843" publish-date="2026-07-22T22:53:31.133" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2026-07-22T22:11:02.453" remove-date="" publish-date="2026-07-22T22:53:31.133">
+      <description>Biggs Amendment #62 to H.R. 9087</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>65</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/CRPT-119-FA00-Vote065-20260609.pdf" doc-type="PDF" add-date="2026-07-22T22:11:02.473" publish-date="2026-07-22T22:53:31.133" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2026-07-22T22:13:29.230" remove-date="" publish-date="2026-07-22T22:53:31.133">
+      <description>Jackson of IL Amendment #47 to H.R. 9087</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>66</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/CRPT-119-FA00-Vote066-20260609.pdf" doc-type="PDF" add-date="2026-07-22T22:13:29.247" publish-date="2026-07-22T22:53:31.133" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2026-07-22T22:14:14.733" remove-date="" publish-date="2026-07-22T22:53:31.133">
+      <description>Jackson of IL Amendment #59  to H.R. 9087</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>67</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/CRPT-119-FA00-Vote067-20260609.pdf" doc-type="PDF" add-date="2026-07-22T22:14:14.753" publish-date="2026-07-22T22:53:31.133" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2026-07-22T22:18:35.433" remove-date="" publish-date="2026-07-22T22:53:31.133">
+      <description>Miller Amendment #86 to H.R. 9087</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>68</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/CRPT-119-FA00-Vote068-20260609.pdf" doc-type="PDF" add-date="2026-07-22T22:18:35.453" publish-date="2026-07-22T22:53:31.133" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2026-07-22T22:19:28.503" remove-date="" publish-date="2026-07-22T22:53:31.133">
+      <description>Mills Amendment #142 to H.R. 9087</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>69</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/CRPT-119-FA00-Vote069-20260609.pdf" doc-type="PDF" add-date="2026-07-22T22:19:28.530" publish-date="2026-07-22T22:53:31.133" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2026-07-22T22:20:06.453" remove-date="" publish-date="2026-07-22T22:53:31.133">
+      <description>Mills Amendment #143 to H.R. 9087</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>70</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/CRPT-119-FA00-Vote070-20260609.pdf" doc-type="PDF" add-date="2026-07-22T22:20:06.470" publish-date="2026-07-22T22:53:31.133" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2026-07-22T22:23:44.077" remove-date="" publish-date="2026-07-22T22:53:31.133">
+      <description>Davidson Amendment #129 to H.R. 9087</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>71</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/CRPT-119-FA00-Vote071-20260609.pdf" doc-type="PDF" add-date="2026-07-22T22:23:44.100" publish-date="2026-07-22T22:53:31.133" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2026-07-22T22:24:21.900" remove-date="" publish-date="2026-07-22T22:53:31.133">
+      <description>Davidson Amendment #131 to H.R. 9087</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>72</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/CRPT-119-FA00-Vote072-20260609.pdf" doc-type="PDF" add-date="2026-07-22T22:24:21.923" publish-date="2026-07-22T22:53:31.133" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2026-07-22T22:24:57.667" remove-date="" publish-date="2026-07-22T22:53:31.133">
+      <description>Davidson Amendment #136 to H.R. 9087</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>73</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/CRPT-119-FA00-Vote073-20260609.pdf" doc-type="PDF" add-date="2026-07-22T22:24:57.687" publish-date="2026-07-22T22:53:31.133" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2026-07-22T22:25:48.777" remove-date="" publish-date="2026-07-22T22:53:31.133">
+      <description>Baird Amendment #42 to H.R. 9087</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>74</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/CRPT-119-FA00-Vote074-20260609.pdf" doc-type="PDF" add-date="2026-07-22T22:25:48.797" publish-date="2026-07-22T22:53:31.133" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2026-07-22T22:26:42.787" remove-date="" publish-date="2026-07-22T22:53:31.133">
+      <description>Bera Amendment #85 to H.R. 9087</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>75</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/CRPT-119-FA00-Vote075-20260609.pdf" doc-type="PDF" add-date="2026-07-22T22:26:42.803" publish-date="2026-07-22T22:53:31.133" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2026-07-22T22:28:55.963" remove-date="" publish-date="2026-07-22T22:53:31.133">
+      <description>Jacobs Amendment #215 to H.R. 9087</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>76</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/CRPT-119-FA00-Vote076-20260609.pdf" doc-type="PDF" add-date="2026-07-22T22:28:55.980" publish-date="2026-07-22T22:53:31.133" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2026-07-22T22:31:18.560" remove-date="" publish-date="2026-07-22T22:53:31.133">
+      <description>Jacobs Amendment #202 to H.R. 9087</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>77</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/CRPT-119-FA00-Vote077-20260609.pdf" doc-type="PDF" add-date="2026-07-22T22:31:18.577" publish-date="2026-07-22T22:53:31.133" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2026-07-22T22:31:55.153" remove-date="" publish-date="2026-07-22T22:53:31.133">
+      <description>Jacobs Amendment #216 to H.R. 9087</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>78</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/CRPT-119-FA00-Vote078-20260609.pdf" doc-type="PDF" add-date="2026-07-22T22:31:55.167" publish-date="2026-07-22T22:53:31.133" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2026-07-22T22:35:23.680" remove-date="" publish-date="2026-07-22T22:53:31.133">
+      <description>Jacobs Amendment #214 to H.R. 9087</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>79</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/CRPT-119-FA00-Vote079-20260609.pdf" doc-type="PDF" add-date="2026-07-22T22:35:23.700" publish-date="2026-07-22T22:53:31.133" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2026-07-22T22:36:11.880" remove-date="" publish-date="2026-07-22T22:53:31.133">
+      <description>Stanton Amendment #101 to H.R. 9087</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>80</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/CRPT-119-FA00-Vote080-20260609.pdf" doc-type="PDF" add-date="2026-07-22T22:36:11.900" publish-date="2026-07-22T22:53:31.133" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2026-07-22T22:36:42.520" remove-date="" publish-date="2026-07-22T22:53:31.133">
+      <description>Titus Amendment #322 to H.R. 9087</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>90</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/CRPT-119-FA00-Vote090-20260609.pdf" doc-type="PDF" add-date="2026-07-22T22:36:42.547" publish-date="2026-07-22T22:53:31.133" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2026-07-22T22:37:58.017" remove-date="" publish-date="2026-07-22T22:53:31.133">
+      <description>Jayapal Amendment #117 to H.R. 9087</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>81</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/CRPT-119-FA00-Vote081-20260609.pdf" doc-type="PDF" add-date="2026-07-22T22:37:58.033" publish-date="2026-07-22T22:53:31.133" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2026-07-22T22:38:44.783" remove-date="" publish-date="2026-07-22T22:53:31.133">
+      <description>Amo Amendment #80 to H.R. 9087</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>85</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/CRPT-119-FA00-Vote085-20260609.pdf" doc-type="PDF" add-date="2026-07-22T22:38:44.800" publish-date="2026-07-22T22:53:31.133" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2026-07-22T22:39:14" remove-date="" publish-date="2026-07-22T22:53:31.133">
+      <description>Amo Amendment #76 to H.R. 9087</description>
+      <updates>
+        <update-date date="2026-07-22T22:39:34.830" publish-date="2026-07-22T22:53:31.133">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>84</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/CRPT-119-FA00-Vote084-20260609.pdf" doc-type="PDF" add-date="2026-07-22T22:39:34.850" publish-date="2026-07-22T22:53:31.133" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2026-07-22T22:42:20.150" remove-date="" publish-date="2026-07-22T22:53:31.133">
+      <description>Amo Amendment #81 to H.R. 9087</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>82</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/CRPT-119-FA00-Vote082-20260609.pdf" doc-type="PDF" add-date="2026-07-22T22:42:20.170" publish-date="2026-07-22T22:53:31.133" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2026-07-22T22:43:08.583" remove-date="" publish-date="2026-07-22T22:53:31.133">
+      <description>Amo Amendment #82 to H.R. 9087</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>83</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/CRPT-119-FA00-Vote083-20260609.pdf" doc-type="PDF" add-date="2026-07-22T22:43:08.603" publish-date="2026-07-22T22:53:31.133" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2026-07-22T22:43:40.620" remove-date="" publish-date="2026-07-22T22:53:31.133">
+      <description>Amo Amendment #103 to H.R. 9087</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>86</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/CRPT-119-FA00-Vote086-20260609.pdf" doc-type="PDF" add-date="2026-07-22T22:43:40.640" publish-date="2026-07-22T22:53:31.133" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2026-07-22T22:44:48.120" remove-date="" publish-date="2026-07-22T22:53:31.133">
+      <description>Jacobs Amendment #218 to H.R. 9087</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>87</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/CRPT-119-FA00-Vote087-20260609.pdf" doc-type="PDF" add-date="2026-07-22T22:44:48.140" publish-date="2026-07-22T22:53:31.133" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2026-07-22T22:46:15.867" remove-date="" publish-date="2026-07-22T22:53:31.133">
+      <description>Jacobs Amendment #211 to H.R. 9087</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>88</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/CRPT-119-FA00-Vote088-20260609.pdf" doc-type="PDF" add-date="2026-07-22T22:46:15.883" publish-date="2026-07-22T22:53:31.133" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2026-07-22T22:46:52.100" remove-date="" publish-date="2026-07-22T22:53:31.133">
+      <description>Jacobs Amendment #220 to H.R. 9087</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>89</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/CRPT-119-FA00-Vote089-20260609.pdf" doc-type="PDF" add-date="2026-07-22T22:46:52.117" publish-date="2026-07-22T22:53:31.133" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2026-07-22T22:47:42.833" remove-date="" publish-date="2026-07-22T22:53:31.133">
+      <description>Jacobs Amendment #131 to H.R. 9087</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>91</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/CRPT-119-FA00-Vote091-20260609.pdf" doc-type="PDF" add-date="2026-07-22T22:47:42.850" publish-date="2026-07-22T22:53:31.133" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2026-07-22T22:48:25.780" remove-date="" publish-date="2026-07-22T22:53:31.133">
+      <description>Jayapal Amendment #118 to H.R. 9087</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>92</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/CRPT-119-FA00-Vote092-20260609.pdf" doc-type="PDF" add-date="2026-07-22T22:48:25.800" publish-date="2026-07-22T22:53:31.133" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2026-07-22T22:49:15.130" remove-date="" publish-date="2026-07-22T22:53:31.133">
+      <description>Jayapal Amendment #119 to H.R. 9087</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>93</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/CRPT-119-FA00-Vote093-20260609.pdf" doc-type="PDF" add-date="2026-07-22T22:49:15.147" publish-date="2026-07-22T22:53:31.133" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2026-07-22T22:49:48.630" remove-date="" publish-date="2026-07-22T22:53:31.133">
+      <description>Sherman Amendment #136 as Amended to H.R. 9087</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>94</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/CRPT-119-FA00-Vote094-20260609.pdf" doc-type="PDF" add-date="2026-07-22T22:49:48.653" publish-date="2026-07-22T22:53:31.133" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2026-07-22T22:50:20.983" remove-date="" publish-date="2026-07-22T22:53:31.133">
+      <description>Sherman Amendment #135 to H.R. 9087</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>95</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/CRPT-119-FA00-Vote095-20260609.pdf" doc-type="PDF" add-date="2026-07-22T22:50:21" publish-date="2026-07-22T22:53:31.133" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2026-07-22T22:50:59.850" remove-date="" publish-date="2026-07-22T22:53:31.133">
+      <description>Sherman Amendment #139 as Amended by UC to H.R. 9087</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>98</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/CRPT-119-FA00-Vote098-20260609.pdf" doc-type="PDF" add-date="2026-07-22T22:50:59.870" publish-date="2026-07-22T22:53:31.133" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2026-07-22T22:51:34.590" remove-date="" publish-date="2026-07-22T22:53:31.133">
+      <description>Sherman Amendment #143 as Amended by UC to H.R. 9087</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>96</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/CRPT-119-FA00-Vote096-20260609.pdf" doc-type="PDF" add-date="2026-07-22T22:51:34.613" publish-date="2026-07-22T22:53:31.133" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2026-07-22T22:52:11.337" remove-date="" publish-date="2026-07-22T22:53:31.133">
+      <description>Sherman Amendment #144 to H.R. 9087</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>97</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/CRPT-119-FA00-Vote097-20260609.pdf" doc-type="PDF" add-date="2026-07-22T22:52:11.357" publish-date="2026-07-22T22:53:31.133" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2026-07-22T23:56:05.150" remove-date="" publish-date="2026-07-23T00:03:52.183">
+      <description>Keating Amendment #110 to H.R. 9087</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>54</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/CRPT-119-FA00-Vote054-20260609.pdf" doc-type="PDF" add-date="2026-07-22T23:56:05.173" publish-date="2026-07-23T00:03:52.183" />
+      </files>
+    </meeting-document>
+    <meeting-document type="HM" add-date="2026-07-23T10:24:17.123" remove-date="" publish-date="2026-07-23T10:25:55.827">
+      <description>Member Attendance</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>HM</doc-type>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/HMKP-119-FA00-20260609-MbrRoster.pdf" doc-type="PDF" add-date="2026-07-23T10:24:17.157" publish-date="2026-07-23T10:25:55.827" />
+      </files>
+    </meeting-document>
+    <meeting-document type="SD" add-date="2026-07-23T10:25:09.893" remove-date="" publish-date="2026-07-23T10:25:55.827">
+      <description>Markup Summary</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>SD</doc-type>
+        <version-num>2</version-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260609/119329/HMKP-119-FA00-20260609-SD002.pdf" doc-type="PDF" add-date="2026-07-23T10:25:09.910" publish-date="2026-07-23T10:25:55.827" />
+      </files>
+    </meeting-document>
+  </meeting-documents>
+</committee-meeting>

@@ -1,0 +1,67 @@
+<?xml-stylesheet type='text/xsl' href='/xslt/cr-public.xslt'?>
+<committee-meeting congress-num="119" session-num="1" meeting-id="HHRG118161" meeting-type="HHRG" create-date="2025-04-22T11:57:09.743" orig-publish-date="2025-04-22T14:00:12.717" update-date="2025-04-29T21:17:15.443">
+  <current-status>S</current-status>
+  <language>en-us</language>
+  <copyright>Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain.</copyright>
+  <publish-dates>
+    <publish-date date="2025-04-22T14:00:12.717" />
+    <publish-date date="2025-04-23T18:09:43.460" />
+    <publish-date date="2025-04-25T11:50:24.050" />
+    <publish-date date="2025-04-25T12:03:26.290" />
+    <publish-date date="2025-04-25T13:16:23.343" />
+    <publish-date date="2025-04-28T10:20:44.223" />
+    <publish-date date="2025-04-28T10:21:28.587" />
+    <publish-date date="2025-04-29T21:17:15.443" />
+  </publish-dates>
+  <meeting-details>
+    <subcommittees>
+      <committee-name id="FA14" parent-id="FA00" parent-name="Committee on Foreign Affairs">Europe Subcommittee</committee-name>
+    </subcommittees>
+    <meeting-date>
+      <calendar-date>2025-04-29</calendar-date>
+      <start-time>14:00:00</start-time>
+    </meeting-date>
+    <meeting-location>
+      <capitol-complex>
+        <room>2200</room>
+        <building>RHOB</building>
+      </capitol-complex>
+    </meeting-location>
+    <meeting-title>Shaping the Future of Cyber Diplomacy: Review for State Department Reauthorization</meeting-title>
+  </meeting-details>
+  <meeting-documents>
+    <meeting-document type="SD" add-date="2025-04-22T11:57:35.370" remove-date="" publish-date="2025-04-22T14:00:12.717">
+      <description>Hearing Notice</description>
+      <updates>
+        <update-date date="2025-04-23T17:50:20.617" publish-date="2025-04-23T18:09:43.460">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2025-04-23T17:51:30.283" publish-date="2025-04-23T18:09:43.460">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2025-04-25T11:49:55.143" publish-date="2025-04-25T11:50:24.050">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>SD</doc-type>
+        <version-num>1</version-num>
+        <update-num>2</update-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA14/20250429/118161/HHRG-119-FA14-20250429-SD001-U2.pdf" doc-type="PDF" add-date="2025-04-25T11:49:55.160" publish-date="2025-04-22T14:00:12.717" />
+      </files>
+    </meeting-document>
+    <meeting-document type="HM" add-date="2025-04-29T21:16:45.067" remove-date="" publish-date="2025-04-29T21:17:15.443">
+      <description>Member Attendance</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>HM</doc-type>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA14/20250429/118161/HHRG-119-FA14-20250429-MbrRoster.pdf" doc-type="PDF" add-date="2025-04-29T21:16:45.100" publish-date="2025-04-29T21:17:15.443" />
+      </files>
+    </meeting-document>
+  </meeting-documents>
+</committee-meeting>

@@ -1,0 +1,93 @@
+<?xml-stylesheet type='text/xsl' href='/xslt/cr-public.xslt'?>
+<committee-meeting congress-num="119" session-num="2" meeting-id="HHRG118911" meeting-type="HHRG" create-date="2026-01-27T09:57:01.977" orig-publish-date="2026-02-03T14:20:15.200" update-date="2026-02-10T15:46:47.640">
+  <current-status>S</current-status>
+  <language>en-us</language>
+  <copyright>Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain.</copyright>
+  <publish-dates>
+    <publish-date date="2026-02-03T14:20:15.200" />
+    <publish-date date="2026-02-03T19:13:06.333" />
+    <publish-date date="2026-02-06T15:42:56.247" />
+    <publish-date date="2026-02-06T17:16:44.480" />
+    <publish-date date="2026-02-06T19:31:54.900" />
+    <publish-date date="2026-02-07T00:44:53.487" />
+    <publish-date date="2026-02-07T01:08:05.747" />
+    <publish-date date="2026-02-07T01:08:17.793" />
+    <publish-date date="2026-02-07T01:08:30.560" />
+    <publish-date date="2026-02-07T01:08:53.533" />
+    <publish-date date="2026-02-07T01:08:59.120" />
+    <publish-date date="2026-02-07T01:08:59.807" />
+    <publish-date date="2026-02-07T01:09:21.823" />
+    <publish-date date="2026-02-07T01:09:23.797" />
+    <publish-date date="2026-02-07T01:09:24.453" />
+    <publish-date date="2026-02-07T01:09:25.180" />
+    <publish-date date="2026-02-07T01:09:25.900" />
+    <publish-date date="2026-02-07T01:09:26.660" />
+    <publish-date date="2026-02-07T01:11:28.070" />
+    <publish-date date="2026-02-07T01:11:28.883" />
+    <publish-date date="2026-02-07T01:11:29.960" />
+    <publish-date date="2026-02-07T09:23:36.713" />
+    <publish-date date="2026-02-09T11:19:47.570" />
+    <publish-date date="2026-02-09T11:45:19.903" />
+    <publish-date date="2026-02-09T12:20:55.990" />
+    <publish-date date="2026-02-09T12:22:05.053" />
+    <publish-date date="2026-02-09T12:22:07.490" />
+    <publish-date date="2026-02-09T12:22:10.830" />
+    <publish-date date="2026-02-09T12:22:25.970" />
+    <publish-date date="2026-02-09T12:22:26.877" />
+    <publish-date date="2026-02-09T12:22:28.100" />
+    <publish-date date="2026-02-09T12:22:44.600" />
+    <publish-date date="2026-02-09T12:22:47.087" />
+    <publish-date date="2026-02-09T12:23:03.083" />
+    <publish-date date="2026-02-09T12:23:04.280" />
+    <publish-date date="2026-02-09T12:23:05.440" />
+    <publish-date date="2026-02-09T12:24:16.197" />
+    <publish-date date="2026-02-09T15:11:28.953" />
+    <publish-date date="2026-02-10T15:46:47.640" />
+  </publish-dates>
+  <meeting-details>
+    <subcommittees>
+      <committee-name id="FA14" parent-id="FA00" parent-name="Committee on Foreign Affairs">Europe Subcommittee</committee-name>
+    </subcommittees>
+    <meeting-date>
+      <calendar-date>2026-02-10</calendar-date>
+      <start-time>14:00:00</start-time>
+    </meeting-date>
+    <meeting-location>
+      <capitol-complex>
+        <room>2172</room>
+        <building>RHOB</building>
+      </capitol-complex>
+    </meeting-location>
+    <meeting-title>Weaponized Mass Migration: A Security Risk
+to Europe and the United States</meeting-title>
+  </meeting-details>
+  <meeting-documents>
+    <meeting-document type="SD" add-date="2026-02-03T14:16:33.350" remove-date="" publish-date="2026-02-03T14:20:15.200">
+      <description>Hearing Notice</description>
+      <updates>
+        <update-date date="2026-02-03T18:56:16.113" publish-date="2026-02-03T19:13:06.333">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>SD</doc-type>
+        <version-num>1</version-num>
+        <update-num>1</update-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA14/20260210/118911/HHRG-119-FA14-20260210-SD001-U1.pdf" doc-type="PDF" add-date="2026-02-03T18:56:16.153" publish-date="2026-02-03T14:20:15.200" />
+      </files>
+    </meeting-document>
+    <meeting-document type="HM" add-date="2026-02-10T15:46:32.420" remove-date="" publish-date="2026-02-10T15:46:47.640">
+      <description>Member Attendance</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>HM</doc-type>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA14/20260210/118911/HHRG-119-FA14-20260210-MbrRoster.pdf" doc-type="PDF" add-date="2026-02-10T15:46:32.433" publish-date="2026-02-10T15:46:47.640" />
+      </files>
+    </meeting-document>
+  </meeting-documents>
+</committee-meeting>

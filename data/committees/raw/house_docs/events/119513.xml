@@ -1,0 +1,65 @@
+<?xml-stylesheet type='text/xsl' href='/xslt/cr-public.xslt'?>
+<committee-meeting congress-num="119" session-num="2" meeting-id="HMTG119513" meeting-type="HMTG" create-date="2026-08-24T15:29:47.687" orig-publish-date="2026-08-24T17:47:50.220" update-date="2026-08-27T12:57:54.713">
+  <current-status>S</current-status>
+  <language>en-us</language>
+  <copyright>Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain.</copyright>
+  <publish-dates>
+    <publish-date date="2026-08-24T17:47:50.220" />
+    <publish-date date="2026-08-27T12:57:54.713" />
+  </publish-dates>
+  <meeting-details>
+    <updates>
+      <update-date date="2026-08-24T15:32:08.713" publish-date="2026-08-24T17:47:50.220">
+        <explanatory-notes doc-modified="False" />
+      </update-date>
+      <update-date date="2026-08-24T15:35:59.917" publish-date="2026-08-24T17:47:50.220">
+        <explanatory-notes doc-modified="False" />
+      </update-date>
+      <update-date date="2026-08-24T15:37:47.353" publish-date="2026-08-24T17:47:50.220">
+        <explanatory-notes doc-modified="False" />
+      </update-date>
+      <update-date date="2026-08-24T17:47:05.700" publish-date="2026-08-24T17:47:50.220">
+        <explanatory-notes doc-modified="False" />
+      </update-date>
+      <update-date date="2026-08-24T17:47:44.237" publish-date="2026-08-24T17:47:50.220">
+        <explanatory-notes doc-modified="False" />
+      </update-date>
+    </updates>
+    <committees>
+      <committee-name id="IG00">Permanent Select Committee on Intelligence</committee-name>
+    </committees>
+    <meeting-date>
+      <calendar-date>2026-08-31</calendar-date>
+      <start-time>13:00:00</start-time>
+    </meeting-date>
+    <meeting-location>
+      <field>
+        <building-name>Flight 93 National Memorial</building-name>
+        <city>Stoystown</city>
+        <state postal-code="PA">
+          <state-fullname>Pennsylvania</state-fullname>
+        </state>
+      </field>
+    </meeting-location>
+    <meeting-title>Committee Business to Consider: Review of the 9/11 Commission Report</meeting-title>
+  </meeting-details>
+  <meeting-documents>
+    <meeting-document type="CR" add-date="2026-08-27T12:57:01.890" remove-date="" publish-date="2026-08-27T12:57:54.713">
+      <description>9/11 Commission Report</description>
+      <legis-num>1</legis-num>
+      <updates>
+        <update-date date="2026-08-27T12:57:34.053" publish-date="2026-08-27T12:57:54.713">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-num>1</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CR</doc-type>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/IG/IG00/20260831/119513/HRPT-119-1.pdf" doc-type="PDF" add-date="2026-08-27T12:57:01.910" publish-date="2026-08-27T12:57:54.713" />
+      </files>
+    </meeting-document>
+  </meeting-documents>
+</committee-meeting>

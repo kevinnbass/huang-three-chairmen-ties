@@ -1,0 +1,76 @@
+<?xml-stylesheet type='text/xsl' href='/xslt/cr-public.xslt'?>
+<committee-meeting congress-num="119" session-num="2" meeting-id="HHRG119303" meeting-type="HHRG" create-date="2026-05-12T15:07:37.150" orig-publish-date="2026-05-13T17:18:31.063" update-date="2026-05-20T12:33:42.213">
+  <current-status>S</current-status>
+  <language>en-us</language>
+  <copyright>Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain.</copyright>
+  <publish-dates>
+    <publish-date date="2026-05-13T17:18:31.063" />
+    <publish-date date="2026-05-14T16:21:42.170" />
+    <publish-date date="2026-05-14T16:21:43.277" />
+    <publish-date date="2026-05-16T20:48:58.363" />
+    <publish-date date="2026-05-17T08:31:30.393" />
+    <publish-date date="2026-05-17T10:15:26.663" />
+    <publish-date date="2026-05-18T16:57:06.873" />
+    <publish-date date="2026-05-18T17:42:38.603" />
+    <publish-date date="2026-05-19T17:30:54.223" />
+    <publish-date date="2026-05-19T23:43:11.560" />
+    <publish-date date="2026-05-20T12:33:42.213" />
+  </publish-dates>
+  <meeting-details>
+    <committees>
+      <committee-name id="FA00">Committee on Foreign Affairs</committee-name>
+    </committees>
+    <meeting-date>
+      <calendar-date>2026-05-20</calendar-date>
+      <start-time>10:00:00</start-time>
+    </meeting-date>
+    <meeting-location>
+      <capitol-complex>
+        <room>2172</room>
+        <building>RHOB</building>
+      </capitol-complex>
+    </meeting-location>
+    <meeting-title>FY2027 Budget Request: State Department Adjacent Entities</meeting-title>
+  </meeting-details>
+  <meeting-documents>
+    <meeting-document type="SD" add-date="2026-05-12T15:08:02.767" remove-date="" publish-date="2026-05-13T17:18:31.063">
+      <description>Hearing Notice</description>
+      <updates>
+        <update-date date="2026-05-13T17:18:22" publish-date="2026-05-13T17:18:31.063">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2026-05-14T16:19:35.487" publish-date="2026-05-14T16:21:42.170">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2026-05-14T16:19:35.677" publish-date="2026-05-14T16:21:42.170">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2026-05-16T20:47:49.030" publish-date="2026-05-16T20:48:58.363">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2026-05-17T08:35:22.450" publish-date="2026-05-18T16:57:06.873">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>SD</doc-type>
+        <version-num>1</version-num>
+        <update-num>3</update-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260520/119303/HHRG-119-FA00-20260520-SD001-U3.pdf" doc-type="PDF" add-date="2026-05-17T08:35:22.480" publish-date="2026-05-13T17:18:31.063" />
+      </files>
+    </meeting-document>
+    <meeting-document type="HM" add-date="2026-05-20T12:33:33.660" remove-date="" publish-date="2026-05-20T12:33:42.213">
+      <description>Member Attendance</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>HM</doc-type>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260520/119303/HHRG-119-FA00-20260520-MbrRoster.pdf" doc-type="PDF" add-date="2026-05-20T12:33:33.697" publish-date="2026-05-20T12:33:42.213" />
+      </files>
+    </meeting-document>
+  </meeting-documents>
+</committee-meeting>

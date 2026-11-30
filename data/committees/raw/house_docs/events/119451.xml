@@ -1,0 +1,58 @@
+<?xml-stylesheet type='text/xsl' href='/xslt/cr-public.xslt'?>
+<committee-meeting congress-num="119" session-num="2" meeting-id="HHRG119451" meeting-type="HHRG" create-date="2026-07-07T16:05:31.050" orig-publish-date="2026-07-08T09:59:30.637" update-date="2026-07-15T13:53:18.547">
+  <current-status>S</current-status>
+  <language>en-us</language>
+  <copyright>Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain.</copyright>
+  <publish-dates>
+    <publish-date date="2026-07-08T09:59:30.637" />
+    <publish-date date="2026-07-10T12:52:13.250" />
+    <publish-date date="2026-07-10T18:30:27.607" />
+    <publish-date date="2026-07-13T09:32:25.577" />
+    <publish-date date="2026-07-14T15:05:54.753" />
+    <publish-date date="2026-07-15T13:53:18.547" />
+  </publish-dates>
+  <meeting-details>
+    <committees>
+      <committee-name id="FA00">Committee on Foreign Affairs</committee-name>
+    </committees>
+    <meeting-date>
+      <calendar-date>2026-07-15</calendar-date>
+      <start-time>10:00:00</start-time>
+    </meeting-date>
+    <meeting-location>
+      <capitol-complex>
+        <room>2172</room>
+        <building>RHOB</building>
+      </capitol-complex>
+    </meeting-location>
+    <meeting-title>Ending Supply Chain Dependency: Aligning Tools, Capital, and Partnerships</meeting-title>
+  </meeting-details>
+  <meeting-documents>
+    <meeting-document type="SD" add-date="2026-07-07T16:08:29.210" remove-date="" publish-date="2026-07-08T09:59:30.637">
+      <description>Hearing Notice</description>
+      <updates>
+        <update-date date="2026-07-07T16:09:19.517" publish-date="2026-07-08T09:59:30.637">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>SD</doc-type>
+        <version-num>1</version-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260715/119451/HHRG-119-FA00-20260715-SD001.pdf" doc-type="PDF" add-date="2026-07-07T16:09:19.537" publish-date="2026-07-08T09:59:30.637" />
+      </files>
+    </meeting-document>
+    <meeting-document type="HM" add-date="2026-07-15T13:53:07.873" remove-date="" publish-date="2026-07-15T13:53:18.547">
+      <description>Member Attendance</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>HM</doc-type>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260715/119451/HHRG-119-FA00-20260715-MbrRoster.pdf" doc-type="PDF" add-date="2026-07-15T13:53:07.887" publish-date="2026-07-15T13:53:18.547" />
+      </files>
+    </meeting-document>
+  </meeting-documents>
+</committee-meeting>

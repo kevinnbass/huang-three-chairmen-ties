@@ -1,0 +1,59 @@
+<?xml-stylesheet type='text/xsl' href='/xslt/cr-public.xslt'?>
+<committee-meeting congress-num="119" session-num="1" meeting-id="HHRG118072" meeting-type="HHRG" create-date="2025-03-24T17:32:09.723" orig-publish-date="2025-03-25T16:06:27.640" update-date="2025-04-01T16:31:46.350">
+  <current-status>S</current-status>
+  <language>en-us</language>
+  <copyright>Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain.</copyright>
+  <publish-dates>
+    <publish-date date="2025-03-25T16:06:27.640" />
+    <publish-date date="2025-03-29T00:18:36.500" />
+    <publish-date date="2025-03-30T12:06:21.200" />
+    <publish-date date="2025-03-30T22:30:00.777" />
+    <publish-date date="2025-04-01T09:53:01.473" />
+    <publish-date date="2025-04-01T16:31:46.350" />
+  </publish-dates>
+  <meeting-details>
+    <subcommittees>
+      <committee-name id="FA19" parent-id="FA00" parent-name="Committee on Foreign Affairs">South and Central Asia Subcommittee</committee-name>
+    </subcommittees>
+    <meeting-date>
+      <calendar-date>2025-04-01</calendar-date>
+      <start-time>10:00:00</start-time>
+    </meeting-date>
+    <meeting-location>
+      <capitol-complex>
+        <room>2172</room>
+        <building>RHOB</building>
+      </capitol-complex>
+    </meeting-location>
+    <meeting-title>Censorship-Industrial Complex: The Need for First Amendment Safeguards at the State Department</meeting-title>
+  </meeting-details>
+  <meeting-documents>
+    <meeting-document type="SD" add-date="2025-03-25T16:06:18.833" remove-date="" publish-date="2025-03-25T16:06:27.640">
+      <description>Hearing Notice</description>
+      <updates>
+        <update-date date="2025-03-29T00:02:24.540" publish-date="2025-03-29T00:18:36.500">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>SD</doc-type>
+        <version-num>1</version-num>
+        <update-num>1</update-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA19/20250401/118072/HHRG-119-FA19-20250401-SD001-U1.pdf" doc-type="PDF" add-date="2025-03-29T00:02:24.573" publish-date="2025-03-25T16:06:27.640" />
+      </files>
+    </meeting-document>
+    <meeting-document type="HM" add-date="2025-04-01T16:31:25.373" remove-date="" publish-date="2025-04-01T16:31:46.350">
+      <description>Member Attendance</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>HM</doc-type>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA19/20250401/118072/HHRG-119-FA19-20250401-MbrRoster.pdf" doc-type="PDF" add-date="2025-04-01T16:31:25.390" publish-date="2025-04-01T16:31:46.350" />
+      </files>
+    </meeting-document>
+  </meeting-documents>
+</committee-meeting>

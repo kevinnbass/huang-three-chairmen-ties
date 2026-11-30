@@ -1,0 +1,56 @@
+<?xml-stylesheet type='text/xsl' href='/xslt/cr-public.xslt'?>
+<committee-meeting congress-num="119" session-num="2" meeting-id="HHRG118974" meeting-type="HHRG" create-date="2026-02-13T13:04:26.083" orig-publish-date="2026-02-17T14:47:30.840" update-date="2026-02-24T16:12:41.607">
+  <current-status>S</current-status>
+  <language>en-us</language>
+  <copyright>Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain.</copyright>
+  <publish-dates>
+    <publish-date date="2026-02-17T14:47:30.840" />
+    <publish-date date="2026-02-18T10:34:45.223" />
+    <publish-date date="2026-02-20T14:17:14.097" />
+    <publish-date date="2026-02-24T16:12:41.607" />
+  </publish-dates>
+  <meeting-details>
+    <subcommittees>
+      <committee-name id="FA19" parent-id="FA00" parent-name="Committee on Foreign Affairs">South and Central Asia Subcommittee</committee-name>
+    </subcommittees>
+    <meeting-date>
+      <calendar-date>2026-02-24</calendar-date>
+      <start-time>14:00:00</start-time>
+    </meeting-date>
+    <meeting-location>
+      <capitol-complex>
+        <room>2172</room>
+        <building>RHOB</building>
+      </capitol-complex>
+    </meeting-location>
+    <meeting-title>Strengthening Export Control Enforcement</meeting-title>
+  </meeting-details>
+  <meeting-documents>
+    <meeting-document type="SD" add-date="2026-02-13T13:15:04.063" remove-date="" publish-date="2026-02-17T14:47:30.840">
+      <description>Hearing Notice</description>
+      <updates>
+        <update-date date="2026-02-18T10:34:38.470" publish-date="2026-02-18T10:34:45.223">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>SD</doc-type>
+        <version-num>1</version-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA19/20260224/118974/HHRG-119-FA19-20260224-SD001.pdf" doc-type="PDF" add-date="2026-02-18T10:34:38.487" publish-date="2026-02-17T14:47:30.840" />
+      </files>
+    </meeting-document>
+    <meeting-document type="HM" add-date="2026-02-24T16:12:31.967" remove-date="" publish-date="2026-02-24T16:12:41.607">
+      <description>Member Attendance</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>HM</doc-type>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA19/20260224/118974/HHRG-119-FA19-20260224-MbrRoster.pdf" doc-type="PDF" add-date="2026-02-24T16:12:31.987" publish-date="2026-02-24T16:12:41.607" />
+      </files>
+    </meeting-document>
+  </meeting-documents>
+</committee-meeting>

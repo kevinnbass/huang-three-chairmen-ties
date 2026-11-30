@@ -1,0 +1,4 @@
+row_id	unit	kind	side	date	end_date	usd	status	words	src	locator	route2_recipient_lines
+ARI001	mast	ari_pac_gift	network	2025-06-23		2500.00	found	ARI's PAC reports $2,500 to MAST FOR CONGRESS on 2025-06-23.	raw/fec/efile/C00893883/1908215.fec	FEC file 1908215 line 56	raw/fec/efile/C00632257/1900920.fec line 1025 2025-06-30 2500.00
+ARI002	moolenaar	ari_pac_gift	network	2026-06-02		2500.00	found	ARI's PAC reports $2,500 to MOOLENAAR VICTORY FUND on 2026-06-02.	raw/fec/efile/C00893883/1982202.fec	FEC file 1982202 line 16	raw/fec/efile/C00561530/2024088.fec line 308 2026-06-20 2500.00; raw/fec/efile/C00938795/1995116.fec line 13 2026-06-20 2500.00
+ARI003	crawford	ari_pac_gift	network	2025-09-17		1000.00	found	ARI's PAC reports $1,000 to CRAWFORD FOR CONGRESS on 2025-09-17.	raw/fec/efile/C00893883/1940636.fec	FEC file 1940636 line 42	raw/fec/efile/C00462374/1919777.fec line 81 2025-09-30 1000.00

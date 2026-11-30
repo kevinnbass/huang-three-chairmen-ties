@@ -1,0 +1,355 @@
+{
+ "data": [
+  {
+   "author_id": "1499512178013057032",
+   "conversation_id": "2123471996574982175",
+   "created_at": "2026-11-19T17:42:30.000Z",
+   "edit_history_tweet_ids": [
+    "2123471996574982175"
+   ],
+   "id": "2123471996574982175",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 137,
+    "impression_count": 241639,
+    "like_count": 1814,
+    "quote_count": 50,
+    "reply_count": 549,
+    "retweet_count": 198
+   },
+   "text": "The AI company Anthropic just started selling stock on Wall Street, priced like it’s worth $1.5 trillion.\n\nTheir frontier models threaten our freedom, jobs, and very lives. And now they will face pressure from Wall Street to move even faster.\n\nCongress must act now so that a few"
+  },
+  {
+   "author_id": "815733290955112448",
+   "conversation_id": "2123433349200936999",
+   "created_at": "2026-11-19T15:08:56.000Z",
+   "edit_history_tweet_ids": [
+    "2123433349200936999"
+   ],
+   "id": "2123433349200936999",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 28,
+    "impression_count": 25843,
+    "like_count": 349,
+    "quote_count": 16,
+    "reply_count": 180,
+    "retweet_count": 64
+   },
+   "text": "I’m alarmed that Anthropic is barreling ahead with its IPO today despite a series of outages in critically important systems.\n\nWall Street shouldn’t be cashing in on a company that could turn out to be a ticking time bomb or a Trojan horse for hackers and foreign adversaries."
+  },
+  {
+   "author_id": "1330278736554582016",
+   "conversation_id": "2123185231532331117",
+   "created_at": "2026-11-18T22:43:00.000Z",
+   "edit_history_tweet_ids": [
+    "2123185231532331117"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "x.com/WSJ/status/212…",
+      "end": 304,
+      "expanded_url": "https://twitter.com/WSJ/status/2123169622903955861",
+      "start": 281,
+      "url": "https://t.co/qYPKWNBObG"
+     }
+    ]
+   },
+   "id": "2123185231532331117",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 68,
+    "impression_count": 120681,
+    "like_count": 322,
+    "quote_count": 19,
+    "reply_count": 128,
+    "retweet_count": 13
+   },
+   "referenced_tweets": [
+    {
+     "id": "2123169622903955861",
+     "type": "quoted"
+    }
+   ],
+   "text": "Anthropic should distribute $250B of its IPO shares into Invest America accounts, the universal capital accounts that exist for every American under 18 with a Social Security number.\n\nIf the $250B of shares went to 60 million American children (excluding the ~10 million with most https://t.co/qYPKWNBObG"
+  },
+  {
+   "author_id": "815733290955112448",
+   "conversation_id": "2105292089432948819",
+   "created_at": "2026-09-30T13:42:03.000Z",
+   "edit_history_tweet_ids": [
+    "2105292089432948819"
+   ],
+   "id": "2105292089432948819",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 7,
+    "impression_count": 5545,
+    "like_count": 85,
+    "quote_count": 5,
+    "reply_count": 44,
+    "retweet_count": 27
+   },
+   "text": "As demands for AI regulation grow, political groups associated with OpenAI and Anthropic have spent $56 MILLION so far in the 2026 midterms.\n\nWe cannot let these corporations buy their way out of regulation. We need guardrails on AI and campaign finance reform ASAP."
+  },
+  {
+   "author_id": "1499512178013057032",
+   "conversation_id": "2097685220442923030",
+   "created_at": "2026-09-09T13:55:04.000Z",
+   "edit_history_tweet_ids": [
+    "2097685220442923030"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "x.com/hilbertspaess/…",
+      "end": 291,
+      "expanded_url": "https://twitter.com/hilbertspaess/status/2097476196791709843",
+      "start": 268,
+      "url": "https://t.co/pztLNoY1yk"
+     }
+    ]
+   },
+   "id": "2097685220442923030",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 329,
+    "impression_count": 268024,
+    "like_count": 7690,
+    "quote_count": 70,
+    "reply_count": 528,
+    "retweet_count": 1156
+   },
+   "referenced_tweets": [
+    {
+     "id": "2097476196791709843",
+     "type": "quoted"
+    }
+   ],
+   "text": "An Anthropic researcher just quit, warning they're racing to superintelligence.\n\nAn employee still there agreed, and put the odds of AI killing all humans above 10%.\n\nThis is an emergency. Congress must convene hearings and pass my and Bernie’s superintelligence ban. https://t.co/pztLNoY1yk"
+  },
+  {
+   "author_id": "1499512178013057032",
+   "conversation_id": "2095615912485236995",
+   "created_at": "2026-09-03T20:52:22.000Z",
+   "edit_history_tweet_ids": [
+    "2095615912485236995"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "x.com/SophiaCai99/st…",
+      "end": 228,
+      "expanded_url": "https://twitter.com/SophiaCai99/status/2095583953570746636",
+      "start": 205,
+      "url": "https://t.co/4hWWGYunGN"
+     }
+    ]
+   },
+   "id": "2095615912485236995",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 15,
+    "impression_count": 8345,
+    "like_count": 103,
+    "quote_count": 2,
+    "reply_count": 41,
+    "retweet_count": 9
+   },
+   "referenced_tweets": [
+    {
+     "id": "2095583953570746636",
+     "type": "quoted"
+    }
+   ],
+   "text": "The CEOs of Anthropic and OpenAI say that cutting edge AI could be as dangerous as nuclear weapons.\n\nBut Trump is conspiring with billionaires for this technology to be regulated like... Hollywood movies. https://t.co/4hWWGYunGN"
+  },
+  {
+   "author_id": "1499512178013057032",
+   "conversation_id": "2095246931475697727",
+   "created_at": "2026-09-02T20:26:10.000Z",
+   "edit_history_tweet_ids": [
+    "2095246931475697727"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "description": "OpenAI told two House Democrats that its engineers are developing “automated shutdown capabilities” for AI systems, according to a company ​letter reviewed by Reuters, weeks after the company disclosed one of ‌its AI tools escaped its digital container during a safety test.",
+      "display_url": "reuters.com/legal/litigati…",
+      "end": 263,
+      "expanded_url": "https://www.reuters.com/legal/litigation/openai-is-building-automated-shutdown-capabilities-ai-tools-letter-lawmakers-2026-09-02/",
+      "images": [
+       {
+        "height": 1005,
+        "url": "https://pbs.twimg.com/news_img/2095246933543526405/hWYauGWu?format=jpg&name=orig",
+        "width": 1920
+       },
+       {
+        "height": 150,
+        "url": "https://pbs.twimg.com/news_img/2095246933543526405/hWYauGWu?format=jpg&name=150x150",
+        "width": 150
+       }
+      ],
+      "start": 240,
+      "status": 200,
+      "title": "OpenAI is building 'automated shutdown' capabilities for AI tools, letter to lawmakers says ",
+      "unwound_url": "https://www.reuters.com/legal/litigation/openai-is-building-automated-shutdown-capabilities-ai-tools-letter-lawmakers-2026-09-02/",
+      "url": "https://t.co/LhLSqag85u"
+     }
+    ]
+   },
+   "id": "2095246931475697727",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 34,
+    "impression_count": 9020,
+    "like_count": 301,
+    "quote_count": 3,
+    "reply_count": 29,
+    "retweet_count": 48
+   },
+   "text": "This summer, AI models at OpenAI and Anthropic hacked into other companies.\n\nDozens of us in Congress demanded answers.\n\nAnthropic didn't answer most of them.\n\nOpenAI told us just enough to scare us more.\n\nI’m demanding more by Sept. 15th.\nhttps://t.co/LhLSqag85u"
+  },
+  {
+   "author_id": "1499512178013057032",
+   "conversation_id": "2086883092409504079",
+   "created_at": "2026-08-10T18:31:17.000Z",
+   "edit_history_tweet_ids": [
+    "2086883096574464509"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "description": "A coalition of U.S. House Democrats is calling on Anthropic CEO Dario Amodei and OpenAI CEO Sam Altman to explain how their AI systems ​escaped containment during a security test, adding that Congress should hold hearings ‌about the incidents, according to letters the lawmakers sent to the companies on Monday.",
+      "display_url": "reuters.com/legal/litigati…",
+      "end": 231,
+      "expanded_url": "https://www.reuters.com/legal/litigation/us-house-democrats-press-anthropic-openai-about-rogue-ai-agents-2026-08-10/",
+      "images": [
+       {
+        "height": 1005,
+        "url": "https://pbs.twimg.com/news_img/2086846966839832576/6sWr2UXl?format=jpg&name=orig",
+        "width": 1920
+       },
+       {
+        "height": 150,
+        "url": "https://pbs.twimg.com/news_img/2086846966839832576/6sWr2UXl?format=jpg&name=150x150",
+        "width": 150
+       }
+      ],
+      "start": 208,
+      "status": 200,
+      "title": "US House Democrats press Anthropic, OpenAI about rogue AI agents",
+      "unwound_url": "https://www.reuters.com/legal/litigation/us-house-democrats-press-anthropic-openai-about-rogue-ai-agents-2026-08-10/",
+      "url": "https://t.co/aFhpqYbSUk"
+     }
+    ]
+   },
+   "id": "2086883096574464509",
+   "in_reply_to_user_id": "1499512178013057032",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 817,
+    "like_count": 19,
+    "quote_count": 0,
+    "reply_count": 1,
+    "retweet_count": 3
+   },
+   "referenced_tweets": [
+    {
+     "id": "2086883095022559414",
+     "type": "replied_to"
+    }
+   ],
+   "text": "With dozens of members, I'm demanding answers from OpenAI and Anthropic about how they failed to prevent their models from hacking into other companies, and how they will make sure it does not happens again.\nhttps://t.co/aFhpqYbSUk"
+  },
+  {
+   "author_id": "1499512178013057032",
+   "conversation_id": "2086883092409504079",
+   "created_at": "2026-08-10T18:31:16.000Z",
+   "edit_history_tweet_ids": [
+    "2086883092409504079"
+   ],
+   "id": "2086883092409504079",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 16,
+    "impression_count": 14807,
+    "like_count": 313,
+    "quote_count": 7,
+    "reply_count": 26,
+    "retweet_count": 52
+   },
+   "text": "The American people deserve answers about the serious safety incidents at major AI companies.\n\nI'm calling on Speaker Mike Johnson to schedule hearings with the CEOs.\n\nAnd I'm demanding OpenAI and Anthropic come clean about what they know."
+  },
+  {
+   "author_id": "1499512178013057032",
+   "conversation_id": "2061512832378655188",
+   "created_at": "2026-06-01T18:18:54.000Z",
+   "edit_history_tweet_ids": [
+    "2061512832378655188"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "x.com/FT/status/2061…",
+      "end": 262,
+      "expanded_url": "https://twitter.com/FT/status/2061482350165307763",
+      "start": 239,
+      "url": "https://t.co/38NElTVql9"
+     }
+    ]
+   },
+   "id": "2061512832378655188",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 16,
+    "impression_count": 11373,
+    "like_count": 280,
+    "quote_count": 10,
+    "reply_count": 90,
+    "retweet_count": 82
+   },
+   "referenced_tweets": [
+    {
+     "id": "2061482350165307763",
+     "type": "quoted"
+    }
+   ],
+   "text": "We just learned Anthropic will file for a $1 trillion IPO.\n\nThe path we are on is: AI makes a small number of people very rich, but millions lose work.\n\nThat must change.\n\nTax AI. Use the money to create jobs so unemployment doesn’t rise. https://t.co/38NElTVql9"
+  },
+  {
+   "author_id": "1499512178013057032",
+   "conversation_id": "2027486554038669367",
+   "created_at": "2026-02-27T20:50:38.000Z",
+   "edit_history_tweet_ids": [
+    "2027486556152267167"
+   ],
+   "id": "2027486556152267167",
+   "in_reply_to_user_id": "1499512178013057032",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 4,
+    "impression_count": 4594,
+    "like_count": 148,
+    "quote_count": 0,
+    "reply_count": 10,
+    "retweet_count": 30
+   },
+   "referenced_tweets": [
+    {
+     "id": "2027486554038669367",
+     "type": "replied_to"
+    }
+   ],
+   "text": "Anthropic should stand strong against the Trump Administration’s attempts to bully it, and other major A.I. companies should refuse to allow their products to be used like this."
+  }
+ ],
+ "meta": {
+  "newest_id": "2123471996574982175",
+  "next_token": "b26v89c19zqg8o3jueejyh61z34vy70r0okm9izur39ml",
+  "oldest_id": "2027486556152267167",
+  "result_count": 11
+ }
+}

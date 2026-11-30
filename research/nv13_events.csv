@@ -1,23 +1,34 @@
-row_id,lane,date,end,kind,words,src,q
-CE01,all,2025-05-01,,clash,"Nvidia: Anthropic tells ""tall tales""",art-nbc-nvidia-tall-tale,tall tales
-CE02,all,2025-09-04,,clash,Report: Nvidia opposes the Senate's GAIN AI Act,art-techspot-gain,Nvidia has since posted a statement opposing the GAIN AI Act
-CE03,all,2026-04-30,,bill,Senate version of Mast's bill introduced,table:chip_bills.csv#s4456,2026-04-30
-CE04,all,2026-08-06,,clash,Anthropic confirms a chip-design team,art-dcd-anthropic-chip-team,"August 06, 2026"
-CE05,all,2026-10-29,,press,Times report on Huang,man-nyt-1029-01,American officials had concluded that she was a Chinese intelligence asset
-CE06,all,2026-11-05,,letter,The three ask Huang to brief them,house-hfac-letter-pr,"the Chairmen have requested that Mr. Huang brief the committees on November 18, 2026"
-CE07,all,2026-11-12,,letter,"Their letter: interview on Dec 1, or a subpoena",x-chinaselect-letter-image || x-chinaselect-letter-image || x-chinaselect-letter-image,"we request that you appear for a closed-door, transcribed interview on December 1, 2026 || or a subpoena will be issued || We appreciated the conversation with NVIDIA staff yesterday regarding our committees' request."
-CE08,moolenaar,2025-06-25,,hearing,Anthropic's co-founder testifies to his committee,house-hrg-zs00-20250625-transcript,STATEMENT OF MR. JACK CLARK
-CE09,moolenaar,2025-10-31,,bill,Introduces H.R. 5885 (GAIN AI Act),table:chip_bills.csv#hr5885,2025-10-31
-CE10,moolenaar,2025-12-18,,bill,Original cosponsor of Mast's bill,table:chip_bill_backers.csv#hr6875:M001194,2025-12-18
-CE11,moolenaar,2026-07-17,,ad,Ads announced,art-pfa-conservative,Rep. John Moolenaar
-CE12,moolenaar,2026-08-05,2026-08-25,adrun,Ad naming him runs,google-political-ads-pfa-20260916,Ad_ID=CR04292619503667249153
-CE13,mast,2025-12-18,,bill,Introduces H.R. 6875 (AI OVERWATCH Act),table:chip_bills.csv#hr6875,2025-12-18
-CE14,mast,2026-01-21,,bill,"His committee approves it, 42–2",table:chip_bills.csv#hr6875,Ordered to be Reported in the Nature of a Substitute by the Yeas and Nays: 42 - 2.
-CE15,mast,2026-03-26,,bill,"His committee approves the Chip Security Act, 42–0",table:chip_bills.csv#hr3447,Ordered to be Reported in the Nature of a Substitute by the Yeas and Nays: 42 - 0.
-CE16,mast,2026-04-22,,bill,"His committee approves the MATCH Act, 36–8",table:chip_bills.csv#hr8170,Ordered to be Reported in the Nature of a Substitute (Amended) by the Yeas and Nays: 36 - 8.
-CE17,mast,2026-07-17,,ad,Ads announced,art-pfa-conservative,Rep. Brian Mast
-CE18,mast,2026-08-19,2026-09-02,adrun,Ad naming him runs,google-political-ads-pfa-20260916,Ad_ID=CR08230337604738875393
-CE19,crawford,2025-11-18,,bill,Cosponsors H.R. 5885,table:chip_bill_backers.csv#hr5885:C001087,2025-11-18
-CE20,crawford,2025-12-18,,bill,Original cosponsor of Mast's bill,table:chip_bill_backers.csv#hr6875:C001087,2025-12-18
-CE21,all,2026-02-12,,money,Anthropic announces $20 million for Public First Action,anthropic-pfa-1 || anthropic-pfa-1,Anthropic is contributing $20 million to Public First Action || PUBLISHED: 2026-02-12
-CE22,all,2026-07-21,,money,Anthropic announces another $20 million for Public First Action,anthropic-pfa-2 || anthropic-pfa-2,bringing our total support to $40 million || PUBLISHED: 2026-07-21
+row_id,lane,date,end,kind,words,rows,src,q
+CE01,all,2025-05-01,,clash,"Nvidia: Anthropic tells ""tall tales""",ads_key/shared_events#AK-EV-CE01,https://www.nbcnews.com/business/business-news/nvidia-says-anthropic-telling-tall-tale-defense-us-ai-chip-restriction-rcna204207,"rise to the challenge, rather than tell tall tales"
+CE02,all,2025-09-04,,clash,Report: Nvidia opposes the Senate's GAIN AI Act,ads_key/shared_events#AK-EV-CE02,https://www.techspot.com/news/109335-senate-bill-aims-restrict-advanced-ai-gpu-exports.html,Nvidia has since posted a statement opposing the GAIN AI Act
+CE23,all,2025-11-18,,money,Nvidia commits up to $10 billion to Anthropic,ads_key/shared_events#AK-EV-CE-2025-11-18,https://www.anthropic.com/news/microsoft-nvidia-anthropic-announce-strategic-partnerships?stream=top,NVIDIA and Microsoft are committing to invest up to $10 billion
+CE03,all,2026-04-30,,bill,Senate version of Mast's bill introduced,lobbying/committee_actions#LB-CA0048,raw/billstatus/bulk/BILLSTATUS-119-s.zip,
+CE21,all,2026-02-12,,money,Anthropic announces $20 million for Public First Action,ads_key/shared_events#AK-EV-CE21,https://www.anthropic.com/news/donate-public-first-action,Anthropic is contributing $20 million to Public First Action
+CE22,all,2026-07-21,,money,Anthropic announces another $20 million for Public First Action,ads_key/shared_events#AK-EV-CE22,https://www.anthropic.com/news/donation-public-first-action,bringing our total support to $40 million
+CE04,all,2026-08-06,,clash,Anthropic confirms a chip-design team,ads_key/shared_events#AK-EV-CE04,https://www.datacenterdynamics.com/en/news/anthropic-publicly-confirms-its-putting-together-an-in-house-chip-design-team/,confirmed that the company was building an in-house silicon team
+CE05,all,2026-10-29,,press,Times report on Huang,ads_key/shared_events#AK-EV-CE05,https://www.nytimes.com/2026/10/29/us/politics/nvidia-china-jensen-huang-trump.html,"Nvidia Chief, Jensen Huang, Is Seen as Target of Chinese Spy Plot"
+CE06,all,2026-11-05,,letter,The three ask Huang to brief them,committees/summons#SU-20261105-letter,raw/releases/hfac/2026-11-05_chairmen-mast-moolenaar-and-crawford-request-jensen-huang-brief-congress-on-link-to-chines.html,"the Chairmen have requested that Mr. Huang brief the committees on November 18, 2026 || Huang's interactions with Megaspeed executive Alice Huang, a publicly reported People's Republic of China (PRC) intelligence asset, and NVIDIA's security protocols against foreign adversary espionage"
+CE24,all,2026-11-11,,nvidia,Huang resigns,ads_key/shared_events#AK-EV-2026-11-11,raw/sec/nvda-20261111-8k.htm,accepted the resignation of Jen-Hsun Huang
+CE07,all,2026-11-12,,letter,"Their letter: interview on Dec 1, or a subpoena",committees/summons#SU-20261112-letter-huang || committees/summons#SU-20261112-second,raw/letters/2026-11-12_11.12.26-chairmen-letter-to-mr-jensen-huang.pdf (read by eye: raw/letters/2026-11-12_11.12.26-chairmen-letter-to-mr-jensen-huang.reading.txt) || raw/releases/hfac/2026-11-12_chairmen-mast-moolenaar-and-crawford-send-second-request-to-jensen-huang-and-nvidia-to-bri.html,"December 1, 2026 || sent letters to former NVIDIA CEO Jensen Huang, NVIDIA General Counsel Tim Teter, and Under Secretary of Commerce Jeffrey Kessler requesting their appearance before Congress. || This situation is a prime example of why Congress must immediately pass the AI OVERWATCH Act, Chip Security Act, MATCH Act, and Remote Access Security Act in the NDAA."
+CE25,all,2026-11-17,,letter,"Huang agrees to interviews, Dec 1–2",committees/summons#SU-20261117-agree,raw/releases/hfac/2026-11-17_jensen-huang-and-nvidia-agree-to-appear-before-congress.html,"Jensen Huang will appear before the committees on December 1st, and NVIDIA General Counsel will appear on December 2nd, both for transcribed interviews. || voluntarily agreed to appear"
+CE26,all,2026-11-19,,money,Nvidia to buy ~$10B of Anthropic's stock,ads_key/shared_events#AK-EV-2026-11-19,raw/sec/anthropicpbc-424b4.htm,NVIDIA Corporation (“NVIDIA”) will purchase
+CE27,all,2026-11-22,,nvidia,Huang reinstated,ads_key/shared_events#AK-EV-2026-11-22,raw/sec/nvda-20261122-8k.htm,reinstated Jen-Hsun Huang
+CE08,moolenaar,2025-06-25,,hearing,Anthropic's co-founder testifies to his committee,committees/testimony#TS-moolenaar-clark-hearing,raw/house_docs/docs/HHRG-119-ZS00-Transcript-20250625.txt ; raw/house_docs/docs/HHRG-119-ZS00-Wstate-ClarkJ-20250625.txt ; raw/house_docs/events/118428.html,Moolenaar [chairman of the select committee] presiding || maintaining and strengthening export controls of advanced semiconductors to China || ongoing work to prevent China from obtaining advanced semiconductor chips
+CE09,moolenaar,2025-10-31,,bill,Introduces H.R. 5885 (GAIN AI Act),lobbying/bills#LB-BL165,raw/billstatus/bulk/BILLSTATUS-119-hr.zip,
+CE10,moolenaar,2025-12-18,,bill,Original cosponsor of Mast's bill,lobbying/bills#LB-BL335,raw/billstatus/bulk/BILLSTATUS-119-hr.zip,
+CE11,moolenaar,2026-07-17,,ad,Ads announced,ads_key/pfa_ads#AK-ADP-moolenaar,https://publicfirstaction.us/news/public-first-action-launches-15-million-conservative-ai-consensus-project,highlighting the strong records of 12 Republican members of Congress
+CE12,moolenaar,2026-08-05,2026-08-25,adrun,Ad naming him runs on Google,ads_key/shared_events#AK-EV-ad-moolenaar,raw/google/google-political-ads-creative-stats.csv,
+CE28,moolenaar,2026-08-05,2026-08-18,tv,TV spots ordered,ads_key/shared_events#AK-EV-tv-moolenaar,https://publicfiles.fcc.gov/,
+CE29,mast,2025-03-11,,hearing,Hosts a closed roundtable with Anthropic's CEO,committees/testimony#TS-mast-amodei-roundtable,raw/official/majorityleader-20250312-doc4453.html,"On Tuesday, March 11, the Chairman Mast hosted a full-committee, closed door roundtable with Anthropic CEO and Co-Founder Dario Amodei to discuss DeepSeek, export controls and the AI arms race. || This is the second iteration in a series of three roundtables"
+CE13,mast,2025-12-18,,bill,Introduces H.R. 6875 (AI OVERWATCH Act),lobbying/bills#LB-BL031,raw/billstatus/bulk/BILLSTATUS-119-hr.zip,
+CE14,mast,2026-01-21,,bill,"His committee approves it, 42–2",lobbying/committee_actions#LB-CA0045,raw/billstatus/bulk/BILLSTATUS-119-hr.zip,
+CE15,mast,2026-03-26,,bill,"His committee approves the Chip Security Act, 42–0",lobbying/committee_actions#LB-CA0142,raw/billstatus/bulk/BILLSTATUS-119-hr.zip,
+CE16,mast,2026-04-22,,bill,"His committee approves the MATCH Act, 36–8",lobbying/committee_actions#LB-CA0156,raw/billstatus/bulk/BILLSTATUS-119-hr.zip,
+CE17,mast,2026-07-17,,ad,Ads announced,ads_key/pfa_ads#AK-ADP-mast,https://publicfirstaction.us/news/public-first-action-launches-15-million-conservative-ai-consensus-project,highlighting the strong records of 12 Republican members of Congress
+CE18,mast,2026-08-19,2026-09-02,adrun,Ad naming him runs on Google,ads_key/shared_events#AK-EV-ad-mast,raw/google/google-political-ads-creative-stats.csv,
+CE30,mast,2026-08-19,2026-09-01,tv,TV spots ordered,ads_key/shared_events#AK-EV-tv-mast,https://publicfiles.fcc.gov/,
+CE31,crawford,2025-05-15,,bill,Original cosponsor of the Chip Security Act,lobbying/bills#LB-BL550,raw/billstatus/bulk/BILLSTATUS-119-hr.zip,
+CE19,crawford,2025-11-18,,bill,Cosponsors H.R. 5885,lobbying/bills#LB-BL638,raw/billstatus/bulk/BILLSTATUS-119-hr.zip,
+CE20,crawford,2025-12-18,,bill,Original cosponsor of Mast's bill,lobbying/bills#LB-BL554,raw/billstatus/bulk/BILLSTATUS-119-hr.zip,
+CE32,crawford,2026-04-21,,bill,Cosponsors the MATCH Act,lobbying/bills#LB-BL643,raw/billstatus/bulk/BILLSTATUS-119-hr.zip,
+CE33,crawford,2026-07-21,,hearing,An adviser to Anthropic testifies to his committee,committees/testimony#TS-crawford-buchanan,raw/house_docs/docs/HHRG-119-IG00-Wstate-BuchananB-20260721.txt ; raw/house_docs/events/119472.html,"an outside advisor to AI and cybersecurity companies, such as Anthropic."

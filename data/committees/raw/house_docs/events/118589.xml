@@ -1,0 +1,443 @@
+<?xml-stylesheet type='text/xsl' href='/xslt/cr-public.xslt'?>
+<committee-meeting congress-num="119" session-num="1" meeting-id="HMKP118589" meeting-type="HMKP" create-date="2025-09-03T11:07:37.577" orig-publish-date="2025-09-05T16:23:42.953" update-date="2025-10-17T12:19:55.260">
+  <current-status>S</current-status>
+  <language>en-us</language>
+  <copyright>Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain.</copyright>
+  <publish-dates>
+    <publish-date date="2025-09-05T16:23:42.953" />
+    <publish-date date="2025-09-08T17:45:46.153" />
+    <publish-date date="2025-09-08T22:02:09.383" />
+    <publish-date date="2025-09-09T20:35:18.633" />
+    <publish-date date="2025-09-09T20:38:17.337" />
+    <publish-date date="2025-09-10T17:52:40.077" />
+    <publish-date date="2025-09-11T12:46:35.607" />
+    <publish-date date="2025-09-22T10:57:11.450" />
+    <publish-date date="2025-10-17T12:05:39.467" />
+    <publish-date date="2025-10-17T12:19:55.260" />
+  </publish-dates>
+  <meeting-details>
+    <updates>
+      <update-date date="2025-09-03T11:08:52.290" publish-date="2025-09-05T16:23:42.953">
+        <explanatory-notes doc-modified="False" />
+      </update-date>
+      <update-date date="2025-09-08T17:40:48.450" publish-date="2025-09-08T17:45:46.153">
+        <explanatory-notes doc-modified="False" />
+      </update-date>
+      <update-date date="2025-09-10T17:48:04.887" publish-date="2025-09-10T17:52:40.077">
+        <explanatory-notes doc-modified="False" />
+      </update-date>
+      <update-date date="2025-09-11T12:45:59.433" publish-date="2025-09-11T12:46:35.607">
+        <explanatory-notes doc-modified="False" />
+      </update-date>
+    </updates>
+    <committees>
+      <committee-name id="IG00">Permanent Select Committee on Intelligence</committee-name>
+    </committees>
+    <meeting-date>
+      <calendar-date>2025-09-10</calendar-date>
+      <start-time>10:00:00</start-time>
+    </meeting-date>
+    <meeting-location>
+      <capitol-complex>
+        <room>HVC-304</room>
+        <building>CAPITOL</building>
+      </capitol-complex>
+    </meeting-location>
+    <meeting-title>Intelligence Authorization Act for Fiscal Year 2026 (Closed)</meeting-title>
+  </meeting-details>
+  <meeting-documents>
+    <meeting-document type="BR" add-date="2025-09-08T17:45:20.150" remove-date="" publish-date="2025-09-08T17:45:46.153">
+      <legis-num>HR5167</legis-num>
+      <filename-metadata>
+        <legis-num>HR5167</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>BR</doc-type>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/IG/IG00/20250910/118589/BILLS-119HR5167ih.pdf" doc-type="PDF" add-date="2025-09-08T17:45:20.163" publish-date="2025-09-08T17:45:46.153" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2025-09-08T21:57:09.090" remove-date="" publish-date="2025-09-08T22:02:09.383">
+      <description>Crawford Amendment in the Nature of a Substitute to H.R.5167 (Adopted by UC)</description>
+      <legis-num>ANS to HR 5167</legis-num>
+      <updates>
+        <update-date date="2025-09-09T20:35:06.780" publish-date="">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2025-09-09T20:36:54.837" publish-date="">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2025-09-10T16:31:20.313" publish-date="">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2025-09-10T16:40:29.200" publish-date="">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2025-09-10T16:40:43.200" publish-date="">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2025-09-10T17:18:35.930" publish-date="">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-num>ANS to HR 5167</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>C001087</bioguideID>
+        <amdt-num>0000</amdt-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/IG/IG00/20250910/118589/BILLS-119-ANStoHR5167-C001087-Amdt-0001.pdf" doc-type="PDF" add-date="2025-09-08T21:57:09.120" publish-date="2025-09-08T22:02:09.383" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2025-09-10T17:22:05.937" remove-date="" publish-date="2025-09-10T17:52:40.077">
+      <description>Fitzpatrick Amendment #01 to ANS (Adopted by Voice)</description>
+      <legis-num>HRXX</legis-num>
+      <filename-metadata>
+        <legis-num>HRXX</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>F000466</bioguideID>
+        <amdt-num>0001</amdt-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/IG/IG00/20250910/118589/BILLS-119-HRXX-F000466-Amdt-0001.pdf" doc-type="PDF" add-date="2025-09-10T17:22:05.950" publish-date="2025-09-10T17:52:40.077" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2025-09-10T17:23:13.383" remove-date="" publish-date="2025-09-10T17:52:40.077">
+      <description>Houlahan Amendment #02 to ANS (Vote Requested)</description>
+      <legis-num>HRXX</legis-num>
+      <updates>
+        <update-date date="2025-09-10T17:37:35.840" publish-date="2025-09-10T17:52:40.077">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-num>HRXX</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>H001085</bioguideID>
+        <amdt-num>0002</amdt-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/IG/IG00/20250910/118589/BILLS-119-HRXX-H001085-Amdt-0002.pdf" doc-type="PDF" add-date="2025-09-10T17:23:13.400" publish-date="2025-09-10T17:52:40.077" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2025-09-10T17:24:41.250" remove-date="" publish-date="2025-09-10T17:52:40.077">
+      <description>Perry Amendment #03 to ANS (Adopted by Voice)</description>
+      <legis-num>HRXX</legis-num>
+      <filename-metadata>
+        <legis-num>HRXX</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>P000605</bioguideID>
+        <amdt-num>0003</amdt-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/IG/IG00/20250910/118589/BILLS-119-HRXX-P000605-Amdt-0003.pdf" doc-type="PDF" add-date="2025-09-10T17:24:41.263" publish-date="2025-09-10T17:52:40.077" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2025-09-10T17:27:41.400" remove-date="" publish-date="2025-09-10T17:52:40.077">
+      <description>Krishnamoorthi Amendment #04 to ANS (Vote Requested)</description>
+      <legis-num>HRXX</legis-num>
+      <updates>
+        <update-date date="2025-09-10T17:37:53.727" publish-date="2025-09-10T17:52:40.077">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-num>HRXX</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>K000391</bioguideID>
+        <amdt-num>0004</amdt-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/IG/IG00/20250910/118589/BILLS-119-HRXX-K000391-Amdt-0004.pdf" doc-type="PDF" add-date="2025-09-10T17:27:41.430" publish-date="2025-09-10T17:52:40.077" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2025-09-10T17:28:54.897" remove-date="" publish-date="2025-09-10T17:52:40.077">
+      <description>Houlahan Amendment #05 to ANS (Vote Requested)</description>
+      <legis-num>HRXX</legis-num>
+      <updates>
+        <update-date date="2025-09-10T17:37:43.760" publish-date="2025-09-10T17:52:40.077">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-num>HRXX</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>H001085</bioguideID>
+        <amdt-num>0005</amdt-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/IG/IG00/20250910/118589/BILLS-119-HRXX-H001085-Amdt-0005.pdf" doc-type="PDF" add-date="2025-09-10T17:28:54.927" publish-date="2025-09-10T17:52:40.077" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2025-09-10T17:30:47.590" remove-date="" publish-date="2025-09-10T17:52:40.077">
+      <description>Gomez Amendment #06 to ANS (Vote Requested)</description>
+      <legis-num>HRXX</legis-num>
+      <updates>
+        <update-date date="2025-09-10T17:37:25.893" publish-date="2025-09-10T17:52:40.077">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-num>HRXX</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>G000585</bioguideID>
+        <amdt-num>0006</amdt-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/IG/IG00/20250910/118589/BILLS-119-HRXX-G000585-Amdt-0006.pdf" doc-type="PDF" add-date="2025-09-10T17:30:47.607" publish-date="2025-09-10T17:52:40.077" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2025-09-10T17:31:41.907" remove-date="" publish-date="2025-09-10T17:52:40.077">
+      <description>Crow Amendment #07 to ANS (Vote Requested)</description>
+      <legis-num>HRXX</legis-num>
+      <updates>
+        <update-date date="2025-09-10T17:37:09.327" publish-date="2025-09-10T17:52:40.077">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-num>HRXX</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>C001121</bioguideID>
+        <amdt-num>0007</amdt-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/IG/IG00/20250910/118589/BILLS-119-HRXX-C001121-Amdt-0007.pdf" doc-type="PDF" add-date="2025-09-10T17:31:41.940" publish-date="2025-09-10T17:52:40.077" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2025-09-10T17:36:38.170" remove-date="" publish-date="2025-09-10T17:52:40.077">
+      <description>Himes Amendment #08 to ANS (Vote Requested)</description>
+      <legis-num>HRXX</legis-num>
+      <filename-metadata>
+        <legis-num>HRXX</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>A000370</bioguideID>
+        <amdt-num>0008</amdt-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/IG/IG00/20250910/118589/BILLS-119-HRXX-A000370-Amdt-0008.pdf" doc-type="PDF" add-date="2025-09-10T17:36:38.187" publish-date="2025-09-10T17:52:40.077" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2025-09-10T17:38:58.350" remove-date="" publish-date="2025-09-10T17:52:40.077">
+      <description>Gottheimer Amendment #09 to Annex (Withdrawn)</description>
+      <legis-num>HRXX</legis-num>
+      <filename-metadata>
+        <legis-num>HRXX</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>G000583</bioguideID>
+        <amdt-num>0009</amdt-num>
+      </filename-metadata>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2025-09-10T17:39:44.353" remove-date="" publish-date="2025-09-10T17:52:40.077">
+      <description>Quigley Amendment #10 to Annex (Vote Requested)</description>
+      <legis-num>HRXX</legis-num>
+      <filename-metadata>
+        <legis-num>HRXX</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>A000370</bioguideID>
+        <amdt-num>0010</amdt-num>
+      </filename-metadata>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2025-09-10T17:41:01.840" remove-date="" publish-date="2025-09-10T17:52:40.077">
+      <description>Himes Amendment #11 to Annex (Withdrawn)</description>
+      <legis-num>HRXX</legis-num>
+      <filename-metadata>
+        <legis-num>HRXX</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>H001047</bioguideID>
+        <amdt-num>0011</amdt-num>
+      </filename-metadata>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2025-09-10T17:43:05.713" remove-date="" publish-date="2025-09-10T17:52:40.077">
+      <description>Plaskett Amendment #12 to Annex (Withdrawn)</description>
+      <legis-num>HRXX</legis-num>
+      <filename-metadata>
+        <legis-num>HRXX</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>P000610</bioguideID>
+        <amdt-num>0012</amdt-num>
+      </filename-metadata>
+    </meeting-document>
+    <meeting-document type="CA" add-date="2025-09-10T17:47:20.260" remove-date="" publish-date="2025-09-10T17:52:40.077">
+      <description>Castro Amendment #13 to Annex (Vote Requested)</description>
+      <legis-num>HRXX</legis-num>
+      <filename-metadata>
+        <legis-num>HRXX</legis-num>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CA</doc-type>
+        <bioguideID>C001091</bioguideID>
+        <amdt-num>0013</amdt-num>
+      </filename-metadata>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2025-09-11T12:17:54.063" remove-date="" publish-date="2025-09-11T12:46:35.607">
+      <description>To Move to Closed Session</description>
+      <updates>
+        <update-date date="2025-09-11T12:19:46.300" publish-date="2025-09-11T12:46:35.607">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>1</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/IG/IG00/20250910/118589/CRPT-119-IG00-Vote001-20250910.pdf" doc-type="PDF" add-date="2025-09-11T12:17:54.080" publish-date="2025-09-11T12:46:35.607" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2025-09-11T12:21:20.950" remove-date="" publish-date="2025-09-11T12:46:35.607">
+      <description>Houlahan Amendment #02 to ANS</description>
+      <updates>
+        <update-date date="2025-09-11T12:39:33.983" publish-date="2025-09-11T12:46:35.607">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>2</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/IG/IG00/20250910/118589/CRPT-119-IG00-Vote002-20250910.pdf" doc-type="PDF" add-date="2025-09-11T12:39:34" publish-date="2025-09-11T12:46:35.607" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2025-09-11T12:22:49.297" remove-date="" publish-date="2025-09-11T12:46:35.607">
+      <description>Krishnamoorthi Amendment #04 to ANS</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>3</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/IG/IG00/20250910/118589/CRPT-119-IG00-Vote003-20250910.pdf" doc-type="PDF" add-date="2025-09-11T12:22:49.313" publish-date="2025-09-11T12:46:35.607" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2025-09-11T12:36:23.200" remove-date="" publish-date="2025-09-11T12:46:35.607">
+      <description>Houlahan Amendment #05 to ANS</description>
+      <updates>
+        <update-date date="2025-09-11T12:37:14.470" publish-date="2025-09-11T12:46:35.607">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2025-09-11T12:39:42.993" publish-date="2025-09-11T12:46:35.607">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>4</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/IG/IG00/20250910/118589/CRPT-119-IG00-Vote004-20250910.pdf" doc-type="PDF" add-date="2025-09-11T12:39:43.027" publish-date="2025-09-11T12:46:35.607" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2025-09-11T12:37:08.427" remove-date="" publish-date="2025-09-11T12:46:35.607">
+      <description>Gomez Amendment #06 to ANS</description>
+      <updates>
+        <update-date date="2025-09-11T12:38:01.543" publish-date="2025-09-11T12:46:35.607">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>5</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/IG/IG00/20250910/118589/CRPT-119-IG00-Vote005-20250910.pdf" doc-type="PDF" add-date="2025-09-11T12:37:08.443" publish-date="2025-09-11T12:46:35.607" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2025-09-11T12:37:50.110" remove-date="" publish-date="2025-09-11T12:46:35.607">
+      <description>Crow Amendment #07 to the ANS</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>6</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/IG/IG00/20250910/118589/CRPT-119-IG00-Vote006-20250910.pdf" doc-type="PDF" add-date="2025-09-11T12:37:50.127" publish-date="2025-09-11T12:46:35.607" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2025-09-11T12:39:17.863" remove-date="" publish-date="2025-09-11T12:46:35.607">
+      <description>Himes Amendment #08 to ANS</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>7</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/IG/IG00/20250910/118589/CRPT-119-IG00-Vote007-20250910.pdf" doc-type="PDF" add-date="2025-09-11T12:39:17.897" publish-date="2025-09-11T12:46:35.607" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2025-09-11T12:41:19.013" remove-date="" publish-date="2025-09-11T12:46:35.607">
+      <description>Quigley Amendment #10 to Annex</description>
+      <updates>
+        <update-date date="2025-09-11T12:42:13.500" publish-date="2025-09-11T12:46:35.607">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>8</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/IG/IG00/20250910/118589/CRPT-119-IG00-Vote008-20250910.pdf" doc-type="PDF" add-date="2025-09-11T12:41:19.030" publish-date="2025-09-11T12:46:35.607" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2025-09-11T12:42:06.447" remove-date="" publish-date="2025-09-11T12:46:35.607">
+      <description>Castro Amendment #13 to Annex</description>
+      <updates>
+        <update-date date="2025-09-11T12:43:44.153" publish-date="2025-09-11T12:46:35.607">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2025-09-11T12:43:47.463" publish-date="2025-09-11T12:46:35.607">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>9</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/IG/IG00/20250910/118589/CRPT-119-IG00-Vote009-20250910.pdf" doc-type="PDF" add-date="2025-09-11T12:42:06.460" publish-date="2025-09-11T12:46:35.607" />
+      </files>
+    </meeting-document>
+    <meeting-document type="HT" add-date="2025-09-22T10:55:13.977" remove-date="" publish-date="2025-09-22T10:57:11.450">
+      <description>IAA Mark Up Hearing Transcript</description>
+      <updates>
+        <update-date date="2025-09-22T10:56:44.543" publish-date="2025-09-22T10:57:11.450">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2025-10-17T12:05:22.860" publish-date="">
+          <explanatory-notes doc-modified="True" />
+        </update-date>
+        <update-date date="2025-10-17T12:19:36.433" publish-date="">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>HT</doc-type>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/IG/IG00/20250910/118589/HMKP-119-IG00-Transcript-20250910.pdf" doc-type="PDF" add-date="2025-10-17T12:19:36.467" publish-date="2025-09-22T10:57:11.450" />
+      </files>
+    </meeting-document>
+  </meeting-documents>
+</committee-meeting>

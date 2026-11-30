@@ -1,0 +1,145 @@
+<?xml-stylesheet type='text/xsl' href='/xslt/cr-public.xslt'?>
+<committee-meeting congress-num="119" session-num="2" meeting-id="HHRG119306" meeting-type="HHRG" create-date="2026-05-12T22:53:49.300" orig-publish-date="2026-05-13T15:26:32.240" update-date="2026-09-15T17:55:33.980">
+  <current-status>R</current-status>
+  <language>en-us</language>
+  <copyright>Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain.</copyright>
+  <publish-dates>
+    <publish-date date="2026-05-13T15:26:32.240" />
+    <publish-date date="2026-05-18T17:03:27.853" />
+    <publish-date date="2026-05-28T10:22:37.723" />
+    <publish-date date="2026-05-28T10:22:45.480" />
+    <publish-date date="2026-05-29T20:42:55.640" />
+    <publish-date date="2026-06-01T17:47:46.303" />
+    <publish-date date="2026-06-04T09:59:06.853" />
+    <publish-date date="2026-06-04T20:49:55.440" />
+    <publish-date date="2026-09-08T15:51:07.460" />
+    <publish-date date="2026-09-08T15:52:33.880" />
+    <publish-date date="2026-09-08T15:53:16.877" />
+    <publish-date date="2026-09-08T15:54:38.693" />
+    <publish-date date="2026-09-14T17:08:25.480" />
+    <publish-date date="2026-09-14T18:12:19.847" />
+    <publish-date date="2026-09-14T18:12:26.600" />
+    <publish-date date="2026-09-14T18:14:07.560" />
+    <publish-date date="2026-09-15T17:50:22.447" />
+    <publish-date date="2026-09-15T17:55:33.980" />
+  </publish-dates>
+  <meeting-details>
+    <updates>
+      <update-date date="2026-05-18T17:02:37.227" publish-date="2026-05-18T17:03:27.853">
+        <explanatory-notes doc-modified="False" />
+      </update-date>
+      <update-date date="2026-05-28T10:22:09.867" publish-date="2026-05-28T10:22:37.723">
+        <explanatory-notes doc-modified="False" />
+      </update-date>
+      <update-date date="2026-05-29T20:42:26.210" publish-date="2026-05-29T20:42:55.640">
+        <explanatory-notes doc-modified="False" />
+      </update-date>
+      <update-date date="2026-06-04T20:49:26.343" publish-date="2026-06-04T20:49:55.440">
+        <explanatory-notes doc-modified="False" />
+      </update-date>
+      <update-date date="2026-09-08T15:52:58.720" publish-date="2026-09-08T15:53:16.877">
+        <explanatory-notes doc-modified="False" />
+      </update-date>
+      <update-date date="2026-09-08T15:54:30.060" publish-date="2026-09-08T15:54:38.693">
+        <explanatory-notes doc-modified="False" />
+      </update-date>
+      <update-date date="2026-09-14T18:14:00.783" publish-date="2026-09-14T18:14:07.560">
+        <explanatory-notes doc-modified="False" />
+      </update-date>
+    </updates>
+    <subcommittees>
+      <committee-name id="FA07" parent-id="FA00" parent-name="Committee on Foreign Affairs">Western Hemisphere Subcommittee</committee-name>
+    </subcommittees>
+    <meeting-date>
+      <calendar-date>2026-09-15</calendar-date>
+      <start-time>14:00:00</start-time>
+    </meeting-date>
+    <rescheduled-dates>
+      <meeting-dates>
+        <calendar-date>2026-05-20</calendar-date>
+        <start-time>14:00:00</start-time>
+        <end-time>00:00:00</end-time>
+      </meeting-dates>
+      <meeting-dates>
+        <calendar-date>2026-06-04</calendar-date>
+        <start-time>10:00:00</start-time>
+        <end-time>00:00:00</end-time>
+      </meeting-dates>
+      <meeting-dates>
+        <calendar-date>2026-06-05</calendar-date>
+        <start-time>11:00:00</start-time>
+        <end-time>00:00:00</end-time>
+      </meeting-dates>
+    </rescheduled-dates>
+    <meeting-location>
+      <capitol-complex>
+        <room>2200</room>
+        <building>RHOB</building>
+      </capitol-complex>
+    </meeting-location>
+    <meeting-title>Confronting the Totalitarian Ortega-Murillo Regime</meeting-title>
+  </meeting-details>
+  <meeting-documents>
+    <meeting-document type="SD" add-date="2026-05-12T22:54:32.163" remove-date="" publish-date="2026-05-13T15:26:32.240">
+      <description>Hearing Notice</description>
+      <updates>
+        <update-date date="2026-05-18T17:03:06.303" publish-date="2026-05-29T20:42:55.640">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2026-05-28T10:22:31.420" publish-date="2026-05-29T20:42:55.640">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2026-05-29T20:42:46.743" publish-date="2026-05-29T20:42:55.640">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2026-06-04T20:49:48.947" publish-date="2026-09-08T15:53:16.877">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2026-09-08T15:51:46.910" publish-date="2026-09-08T15:53:16.877">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>SD</doc-type>
+        <version-num>1</version-num>
+        <update-num>5</update-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA07/20260915/119306/HHRG-119-FA07-20260915-SD001-U5.pdf" doc-type="PDF" add-date="2026-09-08T15:51:46.933" publish-date="2026-05-13T15:26:32.240" />
+      </files>
+    </meeting-document>
+    <meeting-document type="HM" add-date="2026-09-15T17:48:41.237" remove-date="" publish-date="2026-09-15T17:50:22.447">
+      <description>Member Attendance</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>HM</doc-type>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA07/20260915/119306/HHRG-119-FA07-20260915-MbrRoster.pdf" doc-type="PDF" add-date="2026-09-15T17:48:41.253" publish-date="2026-09-15T17:50:22.447" />
+      </files>
+    </meeting-document>
+    <meeting-document type="CV" add-date="2026-09-15T17:49:33.297" remove-date="" publish-date="2026-09-15T17:55:33.980">
+      <description>Castro Motion to Subpoena</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>CV</doc-type>
+        <vote-num>1</vote-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA07/20260915/119306/CRPT-119-FA07-Vote001-20260915.pdf" doc-type="PDF" add-date="2026-09-15T17:49:33.310" publish-date="2026-09-15T17:55:33.980" />
+      </files>
+    </meeting-document>
+    <meeting-document type="SD" add-date="2026-09-15T17:55:16.473" remove-date="" publish-date="2026-09-15T17:55:33.980">
+      <description>Castro Motion to Subpoena Documents</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>SD</doc-type>
+        <version-num>3</version-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA07/20260915/119306/HHRG-119-FA07-20260915-SD003.pdf" doc-type="PDF" add-date="2026-09-15T17:55:16.493" publish-date="2026-09-15T17:55:33.980" />
+      </files>
+    </meeting-document>
+  </meeting-documents>
+</committee-meeting>

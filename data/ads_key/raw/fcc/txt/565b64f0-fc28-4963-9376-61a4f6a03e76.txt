@@ -1,0 +1,63 @@
+                                                                                                                            Print Date 08/05/26 09:14:28       Page 1 of 1
+
+                                                                                ORDER
+
+Orders              Order / Rev:               3317127
+                    Alt Order #:               WOC15820168
+                    Ext. Opp. ID:
+                    Product Desc:              MI-02                                                                               WZZM
+
+                    Estimate:                  9238                                               Primary AE:                      Kristen Waskie
+                    Flight Dates:              08/12/26 - 08/18/26                                Sales Office:                    TSPHI
+                    Original Date / Rev:       08/04/26 / 08/04/26                                Sales Region:                    NAT
+                    Order Type:                General
+
+Agency              Name:                      Total Video Placements / POL
+                    Buying Contact:                                                               Billing Type:                    Cash
+                    Billing Contact:                                                              Billing Calendar:                Broadcast
+                                               PO Box 1051                                        Billing Cycle:                   EOM/EOC
+                                               New Albany, OH 43054                               Agency Commission:               15%
+
+
+Advertiser          Name:                      ISS/ Public First Action
+                    Demographic:               A25-54                                             New Business End:
+                    Product Codes:             IS-US Senate,IS-Governor                           Advertiser External ID:          M288962
+                    Revenue Code 1:            AGY                                                Agency External ID:              M228134AG
+                    Revenue Code 2:            (POL) Political                                    Unit Code:                       General
+                    Revenue Code 3:            (POL) Issue                                        Order Separation:                00:15:00
+                    Priority:                  P04
+
+Bill Plan                                                                               Totals
+Start Date       End Date           # Spots Gross Amount          Net Amount            Month                           # Spots    Gross Amount         Net Amount        Rating
+07/27/26         08/16/26                 1           $1,250.00           $1,062.50     August 2026                            1        $1,250.00           $1,062.50       0.00
+                                                                                        Totals                                1           $1,250.00         $1,062.50        0.00
+
+Account Executives
+Account Executive                  Sales Office      Sales Region         Start Date / End Date                         Order %
+Kristen Waskie                                                            Start Of Order - End Of Order                    100%
+
+Order Share                                Share                  Total
+WZZM                                          15%          $1,250.00
+Market                                        100%         $8,333.33
+
+Competitive Share                          Share                  Total
+CABLE                                          0%              $0.00
+EWMT                                           0%              $0.00
+UNKWN                                         85%          $7,083.33
+WOOD                                           0%              $0.00
+WOTV                                           0%              $0.00
+WWMT                                           0%              $0.00
+WXMI                                           0%              $0.00
+WXSP                                           0%              $0.00
+WZPX                                           0%              $0.00
+
+
+
+ Ln Ch           Start      End        Inventory Code             Break Start/End Time            Days       Len Spots             Rate Pri Rtg Type Spots              Amount
+N 1 WZZM 08/12/26 08/16/26 This Week Su         CM    10-11a                                 ------S              :30       1 $1,250.00 P02     0.00 NM         1       $1,250.00
+                              THIS WEEK
+    Q3 EST-CS (sell) - GRAND RAPIDS-KALMZOO-B.CRK
+        Start Date End Date    Weekdays    Spots/Week      Rate                          Rating
+  Week: 08/12/26     08/18/26  ------S              1 $1,250.00                            0.00
+                                                                                                                                               Totals           1       $1,250.00
+

@@ -1,0 +1,70 @@
+<?xml-stylesheet type='text/xsl' href='/xslt/cr-public.xslt'?>
+<committee-meeting congress-num="119" session-num="2" meeting-id="HHRG118814" meeting-type="HHRG" create-date="2026-01-06T15:15:48.580" orig-publish-date="2026-01-07T11:01:33.307" update-date="2026-01-15T21:02:24.230">
+  <current-status>S</current-status>
+  <language>en-us</language>
+  <copyright>Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain.</copyright>
+  <publish-dates>
+    <publish-date date="2026-01-07T11:01:33.307" />
+    <publish-date date="2026-01-12T13:30:37.970" />
+    <publish-date date="2026-01-12T14:14:33.420" />
+    <publish-date date="2026-01-12T14:37:16.020" />
+    <publish-date date="2026-01-12T19:30:40.753" />
+    <publish-date date="2026-01-13T14:59:44.480" />
+    <publish-date date="2026-01-13T19:11:38.967" />
+    <publish-date date="2026-01-13T19:41:44.963" />
+    <publish-date date="2026-01-14T13:44:21.197" />
+    <publish-date date="2026-01-15T21:02:24.230" />
+  </publish-dates>
+  <meeting-details>
+    <updates>
+      <update-date date="2026-01-07T10:31:15.823" publish-date="2026-01-07T11:01:33.307">
+        <explanatory-notes doc-modified="False" />
+      </update-date>
+    </updates>
+    <committees>
+      <committee-name id="FA00">Committee on Foreign Affairs</committee-name>
+    </committees>
+    <meeting-date>
+      <calendar-date>2026-01-14</calendar-date>
+      <start-time>09:30:00</start-time>
+    </meeting-date>
+    <meeting-location>
+      <capitol-complex>
+        <room>2172</room>
+        <building>RHOB</building>
+      </capitol-complex>
+    </meeting-location>
+    <meeting-title>Winning the AI Arms Race Against the Chinese Communist Party</meeting-title>
+  </meeting-details>
+  <meeting-documents>
+    <meeting-document type="SD" add-date="2026-01-07T10:31:00.753" remove-date="" publish-date="2026-01-07T11:01:33.307">
+      <description>Hearing Notice</description>
+      <updates>
+        <update-date date="2026-01-07T10:43:23.050" publish-date="2026-01-07T11:01:33.307">
+          <explanatory-notes doc-modified="False" />
+        </update-date>
+        <update-date date="2026-01-12T13:28:16.423" publish-date="2026-01-12T19:30:40.753">
+          <explanatory-notes doc-modified="True" />
+        </update-date>
+      </updates>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>SD</doc-type>
+        <version-num>2</version-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260114/118814/HHRG-119-FA00-20260114-SD001.pdf" doc-type="PDF" add-date="2026-01-12T13:28:16.453" publish-date="2026-01-07T11:01:33.307" />
+      </files>
+    </meeting-document>
+    <meeting-document type="HM" add-date="2026-01-14T13:44:09.740" remove-date="" publish-date="2026-01-14T13:44:21.197">
+      <description>Member Attendance</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>HM</doc-type>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA00/20260114/118814/HHRG-119-FA00-20260114-MbrRoster.pdf" doc-type="PDF" add-date="2026-01-14T13:44:09.760" publish-date="2026-01-14T13:44:21.197" />
+      </files>
+    </meeting-document>
+  </meeting-documents>
+</committee-meeting>

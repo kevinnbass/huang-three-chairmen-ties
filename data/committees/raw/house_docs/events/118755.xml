@@ -1,0 +1,52 @@
+<?xml-stylesheet type='text/xsl' href='/xslt/cr-public.xslt'?>
+<committee-meeting congress-num="119" session-num="1" meeting-id="HHRG118755" meeting-type="HHRG" create-date="2025-12-09T09:43:55.787" orig-publish-date="2025-12-09T11:13:35.780" update-date="2025-12-17T09:59:48.093">
+  <current-status>S</current-status>
+  <language>en-us</language>
+  <copyright>Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain.</copyright>
+  <publish-dates>
+    <publish-date date="2025-12-09T11:13:35.780" />
+    <publish-date date="2025-12-12T10:35:24.550" />
+    <publish-date date="2025-12-12T14:37:19.630" />
+    <publish-date date="2025-12-14T22:57:13.937" />
+    <publish-date date="2025-12-17T09:59:48.093" />
+  </publish-dates>
+  <meeting-details>
+    <subcommittees>
+      <committee-name id="FA14" parent-id="FA00" parent-name="Committee on Foreign Affairs">Europe Subcommittee</committee-name>
+    </subcommittees>
+    <meeting-date>
+      <calendar-date>2025-12-16</calendar-date>
+      <start-time>10:00:00</start-time>
+    </meeting-date>
+    <meeting-location>
+      <capitol-complex>
+        <room>2172</room>
+        <building>RHOB</building>
+      </capitol-complex>
+    </meeting-location>
+    <meeting-title>Hybrid Warfare in Europe Against U.S. Interests: Moscow and Beijing’s Playbook</meeting-title>
+  </meeting-details>
+  <meeting-documents>
+    <meeting-document type="SD" add-date="2025-12-09T11:13:03.230" remove-date="" publish-date="2025-12-09T11:13:35.780">
+      <description>Hearing Notice</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>SD</doc-type>
+        <version-num>1</version-num>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA14/20251216/118755/HHRG-119-FA14-20251216-SD001.pdf" doc-type="PDF" add-date="2025-12-09T11:13:03.243" publish-date="2025-12-09T11:13:35.780" />
+      </files>
+    </meeting-document>
+    <meeting-document type="HM" add-date="2025-12-17T09:59:39.800" remove-date="" publish-date="2025-12-17T09:59:48.093">
+      <description>Member Attendance</description>
+      <filename-metadata>
+        <legis-stage>ih</legis-stage>
+        <doc-type>HM</doc-type>
+      </filename-metadata>
+      <files>
+        <file doc-url="http://docs.house.gov/meetings/FA/FA14/20251216/118755/HHRG-119-FA14-20251216-MbrRoster.pdf" doc-type="PDF" add-date="2025-12-17T09:59:39.830" publish-date="2025-12-17T09:59:48.093" />
+      </files>
+    </meeting-document>
+  </meeting-documents>
+</committee-meeting>

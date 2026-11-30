@@ -1,0 +1,15 @@
+{
+ "id": "nv13v4-h4-x-committees_anthropic-p01",
+ "url": "https://api.twitter.com/2/tweets/search/all",
+ "route": "X's own API, v2, app token",
+ "query": "(from:HouseForeignGOP OR from:ChinaSelect OR from:HouseIntel) (Anthropic OR @AnthropicAI OR \"Open Philanthropy\" OR Coefficient OR METR OR \"Public First\" OR \"effective altruism\" OR \"Horizon Institute\" OR \"Good Ventures\" OR \"AI safety PAC\" OR Dario OR Amodei OR @DarioAmodei OR Claude OR Mythos OR \"Jack Clark\" OR @jackclarkSF OR \"Americans for Responsible Innovation\" OR \"Brad Carson\")",
+ "start_time": "2025-01-01T00:00:00Z",
+ "end_time": "2026-11-30T01:50:00Z",
+ "sort_order": "recency",
+ "fetched_utc": "2026-11-30T01:56:52Z",
+ "status": 200,
+ "posts": 5,
+ "held_owner": 0,
+ "body": "body.json",
+ "sha256": "5d35db7ab55e61d7275aace58de905fe77ecca7edee98f7f7d2cd810e9513379"
+}

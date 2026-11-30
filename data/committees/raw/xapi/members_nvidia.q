@@ -1,0 +1,1 @@
+(from:RepBrianMast OR from:BrianMastFL OR from:RepMoolenaar OR from:johnmoolenaar OR from:RepRickCrawford) (Nvidia OR @nvidia OR Huang OR Jensen OR @JensenHuang OR Megaspeed OR "AI OVERWATCH" OR "GAIN AI" OR "Chip Security Act" OR "MATCH Act" OR "export control" OR "export controls" OR chip OR chips OR semiconductor OR semiconductors OR H20 OR H200 OR Blackwell)

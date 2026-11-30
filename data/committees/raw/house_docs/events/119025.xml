@@ -1,0 +1,45 @@
+<?xml-stylesheet type='text/xsl' href='/xslt/cr-public.xslt'?>
+<committee-meeting congress-num="119" session-num="2" meeting-id="HHRG119025" meeting-type="HHRG" create-date="2026-02-26T13:05:12.710" orig-publish-date="2026-02-26T13:06:17.033" update-date="2026-09-17T12:34:07.747">
+  <current-status>S</current-status>
+  <language>en-us</language>
+  <copyright>Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain.</copyright>
+  <publish-dates>
+    <publish-date date="2026-02-26T13:06:17.033" />
+    <publish-date date="2026-02-27T16:46:31.660" />
+    <publish-date date="2026-03-02T17:39:42.257" />
+    <publish-date date="2026-03-03T12:39:52.210" />
+    <publish-date date="2026-09-17T12:34:07.747" />
+  </publish-dates>
+  <meeting-details>
+    <updates>
+      <update-date date="2026-02-27T16:45:54.700" publish-date="2026-02-27T16:46:31.660">
+        <explanatory-notes doc-modified="False" />
+      </update-date>
+      <update-date date="2026-03-02T17:39:25.283" publish-date="2026-03-02T17:39:42.257">
+        <explanatory-notes doc-modified="False" />
+      </update-date>
+      <update-date date="2026-03-03T12:39:39.607" publish-date="2026-03-03T12:39:52.210">
+        <explanatory-notes doc-modified="False" />
+      </update-date>
+      <update-date date="2026-09-16T17:08:14.427" publish-date="2026-09-17T12:34:07.747">
+        <explanatory-notes doc-modified="False" />
+      </update-date>
+      <update-date date="2026-09-17T12:33:18.110" publish-date="2026-09-17T12:34:07.747">
+        <explanatory-notes doc-modified="False" />
+      </update-date>
+    </updates>
+    <committees>
+      <committee-name id="IG00">Permanent Select Committee on Intelligence</committee-name>
+    </committees>
+    <meeting-date>
+      <calendar-date>2026-03-04</calendar-date>
+      <start-time>14:00:00</start-time>
+    </meeting-date>
+    <meeting-location>
+      <capitol-complex>
+        <room>CLOSED</room>
+      </capitol-complex>
+    </meeting-location>
+    <meeting-title>CI Screening, Vetting, &amp; Watch listing (CLOSED)</meeting-title>
+  </meeting-details>
+</committee-meeting>

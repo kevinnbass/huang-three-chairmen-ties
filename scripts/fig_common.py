@@ -4,11 +4,11 @@ The page grows to fit its content; the PNG is cut at the measured height."""
 import io
 from pathlib import Path
 import re
-from playwright.sync_api import sync_playwright
 from PIL import Image
 
 ROOT = Path(__file__).resolve().parents[1]
 FIGURES = ROOT / 'figures'
+HTML_ONLY = False          # build_nv13.py --check writes the HTML only (to a temporary folder) and compares it; the picture needs playwright
 BG = '#f7f4ee'; INK = '#191b1a'; MUTED = '#666960'; GRID = '#e3dfd5'; AXIS = '#c3c2b7'; CARD = '#efece4'
 BLUE = '#2a78d6'; ORANGE = '#eb6834'; AQUA = '#1baf7a'; YELLOW = '#eda100'; RED = '#e34948'
 BLUE250 = '#86b6ef'; GRAY = '#b2b4aa'; LGRAY = '#dcd9cf'; PURPLE = '#7b5cd6'
@@ -59,6 +59,9 @@ h1{{font-size:46px;letter-spacing:-1.4px;margin:12px 0 10px;line-height:1.07;max
 def render(stem, document, width):
     FIGURES.mkdir(parents=True, exist_ok=True)
     path = FIGURES / (stem + '.html'); path.write_text(document, encoding='utf-8')
+    if HTML_ONLY:
+        return
+    from playwright.sync_api import sync_playwright
     with sync_playwright() as p:
         b = p.chromium.launch(); pg = b.new_page(viewport={'width': width, 'height': 900}, device_scale_factor=2)
         pg.goto(path.as_uri(), wait_until='networkidle'); pg.evaluate('document.fonts.ready')

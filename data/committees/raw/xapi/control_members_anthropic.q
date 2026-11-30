@@ -1,0 +1,1 @@
+(from:RepCasar OR from:RepJayapal OR from:RepAuchincloss) (Anthropic OR @AnthropicAI OR "Open Philanthropy" OR Coefficient OR METR OR "Public First" OR "effective altruism" OR "Horizon Institute" OR "Good Ventures" OR "AI safety PAC" OR Dario OR Amodei OR @DarioAmodei OR Claude OR Mythos OR "Jack Clark" OR @jackclarkSF OR "Americans for Responsible Innovation" OR "Brad Carson")
