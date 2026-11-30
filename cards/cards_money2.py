@@ -615,7 +615,8 @@ def every_side_three(u, ctx):
     _hb = D.one('money', 'base_rates', kind='employee_base_rate_house')
     # reader 4 #12: one base in the column (members of both chambers); counts by candidate go to the note
     # reader 11 #23 (Nov 30): say both chambers in the header, where a reader first meets 533 (card 1 counts 433 House members)
-    h.append('<div class="h b">Members of Congress, both chambers, who got such money (of %d)</div>' % int(D.one('money', 'base_rates', kind='employee_base_rate_counted')['serving']))
+    # reader 14 #18 (round 15): the header shorter
+    h.append('<div class="h b">Members of both chambers who got it (of %d)</div>' % int(D.one('money', 'base_rates', kind='employee_base_rate_counted')['serving']))
     cand_notes = []
     last = None
     for i, r0 in enumerate(rows0):
@@ -672,9 +673,10 @@ def every_side_three(u, ctx):
     nv_only_g = [g for g, r in tl_all.items() if r['lists_nvidia'] == 'yes' and r['lists_anthropic'] == 'no']
     an_only_g = [g for g, r in tl_all.items() if r['lists_anthropic'] == 'yes' and r['lists_nvidia'] == 'no']
     assert not an_only_g and len(nv_only_g) == 2 and len(tl_all) == 3, (nv_only_g, an_only_g, list(tl_all))
-    deck = ('%s of it is the employees’ own money. Of that, %s went through joint fundraising committees (%s), and %s of it was on none of '
-            'the chairmen’s own reports by Oct. 14 (card%s %s). Nvidia’s side is lobbyists at firms it hired and %s trade groups’ PACs, none of it from its '
-            'employees or PAC; of the %s trade groups read, none lists Anthropic and not Nvidia. The groups’ %s '
+    # reader 14 #11 (round 15): "was on none of the chairmen's own reports" and "none lists Anthropic and not Nvidia" were jargon
+    deck = ('%s of it is the employees’ own money. Of that, %s went through joint fundraising committees (%s), and %s of it was not on '
+            'the chairmen’s campaign or PAC reports by Oct. 14 (card%s %s). Nvidia’s side is lobbyists at firms it hired and %s trade groups’ PACs, none of it from its '
+            'employees or PAC; none of the %s trade groups read has Anthropic as a member without Nvidia. The groups’ %s '
             '(ARI’s PAC %s, lobbyists at firms they hired %s) is counted apart.'
             % (usd(emp), usd(jg_t), jparts, usd(jn_t), 's' if len(jn_who) > 1 else '', jn_ref.replace(', ', ' and '), C.word_n(len(nv_only_g)),
                C.word_n(len(tl_all)), usd(ari_t + net_l), usd(ari_t), usd(net_l)))
@@ -799,7 +801,8 @@ def givers(u, ctx):
     if u == 'all':
         sh = 'each chairman'
         pair = [SHORT[k] for k in UNITS if k in ppl[m2[0]]['to']] if m2 else []
-        hl = '%s people gave to all three chairmen, %s; %s gave to %s' % (
+        # DESIGN_NOTE round 15: one finding (the givers overlap), no second clause after a semicolon
+        hl = '%s people gave to all three chairmen, %s, and %s gave to %s' % (
             NUM[len(m3)], ' and '.join(usd(v) for v in m3), 'a third person' if len(m2) == 1 else '%d more' % len(m2), ' and '.join(pair))   # reader 8 #21
     else:
         sh = SHORT[u]
@@ -843,7 +846,7 @@ def givers(u, ctx):
         assert abs(big - jn['crawford'][2]) < 0.005, (big, jn['crawford'])
         # reader 7 #4 (Nov 30): the term is glossed where a reader first needs it; reader 11 #5, DESIGN_NOTE round 12: that is now the
         # lead (cards_core.GLOSS_FIRST['jfc']), so the gloss is not repeated here
-        deck = ('<b>%s from %s people</b> who listed Anthropic as their employer went to the three chairmen or their joint fundraising '
+        deck = ('<b>%s from %s people</b> who listed Anthropic as employer or occupation went to the three chairmen or their joint fundraising '   # round 15: the rows' rule (number reader 14)
                 'committees. %s gave to all three and %s to %s; the other %s gave to one chairman each. The thick line to %s, %s, went to his joint '
                 'fundraising committee, which still held it on Oct. 14 (card %d).') % (
             usd(three['usd']), three['people'], NUM[len(m3)], {1: 'one', 2: 'two'}[len(m2)], ' and '.join(pair),

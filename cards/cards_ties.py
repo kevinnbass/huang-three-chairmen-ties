@@ -454,7 +454,7 @@ def circle(u, ctx):
 
     Wd = CHARTW
     RUNG_FS, RUNG_LH = 9.8, 11.6     # reader 13 #11 (round 14): the role captions were 9.0 px
-    LX0, LX1, RX0, RX1, SPL, SPR = 11, 117, 255, 361, 4, 368   # reader 7 #6: boxes a little wider, so an award's date stays on its line
+    LX0, LX1, RX0, RX1, SPL, SPR = 11, 106, 266, 361, 4, 368   # reader 14 #3 (round 15): the people's captions wider (boxes narrower by 11 px)
     MID = (LX1 + RX0) / 2
     IN = LX1 - LX0 - 10
     HW = MID - LX1 - 4
@@ -551,7 +551,9 @@ def circle(u, ctx):
                   ('<svg width="16" height="10" style="display:inline-block;vertical-align:-1.5px"><line x1="0" y1="5" x2="11" y2="5" stroke="%s" stroke-width="1.6"/>%s</svg>' % (ANTH, _arrow(15, 5, 'right', ANTH, 3.2)), 'Anthropic’s money to the group'),
                   ('<svg width="16" height="10" style="display:inline-block;vertical-align:-1.5px"><line x1="0" y1="5" x2="16" y2="5" stroke="%s" stroke-width="1.6" stroke-dasharray="3 2.2"/></svg>' % ANTH, 'the trust’s say over the board')])
     # round 14 (reader 13 #5): the groups list moved to the closing card; here a pointer
-    leg += '<div class="cap" style="margin:5px 4px 0;font-size:10.6px">The policy groups this post follows are listed on card %d.</div>' % ctx.get('where', {}).get(('closing', 'all'), 20)
+    # reader 14 #8 (round 15): the list decides counts on cards 9, 12, 15 and 18, so it is given here, where the groups are introduced
+    # (FAI and Horizon spelled out at their first use); card 20 keeps it as the scope of every "none"
+    leg += '<div class="cap" style="margin:5px 4px 0;font-size:10.6px">%s</div>' % e(FOLLOWED)
 
     npeople = sum(len(v) for v in rungs.values())
     # reader 3 (Nov 30): the term later cards rest on is defined here at body size, not in small type at the foot
@@ -559,7 +561,9 @@ def circle(u, ctx):
     # to Anthropic itself: the headline names all three ends (rungs mid and low, asserted above from the key rows)
     assert [r[0] for r in rungs['mid']] == ['Richard Fontaine'] and [r[0] for r in rungs['low']] == ['Brad Carson']
     # reader 13 #5 (round 14): "the group it funds" was not yet explained: named (its own box on this card says what it is)
-    hl = '%s people link Anthropic, its trust or Public First Action, which Anthropic funds, to Open Philanthropy and its grantees' % _nw(npeople, True)
+    # reader 14 #3 (round 15): the headline had a clause inside a clause; the people are kept (they are the ties that make the groups
+    # count as linked to Anthropic, though only Carson and Amodei are named again later)
+    hl = '%s people tie Open Philanthropy or the groups it funds to Anthropic, its trust or the group Anthropic funds' % _nw(npeople, True)
     rel = K('AK-KEY-op-related')['words']
     assert 'Open Philanthropy Action Fund' in rel and 'Cari Tuna is president of it and of the Action Fund' in rel
     # reader 9 #6 (Nov 30): the deck opens with why Open Philanthropy belongs here (where its groups come back, computed); ARI is
@@ -787,11 +791,16 @@ def committee(u, ctx):
         assert rt_list != rt['date'] and n - nlist == int(_re(r'also holds the (\d+) participants', evw))
         # reader 3 (Nov 30): the first sentence was too tangled; the last lacked its verb
         assert not anth and _cone('testimony', row_id='TS-mast-nvidia-witness')['status'] == 'none'
-        hl = 'Anthropic’s and Nvidia’s chiefs met Mast’s committee only in private; none of its %d witness listings came from either company' % n
+        # reader 14 #10 (round 15): "a fellow tied to those groups" stretched the record: Horizon is paid by Good Ventures (grants row)
+        _hz = D.one('ads', 'grants', row_id='AK-GR-paid-05')
+        assert 'Good Ventures' in _hz['words'] and 'Horizon' in _hz['words'], _hz['words'][:160]
+        _hz_payer = 'Good Ventures'
+        hl = 'Anthropic’s and Nvidia’s chiefs met Mast’s committee only in private: none of its %d witness listings came from either company' % n   # round 15: one finding, its evidence after the colon
         # reader 12 #13 (Nov 30): the roundtable aside interrupted the deck; it goes to a note under the witness grid
         deck = ('%s of the %d listings came from policy groups Open Philanthropy funds. Neither chief’s closed meeting left a witness list. '
-                'Around the committee are a former aide and a fellow tied to those groups, and an Nvidia lobbyist who lists an internship at the '
-                'committee, undated.') % (_nw(len(key), True), n)
+                'Around the committee are a former aide who lobbies for Open Philanthropy’s action fund, a fellow of the Horizon Institute, '
+                'which %s, Open Philanthropy’s related foundation, has paid, and an Nvidia lobbyist who lists an internship at the '
+                'committee, undated.') % (_nw(len(key), True), n, _hz_payer)
         rt_note = ('<div class="note">The %d listings since Jan. 2025: %d at its %d events and %d at a separate closed roundtable of %s, not the one '
                    'with Amodei.</div>') % (n, nlist, nev, n - nlist, dfmt(rt_list))
         # reader 8 #22 (Nov 30): the feed's dot colours get a key
@@ -811,7 +820,8 @@ def committee(u, ctx):
         title = _re(r'hearing "([^"]+)"', h['words'])
         block, n, key, anth, sp, idx, rest = _witness_block(u)
         # DESIGN_NOTE round 14 (reader 13 #3, #17): the whole clause, quoted; "a co-founder" (Anthropic has several)
-        body = ('<div class="box"><div class="q">“%s”</div><div class="qs"><b>Jack Clark</b>, a co-founder of Anthropic and its head of policy: '
+        assert h['words'].startswith("Jack Clark, then Anthropic's co-founder and head of policy")   # number reader 14 (round 15): "then"
+        body = ('<div class="box"><div class="q">“%s”</div><div class="qs"><b>Jack Clark</b>, a co-founder of Anthropic and then its head of policy: '
                 'the first of “a few recommendations” in his written statement for the hearing “%s”, %s. It thanks the committee for its “%s”.</div>'
                 '<div class="qs" style="margin-top:9px"><b>Moolenaar</b>, presiding, asked Clark about the “%s” and promote American AI abroad '
                 '(transcript).</div></div>') % (
@@ -825,9 +835,10 @@ def committee(u, ctx):
         # control powerful AI" dropped "the proliferation of ... systems". The headline names the act (a recommendation, the statement's own
         # word) and quotes its object whole; the box quotes the whole clause.
         obj = _re(r'by (maintaining and strengthening export controls of advanced semiconductors to China)$', q1)
-        hl = 'Anthropic co-founder Jack Clark came before Moolenaar’s committee to recommend “%s”' % obj
+        # reader 14 #9 (round 15): "to recommend" stated a purpose and the headline repeated the pull quote: it names the act only
+        hl = 'Anthropic co-founder Jack Clark testified before Moolenaar’s committee, with Moolenaar presiding'
         # reader 3 (Nov 30): ARI's letter is told in full once, on card 9; here a pointer
-        deck = ('Jack Clark testified on %s, with Moolenaar presiding. His was %s of the %d witness listings at the committee’s events; '
+        deck = ('He testified on %s. His was %s of the %d witness listings at the committee’s events; '
                 'none came from Nvidia or from the policy groups Open Philanthropy funds. ARI’s letter of %s (card %d) went to %s too.') % (
             dfmt(h['date']), _nw(len(anth)), n, dfmt(ari_l['date']), ctx.get('where', {}).get(('committee', 'mast'), 9), D.WHO[u]['short'])
     else:
@@ -1310,15 +1321,16 @@ def _said_all(ctx):
     lst = _mini_list('', items, extra='<div class="note" style="margin-top:7px">%s</div>' % e(
         'No floor passage of the three in the Congressional Record names Anthropic or Nvidia (%s sections searched; a control search finds another member’s).' % nsec), dw=56)
     # reader 3 (Nov 30): one finding in the headline; Mast's count goes to the deck
-    hl = 'None of the three chairmen named Anthropic in a post of his own'
+    # reader 14 #14 (round 15): "of his own" was trivially true for a chairman who posts little; the accounts and the count named
+    hl = 'None of the three chairmen’s five accounts named Anthropic in %s posts and reposts since Jan. 2025' % tot
     r_an = _cone('posts', row_id='PO-mast-anthropic-none')
     assert 'Americans for Responsible Innovation' in r_an['words'] and '@RepBrianMast or @BrianMastFL' in r_an['words']
     # reader 13 #9 (round 14): whether reposts were counted and searched, from the row (neither query filters them out)
     assert 'reposts included; the search reads reposts too' in r_an['words']
-    deck = ('Their own five accounts since Jan. 2025: Mast’s two, Moolenaar’s two, Crawford’s one. A word search of all %s of their posts, '
-            'reposts included, finds none naming Anthropic or ARI; run as a control, the same search finds %s posts by three other members. Mast posted %d times '
+    deck = ('The accounts: Mast’s two, Moolenaar’s two, Crawford’s one. A word search of all their posts finds none naming ARI either; run as a '
+            'control, it finds %s posts by three other members. Mast posted %d times '
             'on Nvidia, Huang or chips. Moolenaar did name Anthropic aloud at two %s hearings, and his committee’s account named Anthropic '
-            'in %d posts (below). Post dates are X’s own, in UTC.') % (tot, ctl, len(pc['mast']['p']), hear[0]['date'][:4], len(anth_c))
+            'in %d posts (below). Post dates are X’s own, in UTC.') % (ctl, len(pc['mast']['p']), hear[0]['date'][:4], len(anth_c))
     body = '<div class="box chart">%s%s</div>%s' % (svg, leg, lst)
     src = 'Sources: X’s full-archive search (its own API), Nov. 30, 2026; the committees’ releases and letters; hearing transcripts; the Congressional Record.'
     return C.card(ctx, 'What they said', hl, body, deck, kcls='ink', nxt=ctx.get('nxt'), src=src)
@@ -1447,15 +1459,20 @@ def meets(u, ctx):
     # reader 10 #4 (Nov 30): "all three chairmen ... before his committee" did not agree; each one named
     # reader 11 #9 (Nov 30): one finding in the headline (the three ties named, the adviser as self-described); ARI's PAC to the deck
     # reader 13 #17 (round 14): "its co-founder" read as the only one (the chief executive is a co-founder too)
-    hl = 'Someone tied to Anthropic came before each chairman’s committee: its chief executive, a co-founder and a self-described adviser'
+    # reader 14 #5 (round 15): the adviser was set level with the chief executive and a co-founder; one finding, the difference kept
+    hl = 'Each chairman’s committee heard from someone tied to Anthropic, at Crawford’s a self-described adviser'   # no "only": a closed briefing of his names no one
     assert len([lab for lab in allk if not lab.startswith('Lobbying reports')]) == 2, allk   # the lobbying row is "beyond" by the headline
     two = [lab for lab, ks in has.items() if ks == ['mast', 'moolenaar']]
     assert any(l.startswith('ARI’s president wrote') for l in two) and any(l.startswith('Named in a Public First Action ad') for l in two)
     assert has['People tied to these groups who have worked on his committee or staff'] == ['mast', 'moolenaar']
     # reader 8 #11 (Nov 30): the deck no longer repeats the headline, and no "reach"
-    deck = ('The chief executive came before Mast’s committee, a co-founder, Jack Clark, before Moolenaar’s, the adviser before Crawford’s. ARI’s PAC '
+    _bb = _cone('testimony', row_id='TS-crawford-buchanan')
+    assert 'an outside advisor to AI and cybersecurity companies, such as Anthropic' in _bb['words']   # round 15: his words, whole
+    deck = ('Anthropic’s chief executive met Mast’s committee and a co-founder, Jack Clark, testified at Moolenaar’s; at Crawford’s, Ben Buchanan '
+            'calls himself “an outside advisor to AI and cybersecurity companies, such as Anthropic” (card %d). ARI’s PAC '
             'gave to all three too. The other ties split: ARI’s letter, the ads and people tied to the groups involve Mast and Moolenaar, not Crawford. '
-            'Each row is the same check for all three; a dash means checked, none found; a question mark, the record cannot tell.')
+            'Each row is the same check for all three; a dash means checked, none found; a question mark, the record cannot tell.'
+            % ctx.get('where', {}).get(('in_order', 'crawford'), 14))
     # reader 7 #12 (Nov 30): the lobbying row's counts overlap; do not let a reader add them
     S = {}
     for k in U:

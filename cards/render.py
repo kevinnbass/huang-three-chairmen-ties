@@ -26,7 +26,10 @@ def render(out_dir, pages):
             # DESIGN_NOTE round 12: report each deck's line count (target: 8 at most)
             dl = pg.evaluate("(() => { const d = document.querySelector('.ph .dk'); if (!d) return 0;"
                              " return Math.round(d.getBoundingClientRect().height / parseFloat(getComputedStyle(d).lineHeight)); })()")
-            print('%s\t%dx%d\tdeck %d lines%s' % (out, 1290, h * 3, dl, ' (over 8)' if dl > 8 else ''))
+            # DESIGN_NOTE round 15: and the headline's (at most 4)
+            hl = pg.evaluate("(() => { const d = document.querySelector('.ph h2, .who .name'); if (!d) return 0;"
+                             " return Math.round(d.getBoundingClientRect().height / parseFloat(getComputedStyle(d).lineHeight)); })()")
+            print('%s\t%dx%d\tdeck %d lines%s\theadline %d lines%s' % (out, 1290, h * 3, dl, ' (over 8)' if dl > 8 else '', hl, ' (over 4)' if hl > 4 else ''))
         br.close()
 
 

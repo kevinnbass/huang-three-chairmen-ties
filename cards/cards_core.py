@@ -215,14 +215,14 @@ def in_order(u, ctx):
     elif people_w == 1:
         who = 'The %s came from one person.' % usd(s)
     elif people_w == npeople:
-        who = 'All %d people who listed Anthropic as employer gave in that window' % npeople
+        who = 'All %d people who listed Anthropic as employer or occupation gave in that window' % npeople
         # reader 9 #15 (Nov 30): a gift outside the window sits on the chart beside "all ... gave in that window": say it
         outg = sorted((d, v) for d, v, *_ in g if not (a <= d <= b))
         if outg:
             who += (' (%s, %s, fell outside it)' % ('one gift' if len(outg) == 1 else '%s gifts' % word_n(len(outg)),
                                                     ' and '.join('%s on %s' % (usd(v), dfmt(d)) for d, v in outg)))
     else:
-        who = '%d of the %d people who listed Anthropic as employer gave in that window.' % (people_w, npeople)
+        who = '%d of the %d people who listed Anthropic as employer or occupation gave in that window.' % (people_w, npeople)
     deck = who + (across if across else ('.' if not who.endswith('.') else '')) + route_deck
     # reader 7 #10 (Nov 30): say what the window falls near, only from this timeline's own events (his acts and the ad naming him);
     # never an outside date (DESIGN_NOTE round 8)
@@ -292,8 +292,8 @@ def _clause(e, u=None, where=None):
             # own sentence (_near adds it on its first card), so this clause stays short
             fa = 'Foreign Affairs' if ('in_order', u) == GLOSS_FIRST['fa_chip'] else 'Foreign Affairs (Mast’s committee; card %d)' % (
                 (where or {}).get(GLOSS_FIRST['fa_chip'], 0))
-            return ('%s approved %s, which he %s, %s (%s%s)' % (
-                fa, m.group(1), role, what, when, '; card %d' % card_n if card_n else ''))
+            # number reader 14 (round 15): card 11 does not print the vote's date; the pointer is dropped
+            return ('%s approved %s, which he %s, %s (%s)' % (fa, m.group(1), role, what, when))
         return 'Foreign Affairs approved %s (%s)' % (m.group(1), when)
     if e['tag'] == 'adrun':
         assert lab.startswith('Ad naming him runs'), lab
@@ -398,6 +398,15 @@ def _near(evs, a, b, u=None, where=None):
     # chart, where "It" would be unclear: name the day or the window
     txt = (('None of the events drawn on this timeline falls on that day. That day %s.' if one else
             'None of the events drawn on this timeline falls in the window. The window %s.') % ' and '.join(parts))
+    # reader 14 #16 (round 15): a lobbying report drawn in Anthropic's lane can sit nearer the window than any of his own events
+    # (Mast: the first posting of Anthropic's reports for Jan.-Mar. 2026, Apr 19, ten days before his window); name the nearest mark
+    lob = max((e for e in evs if e['lane'] == 'anth' and e['tag'] == 'lobbying' and e['date'] < a), key=lambda e: e['date'], default=None)
+    if lob and (not bef or lob['date'] > bef['date']):
+        qy, qn = re.match(r'(\d{4}) Q(\d) report', lob['label']).groups()
+        span = {'1': 'Jan.–Mar.', '2': 'Apr.–June', '3': 'July–Sept.', '4': 'Oct.–Dec.'}[qn]
+        txt += (' The nearest mark drawn before %s is the first of Anthropic’s lobbying reports for %s %s that name a bill of his, '
+                'posted %s, %d days before.' % ('that day' if one else 'the window', span, qy, dfmt(lob['date'], False),
+                                               M.days_between(lob['date'], a) - 1))
     if u and ('in_order', u) == GLOSS_FIRST['fa_chip'] and 'Foreign Affairs approved' in txt:
         txt += ' ' + fa_chip_gloss()
     return (txt, [x for x in (bef, aft) if x])
@@ -553,7 +562,7 @@ def how_common(u, ctx):
     nb = D.rows('money', 'rank_neighbours', unit=u)
     above = [r for r in nb if D.num(r['difference_usd']) > 0]
     below = [r for r in nb if D.num(r['difference_usd']) < 0]
-    deck = ('Every member of the House, ranked by gifts from people who listed Anthropic as employer. %d received nothing. '
+    deck = ('Every member of the House, ranked by gifts from people who listed Anthropic as employer or occupation. %d received nothing. '
             '%d members sit within $5,000 above him and %d within $5,000 below.' % (zero, len(above), len(below)))
     hl_txt = 'Of 433 House members, %d received more from Anthropic employees than %s' % (rank - 1, W['short'])
     import re

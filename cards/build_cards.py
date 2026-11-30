@@ -23,7 +23,7 @@ POST = [
     # the givers who gave to more than one chairman, right after the rivals: it answers the lead at once and needs nothing from
     # card 4 (readers 4, 5, 6 each asked for it earlier; DESIGN_NOTE round 7)
     ('givers', 'all', 'Two people gave to all three'),
-    ('circle', 'all', 'Who is who: the grant-maker behind the policy groups in this story'),   # reader 10 #14; reader 12 #8: introduce Open Philanthropy
+    ('circle', 'all', 'Who is who: five people tied to Open Philanthropy and to Anthropic'),   # reader 14 #4 (round 15): matches card 5's headline   # reader 10 #14; reader 12 #8: introduce Open Philanthropy
     # DESIGN_NOTE round 8: who paid folds into the ads card as a panel, so Crawford can have two cards and the post stays at 20
     ('the_ads', 'all', 'The ads, and who paid for them'),
     # each chairman in the same order (reader 1, Nov 30): his gifts in order, his bills and the lobbying, his committee, its people
@@ -77,7 +77,7 @@ def build(only, out, final):
             sys.exit('refused: no card function for %s' % ', '.join(missing))
     N = len(POST)
     os.makedirs(os.path.join(out, 'post'), exist_ok=True)
-    made, lines = [], ['n\tcard\tunit\tkicker\theadline']
+    made, lines, heads = [], ['n\tcard\tunit\tkicker\theadline'], {}
     for i, (name, u, _) in enumerate(POST):
         nxt = POST[i + 1][2] if i + 1 < N else None
         tag = '%02d-%s-%s' % (i + 1, name, u)
@@ -90,6 +90,7 @@ def build(only, out, final):
         with open(f, 'w') as fh:
             fh.write(res['html'])
         made.append(f)
+        heads[tag] = (name, res.get('headline', ''))
         lines.append('%d\t%s\t%s\t%s\t%s' % (i + 1, name, u, res.get('kicker', ''), res.get('headline', '')))
     if not only:
         with open(os.path.join(out, 'story_post.tsv'), 'w') as fh:
@@ -97,6 +98,7 @@ def build(only, out, final):
         check_glosses(made)
         check_rules(made)
         check_quotes(made)
+        check_headlines(made, heads)
     return made
 
 
@@ -221,6 +223,45 @@ def check_quotes(made):
     quotes_hold({'control clean': 'He wrote “the U.S. government should control the proliferation of powerful AI systems by maintaining '
                                   'and strengthening export controls of advanced semiconductors to China”.'}, hay)
     quotes_hold({os.path.basename(f)[:-5]: visible_text(f) for f in made}, hay)
+
+
+# DESIGN_NOTE round 15 (readers 11-14): a headline states one finding. A second clause after a semicolon is allowed only where it is the
+# other side of the same comparison (card 19); a headline does not repeat the card's pull quote (six words in a row); its line count at
+# 3x is reported by render.py (at most 4). Each text rule has a control that must be refused.
+SEMI_OK = {'every_side_three'}
+
+
+def headlines_hold(heads, pulls):
+    """heads: {tag: (card function, headline)}; pulls: {tag: pull-quote text}. Raises AssertionError on the first broken rule."""
+    import re
+    for tag, (name, hl) in heads.items():
+        # the other side of the same comparison: card 19, or a second clause that opens with the other company (card 8: "...; Nvidia's ...")
+        other = all(re.match(r'(Nvidia|Anthropic)’s\b', c.strip()) for c in hl.split(';')[1:])
+        assert ';' not in hl or name in SEMI_OK or other, '%s: headline has a second clause after a semicolon: "%s"' % (tag, hl[:120])
+        w = re.findall(r"[\w’'-]+", _qnorm(hl).lower())
+        q = ' %s ' % ' '.join(re.findall(r"[\w’'-]+", _qnorm(pulls.get(tag, '')).lower()))
+        for i in range(len(w) - 5):
+            assert ' %s ' % ' '.join(w[i:i + 6]) not in q, '%s: headline repeats the pull quote: "%s"' % (tag, ' '.join(w[i:i + 6]))
+
+
+def check_headlines(made, heads):
+    import re, html as H
+    pulls = {}
+    for f in made:
+        s = open(f, encoding='utf-8').read()
+        pulls[os.path.basename(f)[:-5]] = ' '.join(H.unescape(re.sub(r'<[^>]+>', ' ', m)) for m in re.findall(r'<div class="q[^"]*"[^>]*>(.*?)</div>', s, re.S))
+    planted = {'semicolon': ({'c': ('circle', 'Open Philanthropy funds the groups; five people have roles on both sides')}, {}),
+               'pull quote': ({'c': ('committee', 'Clark came to recommend “maintaining and strengthening export controls of advanced semiconductors”')},
+                              {'c': 'by maintaining and strengthening export controls of advanced semiconductors to China'})}
+    for nm, (h, p) in planted.items():
+        try:
+            headlines_hold(h, p)
+        except AssertionError:
+            continue
+        sys.exit('check_headlines: the control "%s" was not refused' % nm)
+    headlines_hold({'c': ('every_side_three', '$1 from one side; $2 from the other'),
+                    'd': ('bill_lobbying', 'Anthropic’s lobbyists named it in 8 reports; Nvidia’s named it in 6')}, {})
+    headlines_hold(heads, pulls)
 
 
 def main():

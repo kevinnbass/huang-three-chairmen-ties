@@ -193,8 +193,13 @@ def summons(u, ctx):
     svg = ladder(E, '2026-10-29', '2026-12-02', px_day=6.4, on_label=True)
     rizzo = quote_in(su['SU-nyt-rizzo']['words'].replace('""', '"'))
     # reader 2 (Nov 30): the deck stated the charge as fact; the Times's own sentence, quoted whole, says whose belief it reports
-    knew = 'U.S. officials did not believe the Nvidia executive knew that Ms. Huang was gathering information for the Chinese.'
-    assert knew in su['SU-nyt-knew']['words']
+    # number reader 14 (round 15): the middle of the sentence alone turned the officials' belief at the first briefing (2025) into the
+    # report's finding now, and left out the doubt the report gives next: the sentence whole, with its time clause, and the next one
+    knew = ('When Mr. Trump was initially briefed on the intelligence last year, U.S. officials did not believe the Nvidia executive knew that '
+            'Ms. Huang was gathering information for the Chinese.')
+    assert su['SU-nyt-knew']['quote'] == knew, su['SU-nyt-knew']['quote']
+    doubt = 'some senior officials inside the Trump administration doubt that Mr. Huang could have remained unaware'
+    assert doubt in su['SU-nyt-unclear']['quote'] and su['SU-nyt-unclear']['quote'].startswith('It is unclear whether intelligence officials')
     # reader 3 (Nov 30): say in plain words what was alleged, and by whom, before the Times's own sentence
     asset = 'a publicly reported People\'s Republic of China (PRC) intelligence asset'
     assert asset in su['SU-20261105-letter']['words']
@@ -206,9 +211,9 @@ def summons(u, ctx):
     assert not any(_rel.search(r['words'] + ' ' + (r.get('quote') or '')) for r in D.rows('committees', 'summons') + D.rows('committees', 'posts'))
     assert any(re.search(r'related', r['words']) for r in D.rows('ads', 'key_links'))
     about = ('a New York Times report on Alice Huang, an executive of Megaspeed, a Singapore company that buys Nvidia’s chips; their first joint letter '
-             'called her “%s”. The report said: “%s” No record here says whether the two Huangs are related.'
+             'called her “%s”. What the report said of Jensen Huang is quoted below. No record here says whether the two Huangs are related.'
              # reader 13 #12 (round 14): a shorter deck: the letter's words shortened by an ellipsis, each part verbatim (the quote check reads parts)
-             % ('a publicly reported … intelligence asset', knew.replace('the Nvidia executive', 'the Nvidia executive [Jensen Huang]')))
+             % ('a publicly reported … intelligence asset'))
     if u == 'all':
         # reader 5 #24 (Nov 30): the China committee's own name, from the committees' rows
         assert any('Select Committee on the Chinese Communist Party' in r['words'] for r in D.rows('committees', 'people', unit='moolenaar'))
@@ -231,7 +236,9 @@ def summons(u, ctx):
     assert {x[3] for x in E} <= {'letter', 'tick', 'tick_open'}
     key = legend(kk)
     body = ('<div class="box chart">%s%s</div>' % (svg, key) +
-            '<div class="box"><div class="q nv">“%s”</div><div class="qs"><b>Nvidia’s spokesman</b>, to the Times, Oct. 29, 2026</div></div>' % e(rizzo))
+            '<div class="box"><div class="qs" style="margin:0 0 9px"><b>The Times report</b>, Oct. 29, 2026: “%s” Then: “%s”.</div>'
+            '<div class="q nv">“%s”</div><div class="qs"><b>Nvidia’s spokesman</b>, to the Times, Oct. 29, 2026</div></div>'
+            % (e(knew.replace('the Nvidia executive', 'the Nvidia executive [Jensen Huang]')), e(su['SU-nyt-unclear']['quote']), e(rizzo)))
     return C.card(ctx, 'The summons', ('Three chairmen' if u == 'all' else 'He and two other chairmen') + ' gave Jensen Huang a choice: an interview, or a subpoena', body, deck, kcls='ink',
                   nxt=ctx.get('nxt'), src=_src_summons())
 
@@ -256,12 +263,12 @@ def rivals(u, ctx):
         parts.append(T(x + 1, 55, lab, 9.8, 700, INKT))
         parts.append(T(x + 1, 68, '$%.1f billion' % v, 9.4, 500, INK2))
         x += w
-    parts.append(T(2, 12, 'Who bought Anthropic’s $%.1f billion share sale, Nov. 2026 (rounded)' % total, 9.6, 700, INKT))
+    parts.append(T(2, 12, 'Buyers in Anthropic’s $%.1f billion private sale (amounts rounded)' % total, 9.6, 700, INKT))   # round 15 look: the longer title ran past the box   # reader 14 #19; number reader 14: "will purchase"
     bar = '<svg width="362" height="72" viewBox="0 0 362 72">%s</svg>' % ''.join(parts)
     body = ('<div class="two" style="margin-top:11px">'
-            '<div class="tile"><div class="sec" style="color:#4A4843">Nvidia’s spokesperson, to NBC News, May 1, 2025</div><div class="q nv" style="font-size:12.6px">American firms should “%s”</div></div>'
+            '<div class="tile"><div class="sec" style="color:#4A4843">Nvidia’s spokesperson, as NBC News reported (May 1, 2025)</div><div class="q nv" style="font-size:12.6px">American firms should “%s”</div></div>'
             '<div class="tile"><div class="sec" style="color:#9A3E20">Anthropic’s spokesperson, to Fortune (published %s)</div><div class="q" style="font-size:12.6px">“%s”</div></div></div>' % (e(q_nv), dfmt(st['AK-ST-CS08']['date']), e(q_an)) +
-            '<div class="box">%s<div class="note">Nvidia had committed, on Nov. 18, 2025, to invest up to $10 billion in Anthropic; the prospectus does not say whether '
+            '<div class="box">%s<div class="note">Nvidia had committed, on Nov. 18, 2025, to invest up to $10 billion in Anthropic; the prospectus for Anthropic’s public offering, which describes this sale, does not say whether '
             'this purchase is that money. Anthropic trains and serves its Claude models on four families of chips, Nvidia’s among them, and is building a team to design its own.</div></div>' % bar)
     # reader 3 (Nov 30): the quotation shown does not name Anthropic; the reports of that day say it answered Anthropic (AK-EV-CE01)
     assert 'Anthropic tells' in D.one('ads', 'shared_events', row_id='AK-EV-CE01')['words']
@@ -283,10 +290,13 @@ def rivals(u, ctx):
         assert ps in blog['words'], ps
     assert blog['date'] == cs7['date']
     # reader 11 #14 (Nov 30): "(left)" next to the quote it marks; number reader 11: Anthropic's answer dated by Fortune's publication
+    # number reader 14 (round 15): "two largest buyers" scoped to the private sale; the row's count of companies
+    _n7 = re.search(r'(\w+) companies are to buy', cs09['words']).group(1)
+    assert _n7 == 'seven', _n7
     deck = ('Anthropic argues for tighter limits on selling advanced AI chips to China. On %s, Nvidia, which makes the chips, answered (left) an '
             'Anthropic blog post; NBC News reported that the post described smuggled chips hidden in “prosthetic baby bumps” and “packed alongside '
-            'live lobsters”. Anthropic’s spokesperson answered in Fortune (right). Nvidia is also one of the two largest buyers of Anthropic’s new '
-            'shares.' % dfmt(cs7['date']))
+            'live lobsters”. Anthropic’s spokesperson answered in Fortune (right). Nvidia is also, with Google, the largest of the %s companies due to buy '
+            '$%.1f billion of Anthropic’s shares in a private sale.' % (dfmt(cs7['date']), _n7, total))
     # reader 8 #24 (Nov 30): one word for the clash on cards 1 and 3, and the year of the exchange shown (rows CS07, CS08)
     assert st['AK-ST-CS07']['date'][:4] == st['AK-ST-CS08']['date'][:4]
     # reader 13 #13 (round 14): the kicker said more than the card shows (they also do business together); the deck's NBC clause untangled
@@ -592,8 +602,12 @@ def lead_three(u, ctx):
     import cards_money2 as M2
     ant, nvt = M2.side_totals()
     # reader 13 #7 (round 14): "lobbyists at firms it hired" on both sides, and Nvidia's $22,000 named by its parts (as card 19 names them)
+    # reader 14 #7 (round 15): the parenthesis listed other kinds than Anthropic's: say that Nvidia's employees and PAC gave nothing (rows)
+    nv0 = [D.one('money', 'employee_gifts', unit=k, kind='employee_gift', side='nvidia') for k in D.UNITS] + \
+          [D.one('money', 'anthropac', unit=k, kind='company_pac:nvidia') for k in D.UNITS]
+    assert all(r['status'] == 'none' for r in nv0), [r['row_id'] for r in nv0 if r['status'] != 'none']
     ppl = ('%s people; %s gave to all three (card %d). With AnthroPAC, its own PAC, and lobbyists at firms it hired: %s; Nvidia’s side, '
-           'counted the same way (lobbyists at firms it hired, two trade groups’ PACs): %s (card %d).' % (
+           'counted the same way: its employees and PAC nothing, lobbyists at firms it hired and two trade groups’ PACs %s (card %d).' % (
                t3['people'], C.word_n(len(all3)), ctx.get('where', {}).get(('givers', 'all'), 4), usd(ant), usd(nvt),
                ctx.get('where', {}).get(('every_side_three', 'all'), 19)))
     # DESIGN_NOTE round 10 (readers 2-6, 9): the lead carries the reinstatement; other lead text is cut to hold 538 px
@@ -608,15 +622,17 @@ def lead_three(u, ctx):
     body = (mast(C.SERIES, ctx['n'], ctx['N']) +
             '<div class="who"><div class="name" style="font-size:20px;line-height:1.14">%s</div>' % title +
             # round 12 look: the lead held 1614 px only with this clause shorter (the reinstatement stays in it: DESIGN_NOTE round 10)
-            '<div class="role" style="font-size:11.1px">On Nov. 12, 2026 three House chairmen told Huang, who resigned as '
+            # reader 14 #7 (round 15): "the letters" was used before any letter was introduced: they wrote
+            '<div class="role" style="font-size:11.1px">On Nov. 12, 2026 three House chairmen wrote to Huang, who resigned as '
             # round 14: the negative scoped ("no record here", the canon rule for negatives); reader 13 #4: the two companies named
-            'Nvidia’s chief %s (reinstated %s), to sit for an interview or face a subpoena. Each gift here (FEC, to %s) predates '
-            'the %s Times report behind the letters; no record here links them to the summons. Anthropic and Nvidia '
+            'Nvidia’s chief %s (reinstated %s): sit for an interview or face a subpoena. Each gift here (FEC, to %s) predates '
+            'the %s Times report behind their letters; no record here links the gifts to the summons. Anthropic and Nvidia '
             'clashed over chip exports in %s (card&nbsp;%d).</div></div>' % (
                 dfmt(ev['AK-EV-2026-11-11']['date'], False), dfmt(ev['AK-EV-2026-11-22']['date'], False), dfmt(split['end_date'], False),
                 dfmt(times['date'], False).replace(' ', '&nbsp;'),
                 D.one('ads', 'stakes', row_id='AK-ST-CS07')['date'][:4], ctx.get('where', {}).get(('rivals', 'all'), 3)) +
-            '<div class="sec" style="margin:7px 0 3px;color:#9A3E20">Gifts from people who listed Anthropic as their employer</div>'
+            # number reader 14 (round 15): the rows count employer or occupation (one giver listed Anthropic only as occupation)
+            '<div class="sec" style="margin:7px 0 3px;color:#9A3E20">Gifts from people listing Anthropic as employer or job</div>'   # one line: the lead holds 1614 px
             '<div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px">%s</div>' % ''.join(cols) +
             '<div class="cap" style="margin-top:2px">%s</div>' % ppl +
             '<div style="margin-top:2px">%s</div>' % svg +
@@ -907,7 +923,8 @@ def bill_lobbying(u, ctx):
         ari_b = _cone_st('ST-mast-overwatch-intro-ari')
         assert 'Americans for Responsible Innovation' in ari_b['quote'] and "His committee's release introducing the AI OVERWATCH Act" in ari_b['words']
         # reader 11 #13 (Nov 30): "passed" read as the House; the release listed ARI among the bill's backers (not the committee's)
-        deck = ('His AI OVERWATCH Act would require a license to export advanced AI chips to what its full title calls “Covered High-Risk Actors”; '
+        # number reader 14 (round 15): the words are the spelled-out short title's, not the official ("full") title's
+        deck = ('His AI OVERWATCH Act would require a license to export advanced AI chips to what its spelled-out short title calls “Covered High-Risk Actors”; '
                 'his committee approved it %s–%s on '
                 'Jan. 21, 2026. The committee’s release introducing it listed ARI, a policy group Open Philanthropy funds (card %d), among the bill’s backers. Axios '
                 'reported that Anthropic supports it; no record here gives Nvidia’s position. A report names a bill, not the side the lobbyist took.'
@@ -945,8 +962,8 @@ def bill_lobbying(u, ctx):
         shared_unnamed = (their_roles & mine_roles) - {'H.R. 6875'}
         assert shared_unnamed and not (shared_unnamed & others_chip), (len(shared_unnamed), shared_unnamed & others_chip)
         extra += ('<div class="note">How reports are counted, here and on cards %s: every bill a chairman sponsors or cosponsors that a '
-                  'report of 2025–26 names. %s cosponsor his AI OVERWATCH Act, so its reports count for them too; of their other bills, none that '
-                  'a report names is one he sponsors or cosponsors. In 2024 he cosponsored %s, the ENFORCE Act; %s Nvidia reports of 2024 name it.</div>'
+                  'report of 2025–26 names. %s cosponsor his AI OVERWATCH Act, so its reports count for them too; their other bills that '
+                  'reports name are not his, so they are not counted here. In 2024 he cosponsored %s, the ENFORCE Act; %s Nvidia reports of 2024 name it.</div>'
                   % (' and '.join(str(x) for x in oth), ' and '.join(D.WHO[k]['short'] for k in co_ow), old_b[0].replace(' ', '\u00a0'), C.word_n(n_old)))
         src = 'Sources: lobbying reports (LD-2), 2025 to the third quarter of 2026; Congress.gov; Foreign Affairs markup records and releases; Axios, Sept. 8, 2026; posts on X.'
     elif u == 'moolenaar':
@@ -1004,8 +1021,11 @@ def bill_lobbying(u, ctx):
         if same:
             # reader 11 #8 (Nov 30): the headline as the reader proposed it; reader 12 #3: Mast's bill named among the four
             # reader 13 #6 (round 14): he cosponsors them ("his bills" read as his own); the reports' counts in the headline
-            hl = ('Crawford cosponsors %s chip bills Moolenaar also backs, Mast’s among them, so the same %d Anthropic and %d Nvidia reports name them'
-                  % (C.word_n(len(shared)), n['anthropic'], n['nvidia']))
+            # reader 14 #6 (round 15): one finding (the reports are the same); the bills and Mast's among them go to the deck
+            n_co = {sd: len({r['uuid'] for r in rs if r['side'] == sd and r['bill'] in shared}) for sd in ('anthropic', 'nvidia')}
+            assert n_co == {sd: n[sd] for sd in ('anthropic', 'nvidia')} == {sd: ov[sd] for sd in ('anthropic', 'nvidia')}, (n_co, n, ov)
+            hl = ('Every report naming a chip bill Crawford cosponsors is also counted for Moolenaar: %d from Anthropic, %d from Nvidia'
+                  % (n_co['anthropic'], n_co['nvidia']))
             # reader 12 #24: no dagger in the deck; reader 12 #6: his committee joins this card (its clause below)
             deck = ('The %s chip bills he cosponsors, Mast’s %s among them, are counted for Moolenaar too (card %d), with the same reports. '
                     'His own bill, his committee’s yearly intelligence authorization, passed the committee by %s vote on %s; one Anthropic '

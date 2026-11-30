@@ -485,7 +485,25 @@ release of Dec 19, 2025 already listed ARI as a supporter of Mast's bill.
   - The lead scopes its negative ("no record here links them"), names Anthropic and Nvidia in the clash line, gives the
     ranks' period, and says "lobbyists at firms it hired" on both sides, as card 19 now does; card 19 adds that none of the
     three trade groups read lists Anthropic and not Nvidia. The posts card says the 4,279 posts searched include reposts.
-- **Fourteenth readings** of the cards as changed are owed and follow this version.
+- **Fourteenth readings** (a story reader and a number reader, both on all 20 cards; each found both faults planted in its
+  copy; the story reader found no real major fault). A fifteenth round worked in what the two asked for:
+  - The summons card quoted the Times as saying "U.S. officials did not believe the Nvidia executive knew" of the
+    intelligence gathering, without the sentence's opening, "When Mr. Trump was initially briefed on the intelligence last
+    year,", and without the next sentence: "It is unclear whether intelligence officials have since updated their
+    assessment, but some senior officials inside the Trump administration doubt that Mr. Huang could have remained
+    unaware". The card now quotes both whole, as this README and the figure already did; the committees row behind it
+    (SU-nyt-knew, link LK-NYT-KNEW) carries the whole sentence.
+  - A new build check refuses a headline that states two findings (a second clause after a semicolon, unless it is the
+    other side of the same comparison) or repeats its card's pull quote; headlines are held to four lines. Moolenaar's
+    committee card, the meetings card, Crawford's bills card and the posts card got one-finding headlines; the meetings
+    card no longer sets a self-described adviser level with Anthropic's chief executive and co-founder.
+  - The list of the policy groups Open Philanthropy funds, which decides several counts, is now on the who-is-who card
+    where they first appear, with FAI and Horizon spelled out; Horizon's funder is named as Good Ventures, Open
+    Philanthropy's related foundation.
+  - Smaller wording from the rows: "employer or job" for the gift lines (the FEC lines give employer or occupation); Nvidia's
+    spokesperson "as NBC News reported"; the seven buyers in Anthropic's private placement "are to buy"; Clark "then its
+    head of policy".
+- **Fifteenth readings** of the cards as changed are owed and follow this version.
 
 ## Second correction of Nov 24, 2026: the Carnegie Endowment's awards, read again from the funder's grants index
 
