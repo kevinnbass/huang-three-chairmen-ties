@@ -1,0 +1,23 @@
+{
+ "_asked": {
+  "asked_utc": "2026-11-30T17:49:37Z",
+  "query": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Ffortune.com%2Farticle%2Fnvidia-anthropic-ai-chips-china-smuggle-telling-tall-tales%2F&output=json&fl=timestamp,original,statuscode,mimetype&closest=20261113233347&sort=closest&limit=1",
+  "service": "https://web.archive.org/cdx/search/cdx",
+  "timestamp": "20261113233347",
+  "url": "https://fortune.com/article/nvidia-anthropic-ai-chips-china-smuggle-telling-tall-tales/"
+ },
+ "rows": [
+  [
+   "timestamp",
+   "original",
+   "statuscode",
+   "mimetype"
+  ],
+  [
+   "20251216080558",
+   "https://fortune.com/article/nvidia-anthropic-ai-chips-china-smuggle-telling-tall-tales/",
+   "200",
+   "text/html"
+  ]
+ ]
+}

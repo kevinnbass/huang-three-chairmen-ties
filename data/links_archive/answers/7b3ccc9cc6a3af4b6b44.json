@@ -1,0 +1,23 @@
+{
+ "_asked": {
+  "asked_utc": "2026-11-30T17:49:50Z",
+  "query": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fwww.cnbc.com%2F2026%2F11%2F10%2Fanthropic-sets-price-range-of-70-to-78-in-upcoming-ipo.html&output=json&fl=timestamp,original,statuscode,mimetype&closest=20261112173708&sort=closest&limit=1",
+  "service": "https://web.archive.org/cdx/search/cdx",
+  "timestamp": "20261112173708",
+  "url": "https://www.cnbc.com/2026/11/10/anthropic-sets-price-range-of-70-to-78-in-upcoming-ipo.html"
+ },
+ "rows": [
+  [
+   "timestamp",
+   "original",
+   "statuscode",
+   "mimetype"
+  ],
+  [
+   "20261112174225",
+   "https://www.cnbc.com/2026/11/10/anthropic-sets-price-range-of-70-to-78-in-upcoming-ipo.html",
+   "200",
+   "text/html"
+  ]
+ ]
+}

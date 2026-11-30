@@ -1,0 +1,11 @@
+{
+ "_asked": {
+  "asked_utc": "2026-11-30T17:55:45Z",
+  "query": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fwww.nbcnews.com%2Fpolitics%2Fcongress%2Fcongress-criticism-jensen-huang-nvidia-reinstated-ceo-trump-rcna610926%3Flink_source%3Dta_bluesky_link%26taid%3D6b0491e9d21ec5000150a92f%26utm_campaign%3Dtrueanthem%26utm_medium%3Dsocial%26utm_source%3Dbluesky&output=json&fl=timestamp,original,statuscode,mimetype&closest=20261126142120&sort=closest&limit=1",
+  "service": "https://web.archive.org/cdx/search/cdx",
+  "timestamp": "20261126142120",
+  "url": "https://www.nbcnews.com/politics/congress/congress-criticism-jensen-huang-nvidia-reinstated-ceo-trump-rcna610926?link_source=ta_bluesky_link&taid=6b0491e9d21ec5000150a92f&utm_campaign=trueanthem&utm_medium=social&utm_source=bluesky"
+ },
+ "refused": "403",
+ "rows": []
+}

@@ -1,0 +1,23 @@
+{
+ "_asked": {
+  "asked_utc": "2026-11-30T17:49:30Z",
+  "query": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fwww.techspot.com%2Fnews%2F109335-senate-bill-aims-restrict-advanced-ai-gpu-exports.html&output=json&fl=timestamp,original,statuscode,mimetype&closest=20261113231922&sort=closest&limit=1",
+  "service": "https://web.archive.org/cdx/search/cdx",
+  "timestamp": "20261113231922",
+  "url": "https://www.techspot.com/news/109335-senate-bill-aims-restrict-advanced-ai-gpu-exports.html"
+ },
+ "rows": [
+  [
+   "timestamp",
+   "original",
+   "statuscode",
+   "mimetype"
+  ],
+  [
+   "20251017111624",
+   "https://www.techspot.com/news/109335-senate-bill-aims-restrict-advanced-ai-gpu-exports.html",
+   "200",
+   "text/html"
+  ]
+ ]
+}

@@ -644,6 +644,11 @@ release of Dec 19, 2025 already listed ARI as a supporter of Mast's bill.
     of 2026); his firm filed more for the action fund over 2024 to 2026.
   - The lead card says why Anthropic is the subject: now Nvidia's partner, it clashed with Nvidia over chip exports. Shorter
     captions on the card of people tied to more than one group.
+- **Internet Archive captures of the linked pages.** News reports and organisations' pages are linked, not copied; for each
+  linked web address, `data/links_archive/links_archive.tsv` now gives the Archive's capture closest to the time the page was
+  read, from its capture index, with the answers saved whole and the table rebuilt and checked by `scripts/links_archive.py`
+  (a tenth step of `build_all.py`). A "none" is written only when a control page known to be captured came back with a
+  capture. The captures were not compared with the copies read for these records.
 - **Twenty-fifth readings** of the cards as changed are owed and follow this version.
 
 ## Second correction of Nov 24, 2026: the Carnegie Endowment's awards, read again from the funder's grants index

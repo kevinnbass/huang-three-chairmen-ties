@@ -349,14 +349,16 @@ It needs Python 3.10 or later and pillow (`pip install pillow`); the full build 
 
 1. the four streams' builders, each with `--check`: each rebuilds its `rows/` from its `raw/`, checks every file of `raw/`
    against `raw/MANIFEST.sha256`, and compares the rows byte for byte;
-2. `scripts/derive_research.py`, which writes every table in `research/` from `data/*/rows/`;
-3. `scripts/build_nv13.py`, which draws the figure from `research/`;
-4. `scripts/build_readme.py`, which writes this file from `docs/README.template.md` and `research/`;
-5. `scripts/verify_nv13.py`, which checks the figure against the tables and recounts the tables a second way from the
+2. `scripts/links_archive.py --check data/links_archive data/*/raw`, which rebuilds the table of Internet Archive captures
+   of the linked pages from its saved answers and compares it;
+3. `scripts/derive_research.py`, which writes every table in `research/` from `data/*/rows/`;
+4. `scripts/build_nv13.py`, which draws the figure from `research/`;
+5. `scripts/build_readme.py`, which writes this file from `docs/README.template.md` and `research/`;
+6. `scripts/verify_nv13.py`, which checks the figure against the tables and recounts the tables a second way from the
    primary records (each employee's gift on its committee's FEC filing, each lobbyist's gift on its LD-203 item, the
    reports naming each chip bill in the Senate's lobbying-disclosure answers, each grant in the funder's index, the ads in
    Google's report and the Census Bureau's table, and every passage that has a copy in `data/`);
-6. `cards/build_cards.py --final --check`, when the `cards/` folder is present: it builds the 20 cards' pages from
+7. `cards/build_cards.py --final --check`, when the `cards/` folder is present: it builds the 20 cards' pages from
    `data/*/rows/` (each card asserts its numbers against the rows), refuses while `matrix/gap_matrix.tsv` has an open row,
    and compares each page with `cards/html_sha256.tsv` and the post's order and headlines with `cards/story_post.tsv`.
 
@@ -373,7 +375,13 @@ statement the third version made in its scope):
 Public records are saved whole, names and all, as filed. News reports and organisations' pages are not copied: each
 stream's `raw/links.tsv` gives the address, the passage relied on and when it was read. `raw/links.tsv` and
 `raw/MANIFEST.sha256` also name the path of the builder's own saved copy on its machine; those paths are not in this
-repository.
+repository. For each linked web address, [`data/links_archive/links_archive.tsv`](data/links_archive/links_archive.tsv)
+gives the Internet Archive's capture closest to the time the page was read, from the Archive's capture index (its answers
+are saved whole in `data/links_archive/answers/`), with the capture's status code (some captures are of a redirect or an
+error page); or it says that the index holds none, that the index refused the query, or that the link is not a web
+address. A "none" is written only when a control address, a page known to be captured, was asked the same way and came
+back with a capture. A capture is the Archive's copy at its own time: it was not compared with the copy read for these
+records.
 
 ## How the employees' gifts were counted
 
@@ -431,6 +439,7 @@ a twenty-fifth round reads the cards as changed. No reader from another maker ha
 | `cards/` | the post of 20 cards: the code that builds them from `data/`, the cards as .png (`cards/png/`), and the records its check compares (`html_sha256.tsv`, `story_post.tsv`) |
 | `matrix/` | the completeness matrix: each chairman by each kind of record searched for, with its status (`gap_matrix.tsv`, `gap_matrix_summary.tsv`, `kinds.tsv`, `units.tsv`) |
 | `data/<stream>/raw/` | the primary records, saved whole, with `MANIFEST.sha256` (sha256, size, source address, time read) and `links.tsv` (pages linked and quoted, not copied) |
+| `data/links_archive/` | the Internet Archive capture closest to each linked page's reading time (`links_archive.tsv`), from the Archive's capture index, with its saved answers; built by `scripts/links_archive.py` |
 | `data/<stream>/rows/` | one row per record found or searched for, rebuilt from `raw/` by the stream's builder; `REPORT.md` and `RECONCILE.tsv` beside it |
 | `research/nv13_ties.csv` | the records in the three panels, as worded in the figure, and the rows of section `nvidia` from the same search of Nvidia's side, which the figure does not draw |
 | `research/nv13_key.csv`, `grants_cited.csv`, `grants_paid.csv` | the key's lines, the awards behind its totals, and the payments in tax returns |

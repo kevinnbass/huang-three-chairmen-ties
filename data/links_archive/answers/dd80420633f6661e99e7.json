@@ -1,0 +1,10 @@
+{
+ "_asked": {
+  "asked_utc": "2026-11-30T17:49:58Z",
+  "query": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fx.com%2FDream1984Tube%2Fstatus%2F2120746927100715509&output=json&fl=timestamp,original,statuscode,mimetype&closest=20261112173654&sort=closest&limit=1",
+  "service": "https://web.archive.org/cdx/search/cdx",
+  "timestamp": "20261112173654",
+  "url": "https://x.com/Dream1984Tube/status/2120746927100715509"
+ },
+ "rows": []
+}

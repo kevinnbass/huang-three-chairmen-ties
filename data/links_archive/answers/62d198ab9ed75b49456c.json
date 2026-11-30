@@ -1,0 +1,23 @@
+{
+ "_asked": {
+  "asked_utc": "2026-11-30T17:47:37Z",
+  "query": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fpublicfirstaction.us%2Fnews%2Fchris-stewart-brad-carson-announce-new-organization-and-bipartisan-super-pacs-to-support-ai-safeguards&output=json&fl=timestamp,original,statuscode,mimetype&closest=20261130020244&sort=closest&limit=1",
+  "service": "https://web.archive.org/cdx/search/cdx",
+  "timestamp": "20261130020244",
+  "url": "https://publicfirstaction.us/news/chris-stewart-brad-carson-announce-new-organization-and-bipartisan-super-pacs-to-support-ai-safeguards"
+ },
+ "rows": [
+  [
+   "timestamp",
+   "original",
+   "statuscode",
+   "mimetype"
+  ],
+  [
+   "20261127224639",
+   "https://publicfirstaction.us/news/chris-stewart-brad-carson-announce-new-organization-and-bipartisan-super-pacs-to-support-ai-safeguards",
+   "200",
+   "text/html"
+  ]
+ ]
+}

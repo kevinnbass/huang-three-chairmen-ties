@@ -1,0 +1,10 @@
+{
+ "_asked": {
+  "asked_utc": "2026-11-30T17:50:38Z",
+  "query": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fweb.archive.org%2Fweb%2F20231223103208id_%2Fhttps%3A%2F%2Fwww.openphilanthropy.org%2Fteam%2F&output=json&fl=timestamp,original,statuscode,mimetype&closest=20261130000000&sort=closest&limit=1",
+  "service": "https://web.archive.org/cdx/search/cdx",
+  "timestamp": "",
+  "url": "https://web.archive.org/web/20231223103208id_/https://www.openphilanthropy.org/team/"
+ },
+ "rows": []
+}

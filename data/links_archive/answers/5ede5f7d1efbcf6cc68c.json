@@ -1,0 +1,10 @@
+{
+ "_asked": {
+  "asked_utc": "2026-11-30T17:48:54Z",
+  "query": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fsrnnews.com%2Fcorporate-political-donations-shatter-record-at-646-million-so-far-for-us-midterms%2F&output=json&fl=timestamp,original,statuscode,mimetype&closest=20261130165300&sort=closest&limit=1",
+  "service": "https://web.archive.org/cdx/search/cdx",
+  "timestamp": "20261130165300",
+  "url": "https://srnnews.com/corporate-political-donations-shatter-record-at-646-million-so-far-for-us-midterms/"
+ },
+ "rows": []
+}

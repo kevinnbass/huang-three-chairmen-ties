@@ -1,0 +1,23 @@
+{
+ "_asked": {
+  "asked_utc": "2026-11-30T17:49:25Z",
+  "query": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fwww.techtarget.com%2Fnews%2FOpen-source-and-on-device-the-strategy-behind-Nvidias-new-AI-models%2F833940%2F&output=json&fl=timestamp,original,statuscode,mimetype&closest=20261113233353&sort=closest&limit=1",
+  "service": "https://web.archive.org/cdx/search/cdx",
+  "timestamp": "20261113233353",
+  "url": "https://www.techtarget.com/news/Open-source-and-on-device-the-strategy-behind-Nvidias-new-AI-models/833940/"
+ },
+ "rows": [
+  [
+   "timestamp",
+   "original",
+   "statuscode",
+   "mimetype"
+  ],
+  [
+   "20261109132912",
+   "https://www.techtarget.com/news/Open-source-and-on-device-the-strategy-behind-Nvidias-new-AI-models/833940/",
+   "200",
+   "text/html"
+  ]
+ ]
+}

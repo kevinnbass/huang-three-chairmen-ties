@@ -1,0 +1,23 @@
+{
+ "_asked": {
+  "asked_utc": "2026-11-30T17:49:17Z",
+  "query": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fnvidianews.nvidia.com%2Fnews%2Fnvidia-debuts-nemotron-3-family-of-open-models&output=json&fl=timestamp,original,statuscode,mimetype&closest=20261113233353&sort=closest&limit=1",
+  "service": "https://web.archive.org/cdx/search/cdx",
+  "timestamp": "20261113233353",
+  "url": "https://nvidianews.nvidia.com/news/nvidia-debuts-nemotron-3-family-of-open-models"
+ },
+ "rows": [
+  [
+   "timestamp",
+   "original",
+   "statuscode",
+   "mimetype"
+  ],
+  [
+   "20261119184140",
+   "https://nvidianews.nvidia.com/news/nvidia-debuts-nemotron-3-family-of-open-models",
+   "200",
+   "text/html"
+  ]
+ ]
+}

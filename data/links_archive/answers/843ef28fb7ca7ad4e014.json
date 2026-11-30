@@ -1,0 +1,23 @@
+{
+ "_asked": {
+  "asked_utc": "2026-11-30T17:51:42Z",
+  "query": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fglobalnews.ca%2Fnews%2F12154360%2Fjensen-huang-congress-appearance%2F&output=json&fl=timestamp,original,statuscode,mimetype&closest=20261125180213&sort=closest&limit=1",
+  "service": "https://web.archive.org/cdx/search/cdx",
+  "timestamp": "20261125180213",
+  "url": "https://globalnews.ca/news/12154360/jensen-huang-congress-appearance/"
+ },
+ "rows": [
+  [
+   "timestamp",
+   "original",
+   "statuscode",
+   "mimetype"
+  ],
+  [
+   "20261118012003",
+   "https://globalnews.ca/news/12154360/jensen-huang-congress-appearance/",
+   "200",
+   "text/html"
+  ]
+ ]
+}

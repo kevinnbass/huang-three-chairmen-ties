@@ -1,0 +1,23 @@
+{
+ "_asked": {
+  "asked_utc": "2026-11-30T17:48:06Z",
+  "query": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fwww.anthropic.com%2Fnews%2Fnational-security-expert-richard-fontaine-appointed-to-anthropic-s-long-term-benefit-trust&output=json&fl=timestamp,original,statuscode,mimetype&closest=20261130020248&sort=closest&limit=1",
+  "service": "https://web.archive.org/cdx/search/cdx",
+  "timestamp": "20261130020248",
+  "url": "https://www.anthropic.com/news/national-security-expert-richard-fontaine-appointed-to-anthropic-s-long-term-benefit-trust"
+ },
+ "rows": [
+  [
+   "timestamp",
+   "original",
+   "statuscode",
+   "mimetype"
+  ],
+  [
+   "20261120014801",
+   "https://www.anthropic.com/news/national-security-expert-richard-fontaine-appointed-to-anthropic-s-long-term-benefit-trust",
+   "200",
+   "text/html"
+  ]
+ ]
+}

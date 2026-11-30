@@ -1,0 +1,11 @@
+{
+ "_asked": {
+  "asked_utc": "2026-11-30T17:55:45Z",
+  "query": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fwww.nbcnews.com%2Fbusiness%2Fbusiness-news%2Fnvidia-says-anthropic-telling-tall-tale-defense-us-ai-chip-restriction-rcna204207&output=json&fl=timestamp,original,statuscode,mimetype&closest=20261113233347&sort=closest&limit=1",
+  "service": "https://web.archive.org/cdx/search/cdx",
+  "timestamp": "20261113233347",
+  "url": "https://www.nbcnews.com/business/business-news/nvidia-says-anthropic-telling-tall-tale-defense-us-ai-chip-restriction-rcna204207"
+ },
+ "refused": "403",
+ "rows": []
+}

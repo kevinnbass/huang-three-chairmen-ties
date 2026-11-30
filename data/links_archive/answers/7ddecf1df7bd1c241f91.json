@@ -1,0 +1,23 @@
+{
+ "_asked": {
+  "asked_utc": "2026-11-30T17:47:13Z",
+  "query": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fpublicfirstaction.us%2Fnews%2Fpublic-first-action-launches-15-million-conservative-ai-consensus-project&output=json&fl=timestamp,original,statuscode,mimetype&closest=20261130000000&sort=closest&limit=1",
+  "service": "https://web.archive.org/cdx/search/cdx",
+  "timestamp": "20261130000000",
+  "url": "https://publicfirstaction.us/news/public-first-action-launches-15-million-conservative-ai-consensus-project"
+ },
+ "rows": [
+  [
+   "timestamp",
+   "original",
+   "statuscode",
+   "mimetype"
+  ],
+  [
+   "20261114050445",
+   "https://publicfirstaction.us/news/public-first-action-launches-15-million-conservative-ai-consensus-project",
+   "200",
+   "text/html"
+  ]
+ ]
+}

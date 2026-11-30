@@ -1,0 +1,10 @@
+{
+ "_asked": {
+  "asked_utc": "2026-11-30T17:51:53Z",
+  "query": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Ffinance.yahoo.com%2Ftechnology%2Fai%2Farticles%2Fanthropic-breaks-major-tech-group-183505062.html&output=json&fl=timestamp,original,statuscode,mimetype&closest=20261130022046&sort=closest&limit=1",
+  "service": "https://web.archive.org/cdx/search/cdx",
+  "timestamp": "20261130022046",
+  "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-breaks-major-tech-group-183505062.html"
+ },
+ "rows": []
+}

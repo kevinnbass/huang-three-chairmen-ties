@@ -1,0 +1,23 @@
+{
+ "_asked": {
+  "asked_utc": "2026-11-30T17:50:10Z",
+  "query": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fadstransparency.google.com%2Fadvertiser%2FAR09462075813676449793%2Fcreative%2FCR04292619503667249153%3Fpolitical%3D%26region%3DUS&output=json&fl=timestamp,original,statuscode,mimetype&closest=20261130000000&sort=closest&limit=1",
+  "service": "https://web.archive.org/cdx/search/cdx",
+  "timestamp": "",
+  "url": "https://adstransparency.google.com/advertiser/AR09462075813676449793/creative/CR04292619503667249153?political=&region=US"
+ },
+ "rows": [
+  [
+   "timestamp",
+   "original",
+   "statuscode",
+   "mimetype"
+  ],
+  [
+   "20260807174305",
+   "https://adstransparency.google.com/advertiser/AR09462075813676449793/creative/CR04292619503667249153?political=&region=US",
+   "200",
+   "text/html"
+  ]
+ ]
+}

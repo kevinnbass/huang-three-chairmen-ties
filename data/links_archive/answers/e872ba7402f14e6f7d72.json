@@ -1,0 +1,10 @@
+{
+ "_asked": {
+  "asked_utc": "2026-11-30T17:49:01Z",
+  "query": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fprojects.propublica.org%2Fnonprofits%2Fapi%2Fv2%2Forganizations%2F412857315.json&output=json&fl=timestamp,original,statuscode,mimetype&closest=20261130020434&sort=closest&limit=1",
+  "service": "https://web.archive.org/cdx/search/cdx",
+  "timestamp": "20261130020434",
+  "url": "https://projects.propublica.org/nonprofits/api/v2/organizations/412857315.json"
+ },
+ "rows": []
+}

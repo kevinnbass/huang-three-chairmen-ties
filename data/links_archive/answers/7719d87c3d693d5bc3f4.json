@@ -1,0 +1,23 @@
+{
+ "_asked": {
+  "asked_utc": "2026-11-30T17:48:26Z",
+  "query": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fcoefficientgiving.org%2Fteam%2Fluke-muehlhauser%2F&output=json&fl=timestamp,original,statuscode,mimetype&closest=20261130020251&sort=closest&limit=1",
+  "service": "https://web.archive.org/cdx/search/cdx",
+  "timestamp": "20261130020251",
+  "url": "https://coefficientgiving.org/team/luke-muehlhauser/"
+ },
+ "rows": [
+  [
+   "timestamp",
+   "original",
+   "statuscode",
+   "mimetype"
+  ],
+  [
+   "20261116082737",
+   "https://coefficientgiving.org/team/luke-muehlhauser/",
+   "403",
+   "text/html"
+  ]
+ ]
+}

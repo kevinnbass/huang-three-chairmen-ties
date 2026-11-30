@@ -1,0 +1,23 @@
+{
+ "_asked": {
+  "asked_utc": "2026-11-30T17:47:20Z",
+  "query": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fwww.itic.org%2Fabout%2Fmembership%2Fiti-members&output=json&fl=timestamp,original,statuscode,mimetype&closest=202611300204&sort=closest&limit=1",
+  "service": "https://web.archive.org/cdx/search/cdx",
+  "timestamp": "202611300204",
+  "url": "https://www.itic.org/about/membership/iti-members"
+ },
+ "rows": [
+  [
+   "timestamp",
+   "original",
+   "statuscode",
+   "mimetype"
+  ],
+  [
+   "20261013191846",
+   "https://www.itic.org/about/membership/iti-members",
+   "200",
+   "text/html"
+  ]
+ ]
+}

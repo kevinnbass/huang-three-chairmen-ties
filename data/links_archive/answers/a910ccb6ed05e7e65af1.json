@@ -1,0 +1,23 @@
+{
+ "_asked": {
+  "asked_utc": "2026-11-30T17:51:29Z",
+  "query": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fwww.theregister.com%2F2026%2F01%2F21%2Fhouse_gop_ai_chip_exports_trump_china_nvidia%2F&output=json&fl=timestamp,original,statuscode,mimetype&closest=20261113231922&sort=closest&limit=1",
+  "service": "https://web.archive.org/cdx/search/cdx",
+  "timestamp": "20261113231922",
+  "url": "https://www.theregister.com/2026/01/21/house_gop_ai_chip_exports_trump_china_nvidia/"
+ },
+ "rows": [
+  [
+   "timestamp",
+   "original",
+   "statuscode",
+   "mimetype"
+  ],
+  [
+   "20260416134527",
+   "https://www.theregister.com/2026/01/21/house_gop_ai_chip_exports_trump_china_nvidia/",
+   "200",
+   "text/html"
+  ]
+ ]
+}
