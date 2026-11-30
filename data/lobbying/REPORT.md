@@ -47,3 +47,12 @@ sponsored or cosponsored in the 119th Congress (Mast 140, Moolenaar 371, Crawfor
 - The four 2025-26 committee vote tallies read from page images without a text layer; each matches the bill record; an
   independent reader should confirm.
 - raw/ is 60 MB, 53 MB govinfo bulk bill-status zips: S4 decides zips vs the 645 extracted records.
+
+## Correction, Nov 30, 2026: the sentence of reports.tsv on the chairmen's bills
+A number reader (round 5 of the cards) found that the words of a report row said "names N bill number(s), of them the chairmen's X"
+with X every chairmen's bill the report reaches by any route, so a report that named one number (LB-RP223: H.R. 8595) was said to
+name the chairmen's H.R. 22 and H.R. 7296, which it reaches only as a portion of H.R. 8595 (not decidable). The sentence now lists
+under "of them" only the chairmen's bills among the numbers named, and gives each other bill by its route, from how_named in
+reports_naming_bills.tsv: "by its Senate number, S. N", "as Senate amendment N", "by name", or "only as a portion of H.R. N (not
+decidable)". 21 rows of reports.tsv change, in their words only; no row id moves, and no other table changes. The column
+chairmen_bills_named still lists every chairmen's bill a report reaches by any route, as before.

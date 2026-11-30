@@ -81,7 +81,7 @@ def in_order(u, ctx):
     if 'pac' in kinds:
         items.append((legend_icon('square', INKT), 'AnthroPAC, Anthropic’s own PAC'))
     if 'netpac' in kinds:
-        items.append((legend_icon('square', NET), 'ARI’s PAC (ARI: a group Open Philanthropy funds)'))
+        items.append((legend_icon('square', NET), 'ARI’s PAC (ARI: one of the groups this post follows)'))
     if 'lob' in kinds:
         items.append((legend_icon('diamond', ANTH_D), 'lobbyist at a firm Anthropic hired'))
     if 'up' in kinds:
@@ -90,7 +90,7 @@ def in_order(u, ctx):
         items.append((legend_icon('down'), 'his committee’s vote on it (Foreign Affairs)' if u == 'mast' else
                       'vote on it in Foreign Affairs, Mast’s committee, where the chip bills sit'))
     if 'cross' in kinds:
-        items.append((legend_icon('cross'), {'mast': 'roundtable with Anthropic’s chief', 'moolenaar': 'Anthropic testimony', 'crawford': 'testimony by an adviser to Anthropic, in his words'}[u]))
+        items.append((legend_icon('cross'), {'mast': 'roundtable with Anthropic’s chief, Dario Amodei', 'moolenaar': 'Anthropic testimony', 'crawford': 'testimony by an adviser to Anthropic, in his words'}[u]))
     if 'letter' in kinds:
         items.append((legend_icon('letter'), 'letter to Huang'))
     if 'doc' in kinds:
@@ -148,7 +148,16 @@ def in_order(u, ctx):
                 across = across.replace('; ' + word_n(len(list(groups.values())[0])) + ' also', '; %s of them also' % word_n(len(list(groups.values())[0])), 1)
             else:
                 across = ' Of all %d, %s%s (card %d).' % (npeople, body_, tail, gv)
-    if people_w == 1:
+    held_r = [r for r in D.rows('money', 'where_it_went', unit=u, kind='jfc_reach') if r['status'].startswith('not_public')]
+    route_in_deck = people_w == 1 and held_r and abs(sum(D.num(r['usd']) for r in held_r) - s) < 0.005
+    if route_in_deck:
+        # reader 5 #5 (Nov 30): the headline's "came" needs its one qualification in the deck: where the money went, and that it was still held
+        nl = len([x for x in g if a <= x[0] <= b])
+        jn = sorted({re.search(r'given to ([A-Z][A-Z ]+?) by ', r['words']).group(1).title() for r in held_r if r['usd']})
+        assert len(jn) == 1
+        who = ('The %s came from one person, in %s %s, to his joint fundraising committee, %s, which still held it on Oct. 14 (its next '
+               'report is public from %s).' % (usd(s), word_n(nl), 'gift' if nl == 1 else 'gifts', jn[0], dfmt(held_r[0]['status'].split(':', 1)[1])))
+    elif people_w == 1:
         who = 'The %s came from one person.' % usd(s)
     elif people_w == npeople:
         who = 'All %d people who listed Anthropic as employer gave in that window' % npeople
@@ -164,7 +173,8 @@ def in_order(u, ctx):
     if lob:
         left.append('%s from %s at firms Anthropic hired (next card)' % (usd(sum(D.num(r['usd']) for r in lob)),
                                                                         'a lobbyist' if len(lob) == 1 else '%s lobbyists' % word_n(len(lob))))
-    note = went(u) + (' Not in the running total: %s.' % '; '.join(left) if left else '')
+    note = ('A joint fundraising committee raises money and splits it among the committees it serves.' if route_in_deck else went(u)) + (
+        ' Not in the running total: %s.' % '; '.join(left) if left else '')
     body = '<div class="box chart">' + svg + leg + '</div>' + '<div class="note">%s</div>' % e_(note)
     return card(ctx, '%s: the gifts in order' % W['short'], hl, body, deck, nxt=ctx.get('nxt'))
 

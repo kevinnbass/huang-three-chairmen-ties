@@ -34,7 +34,7 @@ POST = [
     ('committee', 'moolenaar', 'Moolenaar: before his committee'),
     ('people', 'moolenaar', 'Moolenaar: his committee’s people'),
     ('in_order', 'crawford', 'Crawford: the gifts in order'),
-    ('bill_lobbying', 'crawford', 'Crawford: the lobbyists and his bills'),
+    ('bill_lobbying', 'crawford', 'Crawford: lobbyists, bills, committee'),
     ('said', 'all', 'What the three said'),
     ('meets', 'all', 'The three side by side'),
     ('every_side_three', 'all', 'Every side’s money, by the same rules'),

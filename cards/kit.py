@@ -233,10 +233,11 @@ class TimeAxis:
                 y, m = y + 1, 1
 
 
-def _plate(x, y, text, size=9, w=600, fill=INK2):
-    """A lane title on a paper box, so guide lines that cross it do not run through the words."""
-    tw = len(text) * size * 0.56
-    return ('<rect x="%.1f" y="%.1f" width="%.1f" height="%.1f" fill="#FFFFFF"/>' % (x - 2, y - size - 0.5, tw + 4, size + 3.5)
+def _plate(x, y, text, size=9.4, w=600, fill=INK2, maxx=None):
+    """A lane title on a paper box, so guide lines that cross it do not run through the words (the box stops at maxx, the chart's edge)."""
+    tw = len(text) * size * 0.6
+    bw = tw + 6 if maxx is None else min(tw + 6, maxx - (x - 3))
+    return ('<rect x="%.1f" y="%.1f" width="%.1f" height="%.1f" fill="#FFFFFF"/>' % (x - 3, y - size - 0.5, bw, size + 3.5)
             + T(x, y, text, size, w, fill))
 
 
@@ -260,7 +261,7 @@ def dot_timeline(lanes, a, b, width=372, label_months=True, window=None, events_
     for i, (iso, text, col) in enumerate(events_top):
         ty = 11 + 14 * i
         x = ax.x(iso)
-        tw = len(text) * 9 * 0.56                     # Inter 600 at 9 px: about 0.56 em a character
+        tw = len(text) * 9.4 * 0.6                    # Inter 600 at 9.4 px: about 0.6 em a character (reader 5 #16: the box was too short for the text)
         anchor = 'end' if x > width * 0.5 else 'start'
         if anchor == 'start' and x + 3 + tw > width:
             anchor = 'end'
@@ -272,9 +273,9 @@ def dot_timeline(lanes, a, b, width=372, label_months=True, window=None, events_
         elif anchor == 'end' and tx - tw < 0:
             tx = min(tw, width)
         bx = tx if anchor == 'start' else tx - tw
-        rx0, rx1 = max(bx - 2, 0), min(bx + tw + 2, width)       # the paper box stays inside the chart
-        parts.append('<rect x="%.1f" y="%.1f" width="%.1f" height="12" fill="#FFFFFF"/>' % (rx0, ty - 9.5, rx1 - rx0))
-        parts.append(T(tx, ty, text, 9, 600, col, anchor, halo=True))
+        rx0, rx1 = max(bx - 3, 0), min(bx + tw + 3, width)       # the paper box stays inside the chart
+        parts.append('<rect x="%.1f" y="%.1f" width="%.1f" height="13" fill="#FFFFFF"/>' % (rx0, ty - 10, rx1 - rx0))
+        parts.append(T(tx, ty, text, 9.4, 600, col, anchor, halo=True))
         ev_lines.append((x, ty + 3, col))
     plot_top = y + 4
     body = []
@@ -299,13 +300,13 @@ def dot_timeline(lanes, a, b, width=372, label_months=True, window=None, events_
             d = 'M' + ' L'.join('%.1f,%.1f' % p for p in pts)
             parts.append('<path d="%s L%.1f,%.1f L%.1f,%.1f Z" fill="%s" fill-opacity="0.10"/>' % (d, pts[-1][0], lane_y0 + 52, pts[0][0], lane_y0 + 52, ANTH))
             parts.append('<path d="%s" fill="none" stroke="%s" stroke-width="1.8"/>' % (d, ANTH))
-            parts.append(_plate(ax.x0, lane_y0 - 3, money_lane.get('run_label', 'Running total')))
+            parts.append(_plate(ax.x0, lane_y0 - 3, money_lane.get('run_label', 'Running total'), maxx=ax.x1))
             parts.append(T(pts[-1][0], pts[-1][1] - 5, usd(tot), 10.5, 700, ANTH_D, 'end', halo=True, family='Noto Serif'))
             dots_y = lane_y0 + 68
         else:
             dots_y = lane_y0 + 10
         # dots: stack same-day gifts vertically
-        parts.append(_plate(ax.x0, dots_y - 2, money_lane.get('dot_label', 'Each gift, sized by amount')))
+        parts.append(_plate(ax.x0, dots_y - 2, money_lane.get('dot_label', 'Each gift, sized by amount'), maxx=ax.x1))
         cy0 = dots_y + 16
         placed = []                 # beeswarm: each dot drops to the first height where it touches no earlier dot
         for iso, v, k in sorted(g, key=lambda t: (-t[1], t[0])):
@@ -333,7 +334,7 @@ def dot_timeline(lanes, a, b, width=372, label_months=True, window=None, events_
         y = plot_top
     # lanes
     for title, items in lanes:
-        parts.append(_plate(ax.x0, y + 10, title))
+        parts.append(_plate(ax.x0, y + 10, title, maxx=ax.x1))
         ly = y + 24
         parts.append('<line x1="%.1f" y1="%.1f" x2="%.1f" y2="%.1f" stroke="%s" stroke-width="0.8"/>' % (ax.x0, ly, ax.x1, ly, FAINT))
         rows = {0: 0}
@@ -375,9 +376,9 @@ def dot_timeline(lanes, a, b, width=372, label_months=True, window=None, events_
     for i, d in enumerate(ax.months()):
         xx = ax.x(d.isoformat()) + (ax.x1 - ax.x0) * 15 / ax.span
         if i % every == 0 and xx < ax.x1:
-            grid.append(T(xx, axis_y + 11, MONTHS[d.month - 1][:3], 8.2, 400, GREY, 'middle'))
+            grid.append(T(xx, axis_y + 11, MONTHS[d.month - 1][:3], 8.8, 400, GREY, 'middle'))
         if d.month == 1 or i == 0:
-            grid.append(T(xx, axis_y + 21, str(d.year), 8.4, 700, INK2, 'middle'))
+            grid.append(T(xx, axis_y + 21.5, str(d.year), 8.8, 700, INK2, 'middle'))
     total_h = axis_y + 26
     return '<svg width="%d" height="%d" viewBox="0 0 %d %d" xmlns="http://www.w3.org/2000/svg">%s%s</svg>' % (
         width, total_h, width, total_h, ''.join(grid), ''.join(parts))

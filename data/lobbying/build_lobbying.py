@@ -605,13 +605,40 @@ def build(out):
         nums = sorted({bill_key(TYPE_OF[l], n) for s, e, l, n in tokens(alltext)}, key=lambda k: (k.split()[0], int(k.split()[-1])))
         amts = sorted({m.group(1) for m in SAMDT.finditer(alltext)})
         mine = sorted({f"{x['bill']}" for x in rn if x['uuid'] == u})
+        # number reader 5 (Nov 30): "of them the chairmen's" listed every bill the report reaches by any route; it now lists only the chairmen's
+        # bills among the numbers named, and says the rest by their route (how_named of reports_naming_bills)
+        route = {}
+        for x in rn:
+            if x['uuid'] == u:
+                route.setdefault(x['bill'], x['how_named'])
+        own_b = [b_ for b_ in mine if route[b_] == 'own number']
+        assert set(own_b) <= set(nums), (u, own_b, nums)
+        how = defaultdict(list)
+        for b_ in mine:
+            h = route[b_]
+            if h == 'own number':
+                continue
+            if h.startswith('companion number ('):
+                how['by its Senate number, %s' % h[len('companion number ('):-1]].append(b_)
+            elif h.startswith('Senate amendment ('):
+                how['as Senate amendment %s' % h[len('Senate amendment ('):-1].split(',')[0]].append(b_)
+            elif h == 'name':
+                how['by name'].append(b_)
+            elif h.startswith('portion ('):
+                how['only as a portion of %s (not decidable)' % h[len('portion ('):-1].split(',')[0]].append(b_)
+            else:
+                raise ValueError('a route the sentence does not word: %r' % h)
+        and_ = lambda bs: bs[0] if len(bs) == 1 else ', '.join(bs[:-1]) + ' and ' + bs[-1]
+        rest = '; '.join(f"{and_(bs)} {ph}" for ph, bs in how.items())
         is_ld2 = not r['type'].startswith('R')
         amt = r['expenses'] if r['in_house'] == 'yes' else r['income']
         what = 'registration' if not is_ld2 else ('report (current)' if r['current'] == 'yes' else 'report (replaced by a later amendment)')
         filer = who_filed(r) if is_ld2 else (f"{side_name(r)}'s own registration" if r['in_house'] == 'yes' else f"the registration of {r['registrant']} for {side_name(r)}")
         words = (f"{filer[0].upper() + filer[1:]}" + (f" for {qperiod(r['year'], r['q'])}" if r['q'] else f" ({r['type_display']}, {r['year']})") +
                  f", {r['type_display']}, posted {day(r['posted'])}" + (f": {'expenses' if r['in_house'] == 'yes' else 'income'} {usd(float(amt))}" if amt else '') +
-                 (f"; names {len(nums)} bill number(s)" if nums else '; names no bill number') + (f", of them the chairmen's {', '.join(mine)}" if mine else '') + '.')
+                 (f"; names {len(nums)} bill number(s)" if nums else '; names no bill number') +
+                 (f", of them the chairmen's {', '.join(own_b)}" if own_b else (", none of them the chairmen's" if nums and rest else '')) +
+                 (f"; it reaches the chairmen's {rest}" if rest else '') + '.')
         rp.append(dict(unit='', kind='lobbying_filing', side=r['side'], date=r['posted'][:10], end_date='', usd=amt, status='found', words=words, src=r['file'],
                        locator=f'filing_uuid {u}', uuid=u, group=r['group'], registrant=r['registrant'], registrant_id=r['registrant_id'], client=r['client'], client_id=r['client_id'],
                        in_house=r['in_house'], year=r['year'], quarter=f"Q{r['q']}" if r['q'] else '', filing_type=r['type'], type_display=r['type_display'],

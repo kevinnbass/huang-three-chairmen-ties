@@ -8,8 +8,8 @@ House records, tax returns, Google's ad report, TV stations' political files, th
 in [`data/`](data/), and one command rebuilds every table, the figure, the cards and this file from them and checks the
 result: see [Rebuild everything](#rebuild-everything). The fourth version corrects several statements of the third; each
 correction, and its cause, is in [`CHANGES.md`](CHANGES.md). Three independent audits read the third version. In the
-fourth, the rows are checked by script, and the cards have been read four times for their story and four times for
-their numbers (see [The audits](#the-audits)); the fixes the readings asked for are in this version, and a fifth
+fourth, the rows are checked by script, and the cards have been read five times for their story and five times for
+their numbers (see [The audits](#the-audits)); the fixes the readings asked for are in this version, and a sixth
 reading of the cards as changed follows it. A tie is a record with a date. Nothing here says why anyone acted.
 
 ![The figure](figures/nv13-three-chairmen.png)
@@ -282,12 +282,12 @@ disposition of every finding are in [`audit/`](audit/). They read records of the
 re-read every record from its source, and where it found the third version wrong it says so in `CHANGES.md`. This fourth
 version has been checked by script only (`scripts/verify_nv13.py`); its rows have not been read by an independent reader.
 
-The 20 cards were read in four rounds, each time by readers new to them: Claude, the model that drafted them, in fresh
+The 20 cards were read in five rounds, each time by readers new to them: Claude, the model that drafted them, in fresh
 sessions given only the cards and the rows. In each round a story reader judged whether each card, and the post as a
 whole, reads clearly and fairly, and a number reader looked up the row behind every number printed (the committee vote
-tallies from page images of the vote records). Each reader's copy held two faults planted on purpose; all eight readers
-found both of theirs. The findings of all four rounds are worked into the cards, as [`CHANGES.md`](CHANGES.md) lists;
-a fifth round reads the cards as changed. No reader from another maker has read the cards.
+tallies from page images of the vote records). Each reader's copy held two faults planted on purpose; all ten readers
+found both of theirs. The findings of all five rounds are worked into the cards, as [`CHANGES.md`](CHANGES.md) lists;
+a sixth round reads the cards as changed. No reader from another maker has read the cards.
 
 ## What is in this repository
 

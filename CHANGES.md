@@ -329,7 +329,28 @@ release of Dec 19, 2025 already listed ARI as a supporter of Mast's bill.
     apart; the first letter is dated Nov 4 on every card; a lobbyist's "8 reports" are 8 filings over 7 quarters, one an
     amendment; the card on who paid for the ads says Public First Action filed no FEC report on the ads naming Mast or
     Moolenaar.
-- **Fifth readings** of the cards as changed are owed and follow this version.
+- **Fifth readings** (a story reader on all 20 cards, a number reader on the 18 that changed; each found both faults
+  planted in its copy). The number reader found every number new in the fifth round right and every reference to another
+  card pointing at the right card. The story reader found no major fault besides the planted ones; most of its findings
+  were a card stating a tie without the counterweight a later card holds. A sixth round worked them in:
+  - Each deck carries its own counterweight: the lead says Anthropic's and Nvidia's lobbyists named bills each chairman
+    backs; Crawford's gift card says the $35,000 went in two gifts to his joint fundraising committee, which still held it
+    on Oct 14; his lobbying card says only the $3,500 came from a lobbyist on the firm's Anthropic filings and that a
+    lobbyist at a firm Nvidia hired gave him $1,000; the card on what the chairmen said gives Moolenaar's two 2026 hearing
+    remarks; the side-by-side card adds the lobbying reports for each side (8 and 6, 12 and 12, 12 and 12) and marks the
+    adviser's tie as his own description; the closing card's "not shown" list adds Huang's closed meeting with Mast's
+    committee and Crawford's industry briefing.
+  - "The groups this post follows" is one set, defined on card 4 (with the two action funds; Public First Action is on
+    Anthropic's side), and used by that label on every card; Crawford's card gains a bill table like the others'; the
+    counting rule (every bill a chairman sponsors or cosponsors) is the same for all three and asserted.
+  - Post dates are X's, in UTC, and the card says so; David Sacks's reply of Jan 16 (UTC) is given as 7:31 p.m. Eastern on
+    Jan 15.
+  - In the lobbying data (`data/lobbying/rows/reports.tsv`), the sentence of 21 reports said "names N bill number(s), of
+    them the chairmen's ..." also of bills a report reached only by name, by a Senate number or as a portion of another
+    bill (for example, a report naming only H.R. 8595 was said to name H.R. 22 and H.R. 7296, which reach it only as
+    portions of H.R. 8595, not decidable). The sentence now lists under "of them" only the chairmen's bills among the numbers
+    named, and words the rest by their route. No count changes, and no row id moved.
+- **Sixth readings** of the cards as changed are owed and follow this version.
 
 ## Second correction of Nov 24, 2026: the Carnegie Endowment's awards, read again from the funder's grants index
 

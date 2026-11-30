@@ -435,7 +435,7 @@ def _side_rows(u):
 
 
 SIDE = {'anthropic': ('Anthropic’s side', ANTH, ANTH_D, 'circle'),
-        'network': ('The groups’ side: groups Open Philanthropy funds', NET, NET_D, 'square'),
+        'network': ('The groups’ side: the groups this post follows', NET, NET_D, 'square'),     # reader 5 #8: one name for the set (card 4)
         'nvidia': ('Nvidia’s side', NV, INK2, 'diamond')}   # reader 4 #29: the triangle means "a bill he backs" on the gift timelines
 
 
@@ -616,8 +616,12 @@ def every_side_three(u, ctx):
             h.append('<div class="r"></div>')
     h.append('</div>')
     # reader 3 (Nov 30): the reading key goes out of the deck into a small key above the table
-    deck = ('%s of the first is the employees’ own money; none of the second came from Nvidia’s employees or its PAC. Each row is one kind '
-            'of money, the same test for each side.' % usd(three['usd']))
+    # reader 5 #27 (Nov 30): the groups' money is not in the headline's first figure; say so, with its parts
+    ari_t = sum(D.num(r['usd']) for r in D.rows('money', 'ari_pac', kind='ari_pac_gift', status='found'))
+    net_l = sum(D.num(D.one('money', 'lobbyist_gifts', unit=k, kind='lobbyist_total', side='network')['usd']) for k in UNITS)
+    deck = ('%s of the first is the employees’ own money; none of the second came from Nvidia’s employees or its PAC. The groups’ %s '
+            '(ARI’s PAC %s, lobbyists at their firms %s) is counted apart. Each row is one kind of money, the same test for each side.'
+            % (usd(three['usd']), usd(ari_t + net_l), usd(ari_t), usd(net_l)))
     key18 = ('<div class="cap" style="margin:0 0 6px">Bars compare the three in each row. Darker part of a bar, and (amount): only lobbyists '
              'the firm named for that client.</div>')
     ld = D.rows('money', 'lobbyist_gifts', kind='lobbyist_total', side='other')
@@ -767,9 +771,13 @@ def givers(u, ctx):
                 assert rest and abs(sum(val for d, val, *_ in D.gifts(k) if d in rest) - (v - s)) < 0.005
                 return '%s %s on %s and %s on %s' % (nm, usd(s), M.span_text(a, b), usd(v - s), ', '.join(dfmt(d, False) for d in rest))
             return '%s %s' % (nm, usd(v))
-        deck = ('The three chairmen together got <b>%s from %s people</b> who listed Anthropic as their employer, %s of it dated %s to %s (%s). '
-                'Each dot is one person, without a name.') % (usd(three['usd']), three['people'], usd(three['window_usd']), wa, wb,
-                                                             '; '.join(part(k, nm, v) for k, nm, v in split))
+        # reader 5 #10 (Nov 30): this card is about the people; the windows stay on the chairmen's gift cards
+        n1 = len([p for p in ppl if ppl[p]['n'] == 1])
+        assert len(m3) + len(m2) + n1 == int(three['people'])
+        deck = ('The three chairmen together got <b>%s from %s people</b> who listed Anthropic as their employer. %s gave to all three and %s '
+                'to %s; the other %s gave to one chairman each. Each dot is one person, without a name.') % (
+            usd(three['usd']), three['people'], NUM[len(m3)], {1: 'one', 2: 'two'}[len(m2)], ' and '.join(pair),
+            {7: 'seven', 8: 'eight', 9: 'nine', 10: 'ten'}.get(n1, C.word_n(n1)))
     else:
         deck = ('The three chairmen together: <b>%s from %s people</b>, %s of it dated %s to %s. %s gave to all three (%s); %s to %s and %s (%s).') % (
             usd(three['usd']), three['people'], usd(three['window_usd']), wa, wb,
@@ -1125,6 +1133,15 @@ def closing(u, ctx):
             if 'no record of what was said' in r['words']:
                 uns.append(('What was said at the closed roundtable %s hosted with Anthropic’s chief executive, Dario Amodei, on %s' % (SHORT[k], dfmt(r['date'])),
                             'the House holds no record of it.'))
+    # reader 5 #14 (Nov 30): Nvidia's side and Crawford's briefing belong on this list too
+    hm = D.one('committees', 'testimony', row_id='TS-mast-nvidia-meeting')
+    assert 'The House Committee Repository has no event for it; its exact date is not in the saved records' in hm['words'] and hm['date'] == '2025-05-02'
+    uns.append(('What Huang told Mast’s committee at the closed meeting Fortune reported on %s' % dfmt(hm['date']),
+                'the House holds no record of it, and its exact date is not in the records.'))
+    for k in UNITS:
+        for r in D.rows('committees', 'testimony', unit=k, kind='briefing', status='not_decidable'):
+            assert 'names no company or person' in r['words']
+            uns.append(('Who briefed %s’s committee on the AI race with China on %s' % (SHORT[k], dfmt(r['date'])), 'its release names no company or person.'))
     st = D.one('ads', 'stakes', row_id='AK-ST-CS10')
     q = re.search(r'"([^"]+)"', st['words'].replace('""', '"')).group(1)
     uns.append(('Anthropic said, on its first gift to Public First Action, that the policies it backs are not “%s”' % q.replace('Nor are they ', ''),

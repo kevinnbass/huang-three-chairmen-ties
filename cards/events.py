@@ -67,7 +67,7 @@ def report_events(unit, side='anthropic'):
         d = min(r['posted'][:10] for r in rs)
         uu = sorted({r['uuid'] for r in rs})
         bills = sorted({r['bill_title'].replace(' of 2025', '') for r in rs})
-        who = 'Anthropic' if side == 'anthropic' else ('Nvidia' if side == 'nvidia' else 'groups Open Philanthropy funded')
+        who = 'Anthropic' if side == 'anthropic' else ('Nvidia' if side == 'nvidia' else 'the groups this post follows')
         out.append(ev(d, 'anth' if side == 'anthropic' else side, 'doc', ANTH if side == 'anthropic' else NV,
                       '%s Q%s report%s' % (q[0], q[1][-1], 's' if len(uu) > 1 else ''),
                       '%d lobbying report%s filed for %s for %s %s name%s the %s.' % (len(uu), 's' if len(uu) > 1 else '', who, q[1], q[0],
@@ -124,7 +124,9 @@ def stream_events(unit):
             # reader 3 (Nov 30): name the person and the committee; quote Buchanan's phrase whole, no ellipsis hiding words
             if unit == 'crawford':
                 assert 'an outside advisor to AI and cybersecurity companies, such as Anthropic' in r['words'] and 'Intelligence Committee' in r['words']
-            lab = {'mast': 'Roundtable with Anthropic’s chief', 'moolenaar': 'Anthropic co-founder Jack Clark testifies',
+            if unit == 'mast':
+                assert 'Dario Amodei' in r['words']
+            lab = {'mast': 'Roundtable with Anthropic CEO Dario Amodei', 'moolenaar': 'Anthropic co-founder Jack Clark testifies',
                    'crawford': 'Ben Buchanan, who advises companies “such as Anthropic”, testifies'}[unit]   # full phrase on card 15 (look, Nov 30: the long label ran off the card)
             txt = {'mast': 'He hosts a closed roundtable of his committee with Anthropic’s chief executive, Dario Amodei.',
                    'moolenaar': 'Anthropic’s co-founder Jack Clark testifies to his committee, with him presiding.',
