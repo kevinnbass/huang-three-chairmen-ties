@@ -23,7 +23,7 @@ POST = [
     # the givers who gave to more than one chairman, right after the rivals: it answers the lead at once and needs nothing from
     # card 4 (readers 4, 5, 6 each asked for it earlier; DESIGN_NOTE round 7)
     ('givers', 'all', 'Two people gave to all three'),
-    ('circle', 'all', 'Who is who: Open Philanthropy’s groups, and five people on both sides'),   # reader 15 #19 (round 16): follows card 5's headline   # reader 14 #4 (round 15): matches card 5's headline   # reader 10 #14; reader 12 #8: introduce Open Philanthropy
+    ('circle', 'all', 'Who is who: Open Philanthropy’s groups, and five people in both circles'),   # reader 15 #19 (round 16): follows card 5's headline   # reader 14 #4 (round 15): matches card 5's headline   # reader 10 #14; reader 12 #8: introduce Open Philanthropy
     # DESIGN_NOTE round 8: who paid folds into the ads card as a panel, so Crawford can have two cards and the post stays at 20
     ('the_ads', 'all', 'The ads, and who paid for them'),
     # each chairman in the same order (reader 1, Nov 30): his gifts in order, his bills and the lobbying, his committee, its people
@@ -158,6 +158,36 @@ def rules_hold(texts, ant, nvt, per=None):
                 assert usd(n_u) not in s or usd(a_u) in s, '%s: %s printed without %s in the same sentence: "%s"' % (tag, usd(n_u), usd(a_u), s[:160])
 
 
+# DESIGN_NOTE round 18 rule 1 (story reader 17 #3): "his own bill" beside a lobbying report only where a report named his bill by its
+# own number in a quarter ending on or after he introduced it. Crawford's one report named the Senate's bill (S. 4615) for a quarter that
+# ended before his House bill (H.R. 9624, Jul 9, 2026); the card had called it "Crawford's own bill".
+OWN_BILL = r'(?<!counterpart of )\b(his|Mast’s|Moolenaar’s|Crawford’s) own bill\b'
+
+
+def own_bill_units():
+    import data as D
+    ok = set()
+    for r in D.rows('lobbying', 'reports_naming_bills', status='found'):
+        pe = r['period'].split(' to ')[-1]
+        if r['role'] == 'sponsor' and r['how_named'] == 'own number' and pe >= r['role_date']:
+            ok.add(r['unit'])
+    return ok
+
+
+def own_bill_hold(texts, ok):
+    import re
+    names = {'Mast’s': 'mast', 'Moolenaar’s': 'moolenaar', 'Crawford’s': 'crawford'}
+    for tag, txt in texts.items():
+        for s in _sentences(txt):
+            # a report and "his own bill" in one clause, the report naming it (a chart legend listing both is not a claim)
+            for m in re.finditer(r'\breports?\b[^.;:]{0,80}\b(?:names?|named|naming)\b[^.;:]{0,60}?' + OWN_BILL + '|' + OWN_BILL.replace('(his|', '(?P<w2>his|')
+                                 + r'[^.;:]{0,40}\b(?:named|cited)\b[^.;:]{0,40}\breports?\b', s, re.I):
+                who = m.group(1) or m.group('w2')
+                u = names.get(who) or tag.rsplit('-', 1)[-1]
+                assert u in ok, '%s: "%s" ties a report to %s own bill; no report names it by its own number in a quarter after he introduced it: "%s"' % (
+                    tag, m.group(0)[:120], u, s[:160])
+
+
 def check_rules(made):
     import cards_money2 as M2
     from kit import usd
@@ -178,6 +208,24 @@ def check_rules(made):
     rules_hold({'control clean': 'With AnthroPAC: %s; Nvidia’s side, counted the same way: %s (card 19).' % (usd(ant), usd(nvt))}, ant, nvt, per)
     rules_hold({'control clean one-mast': 'Anthropic’s side comes to %s for him; Nvidia’s side, to %s.' % (usd(per['mast'][0]), usd(per['mast'][1]))}, ant, nvt, per)
     rules_hold({os.path.basename(f)[:-5]: visible_text(f) for f in made}, ant, nvt, per)
+    ok = own_bill_units()
+    assert ok == {'mast', 'moolenaar'}, ok
+    try:
+        own_bill_hold({'control-crawford': 'One Anthropic lobbying report named Crawford’s own bill, and no witness came from either company.'}, ok)
+    except AssertionError:
+        pass
+    else:
+        sys.exit('check_rules: the control "own bill" (Crawford) was not refused')
+    for name, txt in (('crawford-b', 'Crawford’s own bill was named in one Anthropic report.'),):
+        try:
+            own_bill_hold({'control-' + name: txt}, ok)
+        except AssertionError:
+            continue
+        sys.exit('check_rules: the control "own bill" (%s) was not refused' % name)
+    own_bill_hold({'control-mast': 'Anthropic’s reports named his own bill in 14 quarters.',
+                   'control-crawford3': 'vote in his own committee for his own bill; Anthropic lobbying reports naming his bills',
+                   'control-crawford2': 'Senate counterpart of his own bill: S. 4615 (one report).'}, ok)
+    own_bill_hold({os.path.basename(f)[:-5]: visible_text(f) for f in made}, ok)
 
 
 # DESIGN_NOTE round 14: a statement is printed in its speaker's words. Every span a card prints inside curly quotation marks must be

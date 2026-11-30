@@ -262,13 +262,17 @@ def in_order(u, ctx):
     # with its distance, computed (Crawford: AnthroPAC's $1,000 two days before his bill; an employee's $3,500 the day after Buchanan)
     near_note = (near_rest + _near_gifts(u, money, evs, a, b, ctx.get('where', {}))).strip()
     # reader 7 #21 (Nov 30): the AI OVERWATCH Act is named here before its own card explains it: say what it does, from its bill row
-    ow_txt = 'his AI OVERWATCH Act, a bill to license exports of advanced AI chips (card %d; ' % ctx.get('where', {}).get(('bill_lobbying', u), 8)
+    # story reader 17 #23 (round 18): the date in the sentence, the card pointer alone in the brackets
+    ow_card = ctx.get('where', {}).get(('bill_lobbying', u), 8)
     for _which in ('deck', 'note'):
         _s = deck if _which == 'deck' else near_note
-        if 'the AI OVERWATCH Act (' in _s:
+        if re.search(r'the AI OVERWATCH Act \([^)]+\)', _s):
             ow = D.one('lobbying', 'bills', row_id='LB-BL031')
             assert ow['unit'] == u and 'licence before certain integrated circuits (advanced AI chips) are exported' in ow['words']
-            _s = _s.replace('the AI OVERWATCH Act (', ow_txt, 1)
+            _s = re.sub(r'the AI OVERWATCH Act \(([^)]+)\)', lambda m: 'his AI OVERWATCH Act on %s, a bill to license exports of advanced AI chips (card %d),'
+                        % (m.group(1), ow_card), _s, count=1)
+            for _p in '.;)':      # the appositive's closing comma, unless the sentence or clause ends there
+                _s = _s.replace('(card %d),%s' % (ow_card, _p), '(card %d)%s' % (ow_card, _p))
             if _which == 'deck':
                 deck = _s
             else:
@@ -354,8 +358,9 @@ def _clause(e, u=None, where=None):
             # reader 10 #8 (Nov 30): introduced once, here, with the title the witness list gives him (card 16 points back)
             assert 'listed as "Dmitri Alperovitch Assistant Professor, Johns Hopkins School of Advanced International Studies"' in rb[0]['words']
             # reader 15 #20 (round 16): his spelling, said once where his words first appear (the post's own word is "adviser")
+            # story reader 17 #13 (round 18): the aside on his spelling is dropped; the quotation shows it
             who = ('Ben Buchanan, listed as an assistant professor at Johns Hopkins, who calls himself “an outside advisor to AI and '
-                   'cybersecurity companies, such as Anthropic” (he spells it “advisor”),')   # reader 16 #15 (round 17): an aside a reader can decode
+                   'cybersecurity companies, such as Anthropic”,')
         return '%s testified at his committee (%s)' % (who, when)
     if e['tag'] == 'ownletter':
         return 'he and his committee’s senior minority member wrote to Huang (%s)' % when
@@ -376,7 +381,7 @@ def _clause(e, u=None, where=None):
 NEAR_DAYS = 3      # "within a few days" (DESIGN_NOTE round 11)
 
 
-def _short(e):
+def _short(e, u=None):
     """A short past-tense phrase for a drawn event, for the near-gift sentence."""
     lab = e['label']
     if e['tag'] == 'bill':
@@ -398,6 +403,16 @@ def _short(e):
     if e['tag'] == 'lobbying':
         qy, qn = re.match(r'(\d{4}) Q(\d) report', lab).groups()
         span = {'1': 'Jan.–Mar.', '2': 'Apr.–June', '3': 'July–Sept.', '4': 'Oct.–Dec.'}[qn]
+        # DESIGN_NOTE round 18 (story reader 17 #4, number reader 17): the report names its own bill, from the rows of the report posted
+        # first that quarter, so no later clause can bind it to another bill
+        if u:
+            first = [r for r in D.rows('lobbying', 'reports_naming_bills', unit=u, side='anthropic', status='found')
+                     if r['year'] == qy and r['quarter'][-1] == qn and r['posted'][:10] == e['date']]
+            assert first, (u, lab, e['date'])
+            names = sorted({r['bill_title'].replace(' of 2025', '') for r in first})
+            nm = ' and the '.join(names)
+            return ('a lobbying report for Anthropic naming the %s, the first of its reports for %s %s to name a bill of his, was posted'
+                    % (nm, span, qy))
         return 'the first of Anthropic’s lobbying reports for %s %s that name a bill of his was posted' % (span, qy)
     if e['tag'] == 'event' and re.match(r'Anthropic gives (the group|it) \$\d+M', lab):
         # a noun phrase (the banned-phrase check refuses "Anthropic gave", which elsewhere counted employees' money as the company's)
@@ -423,20 +438,22 @@ def _near_gifts(u, money, evs, a, b, where):
             gap = M.days_between(min(d, e['date']), max(d, e['date'])) - 1
             if gap <= NEAR_DAYS:
                 rel = 'the same day as' if gap == 0 else '%s %s' % ('a day' if gap == 1 else '%s days' % word_n(gap), 'after' if e['date'] < d else 'before')
-                near.append('%s %s' % (rel, _short(e)) if gap == 0 else '%s %s' % (rel, _short(e)))
+                near.append((rel, _short(e, u), dfmt(e['date'], False)))
         if near:
-            # round 17 look: four events near one gift read as a chain of "and"s; a list
-            lst = near[0] if len(near) == 1 else (', '.join(near[:-1]) + (', and ' if len(near) > 2 else ' and ') + near[-1])
-            parts.append('%s %s (%s), %s' % (who[k], usd(v), dfmt(d), lst))
-    word_head = 'One gift falls' if len(parts) == 1 else '%s gifts fall' % word_n(len(parts)).capitalize()
+            # DESIGN_NOTE round 18 (story reader 17 #4): one sentence per gift; each event its own clause with its own date, in date order,
+            # every bill named (no "that bill", which bound a report's bill to the committee's vote on another)
+            if len(near) == 1:
+                rel, ph, dd = near[0]
+                parts.append('%s %s (%s) came %s %s (%s).' % (who[k], usd(v), dfmt(d), rel, ph, dd))
+            else:
+                parts.append('%s %s (%s) came within %s days of %s events drawn here: %s.' % (
+                    who[k], usd(v), dfmt(d), word_n(NEAR_DAYS), word_n(len(near)), '; '.join('%s (%s)' % (ph, dd) for _, ph, dd in near)))
     if not parts:
         return ' No gift drawn here falls within %s days of an event drawn here.' % word_n(NEAR_DAYS)
-    # a bill named twice in the sentence: the second time, "that bill"
-    for nm in sorted(set(re.findall(r'the [A-Z][\w ]+? Act', ' '.join(parts)))):
-        txt = '; '.join(parts)
-        i = txt.find(nm)
-        parts = [(txt[:i + len(nm)] + txt[i + len(nm):].replace(nm, 'that bill'))]
-    return ' %s within %s days of an event drawn here: %s.' % (word_head, word_n(NEAR_DAYS), '; '.join(parts))
+    word_head = 'One gift falls' if len(parts) == 1 else '%s gifts fall' % word_n(len(parts)).capitalize()
+    out = ' %s within %s days of an event drawn here. %s' % (word_head, word_n(NEAR_DAYS), ' '.join(p[0].upper() + p[1:] for p in parts))
+    assert 'that bill' not in out, out
+    return out
 
 
 def _near(evs, a, b, u=None, where=None):

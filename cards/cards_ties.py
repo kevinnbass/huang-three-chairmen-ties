@@ -241,9 +241,11 @@ assert set(re.findall(r"'([^']+)':", _kg)) == _KEY_EXPECTED, 'the key changed: u
 CNAS_BOX = 'Center for a New American Security (CNAS)'
 # round 14 (reader 13 #5, #22): the list moves to card 20 (the scope of every "none from the policy groups" negative stays stated);
 # Horizon gets its full name at this first mention
-FOLLOWED = ('The policy groups this post follows, each funded by Open Philanthropy or its related foundation, Good Ventures: CNAS, the Carnegie '
+# story reader 17 #9 (round 18): card 9 cites "the nine named on card 5": the number is printed with the list, computed
+N_FOLLOWED = len(_KEY_EXPECTED - {'Open Philanthropy'}) + 1
+FOLLOWED = ('The %s policy groups this post follows, each funded by Open Philanthropy or its related foundation, Good Ventures: CNAS, the Carnegie '
             'Endowment for International Peace, the Foundation for American Innovation (FAI), ARI and CRI, the Horizon Institute for Public '
-            'Service, the Institute for Progress, the Center for AI Safety and the Future of Life Institute.')
+            'Service, the Institute for Progress, the Center for AI Safety and the Future of Life Institute.' % _nw(N_FOLLOWED))
 # reader 5 #8, #9 (Nov 30): the deck says the set in one sentence; card 4 carries the full list as a small line; Public First Action is
 # on Anthropic's side, not among the groups
 FOLLOWED_SHORT = ('Each line is a role or a payment on record, not a sign of anyone acting for another. Left: Open Philanthropy (now '
@@ -252,7 +254,6 @@ FOLLOWED_SHORT = ('Each line is a role or a payment on record, not a sign of any
 assert all(g in FOLLOWED for g in _KEY_EXPECTED - {'Horizon Institute', 'Center for a New American Security', 'Americans for Responsible Innovation'})
 assert 'Horizon Institute' in FOLLOWED and 'Center for a New American Security' in CNAS_BOX   # ARI: C.GLOSS_LONG['ari'] in the deck
 # round 17: how many groups card 5 names (the key without the funder itself, plus ARI's sister CRI), for card 9's definition
-N_FOLLOWED = len(_KEY_EXPECTED - {'Open Philanthropy'}) + 1
 _fl = re.split(r', | and ', FOLLOWED.split(': ', 1)[1].rstrip('.'))
 assert 'ARI and CRI' in FOLLOWED and len(_fl) == N_FOLLOWED, _fl
 
@@ -553,7 +554,7 @@ def circle(u, ctx):
 
     leg = legend([(_sw(NET_T, NET), 'Open Philanthropy and the policy groups it funds'),
                   (_sw(ANTH_T, ANTH), 'Anthropic, its trust, and the group it funds'),
-                  ('<svg width="18" height="10" style="display:inline-block;vertical-align:-1.5px"><rect x="1" y="1" width="16" height="8" rx="4" fill="#FFF" stroke="%s"/></svg>' % INK2, 'a person with a role or a stake on each side'),
+                  ('<svg width="18" height="10" style="display:inline-block;vertical-align:-1.5px"><rect x="1" y="1" width="16" height="8" rx="4" fill="#FFF" stroke="%s"/></svg>' % INK2, 'a person with a role or a stake in both circles'),
                   ('<svg width="16" height="10" style="display:inline-block;vertical-align:-1.5px"><line x1="0" y1="5" x2="11" y2="5" stroke="%s" stroke-width="1.6"/>%s</svg>' % (NET, _arrow(15, 5, 'right', NET, 3.2)), 'money given'),
                   ('<svg width="16" height="10" style="display:inline-block;vertical-align:-1.5px"><line x1="0" y1="5" x2="11" y2="5" stroke="%s" stroke-width="1.6"/>%s</svg>' % (ANTH, _arrow(15, 5, 'right', ANTH, 3.2)), 'Anthropic’s money to the group'),
                   ('<svg width="16" height="10" style="display:inline-block;vertical-align:-1.5px"><line x1="0" y1="5" x2="16" y2="5" stroke="%s" stroke-width="1.6" stroke-dasharray="3 2.2"/></svg>' % ANTH, 'the trust’s say over the board')])
@@ -574,7 +575,9 @@ def circle(u, ctx):
     assert [r[0] for r in rungs['low']] == ['Brad Carson'] and 'Public First Action' in rungs['low'][0][2]
     # reader 16 #10 (round 17): Moskovitz's tie to Anthropic is an investment, not a role: "a role or a stake"
     assert 'invested in Anthropic' in ''.join(x[2] for x in rungs['top'] if x[0] == 'Dustin Moskovitz') if 'top' in rungs else True
-    hl = ('%s people have had a role or a stake on both sides: at Open Philanthropy or groups it funds, and at Anthropic, its trust or '
+    # story reader 17 #5 (round 18; reader 16 #10 too): card 3's "two sides" are Anthropic and Nvidia, so "both sides" here read as those;
+    # the two circles are named instead
+    hl = ('%s people have had a role or a stake both at Open Philanthropy or groups it funds and at Anthropic, its trust or '
           'Public First Action' % _nw(npeople, True))
     rel = K('AK-KEY-op-related')['words']
     assert 'Open Philanthropy Action Fund' in rel and 'Cari Tuna is president of it and of the Action Fund' in rel
@@ -821,7 +824,7 @@ def committee(u, ctx):
         rt_note = ('<div class="note">The %d listings since Jan. 2025: %d at its %d events and %d at a separate closed roundtable of %s, not the one '
                    'with Amodei.</div>') % (n, nlist, nev, n - nlist, dfmt(rt_list))
         # reader 8 #22 (Nov 30): the feed's dot colours get a key
-        body = ('<div class="box"><ul class="feed">%s</ul><div class="cap" style="margin-top:5px">Dot: orange, Anthropic; grey, Nvidia; purple, '
+        body = ('<div class="box"><ul class="feed">%s</ul><div class="cap" style="margin-top:5px">Dot: orange, Anthropic; grey ring, Nvidia; purple, '
                 'a policy group Open Philanthropy funds.</div></div>' % li + block + rt_note + ppl)
     elif u == 'moolenaar':
         h = _cone('testimony', row_id='TS-moolenaar-clark-hearing')
@@ -978,6 +981,11 @@ def people(u, ctx):
         hzn = _cone('people', row_id='PP-moolenaar-horizon-gardner')
         web_iso = _iso_from_words(_re(r'webinar of (\w+ \d+, \d{4})', khan['words']))
         assert 'Distinguished Fellow at the Institute for Progress' in khan['quote']
+        lk = [l for l in open(os.path.join(D.ROWS_ROOT, os.path.dirname(D.STREAMS['committees']), 'raw', 'links.tsv'), encoding='utf-8')
+              if l.startswith('LK-ARI-DORSHOW\t')]
+        assert len(lk) == 1 and 'LK-ARI-DORSHOW' in dor['locator'], dor['locator']
+        ari_read = lk[0].split('\t')[4][:10]
+        assert ari_read == '2026-11-30', ari_read
         im = re.search(r'paid intern of the committee \((\d{4}-\d\d-\d\d) to (\d{4}-\d\d-\d\d), marked (\w+)\)', dor['words'])
         i0, i1, iside = im.groups()
         rel = _iso_from_words(_re(r'release of (\w+ \d+, \d{4})', har['words']))
@@ -989,12 +997,15 @@ def people(u, ctx):
             dict(title='Saif M. Khan', segs=[(khan['date'], khan['end_date'], 'solid', INK)], points=[(web_iso, 'tick', NET)],
                  cap='Senior Advisor to the committee, %s to %s. An event page for %s calls him a Distinguished Fellow at the Institute for Progress.' % (
                      dfmt(khan['date']), dfmt(khan['end_date']), dfmt(web_iso))),
-            dict(title=_re(r'a policy analyst, (Aaron \w+),', dor['words']), segs=[(i0, i1, 'light', INK), (dor['date'], dor['end_date'], 'solid', INK), (dor['end_date'], '2026-11-30', 'ghost', NET)],
+            # story reader 17 #14 (round 18): a bar from the day his committee post ended read as his start at ARI; the record is only that
+            # ARI's team page lists him when it was read (row LK-ARI-DORSHOW, fetched Nov 30, 2026): one open mark on that day
+            dict(title=_re(r'a policy analyst, (Aaron \w+),', dor['words']), segs=[(i0, i1, 'light', INK), (dor['date'], dor['end_date'], 'solid', INK)],
+                 points=[(ari_read, 'tick_open', NET)],
                  # reader 11 #20 (Nov 30): "minority" read as Moolenaar's own staff: say what the minority side is
                  # reader 16 #5 (round 17): the pay records mark only the internship's side; say so of the later post
-                 cap='Paid intern of the committee’s %s, %s to %s; Policy Assistant, %s to %s (the pay records do not mark this post’s side). Now a policy analyst at ARI; when he joined is not in the records.' % (
+                 cap='Paid intern of the committee’s %s, %s to %s; Policy Assistant, %s to %s (the pay records do not mark this post’s side). Now a policy analyst at ARI (its team page, read %s); when he joined is not in the records.' % (
                      ('minority staff (staff of the party that does not hold the chair)' if iside == 'minority' else iside),   # reader 12 #19
-                     dfmt(i0, False), dfmt(i1), dfmt(dor['date']), dfmt(dor['end_date']))),
+                     dfmt(i0, False), dfmt(i1), dfmt(dor['date']), dfmt(dor['end_date']), dfmt(ari_read))),
             dict(title='Isaac Harris', segs=[(har['date'], har['end_date'], 'solid', INK)], points=[(rel, 'tick', NET)],
                  cap='Committee staff, %s to %s. On %s the Center for AI Safety named him to lead its new %s.' % (
                      dfmt(har['date']), dfmt(har['end_date']), dfmt(rel), institute)),
@@ -1008,13 +1019,14 @@ def people(u, ctx):
             _m(hzp['usd']), _my(hzp['date']))
         leg = legend([(_sw(INK), 'paid by the committee (House pay records)'), ('<svg width="10" height="10" style="display:inline-block;vertical-align:-1.5px"><rect x="0.6" y="0.6" width="8.8" height="8.8" rx="1.5" fill="%s" fill-opacity="0.3" stroke="%s" stroke-width="0.9"/></svg>' % (INK, INK), 'as a paid intern'),
                       (legend_icon('tick', NET), 'dated role at a funded group'),
-                      (_sw(NET, kind='hatch'), 'Horizon fellow (years only)'), (_sw('#FFFFFF', NET, dash=True), 'at the group later, start not dated')])
+                      (_sw(NET, kind='hatch'), 'Horizon fellow (years only)'), (legend_icon('tick_open', NET), 'listed at a funded group when its page was read; start not dated')])
         # reader 9 #7 (Nov 30): one of the four groups (Horizon) was paid by Good Ventures, not by Open Philanthropy (hz0 is a 'none' row)
         # reader 16 #5 (round 17): "link" read as a channel; the record is posts held at both
         assert dor['words'].count('marked ') == 1 and 'as POLICY ASSISTANT from' in dor['words']
         hl = ('%s people have held posts both at Moolenaar’s committee and at groups funded by Open Philanthropy or its related foundation, '
               'Good Ventures' % _nw(len(rows), True))
-        deck = 'Two held both roles at once; two moved from the committee to such groups. A job on record is not a record of what anyone did in it.'
+        # story reader 17 #14 (round 18): "moved" read as a direct step; Dorshow's start at ARI is not dated
+        deck = 'Two held both roles at once; two later held posts at such groups. A job on record is not a record of what anyone did in it.'
         body = '<div class="box chart">%s%s</div><div class="note">%s</div>' % (svg, leg, e(fund))
         src = 'Sources: the House’s statements of disbursements; a Georgetown University event page (cset.georgetown.edu), ARI’s team page, the Center for AI Safety’s release, Horizon’s fellows page; Open Philanthropy’s grants index; Good Ventures’ tax return.'
     elif u == 'mast':
@@ -1514,7 +1526,7 @@ def meets(u, ctx):
     deck = ('Anthropic’s chief executive met Mast’s committee and a co-founder, Jack Clark, testified at Moolenaar’s; at Crawford’s, Ben Buchanan '
             'calls himself “an outside advisor to AI and cybersecurity companies, such as Anthropic” (card %d). ARI’s PAC '
             'gave to all three too. The other ties split: ARI’s letter, the ads and people tied to the groups involve Mast and Moolenaar, not Crawford. '
-            'Each row is the same check for all three; a dash means checked, none found; a question mark, the record cannot tell.'
+            'Each row is the same check for all three.'   # story reader 17 #22 (round 18): the dash and "?" are keyed once, under the table
             % ctx.get('where', {}).get(('in_order', 'crawford'), 14))
     # reader 7 #12 (Nov 30): the lobbying row's counts overlap; do not let a reader add them
     S = {}

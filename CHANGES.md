@@ -536,7 +536,21 @@ release of Dec 19, 2025 already listed ARI as a supporter of Mast's bill.
 - **After the sixteenth readings, a gap filled:** the posts card now states the result of the second X search: none of the five
   accounts named ARI by full name, short name or handle, or its president; the same words find the one ARI repost by
   Moolenaar's committee account. The closing card's counts rise by the three new records (2,791; X's API 348).
-- **Seventeenth readings** of the cards as changed are owed and follow this version.
+- **Seventeenth readings** (a story reader and a number reader, both on all 20 cards; each found both faults planted in its
+  copy). The story reader found a real major, the first since the thirteenth readings. An eighteenth round:
+  - Crawford's bills card had said "One Anthropic lobbying report named Crawford's own bill". That report (April to June 2026)
+    named the Senate's intelligence authorization, S. 4615, before Crawford introduced the House bill, H.R. 9624, on July 9.
+    The card now says so, and its headline is the one finding the record states most directly: none of the 82 witness listings
+    at his committee came from Anthropic, Nvidia or a group Open Philanthropy funds. A new build check refuses "his own bill"
+    for a report unless it named that bill by its own number in a quarter ending on or after its introduction.
+  - The card had also said both companies' lobbyists "each named the four chip bills he cosponsors"; Nvidia's reports name
+    three of them (never the MATCH Act). It now says "one or more of the four", and that Nvidia's never named the MATCH Act.
+  - Crawford's gift card tied the first such lobbying report (July 19, naming the AI OVERWATCH Act) to his committee's approval
+    of a different bill with "that bill". Each event now names its own bill and date; the builder refuses "that bill".
+  - The Moolenaar bills card quotes ARI's reposted post in its own words (national security experts "are calling on Congress");
+    the closing card counts the four records read from news relays as news reports (34); the who-is-who card prints "the nine
+    policy groups" and names both circles instead of "both sides"; smaller fixes on ten other cards.
+- **Eighteenth readings** of the cards as changed are owed and follow this version.
 
 ## Second correction of Nov 24, 2026: the Carnegie Endowment's awards, read again from the funder's grants index
 

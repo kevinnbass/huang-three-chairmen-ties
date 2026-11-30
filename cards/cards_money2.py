@@ -1178,7 +1178,11 @@ def not_shown(u, ctx):
 
 # ================================================================== 6. sources
 _PRESS = ('nytimes.com', 'techspot.com', 'fortune.com', 'nbcnews.com', 'reuters.com', 'axios.com', 'abcnews', 'missionlocal', 'theregister',
-          'datacenterdynamics.com', 'cnbc.com', 'apnews.com', 'semafor.com', 'politico.com', 'bloomberg.com', 'wsj.com', 'washingtonpost.com')
+          'datacenterdynamics.com', 'cnbc.com', 'apnews.com', 'semafor.com', 'politico.com', 'bloomberg.com', 'wsj.com', 'washingtonpost.com',
+          # number reader 17 (round 18): sites that carry a news agency's or outlet's report (Axios on Yahoo Finance, AP on Global News,
+          # Reuters on innoparkit and financetime); the rows read them for the report, so they count as news reports
+          'finance.yahoo.com', 'globalnews.ca', 'innoparkit.com', 'financetime.org')
+RELAY_ROWS = ('AK-FU-05', 'ST-anthropic-iti-20260908', 'SU-20261117-ap', 'SU-202611-mast-spokesperson')
 _ORGS = ('anthropic.com', 'publicfirstaction.us', 'horizonpublicservice.org', 'ari.us', 'cset.georgetown.edu', 'safe.ai', 'ifp.org',
          'cnas.org', 'majorityleader.gov')
 SOURCES = [
@@ -1236,6 +1240,13 @@ def _followed():
     return CT.FOLLOWED
 
 
+def _n_followed():
+    import cards_ties as CT
+    w = CT._nw(CT.N_FOLLOWED)
+    assert CT.FOLLOWED.startswith('The %s policy groups' % w), CT.FOLLOWED[:40]
+    return w
+
+
 def closing(u, ctx):
     items = _next_dates('all')
     read = '2026-11-30'
@@ -1278,6 +1289,9 @@ def closing(u, ctx):
                 'FCC': 'station files', 'ADS': 'Google’s ads report', 'IRS': 'Form 990s', 'GRANT': 'Open Philanthropy’s grants',
                 'SEC': 'filings, prospectus', 'X': 'X’s API', 'PRESS': 'news reports', 'ORGS': 'the groups’ own pages'}
     allr = _all_rows()
+    _press = [x for x in SOURCES if x[0] == 'PRESS'][0][3]
+    _rel = [r for r in allr if r['row_id'] in RELAY_ROWS]
+    assert len(_rel) == len(RELAY_ROWS) and all(_press((r.get('src') or '') + ' ' + (r.get('locator') or '')) for r in _rel), [r['row_id'] for r in _rel]
     chips = []
     # reader 7 #29 (Nov 30): the chips did not add up to the heading's count; say how many rows rest on none of the listed groups (other
     # rows, filing deadlines, saved readings, other pages: checked, not all are other rows)
@@ -1300,7 +1314,10 @@ def closing(u, ctx):
              '<div class="cap" style="margin:7px 2px 0;font-size:10.6px">%s</div>'
              '<div class="m2repo" style="margin-top:8px;padding:7px 11px 8px"><div class="k" style="font-size:8px">Data, code and the one command that rebuilds it all</div>'
              '<div class="u" style="margin-top:3px;font-size:11.2px">github.com/kevinnbass/huang-three-chairmen-ties</div>'
-             '<code style="margin-top:5px;font-size:10.6px;padding:4px 8px">python3 scripts/build_all.py</code></div></div>') % ('{:,}'.format(len(allr)), '{:,}'.format(n_other), C.word_n(len(SOURCES)), ''.join(chips), e(_followed())))
+             '<code style="margin-top:5px;font-size:10.6px;padding:4px 8px">python3 scripts/build_all.py</code></div></div>') % ('{:,}'.format(len(allr)), '{:,}'.format(n_other), C.word_n(len(SOURCES)), ''.join(chips),
+                 # readers 16 #20 and 17 #9 (round 18): the list is card 5's; here a pointer, with the number card 5 prints
+                 e('The policy groups this post follows are the %s named on card %d, each funded by Open Philanthropy or its related '
+                   'foundation, Good Ventures.' % (_n_followed(), ctx.get('where', {}).get(('circle', 'all'), 5)))))
     return C.card(ctx, 'Not shown, still to come, sources', hl, body, deck, nxt=ctx.get('nxt'),
                   src='Sources: the records listed; FEC and lobbying-disclosure deadlines.')
 
