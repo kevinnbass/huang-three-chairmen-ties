@@ -606,8 +606,8 @@ def every_side_three(u, ctx):
             h.append('<div class="r"></div>')
     h.append('</div>')
     deck = ('%s of the first is the employees’ own money; none of the second came from Nvidia’s employees or its PAC. Each row is one kind '
-            'of money, the same test for each side; bars compare the three within a row; in brackets, only lobbyists the firm named for that '
-            'client.' % usd(three['usd']))
+            'of money, the same test for each side; bars compare the three within a row; in brackets and in the bar’s darker part, only '
+            'lobbyists the firm named for that client.' % usd(three['usd']))
     ld = D.rows('money', 'lobbyist_gifts', kind='lobbyist_total', side='other')
     pub = {r['status'] for r in ld}
     assert len(pub) == 1
@@ -615,8 +615,12 @@ def every_side_three(u, ctx):
     both = [g for g, r in lists.items() if r['lists_nvidia'] == 'yes' and r['lists_anthropic'] == 'yes']
     pre = D.rows('money', 'employee_gifts', kind='employee_gift_before_2025', status='none')
     assert len(pre) == len(UNITS)
+    # reader 2 (Nov 30): spell out SIA and ITI, from the trade groups' rows
+    tw = ' '.join(r['words'] for r in D.rows('money', 'trade_pacs'))
+    assert 'Semiconductor Industry Association' in tw and 'Information Technology Industry Council' in tw
     note = ('FEC reports through Oct. 14, 2026 (no employee gift to the three before 2025). Lobbyists’ reports Jan. 2024 to June 2026; '
-            'the rest public %s. %s, which lists both companies, gave nothing.') % (
+            'the rest public %s. SIA: the Semiconductor Industry Association; ITI: the Information Technology Industry Council. %s, which lists '
+            'both companies, gave nothing.') % (
         dfmt(pub.pop().split(':', 1)[1]), ' and '.join('TechNet' if g == 'technet' else g.upper() for g in both))
     body = '<div class="box" style="padding:8px 10px 6px">' + ''.join(h) + '<div class="note" style="margin:6px 2px 0">%s</div></div>' % note
     return C.card(ctx, 'Every side, same rules', hl, body, deck, nxt=ctx.get('nxt'),
@@ -652,8 +656,9 @@ def givers_svg(u, ppl, width=362):
     for i, p in enumerate(multi2):
         a, b = [k for k in UNITS if k in ppl[p]['to']]
         pos[p] = ((node[a][0] + node[b][0]) / 2, 24 + 30 * i)
-    slots = {'mast': [(22, 92), (50, 116), (22, 140), (58, 162), (26, 186)],
-             'moolenaar': [(width - 22, 92), (width - 50, 116), (width - 22, 140), (width - 58, 162)],
+    # leaves sit far enough in that their amount labels stay inside the panel (look, Nov 30: "$15,000" crossed its border)
+    slots = {'mast': [(50, 92), (76, 116), (50, 140), (84, 162), (54, 186)],
+             'moolenaar': [(width - 50, 92), (width - 76, 116), (width - 50, 140), (width - 84, 162)],
              'crawford': [(80, 234), (56, 210), (100, 206)]}
     for k in UNITS:
         for i, p in enumerate(single[k]):
@@ -729,8 +734,15 @@ def givers(u, ctx):
     wa = dfmt('%s-%02d-%02d' % (win.group(3), [m[:3] for m in MONTHS].index(win.group(1)[:3]) + 1, int(win.group(1).split()[1])), False)
     wb = dfmt('%s-%02d-%02d' % (win.group(3), [m[:3] for m in MONTHS].index(win.group(2)[:3]) + 1, int(win.group(2).split()[1])))
     if u == 'all':
-        deck = ('The three chairmen together got <b>%s from %s people</b> who gave Anthropic as employer, %s of it dated %s to %s. '
-                'Each dot is one person, without a name.') % (usd(three['usd']), three['people'], usd(three['window_usd']), wa, wb)
+        # reader 2 (Nov 30): split the window's sum so it meets the amounts of cards 7 and 10 (sums of the gift rows in the window)
+        w0, w1 = '%s-%02d-%02d' % (win.group(3), [m[:3] for m in MONTHS].index(win.group(1)[:3]) + 1, int(win.group(1).split()[1])), \
+                 '%s-%02d-%02d' % (win.group(3), [m[:3] for m in MONTHS].index(win.group(2)[:3]) + 1, int(win.group(2).split()[1]))
+        split = [(SHORT[k], sum(v for d, v, *_ in D.gifts(k) if w0 <= d <= w1)) for k in UNITS]
+        split = [(nm, v) for nm, v in split if v]
+        assert abs(sum(v for _, v in split) - D.num(three['window_usd'])) < 0.01
+        deck = ('The three chairmen together got <b>%s from %s people</b> who gave Anthropic as employer, %s of it dated %s to %s (%s). '
+                'Each dot is one person, without a name.') % (usd(three['usd']), three['people'], usd(three['window_usd']), wa, wb,
+                                                             ', '.join('%s %s' % (nm, usd(v)) for nm, v in split))
     else:
         deck = ('The three chairmen together: <b>%s from %s people</b>, %s of it dated %s to %s. %s gave to all three (%s); %s to %s and %s (%s).') % (
             usd(three['usd']), three['people'], usd(three['window_usd']), wa, wb,
@@ -1112,6 +1124,9 @@ def closing(u, ctx):
             '<div class="box" style="padding:8px 12px 2px"><div class="sec" style="margin-bottom:0">Not shown by any record</div><ul class="m2ns" style="font-size:10.2px">%s</ul></div>' % lis +
             '<div class="box" style="padding:8px 10px 6px"><div class="sec" style="margin-left:2px">Not yet public when the records were read, %s</div>' % dfmt(read) +
             timeline_svg(items, read) + '</div>' +
+            # reader 2 (Nov 30): a closing sentence before the sources
+            '<div class="who" style="margin:8px 2px 2px"><div class="role" style="font-size:11.6px;color:#141413">What the records show: who gave, '
+            'who lobbied and who ran ads, and when. What they do not show is why.</div></div>' +
             ('<div class="box" style="padding:8px 10px 9px"><div class="sec" style="margin-bottom:5px">Sources, and how many of the %s rows rest on each</div><div class="cap" style="margin:-2px 0 5px">A row can rest on several; some rest on other rows.</div><div class="m2ch">%s</div>'
              '<div class="m2repo" style="margin-top:8px;padding:7px 11px 8px"><div class="k" style="font-size:8px">Data, code and the one command that rebuilds it all</div>'
              '<div class="u" style="margin-top:3px;font-size:11.2px">github.com/kevinnbass/huang-three-chairmen-ties</div>'

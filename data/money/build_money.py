@@ -664,6 +664,14 @@ def build(out_dir):
                              route2_itpas2_candidates=len(itp_c), route2_itpas2_usd=usd(sum(money(x[14]) for x in itp if x[5] == '24K')),
                              routes_agree='yes' if len(itp_c) == len({x['cand'] for x in sep}) and abs(sum(money(x[14]) for x in itp if x[5] == '24K') - sum(x['amount'] for x in sep)) < 0.01 else 'NO',
                              sitting_members=len({x['member'] for x in a23 if x['member'] in bio_party})))
+    # the House split the lead card prints (number reader 2, Nov 30: it had no row of its own); added last so no row id moves
+    nz_house = [b for b in hb if house_tot[b] > 0.005]
+    O.add('base_rates', dict(row_id=rid('base_rates'), unit='all', kind='employee_base_rate_house', side='anthropic', end_date=LATEST_PERIOD_END,
+                             usd=usd(sum(house_tot[b] for b in nz_house)), status='found',
+                             words=(f"Of the {len(hb)} serving House members, {len(nz_house)} received a gift from someone who gave Anthropic as employer "
+                                    f"and {len(hb) - len(nz_house)} received nothing (counted rule; campaign reports through {LATEST_PERIOD_END}, joint fundraising committees included)."),
+                             src='raw/fec/all_members/counted_lines.tsv; raw/congress/roster_serving.csv', locator='counted rule; the House members of the roster',
+                             members=len(nz_house), serving=len(hb), received_nothing=len(hb) - len(nz_house)))
     for unit in ORDER:
         bio = UNITS[unit]['bioguide']
         ml = [x for x in ari if x['member'] == bio or x['cmte'] in {k['committee_id'] for k in unit_committees(unit)}]

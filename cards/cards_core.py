@@ -43,7 +43,8 @@ def in_order(u, ctx):
         elif e['tag'] == 'bill' and e['label'].startswith('Introduces'):
             cand.append((1, e['date'], '%s: he introduces %s' % (dfmt(e['date'], False), e['label'].split(' ', 1)[1]), INK))
         elif e['tag'] == 'vote' and u == 'mast' and '6875' in e['label']:
-            cand.append((2, e['date'], '%s: %s' % (dfmt(e['date'], False), e['label']), INK))
+            # the bill is named in the label before it (he introduces the AI OVERWATCH Act); the vote is his committee's
+            cand.append((2, e['date'], '%s: Foreign Affairs approves it, %s' % (dfmt(e['date'], False), e['label'].rsplit(', ', 1)[1]), INK))
     ads = [e for e in evs if e['tag'] == 'adrun']
     if ads:
         cand.append((3, ads[0]['date'], '%s: an ad praising him runs' % dfmt(ads[0]['date'], False), ANTH_D))
@@ -68,9 +69,9 @@ def in_order(u, ctx):
     if 'up' in kinds:
         items.append((legend_icon('up'), 'his bill' if u == 'mast' else 'a bill he backs'))
     if 'down' in kinds:
-        items.append((legend_icon('down'), 'committee vote on it'))
+        items.append((legend_icon('down'), 'Foreign Affairs vote on it'))
     if 'cross' in kinds:
-        items.append((legend_icon('cross'), {'mast': 'roundtable with Anthropic’s chief', 'moolenaar': 'Anthropic testimony', 'crawford': 'testimony by an Anthropic adviser'}[u]))
+        items.append((legend_icon('cross'), {'mast': 'roundtable with Anthropic’s chief', 'moolenaar': 'Anthropic testimony', 'crawford': 'testimony by an adviser to Anthropic, in his words'}[u]))
     if 'letter' in kinds:
         items.append((legend_icon('letter'), 'letter to Huang'))
     if 'doc' in kinds:
@@ -90,29 +91,60 @@ def in_order(u, ctx):
         who = 'The %s came from one person.' % usd(s)
     else:
         who = '%s gave in that window.' % ('All %d people' % npeople if people_w == npeople else '%d of the %d people' % (people_w, npeople))
-    deck = 'Every gift from people who listed Anthropic as employer, beside what he and Anthropic did. ' + who + ' ' + went(u)
+    # reader 2 (Nov 30): the AnthroPAC square had no amount until card 18
+    pac = D.rows('money', 'anthropac', unit=u, kind='anthropac_gift', status='found')
+    pac_txt = (' AnthroPAC, Anthropic’s own PAC, gave him %s.' % ' and '.join('%s on %s' % (usd(r['usd']), dfmt(r['date'])) for r in pac)) if pac else ''
+    # reader 2: the givers who explain the clusters come late in the post; each chairman's card points to them (card 19)
+    across = ''
+    gv = ctx.get('where', {}).get(('givers', 'all'))
+    if gv:
+        to = {}
+        for r in D.rows('money', 'employee_people', unit='three', kind='employee_person_across', status='found'):
+            to[r['person_id']] = re.search(r'to \d of the three \(([a-z, ]+)\)', r['words']).group(1).split(', ')
+            assert len(to[r['person_id']]) == int(r['chairmen'])
+        win = sorted({p for d, v, p, *_ in g if a <= d <= b})
+        assert all(p in to and u in to[p] for p in win)
+        multi = [p for p in win if len(to[p]) > 1]
+        name = lambda us: ' and '.join(D.WHO[x]['short'] for x in D.UNITS if x in us)
+        groups = collections.OrderedDict()
+        for p in sorted(multi, key=lambda p: -len(to[p])):
+            groups.setdefault(tuple(x for x in to[p] if x != u), []).append(p)
+        word = {1: 'One', 2: 'Two', 3: 'Three', 4: 'Four', 5: 'Five', 6: 'Six', 7: 'Seven'}
+        if multi and people_w == 1:
+            assert who.endswith(' came from one person.')
+            who = who[:-1] + ', who also gave to %s (card %d).' % (name(list(groups)[0]), gv)
+        elif multi:
+            parts = [('%s of them also gave to %s' if i == 0 else '%s more to %s') % (word[len(ps)] if i == 0 else word[len(ps)].lower(), name(o))
+                     for i, (o, ps) in enumerate(groups.items())]
+            across = ' %s (card %d).' % (', '.join(parts), gv)
+    deck = ('Every gift from people who listed Anthropic as employer, beside what he and Anthropic did. ' + who + across + ' '
+            + went(u, named=s if people_w == 1 else None) + pac_txt)
     body = '<div class="box chart">' + svg + leg + '</div>'
     return card(ctx, '%s: the gifts in order' % W['short'], hl, body, deck, nxt=ctx.get('nxt'))
 
 
-def went(u):
-    """Where the gifts went, from where_it_went.tsv and employee_totals.tsv (reader 1: say what a joint fundraising committee is)."""
+def went(u, named=None):
+    """Where the gifts went, from where_it_went.tsv and employee_totals.tsv (reader 1: say what a joint fundraising committee is).
+    named: the amount the sentence before named (reader 2: do not repeat it; 'It went to ...')."""
     t = D.total(u)
     rows = [r for r in D.rows('money', 'where_it_went', unit=u, kind='jfc_reach')]
     jfc_in = sum(D.num(r['usd']) for r in rows)
     names = sorted({re.search(r'given to ([A-Z][A-Z ]+?) by ', r['words']).group(1).title() for r in rows if r['usd']})
     assert len(names) <= 1, names
-    gloss = 'his joint fundraising committee%s (it raises money jointly and splits it among the committees it serves)' % (
-        ', %s,' % names[0] if names else '')
+    jfc = 'his joint fundraising committee' + (', %s' % names[0] if names else '')
+    gloss = 'A joint fundraising committee raises money and splits it among the committees it serves.'
     held = [r for r in rows if r['status'].startswith('not_public')]
     if held:
-        return ('The %s went to %s, which still held it on Oct. 14; where it goes is public on Dec. 4.'
-                % (usd(sum(D.num(r['usd']) for r in held)), gloss))
+        h = sum(D.num(r['usd']) for r in held)
+        due = dfmt(held[0]['status'].split(':', 1)[1])
+        assert all(r['status'] == held[0]['status'] for r in held)
+        subj = 'It' if named is not None and abs(named - h) < 0.005 else 'The %s' % usd(h)
+        return '%s went to %s, which still held it on Oct. 14; its next report, public from %s, will show where it goes. %s' % (subj, jfc, due, gloss)
     found = [r for r in rows if r['status'] == 'found']
     if found:
         reached = D.num(t['jfc_reached_own_committees_usd'])
-        return ('%s went through %s; %s of that reached his campaign and his PAC by Oct. 14.' % (usd(jfc_in), gloss, usd(reached)))
-    return 'All of it went straight to his campaign.'
+        return ('%s went through %s; %s of that reached his campaign and his PAC by Oct. 14. %s' % (usd(jfc_in), jfc, usd(reached), gloss))
+    return 'All %s went straight to his campaign.' % usd(t['usd'])
 
 
 # ------------------------------------------------------------------ the list card

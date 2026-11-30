@@ -9,8 +9,8 @@ in [`data/`](data/), and one command rebuilds every table, the figure, the cards
 result: see [Rebuild everything](#rebuild-everything). The fourth version corrects several statements of the third; each
 correction, and its cause, is in [`CHANGES.md`](CHANGES.md). Three independent audits read the third version. In the
 fourth, the rows are checked by script, and the cards have been read twice for their story and twice for their numbers
-(see [The audits](#the-audits)); the fixes the second readings asked for are not yet in this version, and
-[`CHANGES.md`](CHANGES.md) lists them. A tie is a record with a date. Nothing here says why anyone acted.
+(see [The audits](#the-audits)); the fixes both readings asked for are in this version, and a third reading of the cards
+as changed follows it. A tie is a record with a date. Nothing here says why anyone acted.
 
 ![The figure](figures/nv13-three-chairmen.png)
 
@@ -286,8 +286,8 @@ The 20 cards were read in two rounds, each time by readers new to them: Claude, 
 sessions given only the cards and the rows. In each round a story reader judged whether each card, and the post as a
 whole, reads clearly and fairly, and a number reader looked up the row behind every number printed (the committee vote
 tallies from page images of the vote records). Each reader's copy held two faults planted on purpose; all four readers
-found both of theirs. The first round's findings are worked into the cards; the second round's are listed in
-[`CHANGES.md`](CHANGES.md) and go into the next version. No reader from another maker has read the cards.
+found both of theirs. Both rounds' findings are worked into the cards, as [`CHANGES.md`](CHANGES.md) lists; a third
+round reads the cards as changed. No reader from another maker has read the cards.
 
 ## What is in this repository
 

@@ -4,7 +4,7 @@ Each event: dict(date, end, lane ('him' | 'anth' | 'nv' | 'net' | 'all'), shape,
 text (the list card's sentence), tag, src). Events from streams not yet done come from the published repo's events table and
 are marked interim=True; the final build refuses an interim event (build_cards.py --final).
 """
-import csv, os
+import csv, os, re
 import data as D
 from kit import INK, ANTH, ANTH_D, NET, NV, dfmt
 
@@ -16,14 +16,20 @@ def ev(date, lane, shape, fill, label, text, tag, src, end='', interim=False):
     return dict(date=date, end=end, lane=lane, shape=shape, fill=fill, label=label, text=text, tag=tag, src=src, interim=interim)
 
 
+def short_title(title):
+    """A bill's title without its year: 'GAIN AI Act of 2025' -> 'GAIN AI Act'; 'Intelligence Authorization Act for Fiscal Year 2027' ->
+    'Intelligence Authorization Act'."""
+    return re.sub(r' (of \d{4}|for Fiscal Year \d{4})$', '', title.strip())
+
+
 def bill_events(unit):
     out = []
     import money_cards as M
     for b in M.chip_bills(unit):
         role = b['role']
         verb = {'sponsor': 'Introduces', 'original cosponsor': 'Original cosponsor of', 'cosponsor': 'Cosponsors'}.get(role, role)
-        short = b['bill'] + (' (%s)' % b['title'] if b['title'] and len(b['title']) < 34 else '')
-        out.append(ev(b['role_date'], 'him', 'up', INK, '%s %s' % (verb.split(' of')[0], b['bill']),
+        # reader 2 (Nov 30): name the bill before its number
+        out.append(ev(b['role_date'], 'him', 'up', INK, '%s the %s (%s)' % (verb.split(' of')[0], short_title(b['title']), b['bill']),
                       '%s %s, the %s.' % (verb, b['bill'], b['title'].replace(' of 2025', '')), 'bill', 'lobbying/rows/bills.tsv ' + b['row_id']))
     return out
 
@@ -31,7 +37,8 @@ def bill_events(unit):
 def vote_events(unit):
     """Committee votes to report one of the member's chip bills (the bills a report for Anthropic or Nvidia names)."""
     import money_cards as M
-    mine = {b['bill'] for b in M.chip_bills(unit)}
+    titles = {b['bill']: b['title'] for b in M.chip_bills(unit)}
+    mine = set(titles)
     out, seen = [], set()
     for v in D.rows('lobbying', 'committee_actions', unit=unit, kind='committee_vote_record'):
         if not v['words'].split('vote "')[-1].lower().startswith('to report') or v['bill'] not in mine:
@@ -40,9 +47,11 @@ def vote_events(unit):
         if k in seen:
             continue
         seen.add(k)
-        out.append(ev(v['date'], 'him', 'down', INK, '%s passes %s–%s' % (v['bill'], v['yeas'], v['nays']),
-                      ('His committee approves %s, %s–%s.' % (v['bill'], v['yeas'], v['nays']) if unit == 'mast' else
-                       'Foreign Affairs approves %s, which he backs, %s–%s.' % (v['bill'], v['yeas'], v['nays'])),
+        assert 'House Foreign Affairs Committee' in v['words'][:40], v['row_id']   # every vote drawn is a Foreign Affairs vote (reader 2)
+        name = 'the %s (%s)' % (short_title(titles[v['bill']]), v['bill'])
+        out.append(ev(v['date'], 'him', 'down', INK, 'Foreign Affairs approves %s, %s–%s' % (name, v['yeas'], v['nays']),
+                      ('His committee, Foreign Affairs, approves %s, %s–%s.' % (name, v['yeas'], v['nays']) if unit == 'mast' else
+                       'Foreign Affairs approves %s, which he backs, %s–%s.' % (name, v['yeas'], v['nays'])),
                       'vote', 'lobbying/rows/committee_actions.tsv ' + v['row_id']))
     return out
 
@@ -113,7 +122,7 @@ def stream_events(unit):
                 continue
             seen.add(r['date'])
             lab = {'mast': 'Roundtable with Anthropic’s chief', 'moolenaar': 'Anthropic’s co-founder testifies',
-                   'crawford': 'Ben Buchanan, an Anthropic adviser, testifies'}[unit]
+                   'crawford': 'Ben Buchanan, “an outside advisor to ... Anthropic”, testifies'}[unit]   # his statement's words (reader 2)
             txt = {'mast': 'He hosts a closed roundtable of his committee with Anthropic’s chief executive, Dario Amodei.',
                    'moolenaar': 'Anthropic’s co-founder Jack Clark testifies to his committee, with him presiding.',
                    'crawford': 'Ben Buchanan, who calls himself an outside adviser to Anthropic, testifies to his committee.'}[unit]

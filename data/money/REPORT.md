@@ -78,3 +78,9 @@ to the three from Nvidia-employed givers or Nvidia's PAC. Campaign receipts: rep
   - AP03 gave to Mast and Moolenaar ($14,000): one person, same name and ZIP 94103.
 - **Names removed from rows:** donors' names and streets now appear only in raw/ (rows keep person ids, city and ZIP).
 - **A doubt in the congress pack:** Rep. Lieu's $7,000 from "Lin, Tao" (Sep 24, 2025). His committee lists the donor at Worcester, MA, employer Concord USA. The ActBlue conduit line for the same gift names Anthropic as employer. A $7,000 refund to this donor follows on Feb 22, 2026, and I have not checked whether the ledger nets it. No rank changes either way.
+
+## Added 2026-11-30 (cards round 3)
+- **base_rates.tsv BAS005, the House split:** of the 433 serving House members, 150 received a gift from someone who gave Anthropic
+  as employer and 283 received nothing (counted rule; campaign reports through 2026-10-14, joint fundraising committees included).
+  Built from raw/fec/all_members/counted_lines.tsv and raw/congress/roster_serving.csv with the three chairmen's own totals, as the
+  ranks are; added after BAS004 so no earlier row id moved. The post's lead card asserts its rank strip against this row.

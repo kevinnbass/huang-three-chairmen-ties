@@ -233,6 +233,13 @@ class TimeAxis:
                 y, m = y + 1, 1
 
 
+def _plate(x, y, text, size=9, w=600, fill=INK2):
+    """A lane title on a paper box, so guide lines that cross it do not run through the words."""
+    tw = len(text) * size * 0.56
+    return ('<rect x="%.1f" y="%.1f" width="%.1f" height="%.1f" fill="#FFFFFF"/>' % (x - 2, y - size - 0.5, tw + 4, size + 3.5)
+            + T(x, y, text, size, w, fill))
+
+
 def dot_timeline(lanes, a, b, width=372, label_months=True, window=None, events_top=(), money_lane=None, every=None):
     """The set's dot timeline.
 
@@ -260,6 +267,13 @@ def dot_timeline(lanes, a, b, width=372, label_months=True, window=None, events_
         if anchor == 'end' and x - 3 - tw < 0:
             anchor = 'start'
         tx = x + (3 if anchor == 'start' else -3)
+        if anchor == 'start' and tx + tw > width:          # fits on neither side: pull it inside the chart, the leader stays at x
+            tx = max(width - tw, 0)
+        elif anchor == 'end' and tx - tw < 0:
+            tx = min(tw, width)
+        bx = tx if anchor == 'start' else tx - tw
+        rx0, rx1 = max(bx - 2, 0), min(bx + tw + 2, width)       # the paper box stays inside the chart
+        parts.append('<rect x="%.1f" y="%.1f" width="%.1f" height="12" fill="#FFFFFF"/>' % (rx0, ty - 9.5, rx1 - rx0))
         parts.append(T(tx, ty, text, 9, 600, col, anchor, halo=True))
         ev_lines.append((x, ty + 3, col))
     plot_top = y + 4
@@ -285,13 +299,13 @@ def dot_timeline(lanes, a, b, width=372, label_months=True, window=None, events_
             d = 'M' + ' L'.join('%.1f,%.1f' % p for p in pts)
             parts.append('<path d="%s L%.1f,%.1f L%.1f,%.1f Z" fill="%s" fill-opacity="0.10"/>' % (d, pts[-1][0], lane_y0 + 52, pts[0][0], lane_y0 + 52, ANTH))
             parts.append('<path d="%s" fill="none" stroke="%s" stroke-width="1.8"/>' % (d, ANTH))
-            parts.append(T(ax.x0, lane_y0 - 3, money_lane.get('run_label', 'Running total'), 9, 600, INK2))
+            parts.append(_plate(ax.x0, lane_y0 - 3, money_lane.get('run_label', 'Running total')))
             parts.append(T(pts[-1][0], pts[-1][1] - 5, usd(tot), 10.5, 700, ANTH_D, 'end', halo=True, family='Noto Serif'))
             dots_y = lane_y0 + 68
         else:
             dots_y = lane_y0 + 10
         # dots: stack same-day gifts vertically
-        parts.append(T(ax.x0, dots_y - 2, money_lane.get('dot_label', 'Each gift, sized by amount'), 9, 600, INK2))
+        parts.append(_plate(ax.x0, dots_y - 2, money_lane.get('dot_label', 'Each gift, sized by amount')))
         cy0 = dots_y + 16
         placed = []                 # beeswarm: each dot drops to the first height where it touches no earlier dot
         for iso, v, k in sorted(g, key=lambda t: (-t[1], t[0])):
@@ -319,17 +333,21 @@ def dot_timeline(lanes, a, b, width=372, label_months=True, window=None, events_
         y = plot_top
     # lanes
     for title, items in lanes:
-        parts.append(T(ax.x0, y + 10, title, 9, 600, INK2))
+        parts.append(_plate(ax.x0, y + 10, title))
         ly = y + 24
         parts.append('<line x1="%.1f" y1="%.1f" x2="%.1f" y2="%.1f" stroke="%s" stroke-width="0.8"/>' % (ax.x0, ly, ax.x1, ly, FAINT))
-        rows = {}
+        rows = {0: 0}
+        placed = []                 # (x0, x1, off): a mark drops a row when it would touch one already drawn (reader 2: two July marks touched)
         for it in items:
             iso, kind, fill = it[0], it[1], it[2]
             end = it[4] if len(it) > 4 else None
             xx = ax.x(iso)
-            k = round(xx / 9)
-            off = rows.get(k, 0)
-            rows[k] = off + 11
+            x0, x1 = (xx, max(ax.x(end), xx + 3)) if end else (xx - 5, xx + 5)
+            off = 0
+            while any(o == off and x0 < b1 and a1 < x1 for a1, b1, o in placed):
+                off += 11
+            placed.append((x0, x1, off))
+            rows[off] = off + 11
             if end:
                 x2 = ax.x(end)
                 parts.append('<rect x="%.1f" y="%.1f" width="%.1f" height="7" rx="2" fill="%s" fill-opacity="0.85"/>' % (xx, ly - 3.5 + off, max(x2 - xx, 3), fill))

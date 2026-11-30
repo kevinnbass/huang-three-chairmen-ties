@@ -21,7 +21,7 @@ POST = [
     ('summons', 'all', 'What the chairmen asked of Huang'),
     ('rivals', 'all', 'The two companies in this story'),
     ('circle', 'all', 'Who is who'),
-    ('the_ads', 'all', 'The ads that praised two of them'),
+    ('the_ads', 'all', 'The ads that praised two of the chairmen'),
     ('who_paid', 'all', 'Who paid for the group behind the ads'),
     # each chairman in the same order (reader 1, Nov 30): his gifts in order, his bills and the lobbying, his committee, its people
     ('in_order', 'mast', 'Mast: the gifts in order'),
@@ -36,12 +36,13 @@ POST = [
     ('said', 'all', 'What the three said'),
     ('meets', 'all', 'The three side by side'),
     ('every_side_three', 'all', 'Every side’s money, by the same rules'),
-    ('givers', 'all', 'The same people gave to all three'),
+    ('givers', 'all', 'Two people gave to all three'),
     ('closing', 'all', 'What the records do not show, and the sources'),
 ]
 assert len(POST) <= 20
-# cards that show gifts carry the fairness line ("A person's gift is that person's own money. A record shows a date, not a motive.")
-MONEY_CARDS = {'lead_three', 'in_order', 'every_side', 'every_side_three', 'givers', ('bill_lobbying', 'crawford')}   # closing: its headline says it
+# the fairness line ("A person's gift is that person's own money. A record shows a date, not a motive.") on the lead and the two cards
+# that set the money side by side (reader 2, Nov 30: seven times was a refrain); closing: its headline says it
+MONEY_CARDS = {'lead_three', 'every_side_three', 'givers'}
 
 
 def functions():
@@ -76,7 +77,8 @@ def build(only, out, final):
         tag = '%02d-%s-%s' % (i + 1, name, u)
         if only and name not in only and tag not in only:
             continue
-        ctx = dict(unit=u, n=i + 1, N=N, nxt=nxt, fair=name in MONEY_CARDS or (name, u) in MONEY_CARDS)
+        ctx = dict(unit=u, n=i + 1, N=N, nxt=nxt, fair=name in MONEY_CARDS or (name, u) in MONEY_CARDS,
+                   where={(nm, un): j + 1 for j, (nm, un, _) in enumerate(POST)})   # a card that points to another gives its number
         res = fns[name](u, ctx) if name in fns else placeholder(u, ctx, name)
         f = os.path.join(out, 'post', tag + '.html')
         with open(f, 'w') as fh:

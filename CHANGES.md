@@ -268,31 +268,31 @@ release of Dec 19, 2025 already listed ARI as a supporter of Mast's bill.
 - **Found while building.** The count of Crawford's committee's reposts took in his reposts of Mast's committee (4, not 2):
   each count now takes only the chairman's own committee's account.
 - **Second readings** (a story reader on all 20 cards, a number reader on the 12 that changed; each found both faults
-  planted in its copy). Not yet in this version; for the next:
-  - Card 2: the Times reported that officials *believed* Alice Huang was gathering information for China; the deck
-    should say so in those terms, as the timeline below it does.
-  - Cards 10 and 14: the vote markers on Moolenaar's and Crawford's timelines are votes of the Foreign Affairs Committee
-    (Mast's), not of their own committees; the legend reads "committee vote".
-  - Card 8: its note says the groups' three reports naming H.R. 5300 came "in 2025, before the AI bill existed". Two did;
-    the third covers Oct to Dec 2025 and was filed on Jan 20, 2026, after the AI bill (H.R. 6875) was introduced on
-    Dec 18, 2025.
-  - Card 1: "150 members received something, 283 nothing" is right by a recount from the filings, but it has no row of its
-    own in `data/money/rows/` yet.
-  - Card 15: the headline count is of reports ("in 12 reports"); the one Anthropic report the table gives H.R. 9624 named
-    the Senate version of that bill, a quarter before the House bill was introduced, and needs a footnote; the bill is the
-    yearly intelligence authorization bill, not a funding bill; the note should also say that lobbyists at Nvidia's firms
-    gave Mast $13,625 and Moolenaar $2,875 (card 18 gives both).
-  - Wording: bills are given by number before the card that names them (cards 7, 10, 14); the committee accounts' post
-    counts on card 16 need their unit; card 4 draws the Long-Term Benefit Trust's tie to Anthropic as an arrow that reads
-    as money; card 9's deck counts a closed roundtable and then says the chiefs' closed meetings are not among the
-    listings; card 17's headline holds two findings; card 19's finding, that two people gave $70,000 of the $134,250,
-    comes after the cards it explains; smaller points of wording on cards 1, 2, 3, 11, 14, 18, 19 and 20.
-  - Layout, from the look at each card before this version: on cards 7, 10 and 14 the timeline's dashed lines cross the
-    labels stacked above it, and on card 14 two markers of July 2026 touch; on card 17 two phrases of the first row nearly
-    touch; on card 19 the amount labels run across the panel's border.
-  - The counts of reports naming a bill take only reports that name it outright; a report that names it only as "a
+  planted in its copy), and the look at each card, worked in on Nov 30 (third round of the cards; 17 cards changed):
+  - Card 2: the deck no longer says on its own account that Alice Huang was gathering information for China; it quotes
+    the Times sentence whole: "U.S. officials did not believe the Nvidia executive knew that Ms. Huang was gathering
+    information for the Chinese."
+  - Cards 7, 10 and 14: the vote markers are labelled as Foreign Affairs votes (Mast's committee), in the legend and on
+    the marker, and the build asserts that every vote drawn is a Foreign Affairs vote; bills are named before their
+    numbers.
+  - Card 8: one finding in the headline (Anthropic's lobbyists named the AI chip-export bill in 8 reports, Nvidia's in 6);
+    the note no longer says the groups' three reports came "before the AI bill existed": they cover periods in 2025 and
+    name only H.R. 5300 (two were filed in 2025; the third, for Oct to Dec 2025, on Jan 20, 2026, after the AI bill,
+    H.R. 6875, was introduced on Dec 18, 2025).
+  - Card 1: the House split, 150 members who received something and 283 who received nothing, now has its own row
+    (`data/money/rows/base_rates.tsv`, BAS005), and the card asserts against it.
+  - Card 15: "in 12 reports"; the one Anthropic report counted for H.R. 9624 named its Senate version (S. 4615), marked on
+    the table; "intelligence authorization bill"; the note adds that lobbyists at Nvidia's firms gave Mast $13,625 and
+    Moolenaar $2,875.
+  - Wording and layout: card 4 draws the Long-Term Benefit Trust's tie to Anthropic as a dashed line, not a money arrow;
+    card 9 keeps the closed roundtable apart from the hearing listings; card 17's headline holds one finding and the card
+    gains a row on Nvidia's chief before each committee; cards 7, 10 and 14 point to card 19; the refrain on motive is on
+    cards 1, 18 and 19 only; card 20 ends on a closing line; labels on the timelines sit on paper so the dashed lines do
+    not cross them; card 19's labels stay inside its panel.
+  - Kept: the counts of reports naming a bill take only reports that name it outright; a report that names it only as "a
     portion of" a larger bill is marked not decidable and left out (counted in, Moolenaar's would be 13 and 13, not 12 and
-    12, and Crawford's 12 and 13).
+    12, and Crawford's 12 and 13). Card 5's frame of Mast's ad is cut at "Skip", as the saved frame is.
+- **Third readings** of the cards as changed on Nov 30 are owed and follow this version.
 
 ## Second correction of Nov 24, 2026: the Carnegie Endowment's awards, read again from the funder's grants index
 
