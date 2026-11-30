@@ -94,6 +94,7 @@ def build(only, out, final):
         with open(os.path.join(out, 'story_post.tsv'), 'w') as fh:
             fh.write('\n'.join(lines) + '\n')
         check_glosses(made)
+        check_rules(made)
     return made
 
 
@@ -118,6 +119,50 @@ def check_glosses(made):
         assert longs == [jf], 'gloss %s: its long form is on cards %s, not only on card %d' % (term, [j + 1 for j in longs], jf + 1)
         early = [j for j, t in texts if j < jf and re.search(C.GLOSS_TERM[term], t)]
         assert not early, 'gloss %s: cards %s use the term before card %d explains it' % (term, [j + 1 for j in early], jf + 1)
+
+
+# DESIGN_NOTE round 12: the post's own rules as build checks, each with a control that must fail. A rule written only as a reminder
+# was broken again by the next round's fix (round 11's "Nvidia's side, same count" put unlike sums side by side; card 19 kept
+# "Anthropic's side gave" for employees' own money).
+BANNED = [(r'Anthropic’s side gave|Anthropic gave', 'counts employees’ own money as the company’s: name the parts (card 19)'),
+          (r'\bpressed\b|\bpushed for\b|\blobbied (?:for|against)\b', 'a lobbying report names a bill, not the side the lobbyist took')]
+
+
+def _sentences(text):
+    """Split on a sentence end (a stop, then a capital); "Nov. 22", "U.S. officials" and "$1.0 billion" stay whole."""
+    import re
+    return re.split(r'(?<=[.!?])\s+(?=[A-Z“])', text)
+
+
+def rules_hold(texts, ant, nvt):
+    """texts: {card tag: visible text}. Raises AssertionError on the first broken rule."""
+    import re
+    from kit import usd
+    for tag, txt in texts.items():
+        for pat, why in BANNED:
+            m = re.search(pat, txt)
+            assert not m, '%s: "%s" (%s)' % (tag, m.group(0), why)
+        for s in _sentences(txt):
+            # like for like: Nvidia's side counted the same way is never printed without Anthropic's side counted the same way
+            assert usd(nvt) not in s or usd(ant) in s, '%s: %s printed without %s in the same sentence: "%s"' % (tag, usd(nvt), usd(ant), s[:160])
+
+
+def check_rules(made):
+    import cards_money2 as M2
+    from kit import usd
+    ant, nvt = M2.side_totals()
+    # controls first: each planted fault must be refused, or the check proves nothing
+    planted = {'comparison': 'Gifts: $134,250. Nvidia’s side, same count: %s (card 19).' % usd(nvt),
+               'side gave': 'Counted the same way, Anthropic’s side gave %s; Nvidia’s side, %s' % (usd(ant), usd(nvt)),
+               'pressed': 'Anthropic supports it and Nvidia opposes it, and their lobbyists pressed those positions.'}
+    for name, txt in planted.items():
+        try:
+            rules_hold({'control ' + name: txt}, ant, nvt)
+        except AssertionError:
+            continue
+        sys.exit('check_rules: the control "%s" was not refused' % name)
+    rules_hold({'control clean': 'With AnthroPAC: %s; Nvidia’s side, counted the same way: %s (card 19).' % (usd(ant), usd(nvt))}, ant, nvt)
+    rules_hold({os.path.basename(f)[:-5]: visible_text(f) for f in made}, ant, nvt)
 
 
 def main():

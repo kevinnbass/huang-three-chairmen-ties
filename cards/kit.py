@@ -24,6 +24,7 @@ ANTH, ANTH_D, ANTH_T = '#C96442', '#9A3E20', '#F8ECE6'
 NET, NET_D, NET_T = '#7A5BA6', '#5B4182', '#EFEAF6'
 INK, INK_T = '#3B4A5E', '#EEF1F4'
 NV = '#77736A'
+TV_BAND = '#E9BBA6'   # TV spots ordered, on the ads card and the gift timelines alike (reader 11 #11: one key across cards 6, 7, 10)
 BOXW, CHARTW = 362, 372      # inner widths of .box (13 px padding) and .box.chart (8 px padding) on a 430 px card
 
 e = html.escape

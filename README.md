@@ -8,8 +8,8 @@ House records, tax returns, Google's ad report, TV stations' political files, th
 in [`data/`](data/), and one command rebuilds every table, the figure, the cards and this file from them and checks the
 result: see [Rebuild everything](#rebuild-everything). The fourth version corrects several statements of the third; each
 correction, and its cause, is in [`CHANGES.md`](CHANGES.md). Three independent audits read the third version. In the
-fourth, the rows are checked by script, and the cards have been read ten times for their story and ten times for
-their numbers (see [The audits](#the-audits)); the fixes the readings asked for are in this version, and an eleventh
+fourth, the rows are checked by script, and the cards have been read eleven times for their story and eleven times for
+their numbers (see [The audits](#the-audits)); the fixes the readings asked for are in this version, and a twelfth
 reading of the cards as changed follows it. A tie is a record with a date. Nothing here says why anyone acted.
 
 ![The figure](figures/nv13-three-chairmen.png)
@@ -44,12 +44,12 @@ each kind of record searched for, and whether it was found, found absent, not ye
 | [12](cards/png/12-committee-moolenaar.png) | Moolenaar | Anthropic’s co-founder urged Moolenaar’s committee to maintain and strengthen chip export controls |
 | [13](cards/png/13-people-moolenaar.png) | Moolenaar | Four people link Moolenaar’s committee to groups funded by Open Philanthropy or its related foundation, Good Ventures |
 | [14](cards/png/14-in_order-crawford.png) | Crawford | $35,000 of his $45,500 went to his joint fundraising committee on a single day, Oct. 5, 2026 |
-| [15](cards/png/15-bill_lobbying-crawford.png) | Crawford | Four of Crawford’s five bills are Moolenaar’s too, and the reports that name them are the same 12 from Anthropic and 12 from Nvidia |
+| [15](cards/png/15-bill_lobbying-crawford.png) | Crawford | Crawford’s chip bills are Moolenaar’s too, and so are the reports that name them |
 | [16](cards/png/16-lobby_committee-crawford.png) | Crawford | Only Crawford got gifts from lobbyists at firms Anthropic hired: $6,000, in April 2026 |
 | [17](cards/png/17-said-all.png) | All three | None of the three chairmen named Anthropic in a post of his own |
-| [18](cards/png/18-meets-all.png) | All three | Beyond the gifts and lobbying, ARI’s PAC gave to all three chairmen, and someone tied to Anthropic came before each one’s committee |
-| [19](cards/png/19-every_side_three-all.png) | All three | Counted the same way, Anthropic’s side gave $143,750 to the three and their fundraising committees; Nvidia’s side, $22,000 |
-| [20](cards/png/20-closing-all.png) | All three | The records give dates and amounts, not motives; three more sets of filings are due by Feb. 2, 2027 |
+| [18](cards/png/18-meets-all.png) | All three | Someone tied to Anthropic came before each chairman’s committee: its chief executive, its co-founder and a self-described adviser |
+| [19](cards/png/19-every_side_three-all.png) | All three | Counted the same way, Anthropic’s employees, its PAC and lobbyists at its firms gave $143,750 to the three and their fundraising committees; Nvidia’s side, $22,000 |
+| [20](cards/png/20-closing-all.png) | All three | Three more sets of filings, due by Feb. 2, 2027, could change what these cards show |
 
 ## What this is
 
@@ -123,7 +123,7 @@ check it all. The same search was run on Nvidia's side; the figure does not draw
 | &nbsp; | On export controls | Anthropic asks for tighter limits on chip exports: its co-founder's written statement to Moolenaar's committee, Jun 25, 2025, says the government should control powerful AI "by maintaining and strengthening export controls of advanced semiconductors to China". That was its general position, not a statement on either House bill. Since then it has spoken on Mast's: Axios reported on Sep 8, 2026 that "Anthropic supports all three bills" (the AI OVERWATCH, Chip Security and MATCH Acts) and is ending its membership in ITI over them, and its head of policy posted on Nov 22, 2026: "We’ve long championed the AI OVERWATCH Act, the MATCH Act, and the Chip Security Act, and we urge Congress to swiftly pass them." |
 | &nbsp; | Its own account | Announcing its first gift to Public First Action: "Nor are they for the benefit of Anthropic as an AI developer". That is the company's statement; no record here tests it. |
 | Both | May 1, 2025 | An Nvidia spokesperson said American firms should "rise to the challenge, rather than tell tall tales" about chip smuggling, and: "America cannot manipulate regulators to capture victory in AI." |
-| &nbsp; | &nbsp; | Anthropic's spokesperson replied: "National security is bigger than the interest of any single company." |
+| &nbsp; | &nbsp; | Anthropic's spokesperson told Fortune (published May 2, 2025): "National security is bigger than the interest of any single company." The article does not say when the spokesperson spoke. |
 | &nbsp; | Partners since Nov 2025 | Nov 18, 2025: "NVIDIA and Microsoft are committing to invest up to $10 billion and up to $5 billion respectively in Anthropic"; Anthropic and Nvidia announced "a deep technology partnership", and CNBC reported Anthropic's commitment to buy up to one gigawatt of compute on Nvidia systems. |
 | &nbsp; | Also shareholders | Anthropic's prospectus of Nov 19, 2026 (offering price $83.00): seven companies are to buy $26.0 billion of its Class N stock at that price in a private placement, and "NVIDIA Corporation (“NVIDIA”) will purchase 120,481,927 shares of our Class N common stock for approximately $10.0 billion", as many as Google. The prospectus also names "Our strategic partnership with NVIDIA" and commitments to spend up to $120.5 billion (SpaceXAI), up to about $44.6 billion (Nscale) and about $41.3 billion (Lambda) for compute powered by NVIDIA GPUs. |
 
@@ -370,12 +370,12 @@ disposition of every finding are in [`audit/`](audit/). They read records of the
 re-read every record from its source, and where it found the third version wrong it says so in `CHANGES.md`. This fourth
 version has been checked by script only (`scripts/verify_nv13.py`); its rows have not been read by an independent reader.
 
-The 20 cards were read in ten rounds, each time by readers new to them: Claude, the model that drafted them, in fresh
+The 20 cards were read in eleven rounds, each time by readers new to them: Claude, the model that drafted them, in fresh
 sessions given only the cards and the rows. In each round a story reader judged whether each card, and the post as a
 whole, reads clearly and fairly, and a number reader looked up the row behind every number printed (the committee vote
-tallies from page images of the vote records). Each reader's copy held two faults planted on purpose; all twenty readers
-found both of theirs. The findings of all ten rounds are worked into the cards, as [`CHANGES.md`](CHANGES.md) lists;
-an eleventh round reads the cards as changed. No reader from another maker has read the cards.
+tallies from page images of the vote records). Each reader's copy held two faults planted on purpose; all twenty-two readers
+found both of theirs. The findings of all eleven rounds are worked into the cards, as [`CHANGES.md`](CHANGES.md) lists;
+a twelfth round reads the cards as changed. No reader from another maker has read the cards.
 
 ## What is in this repository
 

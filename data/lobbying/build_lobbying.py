@@ -21,7 +21,8 @@ WHAT IT READS
 THE RULES
   Population. A bill is "his" when the BILLSTATUS record lists him as sponsor or cosponsor (a withdrawn cosponsorship is kept and marked).
   Reports. Every LD-2 quarterly report (registrations, RR and RA, are not reports of activity) filed for Anthropic, Nvidia or one of the
-    groups. A report and its amendment share registrant, client, year and quarter; the one posted last is current and the only one counted.
+    groups. A report and a later filing for the same quarter (an amendment, or a second report of the same type) share registrant, client, year
+    and quarter; the one posted last is current and the only one counted.
     In-house means the client filed for itself (the API's client_self_select).
   Congress. A report of 2024 names bills of the 118th Congress; of 2025 or 2026, of the 119th.
   How a report names one of his bills (one basis per report and bill, the first that holds, in this order):
@@ -356,6 +357,9 @@ def load_reports(manifest):
         last = max(v, key=lambda r: r['posted'])
         for r in v:
             r['current'] = 'yes' if r is last else 'no'
+            # cards round 12 (number reader 11): a later filing for the same quarter is an amendment only when its own type is one
+            # (1A-4A); otherwise it is a second report for that quarter (e.g. LB-RP222 and LB-RP223, both type Q2)
+            r['replaced_by_type'] = '' if r is last else last['type']
     for r in reps.values():
         r.setdefault('current', '')
         r['congress'] = 118 if r['year'] <= 2024 else 119
@@ -632,7 +636,15 @@ def build(out):
         rest = '; '.join(f"{and_(bs)} {ph}" for ph, bs in how.items())
         is_ld2 = not r['type'].startswith('R')
         amt = r['expenses'] if r['in_house'] == 'yes' else r['income']
-        what = 'registration' if not is_ld2 else ('report (current)' if r['current'] == 'yes' else 'report (replaced by a later amendment)')
+        if not is_ld2:
+            what = 'registration'
+        elif r['current'] == 'yes':
+            what = 'report (current)'
+        elif re.fullmatch(r'[1-4]A', r['replaced_by_type']):
+            what = 'report (replaced by a later amendment)'
+        else:
+            assert re.fullmatch(r'Q[1-4]Y?|[1-4]TY?', r['replaced_by_type']), (u, r['replaced_by_type'])
+            what = 'report (replaced by a later report for the same quarter)'
         filer = who_filed(r) if is_ld2 else (f"{side_name(r)}'s own registration" if r['in_house'] == 'yes' else f"the registration of {r['registrant']} for {side_name(r)}")
         words = (f"{filer[0].upper() + filer[1:]}" + (f" for {qperiod(r['year'], r['q'])}" if r['q'] else f" ({r['type_display']}, {r['year']})") +
                  f", {r['type_display']}, posted {day(r['posted'])}" + (f": {'expenses' if r['in_house'] == 'yes' else 'income'} {usd(float(amt))}" if amt else '') +

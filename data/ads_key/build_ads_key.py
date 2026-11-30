@@ -763,8 +763,12 @@ def stakes():
                        "Chinese smuggling tactics involved chips hidden in\" \"prosthetic baby bumps\" and \"packed alongside live lobsters\". "
                        "Nvidia's \"tall tales\" answered this.",
                        'nbcnews.com', 'saying in a blog post Wednesday that Chinese smuggling tactics involved chips hidden in'))
-    out.append(linkrow('AK-ST-CS08', 'all', 'stake', 'both', '2025-05-01',
-                       "Anthropic's spokesperson replied: \"National security is bigger than the interest of any single company.\"",
+    # cards round 12 (number reader 11): Fortune does not say when Anthropic's spokesperson spoke; the row is dated by the article's own
+    # publication date (its datePublished, a passage in links.tsv), and the words say so
+    L.cite('fortune.com/article/nvidia-anthropic', '"datePublished":"2025-05-02T11:26:54-00:00"')
+    out.append(linkrow('AK-ST-CS08', 'all', 'stake', 'both', '2025-05-02',
+                       "Anthropic's spokesperson told Fortune (published May 2, 2025): \"National security is bigger than the interest of "
+                       "any single company.\" The article does not say when the spokesperson spoke.",
                        'fortune.com/article/nvidia-anthropic', 'National security is bigger than the interest of any single company'))
     out.append(linkrow('AK-ST-PARTNER-2025', 'all', 'stake', 'both', '2025-11-18',
                        "Nov 18, 2025: \"NVIDIA and Microsoft are committing to invest up to $10 billion and up to $5 billion "

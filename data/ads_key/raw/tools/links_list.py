@@ -40,6 +40,7 @@ pg('art-techspot-gain','Nvidia has since posted a statement opposing the GAIN AI
 pg('art-techspot-gain','that H20 sales have not reduced its supply of H100, H200, or Blackwell GPUs','stakes')
 pg('art-fortune-nvidia-tall-tales',"the U.S. semiconductor industry is being pushed out of China, the world's largest market",'stakes')
 pg('art-fortune-nvidia-tall-tales','National security is bigger than the interest of any single company','stakes')
+pg('art-fortune-nvidia-tall-tales','"datePublished":"2025-05-02T11:26:54-00:00"','stakes')
 pg('art-dcd-anthropic-chip-team','Currently, Anthropic uses a large number of chips, including Nvidia and AMD GPUs, Google TPUs, and Amazon Trainium hardware','stakes')
 pg('art-dcd-anthropic-chip-team','confirmed that the company was building an in-house silicon team to design custom chips for Claude','stakes')
 pg('art-dcd-anthropic-chip-team','the latest step in our multi-chip approach','stakes')

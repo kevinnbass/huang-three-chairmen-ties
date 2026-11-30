@@ -55,7 +55,11 @@ def in_order(u, ctx):
     ads = [e for e in evs if e['tag'] == 'adrun']
     if ads:
         cand.append((3, ads[0]['date'], '%s: an ad praising him runs' % dfmt(ads[0]['date']), ANTH_D))
-    letters = [e for e in evs if e['shape'] == 'letter']
+    # reader 11 #4 (Nov 30): a letter to Huang he signed himself (Moolenaar, Apr 16, 2025) has its own label
+    for e in evs:
+        if e['tag'] == 'ownletter':
+            cand.append((4, e['date'], '%s: he and his committee’s ranking member write to Huang' % dfmt(e['date']), INK))
+    letters = [e for e in evs if e['shape'] == 'letter' and e['tag'] == 'summons']
     if letters:
         assert letters[-1]['date'][:4] == '2026'
         # number reader 4 (Nov 30): the first letter is dated Nov 4 (released Nov 5); dates from the letters' own rows
@@ -69,7 +73,8 @@ def in_order(u, ctx):
         # the letters, the ad and his hearing or bill already have a label; a Foreign Affairs vote on a bill of another chairman may not
         if ne['tag'] == 'vote' and not any(d == ne['date'] for _, d, _, _ in cand):
             cand.append((1.5, ne['date'], '%s: %s' % (dfmt(ne['date']), ne['label']), INK))
-    top = [(d, txt, c) for _, d, txt, c in sorted(cand)[:5]]
+    # reader 11 #4 (Nov 30): Moolenaar's own letter of Apr 16, 2025 adds a sixth label; the joint letters keep theirs
+    top = [(d, txt, c) for _, d, txt, c in sorted(cand)[:6]]
     top.append((a, '%s: %s from %d %s' % (M.span_text(a, b) if a != b else dfmt(a), usd(s), people_w, 'person' if people_w == 1 else 'people'), ANTH_D))
     top.sort()
     # reader 4 (Nov 30; DESIGN_NOTE 2): the row was named "his committee" yet holds Foreign Affairs votes on his bills; name it for what
@@ -114,7 +119,7 @@ def in_order(u, ctx):
     if 'adrun' in kinds:
         items.append(('<svg width="14" height="8"><rect width="14" height="8" rx="2" fill="%s"/></svg>' % ANTH, 'the group’s online ad runs'))
     if 'tvrun' in kinds:
-        items.append(('<svg width="14" height="8"><rect width="14" height="8" rx="2" fill="%s"/></svg>' % ANTH_D, 'its TV spots ordered'))   # reader 9 #20: the ads card's term
+        items.append(('<svg width="14" height="8"><rect width="14" height="8" rx="2" fill="%s"/></svg>' % TV_BAND, 'its TV spots ordered'))   # reader 11 #11: card 6's colour   # reader 9 #20: the ads card's term
     leg = legend(items)
     share = 100 * s / tot
     # DESIGN_NOTE round 10 (readers 6, 8, 9): a headline total that includes joint-committee money names the route
@@ -193,16 +198,30 @@ def in_order(u, ctx):
     deck = who + (across if across else ('.' if not who.endswith('.') else '')) + route_deck
     # reader 7 #10 (Nov 30): say what the window falls near, only from this timeline's own events (his acts and the ad naming him);
     # never an outside date (DESIGN_NOTE round 8)
-    deck += ' ' + near_txt
+    # reader 11 #6, DESIGN_NOTE round 12: the deck carries the finding and its one qualification (no event drawn falls on that day or
+    # in the window); the day counts and the near-gift sentence go to the note under the chart
+    if near_txt.startswith('None of the events drawn'):
+        near_first, near_rest = near_txt.split('. ', 1)
+        near_first += '.'
+    else:
+        near_first, near_rest = near_txt, ''
+    deck += ' ' + near_first
     # DESIGN_NOTE round 11 (reader 10 #3): every gift outside the window that falls within three days of an event drawn here is named,
     # with its distance, computed (Crawford: AnthroPAC's $1,000 two days before his bill; an employee's $3,500 the day after Buchanan)
-    deck += _near_gifts(u, money, evs, a, b, ctx.get('where', {}))
+    near_note = (near_rest + _near_gifts(u, money, evs, a, b, ctx.get('where', {}))).strip()
     # reader 7 #21 (Nov 30): the AI OVERWATCH Act is named here before its own card explains it: say what it does, from its bill row
-    if 'the AI OVERWATCH Act (' in deck:
-        ow = D.one('lobbying', 'bills', row_id='LB-BL031')
-        assert ow['unit'] == u and 'licence before certain integrated circuits (advanced AI chips) are exported' in ow['words']
-        deck = deck.replace('the AI OVERWATCH Act (', 'his AI OVERWATCH Act, a bill to license exports of advanced AI chips (card %d; '
-                            % ctx.get('where', {}).get(('bill_lobbying', u), 8), 1)
+    ow_txt = 'his AI OVERWATCH Act, a bill to license exports of advanced AI chips (card %d; ' % ctx.get('where', {}).get(('bill_lobbying', u), 8)
+    for _which in ('deck', 'note'):
+        _s = deck if _which == 'deck' else near_note
+        if 'the AI OVERWATCH Act (' in _s:
+            ow = D.one('lobbying', 'bills', row_id='LB-BL031')
+            assert ow['unit'] == u and 'licence before certain integrated circuits (advanced AI chips) are exported' in ow['words']
+            _s = _s.replace('the AI OVERWATCH Act (', ow_txt, 1)
+            if _which == 'deck':
+                deck = _s
+            else:
+                near_note = _s
+            break
     left = []
     if pac:
         left.append('AnthroPAC’s %s' % ' and '.join('%s (%s)' % (usd(r['usd']), dfmt(r['date'])) for r in pac))
@@ -214,7 +233,7 @@ def in_order(u, ctx):
         left.append('%s from %s at firms Anthropic hired (card %d)' % (usd(sum(D.num(r['usd']) for r in lob)),
                                                                         'a lobbyist' if len(lob) == 1 else '%s lobbyists' % word_n(len(lob)),
                                                                         ctx.get('where', {}).get(('lobby_committee', u)) or ctx.get('where', {}).get(('bill_lobbying', u), 0)))
-    note = (('' if route_in_deck else went(u, jfc_card=gv)) + (
+    note = (near_note + ' ' + ('' if route_in_deck else went(u, jfc_card=ctx.get('where', {}).get(GLOSS_FIRST['jfc']))) + (
         ' Not in the running total: %s.' % '; '.join(left) if left else '')).strip()
     body = '<div class="box chart">' + svg + leg + '</div>' + '<div class="note">%s</div>' % e_(note)
     return card(ctx, '%s: the gifts in order' % W['short'], hl, body, deck, nxt=ctx.get('nxt'))
@@ -262,12 +281,14 @@ def _clause(e, u=None, where=None):
             who = ('Ben Buchanan, listed as an assistant professor at Johns Hopkins, who calls himself “an outside advisor to AI and '
                    'cybersecurity companies, such as Anthropic”,')
         return '%s testified at his committee (%s)' % (who, when)
+    if e['tag'] == 'ownletter':
+        return 'he and his committee’s ranking member wrote to Huang (%s)' % when
     if e['tag'] == 'summons':
-        assert lab.startswith('First letter to Huang'), lab
+        assert lab.startswith('First joint letter to Huang'), lab
         # number reader 8 (Nov 30): the days run to the release; say so, with the letter's own date (rows SU-20261105-letter, -20261104-letter-pdf)
         su = {r['row_id']: r for r in D.rows('committees', 'summons')}
         assert e['date'] == su['SU-20261105-letter']['date'] and '(letter dated Nov 4)' in su['SU-20261105-letter']['words']
-        return 'the chairmen released their first letter to Huang (%s; it is dated %s)' % (when, dfmt(su['SU-20261104-letter-pdf']['date'], False))
+        return 'the chairmen released their first joint letter to Huang (%s; it is dated %s)' % (when, dfmt(su['SU-20261104-letter-pdf']['date'], False))
     if e['tag'] == 'bill':
         m = re.match(r'(Introduces|Original cosponsor|Cosponsors) (the .+?) \(H\.R\. \d+\)$', lab)
         assert m, lab
@@ -295,6 +316,8 @@ def _short(e):
         return 'the ad naming him began to run'
     if e['tag'] == 'summons':
         return 'the chairmen released a letter to Huang'
+    if e['tag'] == 'ownletter':
+        return 'he wrote to Huang'
     raise AssertionError(lab)
 
 
@@ -341,8 +364,10 @@ def _near(evs, a, b, u=None, where=None):
     # number reader 8 (Nov 30): other things happened in the window (an unrelated bill of Mast's, say); the claim is about what is drawn
     # reader 8 #18 (Nov 30): "it began" could be read as the timeline; the clause says the window (or the day)
     # reader 9 #15 (Nov 30): one long chain with two dates; split it in two sentences
-    txt = (('None of the events drawn on this timeline falls on that day. It %s.' if one else
-            'None of the events drawn on this timeline falls in the window. It %s.') % ' and '.join(parts))
+    # reader 11 #6, DESIGN_NOTE round 12: the deck keeps the first sentence (the qualification); the day counts go to the note under the
+    # chart, where "It" would be unclear: name the day or the window
+    txt = (('None of the events drawn on this timeline falls on that day. That day %s.' if one else
+            'None of the events drawn on this timeline falls in the window. The window %s.') % ' and '.join(parts))
     if u and ('in_order', u) == GLOSS_FIRST['fa_chip'] and 'Foreign Affairs approved' in txt:
         txt += ' ' + fa_chip_gloss()
     return (txt, [x for x in (bef, aft) if x])
@@ -378,9 +403,12 @@ def fa_chip_gloss():
 GLOSS_LONG = {'fa_chip': 'The House referred every chip-export bill here to Foreign Affairs',
               'funds': 'the Open Philanthropy Action Fund, a related organization with the same president',
               'ari': 'Americans for Responsible Innovation (ARI)',
-              'cri': 'the Center for Responsible Innovation (CRI)'}
-GLOSS_TERM = {'fa_chip': r'chip bills sit|chip-export bill here', 'funds': r'[Aa]ction [Ff]und', 'ari': r'\bARI\b', 'cri': r'\bCRI\b'}
-GLOSS_FIRST = {'fa_chip': ('in_order', 'moolenaar'), 'funds': ('circle', 'all'), 'ari': ('circle', 'all'), 'cri': ('circle', 'all')}
+              'cri': 'the Center for Responsible Innovation (CRI)',
+              'jfc': 'which raise for several committees and split it'}     # reader 11 #5: glossed on its first card, the lead
+GLOSS_TERM = {'fa_chip': r'chip bills sit|chip-export bill here', 'funds': r'[Aa]ction [Ff]und', 'ari': r'\bARI\b', 'cri': r'\bCRI\b',
+              'jfc': r'joint fundraising committee'}
+GLOSS_FIRST = {'fa_chip': ('in_order', 'moolenaar'), 'funds': ('circle', 'all'), 'ari': ('circle', 'all'), 'cri': ('circle', 'all'),
+               'jfc': ('lead_three', 'all')}
 
 
 def word_n(n):

@@ -434,6 +434,16 @@ def _side_rows(u):
     return rows, lob, both, trade_lists
 
 
+def side_totals():
+    """Card 19's like-for-like totals (DESIGN_NOTE round 12): Anthropic's side (its employees, AnthroPAC, lobbyists at its firms) and
+    Nvidia's side (lobbyists at its firms, trade groups' PACs), summed over the three chairmen. Card 1 and the build's comparison check
+    use these, so a card can never print one side without the other counted the same way."""
+    per = {k: _side_rows(k)[0] for k in UNITS}
+    rows0 = per[UNITS[0]]
+    tot = lambda side: sum(per[k][i][3] for k in UNITS for i, r in enumerate(rows0) if r[0] == side)
+    return tot('anthropic'), tot('nvidia')
+
+
 SIDE = {'anthropic': ('Anthropic’s side', ANTH, ANTH_D, 'circle'),
         'network': ('The groups’ side: Open Philanthropy, the policy groups it funds, their action funds', NET, NET_D, 'square'),   # reader 6 #4: name the funder
         'nvidia': ('Nvidia’s side', NV, INK2, 'diamond')}   # reader 4 #29: the triangle means "a bill he backs" on the gift timelines
@@ -572,8 +582,10 @@ def every_side_three(u, ctx):
     emp = sum(per[k][emp_i[0]][3] for k in UNITS)
     assert abs(emp - D.num(D.one('money', 'employee_totals', kind='employee_total_three')['usd'])) < 0.005
     # reader 10 #10 (Nov 30): the headline shorter; the employees' share opens the deck (the route stays in the headline: DESIGN_NOTE 10)
-    hl = ('Counted the same way, Anthropic’s side gave %s to the three and their fundraising committees; Nvidia’s side, %s'
-          % (usd(ant), usd(nvt)))
+    # reader 11 #10, DESIGN_NOTE round 12: the headline names the parts, not "Anthropic's side gave" (employees' gifts are their own money)
+    assert (ant, nvt) == side_totals()
+    hl = ('Counted the same way, Anthropic’s employees, its PAC and lobbyists at its firms gave %s to the three and their fundraising '
+          'committees; Nvidia’s side, %s' % (usd(ant), usd(nvt)))
     jn = M.jfc_not_on_own()
     jn_t = sum(v[1] for v in jn.values())
     jn_who = [k for k in UNITS if jn[k][1] > 0.005]
@@ -599,7 +611,8 @@ def every_side_three(u, ctx):
     # reader 3 (Nov 30): card 1 counts the House alone; say so beside this column of both chambers
     _hb = D.one('money', 'base_rates', kind='employee_base_rate_house')
     # reader 4 #12: one base in the column (members of both chambers); counts by candidate go to the note
-    h.append('<div class="h b">Members of Congress who got such money, of all %d</div>' % int(D.one('money', 'base_rates', kind='employee_base_rate_counted')['serving']))
+    # reader 11 #23 (Nov 30): say both chambers in the header, where a reader first meets 533 (card 1 counts 433 House members)
+    h.append('<div class="h b">Members of Congress, both chambers, who got such money (of %d)</div>' % int(D.one('money', 'base_rates', kind='employee_base_rate_counted')['serving']))
     cand_notes = []
     last = None
     for i, r0 in enumerate(rows0):
@@ -818,9 +831,10 @@ def givers(u, ctx):
         assert held_k == ['crawford'], held_k
         big = max(ppl[p]['to'].get('crawford', 0) for p in ppl)
         assert abs(big - jn['crawford'][2]) < 0.005, (big, jn['crawford'])
-        # reader 7 #4 (Nov 30): the term is glossed where a reader first needs it (the lead has no room)
+        # reader 7 #4 (Nov 30): the term is glossed where a reader first needs it; reader 11 #5, DESIGN_NOTE round 12: that is now the
+        # lead (cards_core.GLOSS_FIRST['jfc']), so the gloss is not repeated here
         deck = ('<b>%s from %s people</b> who listed Anthropic as their employer went to the three chairmen or their joint fundraising '
-                'committees (a joint committee raises money for several committees and splits it). %s gave to all three and %s to %s; the other %s gave to one chairman each. The thick line to %s, %s, went to his joint '
+                'committees. %s gave to all three and %s to %s; the other %s gave to one chairman each. The thick line to %s, %s, went to his joint '
                 'fundraising committee, which still held it on Oct. 14 (card %d).') % (
             usd(three['usd']), three['people'], NUM[len(m3)], {1: 'one', 2: 'two'}[len(m2)], ' and '.join(pair),
             {7: 'seven', 8: 'eight', 9: 'nine', 10: 'ten'}.get(n1, C.word_n(n1)), SHORT['crawford'], usd(big),
@@ -1204,11 +1218,12 @@ def closing(u, ctx):
                 'no record here tests that.'))
     filings = [i for i in items if 'report' in i[1].lower()]
     NW = {2: 'two', 3: 'three', 4: 'four', 5: 'five'}
-    hl = 'The records give dates and amounts, not motives; %s more sets of filings are due by %s' % (NW.get(len(filings), len(filings)), dfmt(filings[-1][0]))
+    # reader 11 #26 (Nov 30): one finding in the headline; "dates and amounts, not motives" opens the deck
+    hl = '%s more sets of filings, due by %s, could change what these cards show' % (NW.get(len(filings), len(filings)).capitalize(), dfmt(filings[-1][0]))
     # reader 6 #29 (Nov 30): the closing line floated between two boxes: it is the deck's first sentence
     # reader 7 #29 (Nov 30): "these" was unclear
-    deck = ('What the records show: who gave, who lobbied and who ran ads, and when. Any of the filings still to come could change what the '
-            'cards before this one show.')
+    deck = ('The records give dates and amounts, not motives: who gave, who lobbied and who ran ads, and when. Below, what no record shows, '
+            'and the filings still to come.')
     lis = ''.join('<li>%s: <span style="display:inline;font-size:10.2px">%s</span></li>' % (e(t), e(s_)) for t, s_ in uns)
     SHORTSRC = {'FEC': 'committee reports', 'LDA': 'LD-2, LD-203 filings', 'BILL': 'Congress.gov bills', 'HOUSE': 'committee records, pay',
                 'FCC': 'station files', 'ADS': 'Google’s ads report', 'IRS': 'Form 990s', 'GRANT': 'Open Philanthropy’s grants',

@@ -6,7 +6,7 @@ are marked interim=True; the final build refuses an interim event (build_cards.p
 """
 import csv, os, re
 import data as D
-from kit import INK, ANTH, ANTH_D, NET, NV, dfmt
+from kit import INK, ANTH, ANTH_D, NET, NV, TV_BAND, dfmt
 
 REPO_EVENTS = next((p for p in (os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'research', 'nv13_events.csv'),
                                  os.path.expanduser('~/code/huang-three-chairmen-ties/research/nv13_events.csv')) if os.path.exists(p)), '')
@@ -101,7 +101,8 @@ def _units(r):
 ANTH_EVENTS = {'AK-EV-CE21': 'Anthropic gives the group $20M', 'AK-EV-CE22': 'Anthropic gives it $20M more'}
 NV_EVENTS = {'AK-EV-CE-2025-11-18': 'Nvidia commits up to $10B to Anthropic', 'AK-EV-CE05': 'The Times report on Huang',
              'AK-EV-2026-11-11': 'Huang resigns', 'AK-EV-2026-11-19': 'Nvidia to buy ~$10B of Anthropic stock', 'AK-EV-2026-11-22': 'Huang reinstated'}
-SUMMONS = {'SU-20261105-letter': 'First letter to Huang', 'SU-20261112-second': 'Second letters: interview or subpoena',
+# reader 11 #4 (Nov 30): Moolenaar wrote to Huang on Apr 16, 2025, before the three chairmen's letters: "first" means first joint letter
+SUMMONS = {'SU-20261105-letter': 'First joint letter to Huang', 'SU-20261112-second': 'Second letters: interview or subpoena',
            'SU-20261117-agree': 'Huang agrees to appear Dec. 1'}
 
 
@@ -119,7 +120,7 @@ def stream_events(unit):
                 out.append(ev(r['date'], 'anth', 'bar', ANTH, 'Ad naming him runs online', 'Public First Action’s online ad naming him runs on Google (to %s).' % dfmt(r['end_date']),
                               'adrun', 'ties/ads_key/rows/shared_events.tsv ' + rid, end=r['end_date']))
             elif rid.startswith('AK-EV-tv-'):
-                out.append(ev(r['date'], 'anth', 'bar', ANTH_D, 'TV spots', 'The group’s TV spots for his district’s market are scheduled (to %s).' % dfmt(r['end_date']),
+                out.append(ev(r['date'], 'anth', 'bar', TV_BAND, 'TV spots', 'The group’s TV spots for his district’s market are scheduled (to %s).' % dfmt(r['end_date']),
                               'tvrun', 'ties/ads_key/rows/shared_events.tsv ' + rid, end=r['end_date']))
             elif rid in ANTH_EVENTS:
                 out.append(ev(r['date'], 'anth', 'star', ANTH, ANTH_EVENTS[rid], r['words'].rstrip('.') + '.', 'event', 'ties/ads_key/rows/shared_events.tsv ' + rid))
@@ -132,6 +133,16 @@ def stream_events(unit):
                 out.append(ev(r['date'], lane, 'letter' if lane == 'him' else 'diamond', INK if lane == 'him' else NV, SUMMONS[r['row_id']],
                               r['words'].split(' (')[0].rstrip('.') + '.' if len(r['words']) < 200 else SUMMONS[r['row_id']] + '.', 'summons',
                               'ties/committees/rows/summons.tsv ' + r['row_id']))
+        # reader 11 #4, DESIGN_NOTE round 12: every letter to Huang a chairman signed is drawn on his own lane (statements rows, kind letter)
+        import re as _re
+        for r in D.rows('committees', 'statements', unit=unit, kind='letter', status='found'):
+            m = _re.match(r"^(\w+) and the Select Committee's ranking member wrote to Huang on [A-Z][a-z]{2} \d+, \d{4} about (.+)\.$", r['words'])
+            if not m:
+                assert 'to Huang' not in r['words'], r['row_id']      # a letter to Huang in another form would need its own wording
+                continue
+            assert m.group(1) == D.WHO[unit]['short'], r['row_id']
+            out.append(ev(r['date'], 'him', 'letter', INK, 'He and his committee’s ranking member write to Huang',
+                          r['words'], 'ownletter', 'ties/committees/rows/statements.tsv ' + r['row_id']))
         seen = set()
         for r in D.rows('committees', 'testimony', unit=unit, status='found'):
             if r['kind'] not in ('testimony', 'roundtable') or 'Anthropic' not in r['words'] or r['date'] in seen:

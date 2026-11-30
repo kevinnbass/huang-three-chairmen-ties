@@ -428,7 +428,29 @@ release of Dec 19, 2025 already listed ARI as a supporter of Mast's bill.
   - Also: the rivals card says what Anthropic's blog post described, as NBC News reported it (new row AK-ST-CS07-BLOG);
     the card on what the three said gives the subjects of the China committee account's five posts naming Anthropic; Ben
     Buchanan is introduced once, on Crawford's gifts card.
-- **Eleventh readings** of the cards as changed are owed and follow this version.
+- **Eleventh readings** (a story reader and a number reader, both on all 20 cards; each found both faults planted in its
+  copy). A twelfth round worked in what the two asked for, and made three of the post's own rules into checks the build
+  runs on every card, each tested on planted bad lines: Nvidia's side ($22,000) is never printed without Anthropic's side
+  counted the same way ($143,750); no card says "Anthropic's side gave" for money that includes employees' own gifts; no
+  lobbying card says a lobbyist pressed or pushed a position.
+  - The lead had put "Nvidia's side, same count: $22,000" under the employees' $134,250, which is not the same count; it
+    now gives $143,750 with AnthroPAC and lobbyists at Anthropic's firms against Nvidia's $22,000 (card 19).
+  - Moolenaar and his committee's ranking member wrote to Huang on Apr 16, 2025 about Nvidia chips used by DeepSeek; that
+    letter is now drawn on his timeline, and the chairmen's letter of Nov 4, 2026 is called their first joint letter.
+  - Card 3 dated Anthropic's reply to Nvidia May 1, 2025, "the same day"; the saved Fortune page that carries it was
+    published May 2, 2025 and does not say when the spokesperson spoke. The row (AK-ST-CS08) and the card now give the
+    publication date.
+  - The summons card's note on the reinstatement now attributes the words correctly: after input from senior U.S.
+    officials, the board judged that Huang "poses no national security risk".
+  - Crawford's bills card no longer reprints Moolenaar's table: one row for the four bills they share (the same 12 and 12
+    reports), one for his own bill; its note says that the one Anthropic report naming his own bill (by its Senate number)
+    also names shared bills.
+  - The lobbying rows had called a quarter's second report "a later amendment"; both filings are typed as quarterly
+    reports, so the rows (LB-RP137, LB-RP171, LB-RP222) and cards 8 and 9 now say "one quarter's report filed twice".
+  - Also: gift-timeline decks keep the finding, with day counts in the note below; the joint fundraising committee is
+    defined on the lead; one ad colour key on cards 6, 7 and 10; card 18's headline gives one finding; card 19's headline
+    names the parts of each side's money.
+- **Twelfth readings** of the cards as changed are owed and follow this version.
 
 ## Second correction of Nov 24, 2026: the Carnegie Endowment's awards, read again from the funder's grants index
 

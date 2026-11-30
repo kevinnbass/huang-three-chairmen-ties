@@ -1,6 +1,7 @@
 """Render card pages to PNG at 3x (430 CSS px -> 1290 px), full height.
 
     python3 render.py <out_dir> <card.html> [...]      writes <out_dir>/<name>.png for each page and prints its pixel size
+                                                        and its deck's line count (DESIGN_NOTE round 12: target 8 at most)
 Needs playwright with chromium (pip install playwright && playwright install chromium).
 """
 import sys, os
@@ -22,7 +23,10 @@ def render(out_dir, pages):
             pg.set_viewport_size({'width': 430, 'height': h})
             out = os.path.join(out_dir, os.path.splitext(os.path.basename(f))[0] + '.png')
             pg.screenshot(path=out, full_page=True)
-            print('%s\t%dx%d' % (out, 1290, h * 3))
+            # DESIGN_NOTE round 12: report each deck's line count (target: 8 at most)
+            dl = pg.evaluate("(() => { const d = document.querySelector('.ph .dk'); if (!d) return 0;"
+                             " return Math.round(d.getBoundingClientRect().height / parseFloat(getComputedStyle(d).lineHeight)); })()")
+            print('%s\t%dx%d\tdeck %d lines%s' % (out, 1290, h * 3, dl, ' (over 8)' if dl > 8 else ''))
         br.close()
 
 
