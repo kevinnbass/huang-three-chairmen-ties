@@ -8,9 +8,9 @@ House records, tax returns, Google's ad report, TV stations' political files, th
 in [`data/`](data/), and one command rebuilds every table, the figure, the cards and this file from them and checks the
 result: see [Rebuild everything](#rebuild-everything). The fourth version corrects several statements of the third; each
 correction, and its cause, is in [`CHANGES.md`](CHANGES.md). Three independent audits read the third version. In the
-fourth, the rows are checked by script, and the cards have been read twice for their story and twice for their numbers
-(see [The audits](#the-audits)); the fixes both readings asked for are in this version, and a third reading of the cards
-as changed follows it. A tie is a record with a date. Nothing here says why anyone acted.
+fourth, the rows are checked by script, and the cards have been read three times for their story and three times for
+their numbers (see [The audits](#the-audits)); the fixes the readings asked for are in this version, and a fourth
+reading of the cards as changed follows it. A tie is a record with a date. Nothing here says why anyone acted.
 
 ![The figure](figures/nv13-three-chairmen.png)
 
@@ -31,29 +31,29 @@ each kind of record searched for, and whether it was found, found absent, not ye
 | Card | Whose | Headline |
 |---|---|---|
 | [1](cards/png/01-lead_three-all.png) | All three | Anthropic’s employees gave $134,250 to the three chairmen who summoned Jensen Huang |
-| [2](cards/png/02-summons-all.png) | All three | Three chairmen gave Huang a choice: an interview, or a subpoena |
+| [2](cards/png/02-summons-all.png) | All three | Three chairmen gave Jensen Huang a choice: an interview, or a subpoena |
 | [3](cards/png/03-rivals-all.png) | All three | Anthropic and Nvidia fight over chip exports, and do business together |
-| [4](cards/png/04-circle-all.png) | All three | Five people and one funder link Anthropic to the groups this post follows |
+| [4](cards/png/04-circle-all.png) | All three | Five people tie Anthropic to Open Philanthropy and the groups it funds |
 | [5](cards/png/05-the_ads-all.png) | All three | A group Anthropic funds ran ads praising Mast and Moolenaar for backing export controls on AI chips |
-| [6](cards/png/06-who_paid-all.png) | All three | Anthropic is the only donor to that group that any record names |
+| [6](cards/png/06-who_paid-all.png) | All three | Anthropic is the only donor to Public First Action that any record names |
 | [7](cards/png/07-in_order-mast.png) | Mast | $52,000 of his $57,000 came in 13 days, April 29–May 11, 2026 |
 | [8](cards/png/08-bill_lobbying-mast.png) | Mast | Anthropic’s lobbyists named Mast’s AI chip-export bill in 8 reports; Nvidia’s named it in 6 |
 | [9](cards/png/09-committee-mast.png) | Mast | Anthropic’s and Nvidia’s chiefs both met Mast’s committee in private |
 | [10](cards/png/10-in_order-moolenaar.png) | Moolenaar | $21,000 of his $31,750 came in 5 days, May 16–20, 2026 |
-| [11](cards/png/11-bill_lobbying-moolenaar.png) | Moolenaar | Lobbyists for Anthropic named bills Moolenaar sponsors or cosponsors in 12 reports; Nvidia’s lobbyists, in 12 |
+| [11](cards/png/11-bill_lobbying-moolenaar.png) | Moolenaar | Anthropic’s lobbyists named bills Moolenaar sponsors or cosponsors in 12 reports; Nvidia’s, in 12 |
 | [12](cards/png/12-committee-moolenaar.png) | Moolenaar | Anthropic’s co-founder asked Moolenaar’s committee to strengthen chip export controls |
 | [13](cards/png/13-people-moolenaar.png) | Moolenaar | Four people have worked both on Moolenaar’s committee and at groups funded by Open Philanthropy or Good Ventures |
 | [14](cards/png/14-in_order-crawford.png) | Crawford | $35,000 of his $45,500 came on a single day, Oct. 5, 2026 |
-| [15](cards/png/15-bill_lobbying-crawford.png) | Crawford | Crawford is the only one of the three who got money from lobbyists at firms Anthropic hired: $6,000 in 2 gifts, April 2026 |
-| [16](cards/png/16-said-all.png) | All three | Mast posted 14 times on Nvidia, Huang or chips; none of the three named Anthropic in a post of his own |
-| [17](cards/png/17-meets-all.png) | All three | Two ties reach all three chairmen: someone tied to Anthropic before his committee, and gifts from ARI’s PAC |
+| [15](cards/png/15-bill_lobbying-crawford.png) | Crawford | Only Crawford got money from lobbyists at firms Anthropic hired: $6,000 in April 2026 |
+| [16](cards/png/16-said-all.png) | All three | None of the three chairmen named Anthropic in a post of his own |
+| [17](cards/png/17-meets-all.png) | All three | Beyond the gifts and the lobbying, two more ties reach all three chairmen: someone tied to Anthropic before his committee, and ARI’s PAC |
 | [18](cards/png/18-every_side_three-all.png) | All three | Counted the same way, money tied to Anthropic reached the three at $143,750; money tied to Nvidia, $22,000 |
 | [19](cards/png/19-givers-all.png) | All three | Two people gave to all three chairmen, $49,000 and $21,000; a third gave to Mast and Moolenaar |
 | [20](cards/png/20-closing-all.png) | All three | The records give dates and amounts, not motives; three more sets of filings are due by Feb. 2, 2027 |
 
 ## What this is
 
-On Nov 5 and Nov 12, 2026 the chairmen of three House committees wrote to Jensen Huang, the founder of Nvidia: Brian Mast
+In letters dated Nov 4 (released Nov 5) and Nov 12, 2026, the chairmen of three House committees wrote to Jensen Huang, the founder of Nvidia: Brian Mast
 (Foreign Affairs), John Moolenaar (the Select Committee on the Chinese Communist Party) and Rick Crawford (Intelligence).
 The first letter asked him to brief the committees; the second asked for a transcribed interview on Dec 1, 2026 and said a
 subpoena would follow otherwise. On Nov 17 the three announced that Huang and Nvidia's general counsel had "voluntarily
@@ -370,12 +370,12 @@ disposition of every finding are in [`audit/`](audit/). They read records of the
 re-read every record from its source, and where it found the third version wrong it says so in `CHANGES.md`. This fourth
 version has been checked by script only (`scripts/verify_nv13.py`); its rows have not been read by an independent reader.
 
-The 20 cards were read in two rounds, each time by readers new to them: Claude, the model that drafted them, in fresh
+The 20 cards were read in three rounds, each time by readers new to them: Claude, the model that drafted them, in fresh
 sessions given only the cards and the rows. In each round a story reader judged whether each card, and the post as a
 whole, reads clearly and fairly, and a number reader looked up the row behind every number printed (the committee vote
-tallies from page images of the vote records). Each reader's copy held two faults planted on purpose; all four readers
-found both of theirs. Both rounds' findings are worked into the cards, as [`CHANGES.md`](CHANGES.md) lists; a third
-round reads the cards as changed. No reader from another maker has read the cards.
+tallies from page images of the vote records). Each reader's copy held two faults planted on purpose; all six readers
+found both of theirs. The findings of all three rounds are worked into the cards, as [`CHANGES.md`](CHANGES.md) lists;
+a fourth round reads the cards as changed. No reader from another maker has read the cards.
 
 ## What is in this repository
 

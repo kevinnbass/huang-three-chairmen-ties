@@ -8,9 +8,9 @@ House records, tax returns, Google's ad report, TV stations' political files, th
 in [`data/`](data/), and one command rebuilds every table, the figure, the cards and this file from them and checks the
 result: see [Rebuild everything](#rebuild-everything). The fourth version corrects several statements of the third; each
 correction, and its cause, is in [`CHANGES.md`](CHANGES.md). Three independent audits read the third version. In the
-fourth, the rows are checked by script, and the cards have been read twice for their story and twice for their numbers
-(see [The audits](#the-audits)); the fixes both readings asked for are in this version, and a third reading of the cards
-as changed follows it. A tie is a record with a date. Nothing here says why anyone acted.
+fourth, the rows are checked by script, and the cards have been read three times for their story and three times for
+their numbers (see [The audits](#the-audits)); the fixes the readings asked for are in this version, and a fourth
+reading of the cards as changed follows it. A tie is a record with a date. Nothing here says why anyone acted.
 
 ![The figure](figures/nv13-three-chairmen.png)
 
@@ -32,7 +32,7 @@ each kind of record searched for, and whether it was found, found absent, not ye
 
 ## What this is
 
-On Nov 5 and Nov 12, 2026 the chairmen of three House committees wrote to Jensen Huang, the founder of Nvidia: Brian Mast
+In letters dated Nov 4 (released Nov 5) and Nov 12, 2026, the chairmen of three House committees wrote to Jensen Huang, the founder of Nvidia: Brian Mast
 (Foreign Affairs), John Moolenaar (the Select Committee on the Chinese Communist Party) and Rick Crawford (Intelligence).
 The first letter asked him to brief the committees; the second asked for a transcribed interview on Dec 1, 2026 and said a
 subpoena would follow otherwise. On Nov 17 the three announced that Huang and Nvidia's general counsel had "voluntarily
@@ -282,12 +282,12 @@ disposition of every finding are in [`audit/`](audit/). They read records of the
 re-read every record from its source, and where it found the third version wrong it says so in `CHANGES.md`. This fourth
 version has been checked by script only (`scripts/verify_nv13.py`); its rows have not been read by an independent reader.
 
-The 20 cards were read in two rounds, each time by readers new to them: Claude, the model that drafted them, in fresh
+The 20 cards were read in three rounds, each time by readers new to them: Claude, the model that drafted them, in fresh
 sessions given only the cards and the rows. In each round a story reader judged whether each card, and the post as a
 whole, reads clearly and fairly, and a number reader looked up the row behind every number printed (the committee vote
-tallies from page images of the vote records). Each reader's copy held two faults planted on purpose; all four readers
-found both of theirs. Both rounds' findings are worked into the cards, as [`CHANGES.md`](CHANGES.md) lists; a third
-round reads the cards as changed. No reader from another maker has read the cards.
+tallies from page images of the vote records). Each reader's copy held two faults planted on purpose; all six readers
+found both of theirs. The findings of all three rounds are worked into the cards, as [`CHANGES.md`](CHANGES.md) lists;
+a fourth round reads the cards as changed. No reader from another maker has read the cards.
 
 ## What is in this repository
 

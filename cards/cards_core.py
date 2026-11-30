@@ -31,6 +31,10 @@ def in_order(u, ctx):
         money.append((r['date'], D.num(r['usd']), 'pac'))
     for r in D.rows('money', 'lobbyist_gifts', unit=u, kind='lobbyist_gift', side='anthropic', status='found'):
         money.append((r['date'], D.num(r['usd']), 'lob'))
+    # reader 3 (Nov 30): card 17 rested on ARI's PAC gifts that no earlier card showed
+    ari = D.rows('money', 'ari_pac', unit=u, kind='ari_pac_gift', status='found')
+    for r in ari:
+        money.append((r['date'], D.num(r['usd']), 'netpac'))
     first = min([d for d, *_ in money] + [e['date'] for e in evs if e['lane'] == 'him' and e['date'] >= '2025-01-01'])
     evs = [e for e in evs if e['date'] >= first[:8] + '01']
     t0 = '%s-%02d-01' % (first[:4], int(first[5:7]))
@@ -39,20 +43,21 @@ def in_order(u, ctx):
     cand = []
     for e in evs:
         if e['tag'] == 'hearing':
-            cand.append((0, e['date'], '%s: %s' % (dfmt(e['date'], False), (e['label'][0].lower() + e['label'][1:]) if e['label'].startswith('An ') else e['label']), INK))
+            cand.append((0, e['date'], '%s: %s' % (dfmt(e['date']), (e['label'][0].lower() + e['label'][1:]) if e['label'].startswith('An ') else e['label']), INK))
         elif e['tag'] == 'bill' and e['label'].startswith('Introduces'):
-            cand.append((1, e['date'], '%s: he introduces %s' % (dfmt(e['date'], False), e['label'].split(' ', 1)[1]), INK))
+            cand.append((1, e['date'], '%s: he introduces %s' % (dfmt(e['date']), e['label'].split(' ', 1)[1]), INK))
         elif e['tag'] == 'vote' and u == 'mast' and '6875' in e['label']:
             # the bill is named in the label before it (he introduces the AI OVERWATCH Act); the vote is his committee's
-            cand.append((2, e['date'], '%s: Foreign Affairs approves it, %s' % (dfmt(e['date'], False), e['label'].rsplit(', ', 1)[1]), INK))
+            cand.append((2, e['date'], '%s: Foreign Affairs approves it, %s' % (dfmt(e['date']), e['label'].rsplit(', ', 1)[1]), INK))
     ads = [e for e in evs if e['tag'] == 'adrun']
     if ads:
-        cand.append((3, ads[0]['date'], '%s: an ad praising him runs' % dfmt(ads[0]['date'], False), ANTH_D))
+        cand.append((3, ads[0]['date'], '%s: an ad praising him runs' % dfmt(ads[0]['date']), ANTH_D))
     letters = [e for e in evs if e['shape'] == 'letter']
     if letters:
-        cand.append((4, letters[-1]['date'], 'Nov. 5 and 12: the letters to Huang', INK))
+        assert letters[-1]['date'][:4] == '2026'
+        cand.append((4, letters[-1]['date'], 'Nov. 5 and 12, 2026: the letters to Huang', INK))
     top = [(d, txt, c) for _, d, txt, c in sorted(cand)[:5]]
-    top.append((a, '%s: %s from %d %s' % (M.span_text(a, b) if a != b else dfmt(a, False), usd(s), people_w, 'person' if people_w == 1 else 'people'), ANTH_D))
+    top.append((a, '%s: %s from %d %s' % (M.span_text(a, b) if a != b else dfmt(a), usd(s), people_w, 'person' if people_w == 1 else 'people'), ANTH_D))
     top.sort()
     svg = dot_timeline([('%s and his committee' % W['short'], lanes_him), ('Anthropic, and the group it funds', lanes_anth)],
                        t0, '2026-12-01', money_lane={'title': '', 'gifts': money, 'running': True,
@@ -64,6 +69,8 @@ def in_order(u, ctx):
         items.append(('<svg width="12" height="12"><circle cx="6" cy="6" r="5.2" fill="%s"/><circle cx="6" cy="6" r="2.4" fill="none" stroke="#FFFFFF"/></svg>' % ANTH, 'to a joint fundraising committee'))
     if 'pac' in kinds:
         items.append((legend_icon('square', INKT), 'AnthroPAC, Anthropic’s own PAC'))
+    if 'netpac' in kinds:
+        items.append((legend_icon('square', NET), 'ARI’s PAC (ARI: a group Open Philanthropy funds)'))
     if 'lob' in kinds:
         items.append((legend_icon('diamond', ANTH_D), 'lobbyist at a firm Anthropic hired'))
     if 'up' in kinds:
@@ -91,10 +98,11 @@ def in_order(u, ctx):
         who = 'The %s came from one person.' % usd(s)
     else:
         who = '%s gave in that window.' % ('All %d people' % npeople if people_w == npeople else '%d of the %d people' % (people_w, npeople))
-    # reader 2 (Nov 30): the AnthroPAC square had no amount until card 18
+    # reader 3 (Nov 30): the deck is the window and who else these people gave to, counted over all his givers (card 10's count, over
+    # the window only, read against cards 7 and 19); the route of the money and what the running total leaves out (AnthroPAC, ARI's
+    # PAC, lobbyists' gifts) go into a note under the chart
     pac = D.rows('money', 'anthropac', unit=u, kind='anthropac_gift', status='found')
-    pac_txt = (' AnthroPAC, Anthropic’s own PAC, gave him %s.' % ' and '.join('%s on %s' % (usd(r['usd']), dfmt(r['date'])) for r in pac)) if pac else ''
-    # reader 2: the givers who explain the clusters come late in the post; each chairman's card points to them (card 19)
+    lob = D.rows('money', 'lobbyist_gifts', unit=u, kind='lobbyist_gift', side='anthropic', status='found')
     across = ''
     gv = ctx.get('where', {}).get(('givers', 'all'))
     if gv:
@@ -102,25 +110,50 @@ def in_order(u, ctx):
         for r in D.rows('money', 'employee_people', unit='three', kind='employee_person_across', status='found'):
             to[r['person_id']] = re.search(r'to \d of the three \(([a-z, ]+)\)', r['words']).group(1).split(', ')
             assert len(to[r['person_id']]) == int(r['chairmen'])
+        allp = sorted({p for d, v, p, *_ in g})
+        assert all(p in to and u in to[p] for p in allp) and len(allp) == npeople
         win = sorted({p for d, v, p, *_ in g if a <= d <= b})
-        assert all(p in to and u in to[p] for p in win)
-        multi = [p for p in win if len(to[p]) > 1]
+        multi = [p for p in allp if len(to[p]) > 1]
         name = lambda us: ' and '.join(D.WHO[x]['short'] for x in D.UNITS if x in us)
         groups = collections.OrderedDict()
         for p in sorted(multi, key=lambda p: -len(to[p])):
             groups.setdefault(tuple(x for x in to[p] if x != u), []).append(p)
-        word = {1: 'One', 2: 'Two', 3: 'Three', 4: 'Four', 5: 'Five', 6: 'Six', 7: 'Seven'}
-        if multi and people_w == 1:
-            assert who.endswith(' came from one person.')
-            who = who[:-1] + ', who also gave to %s (card %d).' % (name(list(groups)[0]), gv)
-        elif multi:
-            parts = [('%s of them also gave to %s' if i == 0 else '%s more to %s') % (word[len(ps)] if i == 0 else word[len(ps)].lower(), name(o))
-                     for i, (o, ps) in enumerate(groups.items())]
-            across = ' %s (card %d).' % (', '.join(parts), gv)
-    deck = ('Every gift from people who listed Anthropic as employer, beside what he and Anthropic did. ' + who + across + ' '
-            + went(u, named=s if people_w == 1 else None) + pac_txt)
-    body = '<div class="box chart">' + svg + leg + '</div>'
+        if multi:
+            parts = [('%s also gave to %s' if i == 0 else '%s more to %s') % (word_n(len(ps)), name(o)) for i, (o, ps) in enumerate(groups.items())]
+            tail = ''
+            if people_w == 1:
+                o0, ps0 = list(groups.items())[0]
+                assert win[0] in ps0
+                tail = ', the giver of the %s among them' % usd(s)
+            body_ = ', and '.join(parts) if len(parts) == 2 else ', '.join(parts)
+            if people_w == npeople:      # all gave in the window: "of them" reads on from the sentence before
+                across = '; %s%s (card %d).' % (body_[0].lower() + body_[1:], tail, gv)
+                across = across.replace('; ' + word_n(len(list(groups.values())[0])) + ' also', '; %s of them also' % word_n(len(list(groups.values())[0])), 1)
+            else:
+                across = ' Of all %d, %s%s (card %d).' % (npeople, body_, tail, gv) if people_w > 1 else ' Of his %d givers, %s%s (card %d).' % (npeople, body_, tail, gv)
+    if people_w == 1:
+        who = 'The %s came from one person.' % usd(s)
+    elif people_w == npeople:
+        who = 'All %d people who listed Anthropic as employer gave in that window' % npeople
+    else:
+        who = '%d of the %d people who listed Anthropic as employer gave in that window.' % (people_w, npeople)
+    deck = who + (across if across else ('.' if not who.endswith('.') else ''))
+    left = []
+    if pac:
+        left.append('AnthroPAC’s %s' % ' and '.join('%s (%s)' % (usd(r['usd']), dfmt(r['date'])) for r in pac))
+    if ari:
+        _to = lambda r: 'his joint fundraising committee' if re.search(r'to [A-Z ]*(VICTORY|FUND)[A-Z ]* on ', r['words']) else 'his campaign'
+        left.append('ARI’s PAC’s %s' % ' and '.join('%s (%s, to %s)' % (usd(r['usd']), dfmt(r['date']), _to(r)) for r in ari))
+    if lob:
+        left.append('%s from %s at firms Anthropic hired (next card)' % (usd(sum(D.num(r['usd']) for r in lob)),
+                                                                        'a lobbyist' if len(lob) == 1 else '%s lobbyists' % word_n(len(lob))))
+    note = went(u) + (' Not in the running total: %s.' % '; '.join(left) if left else '')
+    body = '<div class="box chart">' + svg + leg + '</div>' + '<div class="note">%s</div>' % e_(note)
     return card(ctx, '%s: the gifts in order' % W['short'], hl, body, deck, nxt=ctx.get('nxt'))
+
+
+def word_n(n):
+    return {1: 'one', 2: 'two', 3: 'three', 4: 'four', 5: 'five', 6: 'six'}.get(n, str(n))
 
 
 def went(u, named=None):

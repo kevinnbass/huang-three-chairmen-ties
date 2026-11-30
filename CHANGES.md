@@ -292,7 +292,28 @@ release of Dec 19, 2025 already listed ARI as a supporter of Mast's bill.
   - Kept: the counts of reports naming a bill take only reports that name it outright; a report that names it only as "a
     portion of" a larger bill is marked not decidable and left out (counted in, Moolenaar's would be 13 and 13, not 12 and
     12, and Crawford's 12 and 13). Card 5's frame of Mast's ad is cut at "Skip", as the saved frame is.
-- **Third readings** of the cards as changed on Nov 30 are owed and follow this version.
+- **Third readings** (a story reader on all 20 cards, a number reader on the 17 that changed; each found both faults
+  planted in its copy). The number reader found every number new in the third round right. The README said the
+  chairmen wrote on Nov 5; the first letter is dated Nov 4 and was released on Nov 5 (the committees' release), and the
+  README now says so. The story reader's findings went into the fourth round:
+  - Who gave to more than one chairman is counted the same way on cards 7, 10 and 14, over all of each chairman's givers
+    (card 10 had counted only those who gave in its window, and read against cards 7 and 19); card 1 adds that the
+    gifts came from 11 different people, two of whom gave to all three.
+  - Card 17's headline no longer reads against the lead: "Beyond the gifts and the lobbying, two more ties reach all
+    three chairmen". ARI's PAC is introduced on card 4, and its gifts are drawn on the three gift timelines before card 17
+    counts them.
+  - Card 16 names the two 2026 hearings behind Moolenaar's remarks, so they are not taken for the June 25, 2025 hearing.
+  - Card 2 names Jensen Huang where the two Huangs could be confused, quotes the first letter's own words on Alice
+    Huang, and gives the first letter as dated Nov 4 and released Nov 5; card 15 dates the report that named S. 4615 by
+    its period (April to June 2026) and the House bill by its introduction (July 9, 2026).
+  - Card 17 gives no dates for people whose dates are not on record and counts every followed group's witness listings;
+    card 15 gains a note on Crawford's committee (the testimony of an adviser to Anthropic, a briefing that names no
+    company, no listing for Nvidia); the decks of cards 7, 9 and 14 are cut to one finding, with the detail in notes;
+    card 4 defines "the groups this post follows" at body size and describes Public First Action; card 6 words the FEC
+    report plainly and quotes the group's own description of its donors; each action fund's tie to Open Philanthropy is
+    said where it first appears; card 18's reading key is out of its deck; ARI's letter of Aug 7, 2025 is told in full
+    once (card 9).
+- **Fourth readings** of the cards as changed are owed and follow this version.
 
 ## Second correction of Nov 24, 2026: the Carnegie Endowment's awards, read again from the funder's grants index
 

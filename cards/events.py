@@ -121,8 +121,11 @@ def stream_events(unit):
             if r['kind'] == 'testimony' and 'question' in r['row_id'] or 'qfr' in r['row_id']:
                 continue
             seen.add(r['date'])
-            lab = {'mast': 'Roundtable with Anthropic’s chief', 'moolenaar': 'Anthropic’s co-founder testifies',
-                   'crawford': 'Ben Buchanan, “an outside advisor to ... Anthropic”, testifies'}[unit]   # his statement's words (reader 2)
+            # reader 3 (Nov 30): name the person and the committee; quote Buchanan's phrase whole, no ellipsis hiding words
+            if unit == 'crawford':
+                assert 'an outside advisor to AI and cybersecurity companies, such as Anthropic' in r['words'] and 'Intelligence Committee' in r['words']
+            lab = {'mast': 'Roundtable with Anthropic’s chief', 'moolenaar': 'Anthropic co-founder Jack Clark testifies',
+                   'crawford': 'Ben Buchanan, who advises companies “such as Anthropic”, testifies'}[unit]   # full phrase on card 15 (look, Nov 30: the long label ran off the card)
             txt = {'mast': 'He hosts a closed roundtable of his committee with Anthropic’s chief executive, Dario Amodei.',
                    'moolenaar': 'Anthropic’s co-founder Jack Clark testifies to his committee, with him presiding.',
                    'crawford': 'Ben Buchanan, who calls himself an outside adviser to Anthropic, testifies to his committee.'}[unit]

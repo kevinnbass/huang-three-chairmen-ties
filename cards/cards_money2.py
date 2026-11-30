@@ -573,7 +573,10 @@ def every_side_three(u, ctx):
     h = [css, '<div class="m2t"><div class="h" style="border-bottom:1.5px solid #E1DCD0"></div>']
     for k in UNITS:
         h.append('<div class="h">%s</div>' % SHORT[k])
-    h.append('<div class="h b">How common, of all %d members of Congress, both chambers</div>' % int(D.one('money', 'base_rates', kind='employee_base_rate_counted')['serving']))
+    # reader 3 (Nov 30): card 1 counts the House alone; say so beside this column of both chambers
+    _hb = D.one('money', 'base_rates', kind='employee_base_rate_house')
+    h.append('<div class="h b">How common, of all %d members of Congress, both chambers (card 1 counts the %d House members)</div>' % (
+        int(D.one('money', 'base_rates', kind='employee_base_rate_counted')['serving']), int(_hb['serving'])))
     last = None
     for i, r0 in enumerate(rows0):
         side, lab, sub = r0[0], r0[1], r0[2]
@@ -605,9 +608,11 @@ def every_side_three(u, ctx):
         else:
             h.append('<div class="r"></div>')
     h.append('</div>')
+    # reader 3 (Nov 30): the reading key goes out of the deck into a small key above the table
     deck = ('%s of the first is the employees’ own money; none of the second came from Nvidia’s employees or its PAC. Each row is one kind '
-            'of money, the same test for each side; bars compare the three within a row; in brackets and in the bar’s darker part, only '
-            'lobbyists the firm named for that client.' % usd(three['usd']))
+            'of money, the same test for each side.' % usd(three['usd']))
+    key18 = ('<div class="cap" style="margin:0 0 6px">Bars compare the three in each row. Darker part of a bar, and (amount): only lobbyists '
+             'the firm named for that client.</div>')
     ld = D.rows('money', 'lobbyist_gifts', kind='lobbyist_total', side='other')
     pub = {r['status'] for r in ld}
     assert len(pub) == 1
@@ -622,7 +627,7 @@ def every_side_three(u, ctx):
             'the rest public %s. SIA: the Semiconductor Industry Association; ITI: the Information Technology Industry Council. %s, which lists '
             'both companies, gave nothing.') % (
         dfmt(pub.pop().split(':', 1)[1]), ' and '.join('TechNet' if g == 'technet' else g.upper() for g in both))
-    body = '<div class="box" style="padding:8px 10px 6px">' + ''.join(h) + '<div class="note" style="margin:6px 2px 0">%s</div></div>' % note
+    body = '<div class="box" style="padding:8px 10px 6px">' + key18 + ''.join(h) + '<div class="note" style="margin:6px 2px 0">%s</div></div>' % note
     return C.card(ctx, 'Every side, same rules', hl, body, deck, nxt=ctx.get('nxt'),
                   src='Sources: FEC reports through Oct. 14, 2026; Senate LD-203 reports, Jan. 2024 to June 2026; the trade groups’ member lists, read Nov. 30, 2026.')
 
@@ -738,11 +743,19 @@ def givers(u, ctx):
         w0, w1 = '%s-%02d-%02d' % (win.group(3), [m[:3] for m in MONTHS].index(win.group(1)[:3]) + 1, int(win.group(1).split()[1])), \
                  '%s-%02d-%02d' % (win.group(3), [m[:3] for m in MONTHS].index(win.group(2)[:3]) + 1, int(win.group(2).split()[1]))
         split = [(SHORT[k], sum(v for d, v, *_ in D.gifts(k) if w0 <= d <= w1)) for k in UNITS]
-        split = [(nm, v) for nm, v in split if v]
-        assert abs(sum(v for _, v in split) - D.num(three['window_usd'])) < 0.01
-        deck = ('The three chairmen together got <b>%s from %s people</b> who gave Anthropic as employer, %s of it dated %s to %s (%s). '
+        split = [(k, nm, v) for k, (nm, v) in zip(UNITS, split) if v] if len(split) == len(UNITS) else None
+        assert split is not None
+        split = [(k, nm, v) for k, nm, v in split if v]
+        assert abs(sum(v for _, _, v in split) - D.num(three['window_usd'])) < 0.01
+        # reader 3 (Nov 30): Moolenaar's $24,000 here sat beside card 10's $21,000 of May 16-20 unexplained: give the part of his own window
+        def part(k, nm, v):
+            a, b, s, _n = M.densest_window(D.gifts(k))
+            if s < v - 0.005 and w0 <= a and b <= w1:
+                return '%s %s, %s of it %s' % (nm, usd(v), usd(s), M.span_text(a, b))
+            return '%s %s' % (nm, usd(v))
+        deck = ('The three chairmen together got <b>%s from %s people</b> who listed Anthropic as their employer, %s of it dated %s to %s (%s). '
                 'Each dot is one person, without a name.') % (usd(three['usd']), three['people'], usd(three['window_usd']), wa, wb,
-                                                             ', '.join('%s %s' % (nm, usd(v)) for nm, v in split))
+                                                             '; '.join(part(k, nm, v) for k, nm, v in split))
     else:
         deck = ('The three chairmen together: <b>%s from %s people</b>, %s of it dated %s to %s. %s gave to all three (%s); %s to %s and %s (%s).') % (
             usd(three['usd']), three['people'], usd(three['window_usd']), wa, wb,
@@ -948,7 +961,7 @@ def _unshown(u):
         out.append(('Who briefed his committee on the AI race with China on %s' % dfmt(r['date']), 'Its release names no company or person.', [r['row_id']]))
     for r in D.rows('committees', 'testimony', unit=u, kind='testimony', side='anthropic', status='found'):
         if 'does not say what the advice is' in r['words']:
-            out.append(('What a witness at his committee’s hearing advises Anthropic on; he calls himself “an outside advisor to ... Anthropic”',
+            out.append(('What a witness at his committee’s hearing advises Anthropic on; he calls himself “an outside advisor to AI and cybersecurity companies, such as Anthropic”',
                         'His statement of %s does not say.' % dfmt(r['date']), [r['row_id']]))
     for r in D.rows('committees', 'people', unit=u, kind='former_aide_lobbyist', status='found'):
         if 'do not date' in r['words']:
@@ -1125,8 +1138,9 @@ def closing(u, ctx):
             '<div class="box" style="padding:8px 10px 6px"><div class="sec" style="margin-left:2px">Not yet public when the records were read, %s</div>' % dfmt(read) +
             timeline_svg(items, read) + '</div>' +
             # reader 2 (Nov 30): a closing sentence before the sources
+            # reader 3 (Nov 30): the headline already says "not motives"; the line says what the records do show
             '<div class="who" style="margin:8px 2px 2px"><div class="role" style="font-size:11.6px;color:#141413">What the records show: who gave, '
-            'who lobbied and who ran ads, and when. What they do not show is why.</div></div>' +
+            'who lobbied and who ran ads, and when.</div></div>' +
             ('<div class="box" style="padding:8px 10px 9px"><div class="sec" style="margin-bottom:5px">Sources, and how many of the %s rows rest on each</div><div class="cap" style="margin:-2px 0 5px">A row can rest on several; some rest on other rows.</div><div class="m2ch">%s</div>'
              '<div class="m2repo" style="margin-top:8px;padding:7px 11px 8px"><div class="k" style="font-size:8px">Data, code and the one command that rebuilds it all</div>'
              '<div class="u" style="margin-top:3px;font-size:11.2px">github.com/kevinnbass/huang-three-chairmen-ties</div>'
