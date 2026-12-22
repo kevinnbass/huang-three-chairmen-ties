@@ -333,6 +333,9 @@ tense); nothing else on the cards changed. Points of clarity the last two story 
 | `docs/README.template.md` | the text of this file, with the placeholders `scripts/build_readme.py` fills from `research/` |
 | `audit/`, `CHANGES.md` | the three audits of the third version, and what changed between versions with every error found on the way |
 
+Links to lda.senate.gov in saved files open under lda.gov with the same path: the Senate's lobbying-disclosure site no longer
+answers at its old address (December 22, 2026).
+
 ## Who made this
 
 The figure, the cards, the tables, the scripts and this file were drafted with Claude, a model made by Anthropic, working at the
